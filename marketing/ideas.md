@@ -1,0 +1,35 @@
+# Ideas: places not yet tried
+
+Places found on 2026-12-06, none tried yet. Each line says how we know: **seen** (we checked it ourselves today), **found** (read in a source, link given), or **believed** (judgment, not checked). Reddit's rules could not be read firsthand (Reddit blocks agent browsers and `curl`), so read each forum's rules from a signed-in browser before drafting. The order to try them in is the plan in [README.md](README.md). When a place is tried, it gets its own page and a row in the campaign table, and its line here is removed.
+
+## Lists of decision models (cheapest, permanent, exactly our people)
+
+Since Jev launched (September 2026), programmers keep public lists of Jev-like models on GitHub. DecisionGator is in none of the four below; its rivals Laya, jevos and Kev are (seen, read with `gh api`, 2026-12-06). One pull request each, with words from `listings.md`.
+
+- **AnotiaWang/awesome-decision-models**, 766 stars, updated 2026-12-04: "Pull requests welcome"; covers open-weight models, runtimes and SDKs. https://github.com/AnotiaWang/awesome-decision-models (seen)
+- **v-modal/awesome-jev-tools**, 533 stars, updated 2026-12-04: sorted by job (classification, routing); its CONTRIBUTING.md has rules for AI-assisted work and how often one may submit, so read it first. https://github.com/v-modal/awesome-jev-tools (seen)
+- **hellogumbo/awesome-jev**, 230 stars, updated 2026-12-06: add a project by pull request or by its "submit project" issue form; lists SDKs by language, which suits our seven. https://github.com/hellogumbo/awesome-jev (seen)
+- **andyrewlee/awesome-system-one**, 80 stars, updated 2026-12-03: open and hosted alternatives to Jev, with a CONTRIBUTING.md. https://github.com/andyrewlee/awesome-system-one (seen)
+
+## Hacker News
+
+- **Show HN.** Never posted (HN search, seen 2026-12-06). Jev stories draw large crowds: "Introducing System One Models and Jev" 1,989 points, "Jev in 25 Lines of Python" 692, "Ollaya: Ollama for open-source, Jev-style decision models" 618 (https://hn.algolia.com/?q=jev, seen). But Show HN posts of local Jev-like models mostly got 1 to 6 points; the best were Flide at 127 (https://news.ycombinator.com/item?id=50421155) and Jevstiller at 67 (https://news.ycombinator.com/item?id=49891769) (seen). Both led with one sharp, measurable claim. Ours: a library file from seven languages, no Python, no network. (found)
+
+## Reddit
+
+- **r/LocalLLaMA**: the home of local models. A mirror of its wiki says: 5 karma in the subreddit to post, self-promotion kept to about a tenth of a member's posts, and makers must say they made it. https://r.datuan.dev/r/LocalLLaMA/wiki/index (found; check the live rules)
+- **r/Python**, "Showcase" posts: mirrors show a fixed form, "What My Project Does", "Target Audience", "Comparison". Our comparison table fits it well. https://redlib.ssps.io/r/Python/hot (found)
+- **r/java, r/csharp, r/golang**: the second group of people, programmers outside Python. A post there faces almost no rival of this kind. (believed; rules not read)
+
+## Newsletters
+
+- **PyCoder's Weekly**: a "Submit Your Link" form for projects; no promise every link is used. https://pycoders.com/submit (found)
+- **Console.dev**: reviews 2 or 3 developer tools a week, no paid reviews; suggestions by email to the address on its About page. https://console.dev/about and https://console.dev/selection-criteria (found)
+
+## Hugging Face
+
+- **A model page and a Space.** Nothing is on Hugging Face under the name (seen, its search API returned nothing), and the project's README already says it intends to publish there. A model page with a good model card is where people searching for small classifiers look, gives a public download count, and is a strong portfolio piece. A Space could also host the try page on a real name until DecisionGator.com is set up. (believed)
+
+## Ways, not places
+
+- **A technical write-up** of the hardest part: why plain 8-bit dropped accuracy to 56% and mixed 4-bit and 8-bit kept it above 90%, from `reports/accuracy-v4.1.md`. Serves programmers and people hiring AI engineers at once; post it on the owner's own site and link it from the Show HN comments. (believed)
