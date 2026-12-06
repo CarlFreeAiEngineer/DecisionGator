@@ -1,0 +1,57 @@
+# Counting visits to DecisionGator.com
+
+How visits to https://DecisionGator.com/, try-page loads and bundle downloads are counted, and how to read the numbers. The plan and campaigns are in [../marketing/README.md](../marketing/README.md). The tool and its rules are MarkMan's: `MarkMan/tools/visitlog.py` and `MarkMan/specs/measurement.md` (section "A static site").
+
+## How it works
+
+The site is plain files served by Caddy on the web host (`ssh ace@62.84.178.253`, folder `/var/www/textautomationlib/DecisionGator`). Since 2026-12-06 Caddy writes an access log for decisiongator.com only, and every five minutes a copy of MarkMan's `visitlog.py` reads its new lines into a small database. No cookies, no script on the page, no IP address kept: the log itself holds IP addresses, so it stays at most 10 MiB plus one older file and nothing in it is kept past 48 hours.
+
+Nothing changes in DNS: the name already points at this server.
+
+## Steps
+
+| Step       | What it means                          | What is counted                                         |
+| ---------- | -------------------------------------- | ------------------------------------------------------- |
+| page views | someone opened a page                  | GET answered 200 with an HTML page, any path            |
+| try        | someone opened the try page            | the page view of `/try.html` (in the report's pages)    |
+| `model`    | the try page started loading the model | `/files/<version>/web/weights-1.bin` fetched (200, 206) |
+| `download` | someone downloaded a native bundle     | see the list below                                      |
+
+The try page starts fetching the model as soon as it opens, before Run is pressed; `weights-1.bin` is the first and largest of its four weights files. So `model` means the page was opened in a browser that really ran it, not that a question was asked. Counting Run presses would need a change to `website/try.html`.
+
+`download` is one of the files that make up a real install, as `code/fetch_released.py` downloads them from `/files/<version>/`: `linux-x64/`, `macos-arm64/` or `windows-x64/model.onnx`, `standalone-windows-x64/decisiongator_standalone.dll`, a `python/*.whl`, a `node/*.tgz`, or a `java/decisiongator-java-<version>-<platform>.jar`. Smaller files (READMEs, checksums, headers) are not counted.
+
+Each step counts once per visitor per day. A download by `fetch_released.py` counts (it names itself honestly), but it is credited to `(direct)`, since a program cannot be tied to the browser visit that led to it. Downloads by crawlers, AI readers and programs posing as browsers are kept but left out of the totals (the report prints them on the "left out" line).
+
+The old address (`62-84-178-253.sslip.io/DecisionGator/files/`), still used by older copies of `fetch_released.py`, is not counted.
+
+## Source codes
+
+Every link we post carries `?s=<code>`, one code per place. Add a row before posting.
+
+| Code           | Where the link is                                       |
+| -------------- | ------------------------------------------------------- |
+| `own`          | the owner's own visits; reports leave that visitor out  |
+| `hn`           | Hacker News (Show HN)                                   |
+| `r-localllama` | Reddit r/LocalLLaMA                                     |
+| `gh-readme`    | the project README on GitHub                            |
+| `resume`       | the owner's portfolio, https://freeideas.com/resume/    |
+
+Open any page with `?s=own` once a day when testing. Links that leave out the code are filed under the referring site or `(direct)`.
+
+## Reading the numbers
+
+From another machine:
+
+```
+ssh ace@62.84.178.253 '~/.local/bin/uv run --script ~/DecisionGatorCount/visitlog.py report ~/DecisionGatorCount/visits.sqlite3 --days 30'
+```
+
+Add `--json` for a program to read.
+
+## Where everything lives (on the web host)
+
+- Caddy rules: `/etc/caddy/Caddyfile`, the `log decisiongator` block and `log_skip @notdecisiongator` at the top of the catch-all `https://` block. The log is `/var/log/caddy/decisiongator.log` (owner `caddy`, mode 0640). The file before this change: `/etc/caddy/Caddyfile.before-decisiongator-log-2026-12-06`.
+- Tool and database: `~/DecisionGatorCount/visitlog.py` (an unchanged copy of `MarkMan/tools/visitlog.py`, version 4; to update, copy it again) and `~/DecisionGatorCount/visits.sqlite3`.
+- Timer: `/etc/systemd/system/visitlog-decisiongator.timer` runs `visitlog-decisiongator.service` every five minutes as `ace` with group `caddy`, which holds the exact command and step patterns. Its output: `sudo journalctl -u visitlog-decisiongator`.
+- When a new version's files get new names (say the weights are no longer `weights-1.bin`), change the patterns in the service and run `sudo systemctl daemon-reload`.
