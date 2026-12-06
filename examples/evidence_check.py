@@ -32,7 +32,7 @@ from tokenizers import Tokenizer
 ROOT = Path(__file__).resolve().parents[1]
 VERSION = 'evidence-check-0.2'
 MODEL_DIR = ROOT / 'released' / VERSION
-BASE_URL = f'https://62-84-178-253.sslip.io/DecisionGator/files/{VERSION}'
+BASE_URL = f'https://DecisionGator.com/files/{VERSION}'
 LABELS = ['supported', 'unsupported', 'not_claim']
 
 DEMO_EVIDENCE = """Maya: I finally adopted a dog last weekend! She's a three-year-old beagle named Pepper.

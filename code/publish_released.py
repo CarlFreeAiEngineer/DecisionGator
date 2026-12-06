@@ -3,7 +3,7 @@
 # requires-python = ">=3.11"
 # dependencies = []
 # ///
-"""Publish the local released/ tree to https://62-84-178-253.sslip.io/DecisionGator/files/<version>/.
+"""Publish the local released/ tree to https://DecisionGator.com/files/<version>/.
 
 Maintainers only: needs SSH access to the web host. Writes SHA256SUMS.txt from
 the local files, then copies everything with rsync into a versioned folder.
@@ -26,7 +26,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 DEFAULT_HOST = 'ace@62.84.178.253'
 DEFAULT_REMOTE_DIR = '/var/www/textautomationlib/DecisionGator/files'
-SITE_PAGES = {'index.html': 'index.html', 'try.html': 'try.html', 'files-index.html': 'files/index.html'}  # website/ name -> path under DecisionGator/
+SITE_PAGES = {'index.html': 'index.html', 'try.html': 'try.html', 'files-index.html': 'files/index.html',
+              'robots.txt': 'robots.txt', 'sitemap.xml': 'sitemap.xml', 'llms.txt': 'llms.txt', 'begging.jpg': 'begging.jpg'}  # website/ name -> path under DecisionGator/
 SKIP_DIRS = {'__pycache__', 'node_modules'}
 
 
@@ -96,7 +97,7 @@ def main():
     if not args.dry_run:
         # --chmod does not fix files that were already on the server unchanged; unreadable ones give users a 403
         subprocess.run(['ssh', args.host, f'chmod -R a+rX {args.remote_dir}/{args.version}'], check=True)
-    print(f'published {args.version} to https://62-84-178-253.sslip.io/DecisionGator/files/{args.version}/')
+    print(f'published {args.version} to https://DecisionGator.com/files/{args.version}/')
     if args.site:
         publish_site(args.host, args.remote_dir, args.dry_run)
 

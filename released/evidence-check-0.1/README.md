@@ -10,4 +10,4 @@ A second model, separate from the 0.4.1 `is_yes`/`choose` model. Give it the tex
 
 Trained on the public invented set in `data/evidence/` plus private labeled replies that are not in this repository, so retraining from the repository alone gives a different, probably weaker, model.
 
-Run it: `uv run examples/evidence_check.py --demo`. It downloads these files from `https://62-84-178-253.sslip.io/DecisionGator/files/evidence-check-0.1/` and checks their hashes. On a 6-core server processor one call over 2,000 tokens takes about 2.5 seconds.
+Run it: `uv run examples/evidence_check.py --demo`. It downloads these files from `https://DecisionGator.com/files/evidence-check-0.1/` and checks their hashes. On a 6-core server processor one call over 2,000 tokens takes about 2.5 seconds.

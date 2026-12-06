@@ -30,4 +30,4 @@ Files:
 
 Trained on the public invented sets in `data/evidence/` plus private labeled replies that are not in this repository, so retraining from the repository alone gives a different, probably weaker, model.
 
-Run it: `uv run examples/evidence_check.py --demo`. It downloads these files from `https://62-84-178-253.sslip.io/DecisionGator/files/evidence-check-0.2/` and checks their hashes. Details: [the report](../../reports/evidence-check-v1.md) and [the design](../../specs/evidence-check.md).
+Run it: `uv run examples/evidence_check.py --demo`. It downloads these files from `https://DecisionGator.com/files/evidence-check-0.2/` and checks their hashes. Details: [the report](../../reports/evidence-check-v1.md) and [the design](../../specs/evidence-check.md).

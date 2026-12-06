@@ -32,7 +32,7 @@ sys.path.insert(0, str(ROOT))
 from training import pipeline  # noqa: E402
 
 CORRECTIONS = ROOT / 'data/corrections.jsonl'
-RELEASE_URL = 'https://62-84-178-253.sslip.io/DecisionGator/files/0.4.1/linux-x64/'
+RELEASE_URL = 'https://DecisionGator.com/files/0.4.1/linux-x64/'
 
 # The 0.4.1 recipe, from released/*/manifest.json and reports/accuracy-v4.md.
 BASE = 'MoritzLaurer/deberta-v3-large-zeroshot-v2.0'

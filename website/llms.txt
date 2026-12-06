@@ -1,0 +1,14 @@
+# DecisionGator
+
+> A free, open software component that answers yes/no and pick-one questions about text. It is a library file you ship inside your application: no API key, no network, no separate runtime. It runs on a CPU.
+
+- Call `is_yes(text, question)` for a boolean, `is_yes_p` for a probability, `choose(text, question, options)` to pick one option.
+- Interfaces for Python, Java, TypeScript/JavaScript, C#, C, Rust and Go; Mac (Apple silicon), Windows x64, Linux x64, and WebAssembly in browsers.
+- English only. Reads about 200 words per call. A call takes about 100 to 300 milliseconds on a laptop CPU.
+
+## Links
+
+- [Try it in a browser](https://DecisionGator.com/try.html): runs on the visitor's own device
+- [Source, instructions and accuracy reports](https://github.com/CarlFreeAiEngineer/DecisionGator)
+- [Examples for every language](https://github.com/CarlFreeAiEngineer/DecisionGator/blob/main/EXAMPLE_USAGE.md)
+- [Less obvious uses](https://github.com/CarlFreeAiEngineer/DecisionGator/blob/main/USE-CASES.md)
