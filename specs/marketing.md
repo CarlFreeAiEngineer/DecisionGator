@@ -52,6 +52,6 @@ Add `--json` for a program to read.
 ## Where everything lives (on the web host)
 
 - Caddy rules: `/etc/caddy/Caddyfile`, the `log decisiongator` block and `log_skip @notdecisiongator` at the top of the catch-all `https://` block. The log is `/var/log/caddy/decisiongator.log` (owner `caddy`, mode 0640). The file before this change: `/etc/caddy/Caddyfile.before-decisiongator-log-2026-12-06`.
-- Tool and database: `~/DecisionGatorCount/visitlog.py` (an unchanged copy of `MarkMan/tools/visitlog.py`, version 4; to update, copy it again) and `~/DecisionGatorCount/visits.sqlite3`.
+- Tool and database: `~/DecisionGatorCount/visitlog.py` (an unchanged copy of `MarkMan/tools/visitlog.py`, version 7; the version before (5) is kept beside it as `visitlog.py.v5-bak`; to update, copy it again) and `~/DecisionGatorCount/visits.sqlite3`.
 - Timer: `/etc/systemd/system/visitlog-decisiongator.timer` runs `visitlog-decisiongator.service` every five minutes as `ace` with group `caddy`, which holds the exact command and step patterns. Its output: `sudo journalctl -u visitlog-decisiongator`.
 - When a new version's files get new names (say the weights are no longer `weights-1.bin`), change the patterns in the service and run `sudo systemctl daemon-reload`.
