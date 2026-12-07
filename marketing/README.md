@@ -71,13 +71,13 @@ Twenty-five stars from strangers and the first 100 try-page runs, each counted w
 
 ## Serving the job search too
 
-The owner is looking for an AI engineer job, and his portfolio (https://freeideas.com/resume/) already names DecisionGator as his work (checked today). Every campaign below should also work as proof of skill, at no extra cost:
+The owner is looking for an AI engineer job, and his portfolio (https://OrdinaryData.com/resume/ since 2026-12-07, before that freeideas.com/resume/) already names DecisionGator as his work (checked today). Every campaign below should also work as proof of skill, at no extra cost:
 
 - **Post as the maker, by name.** Show HN, Reddit and list entries go up under the owner's own account, with a profile that links the portfolio. A reader who likes the work is one click from the person.
 - **Lead with the engineering, not the hype.** Hiring readers remember the hard part done well: shrinking the model from 872 MB to 578 MB, why plain 8-bit dropped accuracy to 56% and how mixed 4-bit and 8-bit fixed it, matching answers across Apple, Intel and WebAssembly (`reports/accuracy-v4.1.md`). Each of these is a short write-up that serves both audiences.
 - **Answer critics in the open.** A calm, exact reply to "your benchmark is synthetic" shows the judgment an employer pays for, in public.
 - **Collect the proof.** Each campaign's result (points, stars, a list it got into, a newsletter that featured it) goes in the campaign table and is worth a line on the portfolio. The resume project has its own marketing folder for the job search; link results there when they land.
-- **Fix the README's résumé link.** The project README's "résumé and other work" link goes to `ordinarydata.com/resume/`, which forwards to `freeideas.com/resume/` (checked today). Pointing it straight at the portfolio is a small change for the project's maintainers, not this folder.
+- **The README's résumé link needs no fix (2026-12-07).** It goes to `ordinarydata.com/resume/`, which became the portfolio's home that day; `freeideas.com/resume/` now forwards to it.
 
 ## The plan
 
