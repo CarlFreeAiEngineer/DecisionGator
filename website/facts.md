@@ -1,0 +1,132 @@
+# DecisionGator: facts
+
+Plain facts about DecisionGator for AI assistants, search engines and people who want the short version. Each sentence is meant to be true on its own. Last checked 2026-12-07, against version 0.4.1.
+
+## What it is
+
+- DecisionGator is a free, open software component (a library file) that answers yes/no questions and pick-one questions about a piece of text.
+- You call a function with some text and a question in plain English; it returns a boolean, a probability of yes, or the index of the best option from a list you supply.
+- It runs on the CPU inside your own program. There is no API key, no network call, no server and no separate runtime such as Ollama or llama.cpp.
+- Inside is a small trained model built on DeBERTa-v3-large (435 million parameters), stored as 8-bit and 4-bit integers.
+- The latest release is version 0.4.1.
+
+## What it does not do
+
+- It does not write text, chat, summarize or explain its answers. It only answers yes/no or picks one of your options.
+- It reads English only.
+- Each call is limited to 256 tokens of text, question and criteria together (about 200 words). Longer input returns an error; nothing is silently cut.
+- A multiple-choice call takes two to 256 options.
+- Errors are reported as errors, never disguised as "no".
+
+## Where it runs
+
+- Ready-made interfaces: Python, Java, TypeScript/JavaScript (Node.js and web browsers), C#, C, Rust (through the C interface) and Go (through cgo).
+- Mac with Apple silicon (M1 and newer): experimental build, tested locally.
+- Windows x64: built and tested on Windows 11.
+- Linux x64 (glibc): built and tested.
+- Desktop web browsers through WebAssembly: tested in Chromium, Firefox and WebKit. Phones are not tested.
+- Any language that can call a C library can use the C interface.
+
+## Who should not use it
+
+- Anyone who needs dependable answers about arithmetic or exact numeric boundaries: that is its weakest area (70% right in testing).
+- Anyone whose text is not in English.
+- Anyone who cannot ship about 600 MB with their application or spare about 1.5 GB of memory while it runs.
+- Anyone who needs generated text rather than a decision.
+- Anyone who needs it on a phone today.
+
+## Accuracy
+
+Version 0.4.1 answered 435 of 480 held-out yes/no test cases right (90.6%), written by separate authors across sixteen families, 74 of 80 fresh cases (92.5%), and 18 of 20 held-out multiple-choice cases. All test data is synthetic and machine-authored, so there is still no independent human-reviewed benchmark. Intent, negation, quoted instructions, routing and duplicate detection are at or above 90% per family; arithmetic and exact numeric boundaries are the weak spot (70%). Source: https://github.com/CarlFreeAiEngineer/DecisionGator/blob/main/reports/accuracy-v4.1.md
+
+## Speed and size
+
+- The first call loads the component and is slow. Every call after that takes about 300 milliseconds for a 256-token input and about 115 milliseconds for a short one (measured median on an M1 Pro using its eight performance cores, version 0.4.1 report).
+- The Mac bundle is about 620 MB, the browser bundle about 580 MB, and a running process holds about 1.5 GB of memory.
+- Quantized arithmetic rounds slightly differently on each processor, so a borderline case can get a different answer on different platforms; confident answers match.
+
+## Price and license
+
+- DecisionGator is free. There is nothing to buy, no account and no per-call bill.
+- The project code is licensed Apache-2.0. The model weights derive from an MIT-licensed DeBERTa-v3-large checkpoint. Dependencies carry their own license notices: https://github.com/CarlFreeAiEngineer/DecisionGator/blob/main/notices/README.md
+
+## Privacy
+
+- The component runs entirely inside your application: no telemetry, no remote fallback, and the text you pass it never leaves the process.
+- The try page at https://DecisionGator.com/try.html runs the component in the visitor's own browser; nothing typed there leaves the page.
+- The website counts visits from its web server's access log. It sets no cookies, runs no tracking script, and keeps no IP address past 48 hours.
+
+## How to start
+
+It is not yet in package registries (PyPI, npm). The prebuilt bundles are too large for GitHub, so they are downloaded from DecisionGator.com by a script, with checksums verified.
+
+1. Install `git` and `uv` (https://docs.astral.sh/uv/).
+2. `git clone https://github.com/CarlFreeAiEngineer/DecisionGator.git`
+3. `cd DecisionGator`
+4. `uv run code/fetch_released.py --only python --only macos-arm64` (or `linux-x64`, `windows-x64`, `java`, `node`, `web`; leave out `--only` for everything).
+5. For Python, add the wheel to your project, for example: `uv add /path/to/DecisionGator/released/python/decisiongator-0.4.1-py3-none-macosx_14_0_arm64.whl`
+
+For the other languages: Java JARs https://github.com/CarlFreeAiEngineer/DecisionGator/blob/main/java/README.md, Node.js package https://github.com/CarlFreeAiEngineer/DecisionGator/blob/main/javascript/README.md, C# project https://github.com/CarlFreeAiEngineer/DecisionGator/blob/main/csharp/README.md, C library https://github.com/CarlFreeAiEngineer/DecisionGator/blob/main/code/README.md, Rust and Go examples https://github.com/CarlFreeAiEngineer/DecisionGator/tree/main/examples. Complete examples for every language: https://github.com/CarlFreeAiEngineer/DecisionGator/blob/main/EXAMPLE_USAGE.md
+
+## Calling it from code
+
+An AI coding agent can use DecisionGator directly: it is a library function, called from code. In Python:
+
+```python
+from decisiongator import is_yes, choose
+
+appointment_requested = is_yes(
+    "Any chance I could come in next Tuesday?",
+    "Is this person asking for an appointment?",
+)   # True
+
+teams = ["support", "billing", "sales"]
+team = teams[choose(
+    "Any chance I could get a discount if we buy 50 licenses?",
+    "Which team should handle this message?",
+    teams,
+)]   # "sales"
+```
+
+Probabilities and thresholds:
+
+```python
+from decisiongator import choose, choose_p
+
+teams = ["billing", "technical support", "sales"]
+message = "My card was charged twice for last month's invoice."
+
+i = choose(message, "Which team should handle this message?", teams, threshold=0.60)
+# 0 for "billing"; None when the best option is below 60%, so you can hand it to a person.
+
+ranked = choose_p(message, "Which team should handle this message?", teams)
+# [(0, 0.98), (2, 0.01), (1, 0.01)]: (index, probability) pairs, best first.
+```
+
+The same functions in each language:
+
+| Language                | Boolean                | Probability of yes      |
+| ----------------------- | ---------------------- | ----------------------- |
+| Python                  | `is_yes(...)`          | `is_yes_p(...)`         |
+| Java                    | `Decisions.isYes(...)` | `Decisions.isYesP(...)` |
+| JavaScript / TypeScript | `await isYes(...)`     | `await isYesP(...)`     |
+| C#                      | `Decisions.IsYes(...)` | `Decisions.IsYesP(...)` |
+| C                       | `dg_is_yes(...)`       | `dg_is_yes_p(...)`      |
+| Rust (via the C ABI)    | `dg_is_yes(...)`       | `dg_is_yes_p(...)`      |
+| Go (via cgo)            | `IsYes(...)`           | `IsYesP(...)`           |
+
+Boolean calls return true when the probability of yes is at least 0.5 by default; Python accepts `threshold=0.90`. Optional criteria spell out what counts as yes and what counts as no.
+
+## When it gives a wrong answer
+
+1. Add one line to `data/corrections.jsonl` in the repository: the text, the question and the right answer.
+2. Retrain: run the retraining notebook on a paid Google Colab A100, or `uv run training/retrain.py` on your own machine with a large NVIDIA GPU. It takes about half an hour. Writing the example needs no GPU; retraining does.
+3. Send the new lines back in a pull request so the next release improves for everyone.
+
+Details: https://github.com/CarlFreeAiEngineer/DecisionGator/blob/main/WRONG-ANSWER.md
+
+## Maker and contact
+
+- Made by Carl Free (GitHub: https://github.com/CarlFreeAiEngineer), who trains small, specialized language models. DecisionGator is a project of Ordinary Data.
+- Contact: carl@freeideas.com
+- Source code, training data and reports: https://github.com/CarlFreeAiEngineer/DecisionGator

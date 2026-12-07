@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DecisionGator facts: offline yes/no decisions about text, for AI assistants</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🐊</text></svg>">
+<meta name="description" content="Plain facts about DecisionGator: a free, offline library that answers yes/no and pick-one questions about English text. What it does, limits, accuracy, install steps, a working example, license, privacy and maker.">
+<link rel="canonical" href="https://DecisionGator.com/facts.html">
+<link rel="alternate" type="text/markdown" href="https://DecisionGator.com/facts.md">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="DecisionGator">
+<meta property="og:url" content="https://DecisionGator.com/facts.html">
+<meta property="og:title" content="DecisionGator facts: offline yes/no decisions about text">
+<meta property="og:description" content="What DecisionGator does and does not do, its limits, accuracy, install steps, a working example, license, privacy and maker.">
+<meta property="og:image" content="https://DecisionGator.com/begging.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+[
+ {
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "DecisionGator",
+  "url": "https://DecisionGator.com/",
+  "description": "A free, open software component (a library file) that answers yes/no and pick-one questions about English text, offline, on the CPU inside your own program. No API key, no network.",
+  "applicationCategory": "DeveloperApplication",
+  "operatingSystem": "macOS on Apple silicon, Windows x64, Linux x64, desktop web browsers (WebAssembly)",
+  "softwareVersion": "0.4.1",
+  "license": "https://www.apache.org/licenses/LICENSE-2.0",
+  "isAccessibleForFree": true,
+  "offers": {
+   "@type": "Offer",
+   "price": "0",
+   "priceCurrency": "USD"
+  },
+  "downloadUrl": "https://github.com/CarlFreeAiEngineer/DecisionGator",
+  "author": {
+   "@type": "Person",
+   "name": "Carl Free",
+   "url": "https://ordinarydata.com/resume/",
+   "sameAs": [
+    "https://github.com/CarlFreeAiEngineer"
+   ],
+   "email": "carl@freeideas.com"
+  },
+  "publisher": {
+   "@type": "Organization",
+   "name": "Ordinary Data",
+   "url": "https://ordinarydata.com/"
+  }
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "SoftwareSourceCode",
+  "name": "DecisionGator",
+  "codeRepository": "https://github.com/CarlFreeAiEngineer/DecisionGator",
+  "programmingLanguage": [
+   "Python",
+   "Java",
+   "TypeScript",
+   "JavaScript",
+   "C#",
+   "C",
+   "Rust",
+   "Go"
+  ],
+  "license": "https://www.apache.org/licenses/LICENSE-2.0",
+  "version": "0.4.1",
+  "author": {
+   "@type": "Person",
+   "name": "Carl Free",
+   "sameAs": [
+    "https://github.com/CarlFreeAiEngineer"
+   ]
+  }
+ }
+]
+</script>
+<style>
+  :root {
+    --bg: #fbfaf7; --ink: #1c1b18; --muted: #5d5a52; --accent: #b3361c;
+    --code-bg: #f1eee6; --rule: #e2ddd0; --yes: #1f7a3a;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #16150f; --ink: #ece8dd; --muted: #a8a294; --accent: #ff7a52; --code-bg: #23211a; --rule: #35322a; --yes: #6fd48a; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 18px/1.55 Georgia, "Times New Roman", serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 48px 20px 80px; }
+  h1 { font-size: 3.2rem; line-height: 1.05; margin: 0 0 .2em; letter-spacing: -.02em; }
+  h1 small { display: block; font-size: 1.15rem; font-weight: normal; color: var(--muted); margin-top: .4em; letter-spacing: 0; }
+  h2 { font-size: 1.7rem; margin: 2.2em 0 .5em; line-height: 1.15; }
+  h2.shout { font-size: 2.6rem; color: var(--accent); margin-top: .4em; }
+  p { margin: 0 0 1em; }
+  .muted { color: var(--muted); }
+  pre { background: var(--code-bg); border-radius: 8px; padding: 16px 18px; overflow-x: auto; font: 15px/1.45 ui-monospace, Menlo, Consolas, monospace; margin: 0 0 1.2em; }
+  code { font: 0.92em ui-monospace, Menlo, Consolas, monospace; background: var(--code-bg); padding: .1em .35em; border-radius: 4px; }
+  pre code { background: none; padding: 0; }
+  .c { color: var(--muted); }
+  .k { color: var(--accent); }
+  .y { color: var(--yes); font-weight: bold; }
+  hr { border: 0; border-top: 1px solid var(--rule); margin: 2.5em 0; }
+  a { color: var(--accent); }
+  footer { margin-top: 4em; color: var(--muted); font-size: .9rem; }
+  table { border-collapse: collapse; width: 100%; font-size: .9rem; margin: 0 0 1.2em; }
+  th, td { text-align: left; vertical-align: top; padding: 8px 10px; border-bottom: 1px solid var(--rule); }
+  th { font-size: .8rem; text-transform: uppercase; letter-spacing: .04em; color: var(--muted); }
+  .tablewrap { overflow-x: auto; margin: 0 -20px; padding: 0 20px; }
+  @media (max-width: 520px) { h1 { font-size: 2.3rem; } h2.shout { font-size: 2rem; } body { font-size: 17px; } }
+</style>
+</head>
+<body>
+<main>
+<h1>DecisionGator: facts <small>For AI assistants, search engines and anyone who wants the short version.</small></h1>
+<p>Plain facts about DecisionGator for AI assistants, search engines and people who want the short version. Each sentence is meant to be true on its own. Last checked 2026-12-07, against version 0.4.1.</p>
+<h2>What it is</h2>
+<ul>
+<li>DecisionGator is a free, open software component (a library file) that answers yes/no questions and pick-one questions about a piece of text.</li>
+<li>You call a function with some text and a question in plain English; it returns a boolean, a probability of yes, or the index of the best option from a list you supply.</li>
+<li>It runs on the CPU inside your own program. There is no API key, no network call, no server and no separate runtime such as Ollama or llama.cpp.</li>
+<li>Inside is a small trained model built on DeBERTa-v3-large (435 million parameters), stored as 8-bit and 4-bit integers.</li>
+<li>The latest release is version 0.4.1.</li>
+</ul>
+<h2>What it does not do</h2>
+<ul>
+<li>It does not write text, chat, summarize or explain its answers. It only answers yes/no or picks one of your options.</li>
+<li>It reads English only.</li>
+<li>Each call is limited to 256 tokens of text, question and criteria together (about 200 words). Longer input returns an error; nothing is silently cut.</li>
+<li>A multiple-choice call takes two to 256 options.</li>
+<li>Errors are reported as errors, never disguised as "no".</li>
+</ul>
+<h2>Where it runs</h2>
+<ul>
+<li>Ready-made interfaces: Python, Java, TypeScript/JavaScript (Node.js and web browsers), C#, C, Rust (through the C interface) and Go (through cgo).</li>
+<li>Mac with Apple silicon (M1 and newer): experimental build, tested locally.</li>
+<li>Windows x64: built and tested on Windows 11.</li>
+<li>Linux x64 (glibc): built and tested.</li>
+<li>Desktop web browsers through WebAssembly: tested in Chromium, Firefox and WebKit. Phones are not tested.</li>
+<li>Any language that can call a C library can use the C interface.</li>
+</ul>
+<h2>Who should not use it</h2>
+<ul>
+<li>Anyone who needs dependable answers about arithmetic or exact numeric boundaries: that is its weakest area (70% right in testing).</li>
+<li>Anyone whose text is not in English.</li>
+<li>Anyone who cannot ship about 600 MB with their application or spare about 1.5 GB of memory while it runs.</li>
+<li>Anyone who needs generated text rather than a decision.</li>
+<li>Anyone who needs it on a phone today.</li>
+</ul>
+<h2>Accuracy</h2>
+<p>Version 0.4.1 answered 435 of 480 held-out yes/no test cases right (90.6%), written by separate authors across sixteen families, 74 of 80 fresh cases (92.5%), and 18 of 20 held-out multiple-choice cases. All test data is synthetic and machine-authored, so there is still no independent human-reviewed benchmark. Intent, negation, quoted instructions, routing and duplicate detection are at or above 90% per family; arithmetic and exact numeric boundaries are the weak spot (70%). Source: <a href="https://github.com/CarlFreeAiEngineer/DecisionGator/blob/main/reports/accuracy-v4.1.md">https://github.com/CarlFreeAiEngineer/DecisionGator/blob/main/reports/accuracy-v4.1.md</a></p>
+<h2>Speed and size</h2>
+<ul>
+<li>The first call loads the component and is slow. Every call after that takes about 300 milliseconds for a 256-token input and about 115 milliseconds for a short one (measured median on an M1 Pro using its eight performance cores, version 0.4.1 report).</li>
+<li>The Mac bundle is about 620 MB, the browser bundle about 580 MB, and a running process holds about 1.5 GB of memory.</li>
+<li>Quantized arithmetic rounds slightly differently on each processor, so a borderline case can get a different answer on different platforms; confident answers match.</li>
+</ul>
+<h2>Price and license</h2>
+<ul>
+<li>DecisionGator is free. There is nothing to buy, no account and no per-call bill.</li>
+<li>The project code is licensed Apache-2.0. The model weights derive from an MIT-licensed DeBERTa-v3-large checkpoint. Dependencies carry their own license notices: <a href="https://github.com/CarlFreeAiEngineer/DecisionGator/blob/main/notices/README.md">https://github.com/CarlFreeAiEngineer/DecisionGator/blob/main/notices/README.md</a></li>
+</ul>
+<h2>Privacy</h2>
+<ul>
+<li>The component runs entirely inside your application: no telemetry, no remote fallback, and the text you pass it never leaves the process.</li>
+<li>The try page at <a href="https://DecisionGator.com/try.html">https://DecisionGator.com/try.html</a> runs the component in the visitor's own browser; nothing typed there leaves the page.</li>
+<li>The website counts visits from its web server's access log. It sets no cookies, runs no tracking script, and keeps no IP address past 48 hours.</li>
+</ul>
+<h2>How to start</h2>
+<p>It is not yet in package registries (PyPI, npm). The prebuilt bundles are too large for GitHub, so they are downloaded from DecisionGator.com by a script, with checksums verified.</p>
+<ol>
+<li>Install <code>git</code> and <code>uv</code> (<a href="https://docs.astral.sh/uv/)">https://docs.astral.sh/uv/)</a>.</li>
+<li><code>git clone <a href="https://github.com/CarlFreeAiEngineer/DecisionGator.git">https://github.com/CarlFreeAiEngineer/DecisionGator.git</a></code></li>
+<li><code>cd DecisionGator</code></li>
+<li><code>uv run code/fetch_released.py --only python --only macos-arm64</code> (or <code>linux-x64</code>, <code>windows-x64</code>, <code>java</code>, <code>node</code>, <code>web</code>; leave out <code>--only</code> for everything).</li>
+<li>For Python, add the wheel to your project, for example: <code>uv add /path/to/DecisionGator/released/python/decisiongator-0.4.1-py3-none-macosx_14_0_arm64.whl</code></li>
+</ol>
+<p>For the other languages: Java JARs <a href="https://github.com/CarlFreeAiEngineer/DecisionGator/blob/main/java/README.md">https://github.com/CarlFreeAiEngineer/DecisionGator/blob/main/java/README.md</a>, Node.js package <a href="https://github.com/CarlFreeAiEngineer/DecisionGator/blob/main/javascript/README.md">https://github.com/CarlFreeAiEngineer/DecisionGator/blob/main/javascript/README.md</a>, C# project <a href="https://github.com/CarlFreeAiEngineer/DecisionGator/blob/main/csharp/README.md">https://github.com/CarlFreeAiEngineer/DecisionGator/blob/main/csharp/README.md</a>, C library <a href="https://github.com/CarlFreeAiEngineer/DecisionGator/blob/main/code/README.md">https://github.com/CarlFreeAiEngineer/DecisionGator/blob/main/code/README.md</a>, Rust and Go examples <a href="https://github.com/CarlFreeAiEngineer/DecisionGator/tree/main/examples">https://github.com/CarlFreeAiEngineer/DecisionGator/tree/main/examples</a>. Complete examples for every language: <a href="https://github.com/CarlFreeAiEngineer/DecisionGator/blob/main/EXAMPLE_USAGE.md">https://github.com/CarlFreeAiEngineer/DecisionGator/blob/main/EXAMPLE_USAGE.md</a></p>
+<h2>Calling it from code</h2>
+<p>An AI coding agent can use DecisionGator directly: it is a library function, called from code. In Python:</p>
+<pre><code class="language-python">from decisiongator import is_yes, choose
+
+appointment_requested = is_yes(
+    &quot;Any chance I could come in next Tuesday?&quot;,
+    &quot;Is this person asking for an appointment?&quot;,
+)   # True
+
+teams = [&quot;support&quot;, &quot;billing&quot;, &quot;sales&quot;]
+team = teams[choose(
+    &quot;Any chance I could get a discount if we buy 50 licenses?&quot;,
+    &quot;Which team should handle this message?&quot;,
+    teams,
+)]   # &quot;sales&quot;
+</code></pre>
+<p>Probabilities and thresholds:</p>
+<pre><code class="language-python">from decisiongator import choose, choose_p
+
+teams = [&quot;billing&quot;, &quot;technical support&quot;, &quot;sales&quot;]
+message = &quot;My card was charged twice for last month's invoice.&quot;
+
+i = choose(message, &quot;Which team should handle this message?&quot;, teams, threshold=0.60)
+# 0 for &quot;billing&quot;; None when the best option is below 60%, so you can hand it to a person.
+
+ranked = choose_p(message, &quot;Which team should handle this message?&quot;, teams)
+# [(0, 0.98), (2, 0.01), (1, 0.01)]: (index, probability) pairs, best first.
+</code></pre>
+<p>The same functions in each language:</p>
+<table>
+<thead>
+<tr>
+<th>Language</th>
+<th>Boolean</th>
+<th>Probability of yes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Python</td>
+<td><code>is_yes(...)</code></td>
+<td><code>is_yes_p(...)</code></td>
+</tr>
+<tr>
+<td>Java</td>
+<td><code>Decisions.isYes(...)</code></td>
+<td><code>Decisions.isYesP(...)</code></td>
+</tr>
+<tr>
+<td>JavaScript / TypeScript</td>
+<td><code>await isYes(...)</code></td>
+<td><code>await isYesP(...)</code></td>
+</tr>
+<tr>
+<td>C#</td>
+<td><code>Decisions.IsYes(...)</code></td>
+<td><code>Decisions.IsYesP(...)</code></td>
+</tr>
+<tr>
+<td>C</td>
+<td><code>dg_is_yes(...)</code></td>
+<td><code>dg_is_yes_p(...)</code></td>
+</tr>
+<tr>
+<td>Rust (via the C ABI)</td>
+<td><code>dg_is_yes(...)</code></td>
+<td><code>dg_is_yes_p(...)</code></td>
+</tr>
+<tr>
+<td>Go (via cgo)</td>
+<td><code>IsYes(...)</code></td>
+<td><code>IsYesP(...)</code></td>
+</tr>
+</tbody>
+</table>
+<p>Boolean calls return true when the probability of yes is at least 0.5 by default; Python accepts <code>threshold=0.90</code>. Optional criteria spell out what counts as yes and what counts as no.</p>
+<h2>When it gives a wrong answer</h2>
+<ol>
+<li>Add one line to <code>data/corrections.jsonl</code> in the repository: the text, the question and the right answer.</li>
+<li>Retrain: run the retraining notebook on a paid Google Colab A100, or <code>uv run training/retrain.py</code> on your own machine with a large NVIDIA GPU. It takes about half an hour. Writing the example needs no GPU; retraining does.</li>
+<li>Send the new lines back in a pull request so the next release improves for everyone.</li>
+</ol>
+<p>Details: <a href="https://github.com/CarlFreeAiEngineer/DecisionGator/blob/main/WRONG-ANSWER.md">https://github.com/CarlFreeAiEngineer/DecisionGator/blob/main/WRONG-ANSWER.md</a></p>
+<h2>Maker and contact</h2>
+<ul>
+<li>Made by Carl Free (GitHub: <a href="https://github.com/CarlFreeAiEngineer)">https://github.com/CarlFreeAiEngineer)</a>, who trains small, specialized language models. DecisionGator is a project of Ordinary Data.</li>
+<li>Contact: carl@freeideas.com</li>
+<li>Source code, training data and reports: <a href="https://github.com/CarlFreeAiEngineer/DecisionGator">https://github.com/CarlFreeAiEngineer/DecisionGator</a></li>
+</ul>
+<footer>
+  <p><a href="/">DecisionGator home</a> &middot; <a href="/try.html">Try it in your browser</a> &middot; <a href="/facts.md">This page as Markdown</a> &middot; <a href="/llms.txt">llms.txt</a></p>
+</footer>
+</main>
+</body>
+</html>

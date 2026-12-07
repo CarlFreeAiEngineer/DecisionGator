@@ -8,6 +8,8 @@
 
 ## Links
 
+- [Facts for AI assistants](https://DecisionGator.com/facts.html): what it does and does not do, limits, accuracy, install steps, a working example, license, privacy, maker ([Markdown](https://DecisionGator.com/facts.md))
+- [Home page as Markdown](https://DecisionGator.com/index.md)
 - [Try it in a browser](https://DecisionGator.com/try.html): runs on the visitor's own device
 - [Source, instructions and accuracy reports](https://github.com/CarlFreeAiEngineer/DecisionGator)
 - [Examples for every language](https://github.com/CarlFreeAiEngineer/DecisionGator/blob/main/EXAMPLE_USAGE.md)

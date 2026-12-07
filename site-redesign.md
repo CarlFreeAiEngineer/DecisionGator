@@ -99,6 +99,8 @@ The try page (`try.html`) stays as the full editor for people who want to write 
 
 ## Found by search engines, and sold to AI agents
 
+**Done 2026-12-07, ahead of the redesign:** structured data (`SoftwareApplication` and `SoftwareSourceCode`) in the head of `index.html`; the facts page `facts.html` with `facts.md`; `index.md`; both Markdown forms linked from the page head and served for `Accept: text/markdown` (Caddy rule in `@dgdomain`, file before the change `/etc/caddy/Caddyfile.before-decisiongator-markdown-2026-12-07`); `llms.txt` and `sitemap.xml` list the facts page. Still to do here: `FAQPage`, the question pages, the facts page in the top bar and footer, the `llms.txt` speed figures, `/go/` in `robots.txt`. When the redesign changes the words, rebuild these from the new ones.
+
 Follow all of `MarkMan/specs/site.md`, including its checks. Why it matters here: in its first counted day the site got no search visitors and one AI reader fetch, and GitHub shows no referring sites at all. Yet programmers ask search engines and assistants exactly the questions this answers, every day, and a coding agent choosing a library for someone is the reader most likely to act on what it reads. What is particular to DecisionGator:
 
 - **The plain `h1`** given above, and a `<title>` and description that name the job: "DecisionGator: offline yes/no text decisions in one function call (Python, Java, JS, C#, C, Rust, Go)".

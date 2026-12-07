@@ -1,0 +1,62 @@
+#!/usr/bin/env -S uv run --script
+# /// script
+# requires-python = ">=3.11"
+# ///
+"""Check the public site's pages for people, search engines and AI agents.
+
+    uv run tests/site_check.py [https://DecisionGator.com]
+
+Fetches each address and checks its status, type and a phrase it must hold,
+including the Markdown forms served for `Accept: text/markdown`, and that the
+JSON-LD in the home and facts pages parses.
+"""
+import json
+import re
+import sys
+import urllib.request
+
+BASE = (sys.argv[1] if len(sys.argv) > 1 else 'https://DecisionGator.com').rstrip('/')
+
+# path, Accept header, expected type fragment, phrase the body must hold
+CASES = [
+    ('/', None, 'text/html', 'Now you can.'),
+    ('/try.html', None, 'text/html', 'Try DecisionGator'),
+    ('/facts.html', None, 'text/html', '435 of 480'),
+    ('/facts.md', None, 'markdown', 'no independent human-reviewed benchmark'),
+    ('/index.md', None, 'markdown', 'Now you can.'),
+    ('/', 'text/markdown', 'markdown', 'Now you can.'),
+    ('/facts.html', 'text/markdown', 'markdown', '435 of 480'),
+    ('/llms.txt', None, 'text/plain', 'facts.html'),
+    ('/sitemap.xml', None, 'xml', 'facts.html'),
+    ('/robots.txt', None, 'text/plain', 'Sitemap:'),
+]
+
+
+def fetch(path, accept=None):
+    req = urllib.request.Request(BASE + path, headers={'User-Agent': 'DecisionGator-site-check', **({'Accept': accept} if accept else {})})
+    with urllib.request.urlopen(req, timeout=30) as resp:
+        return resp.status, resp.headers.get('Content-Type', ''), resp.read().decode('utf-8')
+
+
+def main():
+    failures = 0
+    for path, accept, ctype, phrase in CASES:
+        try:
+            status, got_type, body = fetch(path, accept)
+            problems = [p for p, bad in [(f'status {status}', status != 200), (f'type {got_type}', ctype not in got_type), (f'missing "{phrase}"', phrase not in body)] if bad]
+            if path in ('/', '/facts.html') and not accept:
+                for block in re.findall(r'<script type="application/ld\+json">(.*?)</script>', body, re.S) or ['']:
+                    try:
+                        json.loads(block)
+                    except ValueError:
+                        problems.append('JSON-LD missing or invalid')
+        except Exception as error:  # noqa: BLE001 - report any fetch failure as a failed check
+            problems = [str(error)]
+        label = f'{path}' + (f' (Accept: {accept})' if accept else '')
+        print(('FAIL ' if problems else 'ok   ') + label + (': ' + '; '.join(problems) if problems else ''))
+        failures += bool(problems)
+    sys.exit(1 if failures else 0)
+
+
+if __name__ == '__main__':
+    main()
