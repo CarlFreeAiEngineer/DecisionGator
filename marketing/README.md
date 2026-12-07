@@ -12,7 +12,27 @@ How to market a product is in `MarkMan/specs/method.md`; the rules every campaig
 | [log.md](log.md)                 | Every post made and message sent, newest first         |
 | [ideas.md](ideas.md)             | Places found by research, not yet tried                |
 
-## Where it stands (2026-12-06)
+## Where it stands (2026-12-07)
+
+### Scorecard (30 days to 2026-12-07, MarkMan's review)
+
+| Measure | Number |
+|---|---|
+| First goal | 25 stars from strangers and the first 100 try-page runs |
+| Reached | 1 or 2 stranger stars; 3 try-page views |
+| Visitors, all | 74 (counted since 2026-12-06 from the server's log) |
+| Visitors who did more than land | 1 |
+| Came by a link we placed | 0 |
+| GitHub | 4 stars, 0 page views in 14 days |
+| Sent or posted | 0 |
+| Answers | none |
+| Waiting on the owner | PyPI and npm; the hiring line |
+
+**Reading:** Not yet marketed, and of the 74 visitors only one did anything a person does. Nobody knows it exists.
+
+**Decision:** Fix the try page first (it sends 572 MB to every visitor), then one Show HN that also serves the job search. Until the try page is fixed, a post that works would cost more than it earns.
+
+### Detail
 
 Every line below was checked today, and says how.
 
