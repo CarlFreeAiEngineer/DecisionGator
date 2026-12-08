@@ -1,0 +1,28 @@
+# What NewsDesk (../NewsDesk) watches for this product, and what its news pieces may say.
+# NewsDesk reads this file and core-values.md, nothing else. What each line means: NewsDesk/specs/product-file.md.
+
+name = "DecisionGator"
+
+# News searches, read every hour.
+searches = [
+  '"OpenAI" API price',
+  '"ChatGPT" outage',
+  '"Anthropic" outage',
+  'AI privacy employees prompts',
+  '"small language models"',
+  '"on-device" AI',
+  '"open-weight" models',
+  '"AI" API costs developers',
+]
+
+# A headline or its summary must contain one of these before a model reads it.
+must = ["ai ", "a.i.", "llm", "model", "api", "openai", "anthropic", "chatgpt", "privacy", "on-device", "outage"]
+
+# The only facts a piece may state about the product.
+about = """
+DecisionGator is a small AI that lives inside a library file (.dll or .so) you put in your own program. The pieces are written by its maker.
+- You give it some text and a question in plain English, such as "Is this person asking for an appointment?", and it answers yes or no, or picks one option from your list, with a probability.
+- It runs on the computer's own processor, needs no network, no account and no API key, and nobody is billed per call.
+- The text never leaves the user's machine.
+- A wrong answer can be fixed by adding an example and retraining, with open training data and recipes.
+"""
