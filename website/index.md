@@ -99,8 +99,6 @@ Yes, probably, for a lot of jobs. A call costs a fraction of a cent, the big mod
 
 But a decision your program makes a million times a day is a DEPENDENCY. On their prices, their terms, their servers and their mood. Cheaper is not the same as yours. Nobody runs a regex server.
 
-**600 MB for a yes/no?** It's big today, and we say so. A network connection, an account and a vendor are bigger, just harder to see.
-
 **90.6% on tests you wrote yourselves?** Fair. Send us a real case it gets wrong. That is literally how it gets better. 🐊
 
 Ordering information
