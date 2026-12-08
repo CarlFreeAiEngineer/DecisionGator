@@ -42,3 +42,13 @@ rewrite @dgmdnews {path}index.md
 ```
 
 Checks: `uv run tests/news_check.py` (pages, escaping, pick-up, against temporary folders and git repositories) and `uv run tests/site_check.py` (the live site, `/news/` included).
+
+## Changing how the site looks
+
+Read VidFact's [websites.md](../../VidFact/specs/websites.md) first (github.com/freeideas/VidFact, kept checked out beside this repo). It holds what all our sites have taught us (a 3D scene behind the page, a character that reacts, a page that looks like a real object, the rule that every page stays readable by search engines and AI agents) and tools to call by path:
+
+- `uv run ../../VidFact/tools/web/scroll-record.py ADDRESS OUT_DIR`: screenshots, page weight, speed and errors of any page in a real browser.
+- `uv run ../../VidFact/tools/web/design-panel.py --brief "..." A=a.jpg B=b.jpg`: four AI models judge designs, so no person needs a trained eye.
+- `npx impeccable detect FILE_OR_ADDRESS`: a free checker for habits that give away an AI-made page.
+
+A lesson learned on this site goes back into that file, so the other sites get it too.
