@@ -10,6 +10,35 @@ The public page at <https://DecisionGator.com/>. Until 2026-12-06 it was at `62-
 
 The release bundles themselves live under `DecisionGator/files/<version>/` on the same server and are not in this repository; see [released/README.md](../released/README.md).
 
-Deploy the pages alone with `uv run code/publish_released.py --site-only`, or together with a release using `--version X.Y.Z --site`. Both need SSH access to the web host. The pages are plain HTML with inline CSS and no build step; keep them that way.
+- The news pages under `/news/` are not in this folder: they are built from [../news/](../news/README.md), see News below.
+
+Deploy the pages alone with `uv run code/publish_released.py --site-only`, or together with a release using `--version X.Y.Z --site`. Both need SSH access to the web host, and both also rebuild the news pages (below) from what is pushed to GitHub, so push first. The pages are plain HTML with inline CSS and no build step; keep them that way.
 
 Style: when a phrase needs emphasis, SHOUT IT IN CAPS. Bold is barely noticeable and is reserved for the lead-in words of a paragraph or list item.
+
+## News
+
+NewsDesk (github.com/freeideas/NewsDesk) writes short news pieces as Markdown files in [../news/](../news/README.md) and pushes them. They show at <https://DecisionGator.com/news/> (the list, newest first, or a line saying there is nothing yet) and `https://DecisionGator.com/news/<file name without .md>/` (one piece: the headline as the only h1, the date, a line saying it is by the maker, the body, a link to the original story, and a closing box that sends the reader to the home page). Each page has a title, description, canonical address, sharing tags and schema.org data (`CollectionPage` for the list, `NewsArticle` for a piece), and an `index.md` beside it as its Markdown form, linked from its head. The pieces are not ours, so the body is escaped throughout and only http and https links are made ([../code/news_markdown.py](../code/news_markdown.py)).
+
+They are plain files too, built by [../code/news_pages.py](../code/news_pages.py) into `DecisionGator/news/` on the web host, which also rewrites `DecisionGator/sitemap.xml` as this folder's `sitemap.xml` plus the news pages. Visits to them are counted like any other page ([../specs/marketing.md](../specs/marketing.md)).
+
+**How a pushed piece goes live.** On the web host, `~/DecisionGatorNews` is a small checkout of this repository holding only `news/`, `website/sitemap.xml` and the three `code/` files the pages need. Every 5 minutes cron runs [../code/pull_news.py](../code/pull_news.py) in it: it fetches, brings in what is new in `news/`, and rebuilds the pages; a deleted file's page goes the same way. If the new commits change only `news/` or files that checkout does not use, it fast-forwards. If they also change the page code or `sitemap.xml`, it brings in `news/` alone and leaves the rest for the next site deploy, which pulls that checkout and rebuilds. So a piece never waits for a deploy, and page code never goes live without one. The deploy (`publish_released.py --site-only`) makes the checkout the first time it runs. The cron line, for `crontab -e` as `ace` on the web host (each run's line goes to the system journal, read with `journalctl -t decisiongator-news`):
+
+```
+*/5 * * * * /home/ace/.local/bin/uv run -q /home/ace/DecisionGatorNews/code/pull_news.py --repo /home/ace/DecisionGatorNews 2>&1 | logger -t decisiongator-news
+```
+
+Not installed yet: the owner installs it. Until then a piece goes live at the next site deploy.
+
+The Markdown forms are at `/news/index.md` and `/news/<name>/index.md`. Answering `/news/` itself with Markdown for `Accept: text/markdown`, as `/` and `/facts.html` do, would need one more rule in the `@dgdomain` block of the Caddyfile, not added yet:
+
+```
+@dgmdnews {
+	path /news/ /news/*/
+	header Accept *text/markdown*
+}
+header @dgmdnews Content-Type "text/markdown; charset=utf-8"
+rewrite @dgmdnews {path}index.md
+```
+
+Checks: `uv run tests/news_check.py` (pages, escaping, pick-up, against temporary folders and git repositories) and `uv run tests/site_check.py` (the live site, `/news/` included).

@@ -26,8 +26,10 @@ CASES = [
     ('/index.md', None, 'markdown', 'Now you can.'),
     ('/', 'text/markdown', 'markdown', 'Now you can.'),
     ('/facts.html', 'text/markdown', 'markdown', '435 of 480'),
+    ('/news/', None, 'text/html', 'DecisionGator news'),
+    ('/news/index.md', None, 'markdown', 'DecisionGator news'),
     ('/llms.txt', None, 'text/plain', 'facts.html'),
-    ('/sitemap.xml', None, 'xml', 'facts.html'),
+    ('/sitemap.xml', None, 'xml', '/news/'),
     ('/robots.txt', None, 'text/plain', 'Sitemap:'),
 ]
 

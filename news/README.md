@@ -1,0 +1,5 @@
+# news/: the site's news pieces
+
+One Markdown file per news piece, named `<YYYY-MM-DD>-<slug>.md` (the slug in lowercase letters, digits and hyphens), shown at `https://DecisionGator.com/news/<YYYY-MM-DD>-<slug>/` and listed, newest first, at `https://DecisionGator.com/news/`. NewsDesk (github.com/freeideas/NewsDesk) writes them: it drafts short pieces about the day's AI news, and writes the file here, commits and pushes. The web host brings new pieces in and builds their pages every 5 minutes; deleting a file here takes its page down the same way ([website/README.md](../website/README.md#news)).
+
+Each file starts with a head between two `---` lines (`title`, `date`, `story`, `source`, `source_title`, `source_url`, `summary`), then the body in Markdown: paragraphs, `## ` headings, `**bold**`, `*italic*`, `[links](https://...)`, `- ` lists and `> ` quotes. Anything else shows as plain words. The pages are built by [code/news_pages.py](../code/news_pages.py). This README is never shown on the site.

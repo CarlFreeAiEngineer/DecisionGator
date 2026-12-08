@@ -8,8 +8,9 @@
 Maintainers only: needs SSH access to the web host. Writes SHA256SUMS.txt from
 the local files, then copies everything with rsync into a versioned folder.
 code/fetch_released.py reads that same SHA256SUMS.txt, so publishing a version
-is what makes it downloadable. --site also deploys the pages in website/;
---site-only deploys just those.
+is what makes it downloadable. --site also deploys the pages in website/ and
+rebuilds the news pages on the web host from what is pushed to GitHub (push
+first); --site-only deploys just those.
 
   uv run code/publish_released.py --version 0.4.1
   uv run code/publish_released.py --version 0.4.1 --site
@@ -30,6 +31,10 @@ SITE_PAGES = {'index.html': 'index.html', 'try.html': 'try.html', 'files-index.h
               'robots.txt': 'robots.txt', 'sitemap.xml': 'sitemap.xml', 'llms.txt': 'llms.txt', 'begging.jpg': 'begging.jpg',
               'facts.html': 'facts.html', 'facts.md': 'facts.md', 'index.md': 'index.md'}  # website/ name -> path under DecisionGator/
 SKIP_DIRS = {'__pycache__', 'node_modules'}
+# The news pages are built on the web host from a small checkout of this repository (website/README.md, News).
+REPO_URL = 'https://github.com/CarlFreeAiEngineer/DecisionGator.git'
+NEWS_CHECKOUT = 'DecisionGatorNews'  # under the SSH user's home
+NEWS_FILES = ['/news/', '/website/sitemap.xml', '/code/news_pages.py', '/code/news_markdown.py', '/code/pull_news.py']
 
 
 def sha256(path):
@@ -62,6 +67,17 @@ def publish_site(host, remote_dir, dry_run):
         print(f'{source.relative_to(ROOT)} -> {target}')
         if not dry_run:
             subprocess.run(['rsync', '-z', '-p', '--chmod=ugo=rwX,go-w', str(source), target], check=True)
+    publish_news(host, site_root, dry_run)
+
+
+def publish_news(host, site_root, dry_run):
+    """Bring the web host's news checkout up to date (making it the first time) and build the news pages from it."""
+    command = (f'test -d {NEWS_CHECKOUT}/.git || git clone -q --filter=blob:none --no-checkout {REPO_URL} {NEWS_CHECKOUT}; '
+               f'cd {NEWS_CHECKOUT} && git sparse-checkout set --no-cone {" ".join(NEWS_FILES)} && git checkout -q main '
+               f'&& git pull -q --ff-only && ~/.local/bin/uv run -q code/pull_news.py --site {site_root}')
+    print(f'news pages: {host}:~/{NEWS_CHECKOUT} -> {site_root}/news/')
+    if not dry_run:
+        subprocess.run(['ssh', host, command], check=True)
 
 
 def main():

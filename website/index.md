@@ -195,5 +195,6 @@ Open weights. Open training data. Open recipes. Apache 2.0.
 - Source, install steps and accuracy reports: https://github.com/CarlFreeAiEngineer/DecisionGator
 - Try it in your browser, with nothing leaving your device: https://DecisionGator.com/try.html
 - Facts for AI assistants: https://DecisionGator.com/facts.html
+- News, short pieces by the maker: https://DecisionGator.com/news/
 
 DecisionGator is a project of Ordinary Data (https://ordinarydata.com/). Made by Carl Free (https://github.com/CarlFreeAiEngineer), who trains small, specialized language models. Contact: carl@freeideas.com
