@@ -29,7 +29,10 @@ DEFAULT_HOST = 'ace@62.84.178.253'
 DEFAULT_REMOTE_DIR = '/var/www/textautomationlib/DecisionGator/files'
 SITE_PAGES = {'index.html': 'index.html', 'try.html': 'try.html', 'files-index.html': 'files/index.html',
               'robots.txt': 'robots.txt', 'sitemap.xml': 'sitemap.xml', 'llms.txt': 'llms.txt', 'begging.jpg': 'begging.jpg',
-              'facts.html': 'facts.html', 'facts.md': 'facts.md', 'index.md': 'index.md'}  # website/ name -> path under DecisionGator/
+              'facts.html': 'facts.html', 'facts.md': 'facts.md', 'index.md': 'index.md',
+              # the 3D trial page (website/study-3d/README.md), at /study-3d/ and marked noindex
+              'study-3d/index.html': 'study-3d/index.html', 'study-3d/scene.js': 'study-3d/scene.js',
+              'study-3d/three.module.min.js': 'study-3d/three.module.min.js', 'study-3d/three.LICENSE': 'study-3d/three.LICENSE'}  # website/ name -> path under DecisionGator/
 SKIP_DIRS = {'__pycache__', 'node_modules'}
 # The news pages are built on the web host from a small checkout of this repository (website/README.md, News).
 REPO_URL = 'https://github.com/CarlFreeAiEngineer/DecisionGator.git'
@@ -59,6 +62,9 @@ def write_sums(source):
 
 def publish_site(host, remote_dir, dry_run):
     site_root = remote_dir.rsplit('/files', 1)[0]
+    folders = sorted({f'{site_root}/{remote.rsplit("/", 1)[0]}' for remote in SITE_PAGES.values() if '/' in remote})
+    if folders and not dry_run:
+        subprocess.run(['ssh', host, 'mkdir -p ' + ' '.join(folders)], check=True)
     for local, remote in SITE_PAGES.items():
         source = ROOT / 'website' / local
         if not source.is_file():

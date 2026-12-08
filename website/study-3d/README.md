@@ -1,6 +1,6 @@
 # Study: a 3D drawing behind the page
 
-A trial of the home page with a live 3D drawing: the chip (the part) hovers, the cable to someone else's server slides away, and the chip drops into the board marked YOUR PROGRAM as the visitor scrolls. It follows [site-redesign.md](../../site-redesign.md) ("A part.", the datasheet look, its draft words and corrected facts). Made 2026-12-08. **Not deployed:** nothing here is in `SITE_PAGES`, and the page is marked `noindex`.
+A trial of the home page with a live 3D drawing: the chip (the part) hovers, the cable to someone else's server slides away, and the chip drops into the board marked YOUR PROGRAM as the visitor scrolls. It follows [site-redesign.md](../../site-redesign.md) ("A part.", the datasheet look, its draft words and corrected facts). Made 2026-12-08. **Live for the owner's critique at <https://DecisionGator.com/study-3d/> since 2026-12-08** (its four files are in `SITE_PAGES`). It is marked `noindex`, is linked from nowhere, and the home page is unchanged.
 
 To look at it (the scene is a script module, so it needs a web server, not a double click):
 
