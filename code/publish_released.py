@@ -30,8 +30,8 @@ DEFAULT_REMOTE_DIR = '/var/www/textautomationlib/DecisionGator/files'
 SITE_PAGES = {'index.html': 'index.html', 'try.html': 'try.html', 'files-index.html': 'files/index.html',
               'robots.txt': 'robots.txt', 'sitemap.xml': 'sitemap.xml', 'llms.txt': 'llms.txt', 'begging.jpg': 'begging.jpg',
               'facts.html': 'facts.html', 'facts.md': 'facts.md', 'index.md': 'index.md',
-              # the 3D trial page (website/study-3d/README.md), at /study-3d/ and marked noindex
-              'study-3d/index.html': 'study-3d/index.html', 'study-3d/scene.js': 'study-3d/scene.js',
+              # the home page's 3D drawing (website/study-3d/README.md)
+              'study-3d/scene.js': 'study-3d/scene.js',
               'study-3d/three.module.min.js': 'study-3d/three.module.min.js', 'study-3d/three.LICENSE': 'study-3d/three.LICENSE'}  # website/ name -> path under DecisionGator/
 SKIP_DIRS = {'__pycache__', 'node_modules'}
 # The news pages are built on the web host from a small checkout of this repository (website/README.md, News).

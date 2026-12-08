@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="google-site-verification" content="JOQQ_egKluZRz8kmMFEOAdNrrIA-NUHcceUKujgqwt8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>DecisionGator 🐊</title>
+<title>DecisionGator: offline yes/no text decisions in one function call (Python, Java, JS, C#, C, Rust, Go)</title>
 <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🐊</text></svg>">
 <meta name="description" content="DecisionGator: an offline yes/no decision component for your software. A library, some arguments, a return value. Not an AI.">
 <link rel="canonical" href="https://DecisionGator.com/">
@@ -80,238 +80,254 @@
 <style>
   :root {
     --bg: #fbfaf7; --ink: #1c1b18; --muted: #5d5a52; --accent: #b3361c;
-    --code-bg: #f1eee6; --rule: #e2ddd0; --yes: #1f7a3a;
+    --code-bg: #f1eee6; --rule: #d9d3c3; --yes: #1f7a3a; --sheet: rgba(251,250,247,.93);
+    --mono: ui-monospace, Menlo, Consolas, monospace;
   }
   @media (prefers-color-scheme: dark) {
-    :root { --bg: #16150f; --ink: #ece8dd; --muted: #a8a294; --accent: #ff7a52; --code-bg: #23211a; --rule: #35322a; --yes: #6fd48a; }
+    :root:not([data-theme="light"]) { --bg: #16150f; --ink: #ece8dd; --muted: #a8a294; --accent: #ff7a52; --code-bg: #23211a; --rule: #3a362c; --yes: #6fd48a; --sheet: rgba(22,21,15,.92); }
   }
+  :root[data-theme="dark"] { --bg: #16150f; --ink: #ece8dd; --muted: #a8a294; --accent: #ff7a52; --code-bg: #23211a; --rule: #3a362c; --yes: #6fd48a; --sheet: rgba(22,21,15,.92); }
   * { box-sizing: border-box; }
-  body { margin: 0; background: var(--bg); color: var(--ink); font: 18px/1.55 Georgia, "Times New Roman", serif; }
-  main { max-width: 760px; margin: 0 auto; padding: 48px 20px 80px; }
-  h1 { font-size: 3.2rem; line-height: 1.05; margin: 0 0 .2em; letter-spacing: -.02em; }
-  h1 small { display: block; font-size: 1.15rem; font-weight: normal; color: var(--muted); margin-top: .4em; letter-spacing: 0; }
-  h2 { font-size: 1.7rem; margin: 2.2em 0 .5em; line-height: 1.15; }
-  h2.shout { font-size: 2.6rem; color: var(--accent); margin-top: .4em; }
+  html { scroll-behavior: smooth; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 18px/1.55 Georgia, "Times New Roman", serif; overflow-x: hidden; }
+  a { color: var(--ink); text-decoration: underline; text-underline-offset: 2px; }
+  #scene { position: fixed; inset: 0; width: 100%; height: 100%; z-index: 0; pointer-events: none; transition: opacity .5s; }
+  #scrim { position: fixed; inset: 0; z-index: 1; pointer-events: none; background: linear-gradient(90deg, var(--bg) 0, var(--bg) 26%, transparent 58%); }
+  #callouts { position: fixed; inset: 0; z-index: 1; pointer-events: none; overflow: hidden; }
+  .callout { position: absolute; left: 0; top: 0; font: 12px/1.2 var(--mono); letter-spacing: .04em; color: var(--ink); white-space: nowrap; opacity: 0; will-change: transform, opacity; }
+  .callout b { font-weight: 600; }
+  .callout i { font-style: normal; color: var(--muted); }
+  .callout.l { padding-right: 46px; } .callout.r { padding-left: 46px; }
+  .callout.l::after, .callout.r::before { content: ""; position: absolute; top: 50%; width: 38px; border-top: 1px solid var(--ink); }
+  .callout.l::after { right: 2px; } .callout.r::before { left: 2px; }
+  .callout.tag { font-size: 11px; text-transform: uppercase; letter-spacing: .12em; border: 1px solid var(--ink); padding: 4px 8px; background: var(--bg); }
+
+  header.bar { position: relative; z-index: 3; display: flex; flex-wrap: wrap; gap: 6px 22px; align-items: baseline; padding: 16px 7vw; border-bottom: 1px solid var(--rule); font: 14px var(--mono); background: var(--sheet); }
+  header.bar strong { font: bold 18px Georgia, serif; margin-right: auto; }
+  main { position: relative; z-index: 2; }
+  section { min-height: 100vh; padding: 12vh 7vw; display: flex; flex-direction: column; justify-content: center; }
+  .col { max-width: 540px; }
+  .sheet { background: var(--sheet); border: 1px solid var(--rule); border-top: 3px solid var(--ink); padding: 26px 28px; max-width: 620px; }
+  .label { font: 12px var(--mono); letter-spacing: .1em; text-transform: uppercase; color: var(--muted); margin: 0 0 1.1em; }
+  .big { font-size: clamp(2.5rem, 5.4vw, 4.6rem); line-height: 1.02; letter-spacing: -.02em; font-weight: bold; margin: 0 0 .35em; }
+  h1 { font-size: 1.2rem; line-height: 1.4; font-weight: normal; margin: 0 0 .8em; }
+  h2 { font-size: clamp(1.7rem, 3vw, 2.3rem); line-height: 1.12; margin: 0 0 .5em; }
+  h2.shout { font-size: clamp(2.6rem, 6vw, 4.6rem); color: var(--accent); letter-spacing: -.02em; }
   p { margin: 0 0 1em; }
-  .muted { color: var(--muted); }
-  pre { background: var(--code-bg); border-radius: 8px; padding: 16px 18px; overflow-x: auto; font: 15px/1.45 ui-monospace, Menlo, Consolas, monospace; margin: 0 0 1.2em; }
-  code { font: 0.92em ui-monospace, Menlo, Consolas, monospace; background: var(--code-bg); padding: .1em .35em; border-radius: 4px; }
+  .muted { color: var(--muted); } .small { font-size: .85rem; }
+  pre { background: var(--code-bg); border: 1px solid var(--rule); padding: 14px 16px; overflow-x: auto; font: 14px/1.5 var(--mono); margin: 0 0 1.1em; }
+  code { font: .9em var(--mono); background: var(--code-bg); padding: .1em .3em; }
   pre code { background: none; padding: 0; }
-  .c { color: var(--muted); }
-  .k { color: var(--accent); }
-  .y { color: var(--yes); font-weight: bold; }
-  hr { border: 0; border-top: 1px solid var(--rule); margin: 2.5em 0; }
-  a { color: var(--accent); }
-  .cta { display: inline-block; background: var(--accent); color: #fff; text-decoration: none; padding: 14px 22px; border-radius: 8px; font-weight: bold; font-size: 1.1rem; }
+  .c { color: var(--muted); } .y { color: var(--yes); font-weight: bold; }
+  .cta { display: inline-block; background: var(--accent); color: #fff; text-decoration: none; padding: 14px 22px; font: bold 1.05rem Georgia, serif; border: 0; cursor: pointer; }
   .cta:hover { filter: brightness(1.1); }
-  .langs { display: flex; flex-wrap: wrap; gap: 8px 10px; margin: 0 0 1em; }
-  .langs button { background: var(--code-bg); color: var(--ink); border: 1px solid transparent; border-radius: 999px; padding: 5px 14px; font: inherit; font-size: .95rem; cursor: pointer; }
-  .langs button:hover { border-color: var(--muted); }
-  .langs button[aria-selected="true"] { background: var(--accent); color: #fff; }
-  .snippet { min-height: 7.5em; }
-  footer { margin-top: 4em; color: var(--muted); font-size: .9rem; }
-  table { border-collapse: collapse; width: 100%; font-size: .9rem; margin: 0 0 1.2em; }
-  th, td { text-align: left; vertical-align: top; padding: 8px 10px; border-bottom: 1px solid var(--rule); }
-  th { font-size: .8rem; text-transform: uppercase; letter-spacing: .04em; color: var(--muted); }
-  td:first-child { font-weight: bold; white-space: nowrap; }
-  .tablewrap { overflow-x: auto; margin: 0 -20px; padding: 0 20px; }
-  @media (max-width: 520px) { h1 { font-size: 2.3rem; } h2.shout { font-size: 2rem; } body { font-size: 17px; } }
+  .demo { border: 1px solid var(--ink); background: var(--sheet); margin: 1.2em 0 1em; font: 14px/1.45 var(--mono); }
+  .demo div { padding: 9px 13px; border-bottom: 1px solid var(--rule); }
+  .demo div:last-child { border-bottom: 0; display: flex; align-items: baseline; gap: 12px; flex-wrap: wrap; }
+  .demo span { display: block; font-size: 10.5px; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); }
+  .demo output { font-size: 1.5rem; font-weight: bold; color: var(--yes); }
+  .demo button { margin-left: auto; font: 12px var(--mono); background: none; color: var(--ink); border: 1px solid var(--ink); padding: 5px 10px; cursor: pointer; }
+  table { border-collapse: collapse; width: 100%; font: 14px/1.4 var(--mono); margin: 0 0 1em; }
+  th, td { text-align: left; vertical-align: top; padding: 7px 8px 7px 0; border-bottom: 1px solid var(--rule); }
+  th { font-size: 11px; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); font-weight: normal; white-space: nowrap; padding-right: 16px; }
+  .strike { text-decoration: line-through; text-decoration-color: var(--accent); text-decoration-thickness: 2px; color: var(--muted); }
+  .beg { display: grid; grid-template-columns: 1fr; gap: 14px; }
+  .beg img { width: 100%; height: auto; border: 1px solid var(--ink); display: block; }
+  footer { position: relative; z-index: 2; padding: 40px 7vw 60px; border-top: 1px solid var(--rule); background: var(--sheet); color: var(--muted); font-size: .9rem; }
+  #panel { position: fixed; right: 12px; bottom: 12px; z-index: 9; background: var(--bg); border: 1px solid var(--ink); padding: 10px 12px; font: 12px var(--mono); max-width: 250px; }
+  #panel summary { cursor: pointer; font-weight: bold; }
+  #panel label { display: block; margin-top: 8px; color: var(--muted); }
+  #panel select { width: 100%; font: 12px var(--mono); margin-top: 2px; }
+  @media (max-width: 760px) {
+    body { font-size: 17px; }
+    section { padding: 46vh 5vw 8vh; justify-content: flex-start; min-height: 120vh; }
+    section.first { padding-top: 40vh; }
+    .col:not(.sheet) { background: var(--sheet); padding: 18px 16px; border-top: 3px solid var(--ink); margin: 0 -5vw; max-width: none; }
+    .sheet { padding: 18px 16px; margin: 0 -5vw; }
+    header.bar { padding: 12px 5vw; font-size: 13px; }
+    .callout { font-size: 10px; } .callout.l { padding-right: 20px; } .callout.r { padding-left: 20px; }
+    .callout.l::after, .callout.r::before { width: 14px; }
+    .callout i { display: none; }
+    #panel { font-size: 11px; }
+    #scrim { display: none; }
+  }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } #scene { transition: none; } }
 </style>
 </head>
 <body>
+<canvas id="scene" aria-hidden="true"></canvas>
+<div id="scrim" aria-hidden="true"></div>
+<div id="callouts" aria-hidden="true"></div>
+
+<header class="bar">
+  <strong>DecisionGator 🐊</strong>
+  <a href="/try.html">Try it</a><a href="#install">Install</a><a href="#ratings">Ratings</a><a href="/facts.html">Facts</a><a href="https://github.com/CarlFreeAiEngineer/DecisionGator">GitHub</a>
+</header>
+
 <main>
 
-<h1>DecisionGator 🐊<small>Your software probably needs this.</small></h1>
+<section class="first" data-shot="hero">
+  <div class="col">
+    <p class="label">DG-0.4.1 | Yes/no decision component | Apache-2.0 | Offline</p>
+    <p class="big" id="headline">AI should be a part. Not a partner.</p>
+    <h1>DecisionGator: an offline library that answers yes/no questions about text. One function call, any language, no API key.</h1>
+    <p>Ship the smart feature this week. No API key, no budget meeting, nobody else's server reading your users' words.</p>
+    <div class="demo" id="demo">
+      <div><span>text</span><b id="d-text">Any chance I could come in next Tuesday?</b></div>
+      <div><span>question</span><b id="d-q">Is this person asking for an appointment?</b></div>
+      <div><span>returns</span><output id="d-a">True</output> <i class="muted" id="d-p">(p = 0.9952)</i><button type="button" id="d-next">Another example</button></div>
+    </div>
+    <p class="small muted">Recorded from version 0.4.1 on 2026-12-08. Press Run to check it yourself.</p>
+    <p><a class="cta" href="/try.html">Run it live on your machine</a></p>
+    <p class="small muted">About 600 MB, for a desktop browser. Nothing you type leaves the page.</p>
+  </div>
+</section>
 
-<p>You're building an application. A user types, <em>"Any chance I could come in next Tuesday?"</em> Your software needs to make one simple decision: is this person asking for an appointment?</p>
-
-<p>Do you really have to get an API key, ship their POTENTIALLY PRIVATE text across the internet to a company they've never heard of, and pay for an API call just to answer that? Or install Ollama, manage a separate runtime, and turn a simple question into an infrastructure project? And then, on top of all that, spend your afternoon <strong>begging</strong> for JSON?</p>
-
-<pre><code>User text: "Any chance I could come in next Tuesday?"
-
-Is this user asking for an appointment?
+<section data-shot="beg">
+  <div class="col">
+    <p class="label">The problem</p>
+    <h2>You're building an application.</h2>
+    <p>A user types, <em>"Any chance I could come in next Tuesday?"</em> Your software needs to make one simple decision: is this person asking for an appointment?</p>
+    <p>Do you really have to get an API key, ship their POTENTIALLY PRIVATE text across the internet to a company they've never heard of, and pay for an API call just to answer that? And then spend your afternoon BEGGING for JSON?</p>
+    <div class="beg">
+<pre id="begging"><code>Is this user asking for an appointment?
 
 Please return ONLY valid JSON: {"appointment_requested": true}
-Use false if the answer is no. An actual boolean, not the string "false".
-No explanation. No Markdown. No code fences. No extra keys.
+An actual boolean, not the string "false".
+No explanation. No Markdown. No code fences.
 Do not say "Certainly!"; just skip to the JSON.
 
 Please. I have a family. Just valid JSON... I'm begging you.</code></pre>
+      <img src="begging.jpg" width="600" height="400" loading="lazy" alt="A developer on their knees begs a smug AI robot holding a coffee mug: Please. Just valid JSON.">
+    </div>
+  </div>
+</section>
 
-<p>You're thinking: <em>"I wish I could just load a normal library and call a normal function."</em></p>
+<section data-shot="now">
+  <div class="col">
+    <p class="muted">You're thinking: "I wish I could just load a normal library and call a normal function."</p>
+    <h2 class="shout">Now you can.</h2>
+<pre><code>from decisiongator import is_yes, choose
 
-<h2 class="shout">Now you can.</h2>
+is_yes("Any chance I could come in next Tuesday?",
+       "Is this person asking for an appointment?")   <span class="y"># True</span>
 
-<pre><code><span class="k">from</span> decisiongator <span class="k">import</span> is_yes, choose
+teams = ["support", "billing", "sales"]
+teams[choose("Any chance I could get a discount if we buy 50 licenses?",
+             "Which team should handle this message?", teams)]   <span class="y"># "sales"</span></code></pre>
+    <p>A library, some arguments, a return value. The same way your grandfather used software components.</p>
+  </div>
+</section>
 
-appointment_requested = is_yes(
-    <span class="c">"Any chance I could come in next Tuesday?",</span>
-    <span class="c">"Is this person asking for an appointment?",</span>
-)   <span class="c"># </span><span class="y">True</span>
+<section data-shot="pins">
+  <div class="col sheet">
+    <p class="label">Pinout</p>
+    <h2>The whole interface.</h2>
+    <table>
+      <tr><th>is_yes</th><td>(text, question, criteria=None, *, threshold=0.5) -&gt; bool</td></tr>
+      <tr><th>is_yes_p</th><td>(text, question, criteria=None) -&gt; float</td></tr>
+      <tr><th>choose</th><td>(text, question, options, criteria=None, *, threshold=0.0) -&gt; int | None</td></tr>
+      <tr><th>choose_p</th><td>(text, question, options, criteria=None) -&gt; [(index, p)]</td></tr>
+    </table>
+    <p>That's it. That's the whole product. The same names in Python, Java, JavaScript, C#, C, Rust and Go. Errors are raised, never disguised as "no".</p>
+  </div>
+</section>
 
-teams = [<span class="c">"support"</span>, <span class="c">"billing"</span>, <span class="c">"sales"</span>]
-team = teams[choose(
-    <span class="c">"Any chance I could get a discount if we buy 50 licenses?",</span>
-    <span class="c">"Which team should handle this message?",</span>
-    teams,
-)]   <span class="c"># </span><span class="y">"sales"</span></code></pre>
+<section data-shot="answer">
+  <div class="col">
+    <p class="label">A software component. Not an AI.</p>
+    <h2>Text goes in. A boolean comes out.</h2>
+    <p>No Ollama. No llama.cpp. No TensorFlow. No agent harness. No network! Just a software component.</p>
+    <p><strong>It's like a regex library.</strong> Every language has one. You hand it a pattern and some text, and you get back a boolean. Nobody runs a regex server, and nobody has a regex API key. DecisionGator is the same kind of thing, except the pattern is a question in plain English. Reach for it on the day the regex stops working. Which, for human language input, is TODAY.</p>
+    <p><strong>The silent half of the brain.</strong> Language models are the talking half. DecisionGator is the other half: it reads, decides, points at yes or no or one of your options, and says nothing else.</p>
+  </div>
+</section>
 
-<p>That's it. That's the whole product. A function that takes some text and a question, and returns a boolean, or picks one option from a list.</p>
+<section data-shot="far" id="ratings">
+  <div class="col sheet">
+    <p class="label">Ratings and limits | version 0.4.1 | report dated 2026-09-26</p>
+    <h2>The weak spots first.</h2>
+    <table>
+      <tr><th>Accuracy</th><td>435 of 480 held-out yes/no cases right (90.6%); 18 of 20 multiple-choice. All test data is synthetic and machine-written; no independent human-reviewed benchmark yet. Weakest: arithmetic and exact numeric boundaries (70%).</td></tr>
+      <tr><th>Speed</th><td>About 115 ms (short input) to 300 ms (256 tokens) per call after the first, M1 Pro, native. About 150 to 400 ms in a browser. The first call loads the model and is slow.</td></tr>
+      <tr><th>Size</th><td>About 620 MB on disk, about 580 MB in the browser, about 1.5 GB of memory while running.</td></tr>
+      <tr><th>Limits</th><td>English only. 256 tokens of input per call (about 200 words). Apple silicon Macs, Windows x64, Linux x64, desktop browsers. Not yet in package registries. Phones untested.</td></tr>
+      <tr><th>License</th><td>Apache-2.0 code; weights derived from MIT-licensed DeBERTa-v3-large.</td></tr>
+    </table>
+  </div>
+</section>
 
-<h2>A software component. Not an AI.</h2>
+<section data-shot="far2">
+  <div class="col sheet">
+    <p class="label">The argument</p>
+    <h2>Isn't an LLM API cheaper and better?</h2>
+    <p>Yes, probably, for a lot of jobs. A call costs a fraction of a cent, the big models are more accurate on hard cases, they get better every month without you lifting a finger, and your time costs more than the bill.</p>
+    <p>But a decision your program makes a million times a day is a DEPENDENCY. On their prices, their terms, their servers and their mood. Cheaper is not the same as yours. Nobody runs a regex server.</p>
+    <p><strong>600 MB for a yes/no?</strong> It's big today, and we say so. A network connection, an account and a vendor are bigger, just harder to see.</p>
+    <p><strong>90.6% on tests you wrote yourselves?</strong> Fair. Send us a real case it gets wrong. That is literally how it gets better. 🐊</p>
+  </div>
+</section>
 
-<p>Yes, there's a small trained model inside. It's so small and so thoroughly boxed in that you never have to think about it. There is no chat. No prompt. No agent. No "temperature." Nothing to talk to, nothing to coax, nothing to apologize to. You ship it inside your application and you call a function, the same way your grandfather used software components: a library, some arguments, a return value. The kind of thing people did in the 1990s, before every boolean needed a subscription.</p>
+<section data-shot="close" id="install">
+  <div class="col sheet">
+    <p class="label">Ordering information</p>
+    <h2>Put it in your program today.</h2>
+<pre><code>git clone https://github.com/CarlFreeAiEngineer/DecisionGator.git
+cd DecisionGator
+uv run code/fetch_released.py --only python --only macos-arm64
+uv add released/python/decisiongator-0.4.1-py3-none-macosx_14_0_arm64.whl</code></pre>
+    <p class="small">Four commands. For Java, Node, C#, C, Rust, Go or the browser the last two lines change: <a href="https://github.com/CarlFreeAiEngineer/DecisionGator#readme">see the README</a>. Every fact on one page: <a href="/facts.html">Facts</a>.</p>
+    <p><a class="cta" href="/try.html">Run it live on your machine</a> &nbsp; <a href="https://github.com/CarlFreeAiEngineer/DecisionGator">Star it on GitHub</a></p>
+    <hr style="border:0;border-top:1px solid var(--rule);margin:1.6em 0">
+    <p class="label">The maker</p>
+    <p>Made by Carl Free, who trains small, specialized language models. Shrinking this model from 872 MB to 578 MB without losing its accuracy was the fun part. Hiring an AI engineer? <a href="https://freeideas.com/resume/">See my work</a>. <a href="https://github.com/CarlFreeAiEngineer">GitHub</a> &middot; <a href="mailto:carl@freeideas.com">carl@freeideas.com</a></p>
+  </div>
+</section>
 
-<p><strong>No Ollama. No llama.cpp. No TensorFlow. No agent harness. No network. No API key. No bill.</strong> The whole thing runs on the CPU inside your own process, on the user's own machine. Their text never leaves it.</p>
-
-<h2>It's like a regex library</h2>
-
-<p>Every language has one. You hand it a pattern and some text, and you get back a boolean. Nobody runs a regex server. Nobody has a regex API key. Nobody thinks of it as AI. You just call it, thousands of times a second, and get on with your day.</p>
-
-<p>DecisionGator is the same kind of thing, except the pattern is a question in plain English:</p>
-
-<pre><code>re.search(<span class="c">r"\b(appointment|come in|book|schedule)\b"</span>, text)   <span class="c"># the old way</span>
-is_yes(text, <span class="c">"Is this person asking for an appointment?"</span>)     <span class="c"># the new way</span></code></pre>
-
-<p>Reach for it on the day the regex stops working. Which, for human language input, is TODAY.</p>
-
-<h2>The other half of the brain</h2>
-
-<p>There is a famous set of experiments on people whose two brain hemispheres were surgically separated. Only one side can talk. The other side is silent, but it isn't stupid: ask it a question and it answers, correctly, by pointing. It just never explains itself. <a href="https://www.youtube.com/watch?v=wfYbgdo8e-8">CGP Grey has a lovely video about it.</a></p>
-
-<p>Large language models are the talking side. Wonderful at explaining, terrible at shutting up. DecisionGator is the silent side: it reads, it decides, it points at <em>yes</em> or <em>no</em> or one of your options, and it says nothing else. Give your code both halves and let each do what it's good at.</p>
-
-<p class="muted">If you know <a href="https://www.jevai.org/">JEV</a> from TypeSafe AI, the brain under the hood is similar: a small classifier that takes some text and a question and returns a typed answer with a probability, instead of generating prose. But JEV is a paid API on somebody else's server. DecisionGator is a library file in your build. For a working programmer the two are as different as a web service and a function call: no account, no network, no bill, no one else's outage, and the model is yours to retrain.</p>
-
-<h2>In whatever language you already write</h2>
-
-<div class="langs" role="tablist" aria-label="Language">
-  <button role="tab" data-lang="python" aria-selected="true">Python</button>
-  <button role="tab" data-lang="java">Java</button>
-  <button role="tab" data-lang="ts">TypeScript / JavaScript</button>
-  <button role="tab" data-lang="csharp">C#</button>
-  <button role="tab" data-lang="c">C</button>
-  <button role="tab" data-lang="rust">Rust</button>
-  <button role="tab" data-lang="browser">Web browsers (WebAssembly)</button>
-  <button role="tab" data-lang="other">Anything that can call a C library</button>
-</div>
-
-<pre class="snippet" data-lang="python"><code><span class="k">from</span> decisiongator <span class="k">import</span> is_yes
-
-<span class="k">if</span> is_yes(text, <span class="c">"Is the customer asking to cancel?"</span>):
-    route_to_cancellations()</code></pre>
-
-<pre class="snippet" data-lang="java" hidden><code><span class="k">import</span> org.decisiongator.Decisions;
-
-<span class="k">if</span> (Decisions.isYes(text, <span class="c">"Is the customer asking to cancel?"</span>)) {
-    routeToCancellations();
-}</code></pre>
-
-<pre class="snippet" data-lang="ts" hidden><code><span class="k">import</span> { isYes } <span class="k">from</span> <span class="c">"decisiongator"</span>;
-
-<span class="k">if</span> (<span class="k">await</span> isYes(text, <span class="c">"Is the customer asking to cancel?"</span>)) {
-    routeToCancellations();
-}</code></pre>
-
-<pre class="snippet" data-lang="csharp" hidden><code><span class="k">using</span> DecisionGator;
-
-<span class="k">if</span> (Decisions.IsYes(text, <span class="c">"Is the customer asking to cancel?"</span>))
-    RouteToCancellations();</code></pre>
-
-<pre class="snippet" data-lang="c" hidden><code><span class="k">#include</span> <span class="c">"decisiongator.h"</span>
-
-uint8_t yes;
-<span class="k">if</span> (dg_is_yes(text, strlen(text), q, strlen(q), NULL, &amp;yes) == DG_OK &amp;&amp; yes)
-    route_to_cancellations();</code></pre>
-
-<pre class="snippet" data-lang="rust" hidden><code><span class="c">// via the C interface; see examples/rust for the extern "C" block</span>
-<span class="k">match</span> is_yes(text, <span class="c">"Is the customer asking to cancel?"</span>) {
-    Ok(<span class="k">true</span>) =&gt; route_to_cancellations(),
-    Ok(<span class="k">false</span>) =&gt; route_to_general(),
-    Err(e) =&gt; eprintln!(<span class="c">"could not evaluate: {e}"</span>),
-}</code></pre>
-
-<pre class="snippet" data-lang="browser" hidden><code><span class="k">import</span> { isYes } <span class="k">from</span> <span class="c">"decisiongator/web"</span>;
-
-<span class="c">// Runs on the user's device. Their text never leaves the page.</span>
-<span class="k">if</span> (<span class="k">await</span> isYes(text, <span class="c">"Is the customer asking to cancel?"</span>)) {
-    showCancelButton();
-}</code></pre>
-
-<pre class="snippet" data-lang="other" hidden><code><span class="c">// Go, Swift, Ruby, PHP, Zig, Kotlin/Native, Lua, ...: every one of them can</span>
-<span class="c">// call a plain C function. This is the whole interface:</span>
-dg_status dg_is_yes(<span class="k">const char</span> *content, size_t content_bytes,
-                    <span class="k">const char</span> *question, size_t question_bytes,
-                    <span class="k">const</span> dg_criteria *criteria, uint8_t *out_yes);</code></pre>
-
-<p>It's fast, too. The first call loads the model and takes a moment; after that, a decision takes about half a second on a laptop CPU, with no network round trip to wait on. Same weights, same answers, on Apple silicon Macs, Windows, Linux, and in Chromium, Firefox, and WebKit. Want a probability instead of a boolean, so you can hold the uncertain ones for a human? Want to spell out what counts as yes and what counts as no? Want to pick between several options instead of two? All ordinary function arguments.</p>
-
-<h2>How it compares</h2>
-
-<p>Every row below can answer "is this person asking for an appointment?" The differences are the painful parts: what you have to set up, what shape the answer comes back in, and what you do when it's wrong.</p>
-
-<div class="tablewrap"><table>
-<thead><tr><th></th><th>Setup</th><th>The answer comes back as</th><th>Offline</th><th>Wrong answer?</th><th>License</th></tr></thead>
-<tbody>
-<tr><td>DecisionGator</td><td>Add a library</td><td>A boolean</td><td>Yes</td><td>Add data, retrain</td><td>Apache-2.0</td></tr>
-<tr><td>Regex / keywords</td><td>None</td><td>A boolean, for the cases you thought of</td><td>Yes</td><td>Add a pattern, break another</td><td>Yours</td></tr>
-<tr><td>LLM API</td><td>API key, billing, network</td><td>JSON, if you beg</td><td>No</td><td>Prompt harder and hope</td><td>Proprietary</td></tr>
-<tr><td>Local LLM<br><span class="muted">Ollama, llama.cpp</span></td><td>Runtime, model files, a GPU to wish for</td><td>JSON, if you beg</td><td>Yes</td><td>Prompt harder and hope</td><td>Varies</td></tr>
-<tr><td><a href="https://www.jevai.org/">Jev</a><br><span class="muted">TypeSafe AI</span></td><td>API key, waitlist, network</td><td>Typed answer with probability</td><td>No</td><td>Can't; it's hosted</td><td>Proprietary</td></tr>
-<tr><td><a href="https://cactuscompute.com/needle">Needle 3</a><br><span class="muted">Cactus</span></td><td>Python package or C library</td><td>JSON tool call</td><td>Yes, telemetry on by default</td><td>LoRA fine-tune</td><td>Apache-2.0 weights + restricted code</td></tr>
-<tr><td>Zero-shot NLI model<br><span class="muted">Hugging Face</span></td><td>PyTorch or ONNX, in Python</td><td>Logits you threshold</td><td>Yes</td><td>Write the training code</td><td>Varies</td></tr>
-</tbody></table></div>
-
-<p class="muted">Numbers come from each project's own published material as of September 2026 and will drift. Check the source before relying on any of them.</p>
-
-<p><strong>Regex and keyword matching</strong> is what most software actually does today, and it's the right tool until the day someone writes "no rush, but could I come in Tuesday?" Every fuzzy case becomes another pattern, and every new pattern breaks an old one. DecisionGator is for the decisions that were never really regular expressions.</p>
-
-<p><strong>A hosted LLM</strong> is the most flexible and the best on hard cases. It is also an API key, a bill, a network dependency, your users' text on someone else's server, and an afternoon of begging for JSON. That is the reason this project exists.</p>
-
-<p><strong>A local LLM through Ollama or llama.cpp</strong> removes the network and the bill and replaces them with a runtime to install, model files to manage, a GPU to wish for, and the same begging for JSON. It turns a simple question into an infrastructure project.</p>
-
-<p><strong>Jev</strong> is the closest in spirit: a purpose-built decision model that takes text plus a question and returns a typed answer with a probability, not prose. No begging. But it is a hosted API in early access behind a waitlist, at $0.042 per million input tokens and 70 to 500 milliseconds plus network per call. Your users' text leaves your machine every time, and you cannot retrain it.</p>
-
-<p><strong>Needle 3</strong> is a remarkable piece of engineering aimed at a different job: tool calling, structured extraction, and embeddings on phones, wearables, and microcontrollers, in 8 to 29 MB. You can coax a classification out of it by defining one tool per label, but there is no <code>is_yes(text, question)</code>, and it ships as a Python package or C library rather than ready-made Java, Node, browser, and Rust interfaces. Read the license twice: the weights and Python package are Apache-2.0, but the engine that runs them is free only for individuals, nonprofits, and companies under $2M in funding and revenue. Above that, you need a commercial license from Cactus Compute. The engine binary also has telemetry on by default.</p>
-
-<p><strong>A zero-shot NLI model</strong> is free and open, and a fine choice if you already live in Python with PyTorch installed and want to write the tokenization, prompting, thresholds, calibration, and packaging yourself. It is also what DecisionGator is built from, one layer down. DecisionGator is that work, done once, shipped as a component for seven languages.</p>
-
-<h2>What if it gives a wrong answer?</h2>
-
-<h2 class="shout">GREAT! 🐊</h2>
-
-<p>That means you can add training data, retrain the model yourself easily, right there in the project, and contribute your training data back so the whole world benefits.</p>
-
-<p>A wrong answer from someone else's API is a dead end: you file a ticket and hope. A wrong answer here is an improvement you can make yourself. Write down the text, the question, and the right answer, add them to the training data, and retrain. The training data is plain text files in the repository, and the training recipe runs on an ordinary laptop. Keep the improved model for yourself, or send your examples back in a pull request and the next release gets better for everyone. No GPU, no machine-learning degree, no permission required.</p>
-
-<p><strong>Open weights. Open training data. Open recipes. Apache 2.0.</strong></p>
-
-<hr>
-
-<p style="text-align:center"><a class="cta" href="https://github.com/CarlFreeAiEngineer/DecisionGator">Get it on GitHub</a> &nbsp; <a class="cta" href="try.html">Try it in your browser</a></p>
-<p class="muted" style="text-align:center">Clone it. Call it. Retrain it. Send us your examples. Or edit and run a live JavaScript example right here, with nothing leaving your device.</p>
+</main>
 
 <footer>
   <p>DecisionGator is a project of <a href="https://ordinarydata.com/">Ordinary Data</a>. The name means what it says: a gate that your software's decisions pass through, one boolean at a time.</p>
-  <p>Made by Carl Free (<a href="https://github.com/CarlFreeAiEngineer">@CarlFreeAiEngineer</a>), who trains small, specialized language models. Questions, ideas, or want to work together? <a href="mailto:carl@freeideas.com">carl@freeideas.com</a> &middot; <a href="https://ordinarydata.com/resume/">r&eacute;sum&eacute; and other work</a></p>
   <p><a href="/news/">News</a> &middot; <a href="/facts.html">Facts</a> &middot; <a href="/try.html">Try it in your browser</a></p>
+  <p class="small">The 3D drawing uses <a href="https://threejs.org/">three.js</a> (MIT), served from this site. Nothing on this page comes from, or goes to, anyone else's server.</p>
 </footer>
 
-</main>
+<details id="panel">
+  <summary>Study: try the choices</summary>
+  <label>Headline<select id="o-head">
+    <option>AI should be a part. Not a partner.</option>
+    <option>Stop begging your AI for JSON.</option>
+    <option>A boolean should not need a subscription.</option>
+    <option>Your software probably needs this.</option>
+  </select></label>
+  <label>Drawing<select id="o-style"><option value="solid">Solid, with ink edges</option><option value="ink">Ink lines only (blueprint)</option><option value="plain">Solid, no edges</option></select></label>
+  <label>Colours<select id="o-theme"><option value="">As the visitor's system</option><option value="light">Paper</option><option value="dark">Dark</option></select></label>
+  <label>Chip<select id="o-spin"><option value="1">Turns slowly</option><option value="0">Holds still</option></select></label>
+</details>
+
 <script>
-  (function () {
-    var tabs = document.querySelectorAll('.langs [role="tab"]');
-    var panes = document.querySelectorAll('.snippet');
-    function show(lang) {
-      tabs.forEach(function (t) { t.setAttribute('aria-selected', t.dataset.lang === lang ? 'true' : 'false'); });
-      panes.forEach(function (p) { p.hidden = p.dataset.lang !== lang; });
-      try { localStorage.setItem('decisiongator-lang', lang); } catch (e) {}
-    }
-    tabs.forEach(function (t) { t.addEventListener('click', function () { show(t.dataset.lang); }); });
-    var saved = null;
-    try { saved = localStorage.getItem('decisiongator-lang'); } catch (e) {}
-    if (saved && document.querySelector('.snippet[data-lang="' + saved + '"]')) show(saved);
-  })();
+// Recorded answers: real output of version 0.4.1, from code/record_answers.py. Works without the 3D scene.
+(function () {
+  var ex = [
+    ["Any chance I could come in next Tuesday?", "Is this person asking for an appointment?", "True", "0.9952"],
+    ["Thanks, that fixed it. You can close the ticket.", "Is this person asking for an appointment?", "False", "0.0051"],
+    ["I was charged twice for the same order and nobody answers my emails.", "Is this customer angry?", "True", "0.8454"],
+    ["Please stop sending me these newsletters.", "Does this person want to unsubscribe?", "True", "0.9411"],
+    ["The package arrived a day early, great service!", "Is this a complaint?", "False", "0.0134"]
+  ], i = 0, $ = function (id) { return document.getElementById(id); };
+  $("d-next").addEventListener("click", function () {
+    i = (i + 1) % ex.length;
+    $("d-text").textContent = ex[i][0]; $("d-q").textContent = ex[i][1];
+    $("d-a").textContent = ex[i][2]; $("d-p").textContent = "(p = " + ex[i][3] + ")";
+    window.dispatchEvent(new CustomEvent("dg-answer", { detail: ex[i][2] === "True" }));
+  });
+  $("o-head").addEventListener("change", function (e) { $("headline").textContent = e.target.value; });
+  $("o-theme").addEventListener("change", function (e) {
+    if (e.target.value) document.documentElement.dataset.theme = e.target.value; else delete document.documentElement.dataset.theme;
+    window.dispatchEvent(new Event("dg-theme"));
+  });
+})();
 </script>
+<script type="module" src="study-3d/scene.js"></script>
 </body>
 </html>
