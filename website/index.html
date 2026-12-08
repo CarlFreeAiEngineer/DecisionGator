@@ -102,6 +102,21 @@
   .callout.l::after { right: 2px; } .callout.r::before { left: 2px; }
   .callout.tag { font-size: 11px; text-transform: uppercase; letter-spacing: .12em; border: 1px solid var(--ink); padding: 4px 8px; background: var(--bg); }
 
+  /* An inspector's ink stamp on the datasheet: "TRY IT LIVE!" The words go round slowly; the gator snaps now and then. */
+  section.first { position: relative; }
+  .stamp { position: absolute; top: 4vh; right: 5vw; width: clamp(8.5rem, 13vw, 12rem); transform: rotate(-9deg); z-index: 3; display: block; text-decoration: none; transition: transform .35s cubic-bezier(.3, 1.8, .5, 1); }
+  .stamp:hover, .stamp:focus-visible, .stamp:active { transform: rotate(5deg) scale(1.1); }
+  .stamp svg { display: block; width: 100%; height: auto; overflow: visible; }
+  .stamp .disc { fill: var(--bg); fill-opacity: .9; stroke: var(--accent); stroke-width: 5; }
+  .stamp .ring { fill: none; stroke: var(--accent); stroke-width: 2; }
+  .stamp .tick { stroke: var(--accent); stroke-width: 2; stroke-dasharray: 2 7.03; fill: none; }
+  .stamp text.round { font: bold 19px var(--mono); fill: var(--accent); letter-spacing: .04em; }
+  .stamp .spin { transform-origin: 100px 100px; animation: stamp-spin 26s linear infinite; }
+  .stamp .gator { font-size: 62px; text-anchor: middle; transform-origin: 100px 104px; animation: stamp-snap 6s ease-in-out infinite; }
+  .stamp .go { font: bold 13px var(--mono); fill: var(--accent); text-anchor: middle; letter-spacing: .14em; }
+  @keyframes stamp-spin { to { transform: rotate(360deg); } }
+  @keyframes stamp-snap { 0%, 84%, 100% { transform: rotate(0) scale(1); } 89% { transform: rotate(-14deg) scale(1.12); } 94% { transform: rotate(8deg) scale(1.05); } }
+  @media (prefers-reduced-motion: reduce) { .stamp, .stamp .spin, .stamp .gator { animation: none !important; transition: none !important; } }
   header.bar { position: relative; z-index: 3; display: flex; flex-wrap: wrap; gap: 6px 22px; align-items: baseline; padding: 16px 7vw; border-bottom: 1px solid var(--rule); font: 14px var(--mono); background: var(--sheet); }
   header.bar strong { font: bold 18px Georgia, serif; margin-right: auto; }
   main { position: relative; z-index: 2; }
@@ -150,6 +165,7 @@
     .callout i { display: none; }
     #panel { font-size: 11px; }
     #scrim { display: none; }
+    .stamp { top: 1.5vh; right: 3vw; width: 6.2rem; }
   }
   @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } #scene { transition: none; } }
 </style>
@@ -167,6 +183,17 @@
 <main>
 
 <section class="first" data-shot="hero">
+  <a class="stamp" href="/try.html" aria-label="Try it live! It runs on your own CPU.">
+    <svg viewBox="0 0 200 200" aria-hidden="true">
+      <circle class="disc" cx="100" cy="100" r="96"/>
+      <circle class="tick" cx="100" cy="100" r="89"/>
+      <circle class="ring" cx="100" cy="100" r="58"/>
+      <path id="stamp-path" d="M100,100 m-66,0 a66,66 0 1,1 132,0 a66,66 0 1,1 -132,0" fill="none"/>
+      <g class="spin"><text class="round"><textPath href="#stamp-path" startOffset="0" textLength="408" lengthAdjust="spacing">TRY IT LIVE! &#9733; ON YOUR OWN CPU &#9733;</textPath></text></g>
+      <text class="gator" x="100" y="118">🐊</text>
+      <text class="go" x="100" y="142">RUN</text>
+    </svg>
+  </a>
   <div class="col">
     <p class="label">DG-0.4.1 | Yes/no decision component | Apache-2.0 | Offline</p>
     <p class="big" id="headline">AI should be a part. Not a partner.</p>
