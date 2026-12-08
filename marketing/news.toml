@@ -26,3 +26,8 @@ DecisionGator is a small AI that lives inside a library file (.dll or .so) you p
 - The text never leaves the user's machine.
 - A wrong answer can be fixed by adding an example and retraining, with open training data and recipes.
 """
+
+# Where an approved piece goes: a file in news/ of this repo, shown at /news/.
+[publish]
+dir = "news"
+url = "https://DecisionGator.com/news/{slug}/"
