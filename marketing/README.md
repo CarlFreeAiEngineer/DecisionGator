@@ -23,7 +23,7 @@ Set 2026-12-08; read on 2027-01-05. This product's own agent runs it daily ([how
 - **Needs the owner:** His yes on the post.
 - **Spending limit:** $100 a month, and nothing is spent without the owner's yes.
 
-## Where it stands (2026-12-07)
+## Where it stands (2026-12-07; try page and counts updated 2026-12-09)
 
 ### Scorecard (30 days to 2026-12-07, MarkMan's review)
 
@@ -121,7 +121,9 @@ One row per thing tried. Write the expected result before it starts and the real
 
 ## Lessons
 
-None yet.
+- **2026-12-09: the try page's speed claim is not measured.** The page says each decision takes "a fraction of a second on a laptop". In headless Chromium on the agent's 6-core virtual machine, with all cores in use (cross-origin isolated), the example's one decision took 3.9 to 6.0 seconds in six runs (`tests/try_page_check.py`, local and live). The README's 115 to 300 milliseconds were measured with the native library on an M1 Pro, not in a browser. Nobody has timed the browser build on an ordinary laptop. A Show HN reader who waits for 580 MB and then reads "Done in 5 s" under that sentence will say so. Time it on a real laptop and put the real number on the page before the post.
+- **2026-12-09: the fix cuts the cost, it does not remove it.** A visitor who presses Run still gets 572 MB, once. Only those who press now cost anything (before, everyone who opened the page did), but a front-page post could still send hundreds of gigabytes, and the web host's monthly transfer allowance is not written anywhere the agent can read. A much smaller browser model would be the real cure; that is a product decision.
+- **2026-12-09: Hacker News wants the maker's own words** (`MarkMan/specs/places.md`). The experiment's one Show HN cannot be drafted and approved like other posts: the agent can only hand the owner the facts, and he writes and posts it, at a time when he can answer for a few hours.
 
 ## How this folder is laid out
 

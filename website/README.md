@@ -13,7 +13,7 @@ The release bundles themselves live under `DecisionGator/files/<version>/` on th
 
 - The news pages under `/news/` are not in this folder: they are built from [../news/](../news/README.md), see News below.
 
-Deploy the pages alone with `uv run code/publish_released.py --site-only`, or together with a release using `--version X.Y.Z --site`. Both need SSH access to the web host, and both also rebuild the news pages (below) from what is pushed to GitHub, so push first. The pages are plain HTML with inline CSS and no build step; keep them that way.
+Deploy the pages alone with `uv run code/publish_released.py --site-only` (from the product agent's account in AgentVM add `--host wellwater.net`, the name its ssh key is set up for), or together with a release using `--version X.Y.Z --site`. Both need SSH access to the web host, and both also rebuild the news pages (below) from what is pushed to GitHub, so push first. The pages are plain HTML with inline CSS and no build step; keep them that way.
 
 Style: when a phrase needs emphasis, SHOUT IT IN CAPS. Bold is barely noticeable and is reserved for the lead-in words of a paragraph or list item.
 
