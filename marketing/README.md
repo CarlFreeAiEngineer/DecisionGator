@@ -23,6 +23,12 @@ Set 2026-12-08; read on 2027-01-05. This product's own agent runs it daily ([how
 - **Needs the owner:** His yes on the post.
 - **Spending limit:** $100 a month, and nothing is spent without the owner's yes.
 
+## Daily run: status (2026-12-09)
+
+- **Done today:** Main run: the try page no longer sends the 572 MB model until a visitor presses Run, the browser keeps it after that, and Run presses are counted; live and checked. Afternoon run: no answers from the owner and no open requests, so nothing to act on.
+- **Waiting on the owner:** 1. Write and post the one Show HN yourself, at a time when you can answer for a few hours (Hacker News wants the maker's own words; the agent will hand you the facts). 2. Time one decision on the try page on a real laptop, or say the page may drop "a fraction of a second" (the agent's machine took 4 to 6 seconds). 3. Say what the web host's monthly transfer allowance is (each first Run sends 572 MB). 4. Make the PyPI and npm accounts, or say no to publishing there. None of these has been sent to you as a request yet.
+- **Next run:** Send items 1 to 3 as one decision request with the facts for the Show HN drafted in `marketing/drafts/`, count the day's visits and runs, and do every other step that might bring attention.
+
 ## Where it stands (2026-12-07; try page and counts updated 2026-12-09)
 
 ### Scorecard (30 days to 2026-12-07, MarkMan's review)
