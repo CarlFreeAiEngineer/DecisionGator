@@ -21,6 +21,8 @@ BASE = (sys.argv[1] if len(sys.argv) > 1 else 'https://DecisionGator.com').rstri
 CASES = [
     ('/', None, 'text/html', 'Now you can.'),
     ('/try.html', None, 'text/html', 'Try DecisionGator'),
+    ('/sw.js', None, 'javascript', 'dg-web-'),
+    ('/ran.txt', None, 'text/plain', 'ok'),
     ('/facts.html', None, 'text/html', '435 of 480'),
     ('/facts.md', None, 'markdown', 'no independent human-reviewed benchmark'),
     ('/index.md', None, 'markdown', 'Now you can.'),

@@ -14,10 +14,11 @@ Nothing changes in DNS: the name already points at this server.
 | ---------- | -------------------------------------- | ------------------------------------------------------- |
 | page views | someone opened a page                  | GET answered 200 with an HTML page, any path            |
 | try        | someone opened the try page            | the page view of `/try.html` (in the report's pages)    |
-| `model`    | the try page started loading the model | `/files/<version>/web/weights-1.bin` fetched (200, 206) |
+| `model`    | a first Run began the download         | `/files/<version>/web/weights-1.bin` fetched (200, 206) |
+| `run`      | someone ran the example on the try page | `/ran.txt` fetched (200)                               |
 | `download` | someone downloaded a native bundle     | see the list below                                      |
 
-The try page starts fetching the model as soon as it opens, before Run is pressed; `weights-1.bin` is the first and largest of its four weights files. So `model` means the page was opened in a browser that really ran it, not that a question was asked. Counting Run presses would need a change to `website/try.html`.
+Since 2026-12-09 the try page downloads the model only when Run is first pressed, and the browser keeps it afterwards (`website/README.md`). So `model` is a new visitor's first Run starting the download (`weights-1.bin` is the first and largest of the four weights files), and a returning visitor fetches no weights at all. `run` is the count the experiment uses: the page fetches `/ran.txt` after the first run of a visit finishes with an answer. Before 2026-12-09 `model` meant only that the page was opened in a real browser.
 
 `download` is one of the files that make up a real install, as `code/fetch_released.py` downloads them from `/files/<version>/`: `linux-x64/`, `macos-arm64/` or `windows-x64/model.onnx`, `standalone-windows-x64/decisiongator_standalone.dll`, a `python/*.whl`, a `node/*.tgz`, or a `java/decisiongator-java-<version>-<platform>.jar`. Smaller files (READMEs, checksums, headers) are not counted.
 
@@ -53,5 +54,5 @@ Add `--json` for a program to read.
 
 - Caddy rules: `/etc/caddy/Caddyfile`, the `log decisiongator` block and `log_skip @notdecisiongator` at the top of the catch-all `https://` block. The log is `/var/log/caddy/decisiongator.log` (owner `caddy`, mode 0640). The file before this change: `/etc/caddy/Caddyfile.before-decisiongator-log-2026-12-06`.
 - Tool and database: `~/DecisionGatorCount/visitlog.py` (an unchanged copy of `MarkMan/tools/visitlog.py`, version 7; the version before (5) is kept beside it as `visitlog.py.v5-bak`; to update, copy it again) and `~/DecisionGatorCount/visits.sqlite3`.
-- Timer: `/etc/systemd/system/visitlog-decisiongator.timer` runs `visitlog-decisiongator.service` every five minutes as `ace` with group `caddy`, which holds the exact command and step patterns. Its output: `sudo journalctl -u visitlog-decisiongator`.
+- Timer: `/etc/systemd/system/visitlog-decisiongator.timer` runs `visitlog-decisiongator.service` every five minutes as `ace` with group `caddy`, which holds the exact command and step patterns (`model`, `run`, `download`). Its output: `sudo journalctl -u visitlog-decisiongator`.
 - When a new version's files get new names (say the weights are no longer `weights-1.bin`), change the patterns in the service and run `sudo systemctl daemon-reload`.

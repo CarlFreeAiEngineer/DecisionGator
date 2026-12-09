@@ -29,6 +29,7 @@ DEFAULT_HOST = 'ace@62.84.178.253'
 DEFAULT_REMOTE_DIR = '/var/www/textautomationlib/DecisionGator/files'
 SITE_PAGES = {'index.html': 'index.html', 'try.html': 'try.html', 'files-index.html': 'files/index.html',
               'robots.txt': 'robots.txt', 'sitemap.xml': 'sitemap.xml', 'llms.txt': 'llms.txt', 'begging.jpg': 'begging.jpg',
+              'sw.js': 'sw.js', 'ran.txt': 'ran.txt',  # the try page's keeper and its run counter (website/README.md)
               'facts.html': 'facts.html', 'facts.md': 'facts.md', 'index.md': 'index.md',
               # the home page's 3D drawing (website/study-3d/README.md)
               'study-3d/scene.js': 'study-3d/scene.js',

@@ -42,6 +42,7 @@
   #status { font-size: .95rem; color: var(--muted); display: flex; align-items: center; gap: 10px; flex: 1; min-width: 220px; }
   .thermo { position: relative; flex: 1; max-width: 320px; height: 14px; border-radius: 999px; background: var(--code-bg); border: 1px solid var(--rule); overflow: hidden; }
   .thermo .fill { position: absolute; inset: 0; width: 0%; background: linear-gradient(90deg, #e0a030, var(--accent)); border-radius: 999px; transition: width .3s; }
+  .thermo[hidden] { display: none; }
   .thermo.indeterminate .fill { width: 30%; animation: slide 1.2s infinite linear; }
   #status.ready .thermo .fill { background: var(--yes); width: 100%; }
   #status.failed .thermo .fill { background: var(--accent); width: 100%; }
@@ -64,15 +65,15 @@
 
 <p>This is the same component that ships in the <a href="https://github.com/CarlFreeAiEngineer/DecisionGator">repository</a>, compiled to WebAssembly and running on YOUR CPU, inside this page. No API key. No server. No network call carries your text anywhere. Change the text or the question, then press RUN.</p>
 
-<p class="muted">The component is about 580 MB of weights and runtime, downloaded when the page opens. After that, each decision takes a fraction of a second on a laptop. Desktop Chromium, Firefox, and Safari are supported.</p>
+<p class="muted">The component is about 580 MB of weights and runtime, downloaded the first time you press RUN and then kept in your browser, so the next visit starts at once. After that, each decision takes a fraction of a second on a laptop. Each visit's first run is counted, with an empty request that carries none of your text. Desktop Chromium, Firefox, and Safari are supported.</p>
 
 <div class="bar">
-  <button id="run" disabled>Loading…</button>
+  <button id="run">Run</button>
   <button id="reset" class="plain">Reset the example</button>
-  <span id="status"><span class="thermo indeterminate" aria-hidden="true"><span class="fill"></span></span><span id="statusText">Warming up…</span></span>
+  <span id="status"><span class="thermo" aria-hidden="true" hidden><span class="fill"></span></span><span id="statusText">Press RUN. The first run downloads about 580 MB, once.</span></span>
 </div>
 
-<div id="loadingNote" role="note">
+<div id="loadingNote" role="note" hidden>
   <strong>The first run waits for a one-time download. Your application won't.</strong>
   <p>Right now your browser is fetching the whole component, about 580 MB, across the internet. That only happens because this demo runs inside a web page. In a normal application the component is installed on your server or bundled with your app, so this long download won't happen. Also each decision will run faster when it isn't inside a browser.</p>
 </div>
@@ -116,11 +117,15 @@ codeBox.value = EXAMPLE; fit();
 codeBox.addEventListener('input', fit);
 document.querySelector('#reset').onclick = () => { codeBox.value = EXAMPLE; fit(); };
 
-// The first call loads the weights and runtime, which takes a while. Do it as
-// soon as the page opens, with a progress bar, so the visitor's first Run is quick.
+// The component is about 580 MB, so nothing is downloaded until the visitor presses Run.
+// A service worker (sw.js) then keeps it in the browser; when it is already there, the
+// page loads it from the browser's own copy as soon as it opens.
+const WEB = new URL('./files/0.4.1/web/', import.meta.url).pathname;
+const KEPT = 'dg-web-0.4.1';
 const thermo = document.querySelector('.thermo');
 const fill = document.querySelector('.thermo .fill');
 const statusText = document.querySelector('#statusText');
+const loadingNote = document.querySelector('#loadingNote');
 // The weights are 98% of the bytes, so the bar follows their combined progress alone;
 // until they start it just shows that work is under way.
 configure({ onProgress: ({ file, loaded, total }) => {
@@ -130,12 +135,59 @@ configure({ onProgress: ({ file, loaded, total }) => {
   fill.style.width = `${percent.toFixed(1)}%`;
   statusText.textContent = `Loading ${percent.toFixed(0)}%…`;
 } });
-const loadingNote = document.querySelector('#loadingNote');
-const setReady = (text) => { loadingNote.hidden = true; status.className = 'ready'; statusText.textContent = text; runButton.textContent = 'Run'; runButton.disabled = false; };
-let ready = isYesP('warm up', 'Is this a warm-up?').then(
-  () => setReady('🐊 Ready. Runs on your CPU; nothing leaves this page.'),
-  (error) => { status.className = 'failed'; thermo.classList.remove('indeterminate'); statusText.textContent = `Failed to load: ${error.message}`; runButton.textContent = 'Failed'; throw error; },
-);
+
+// Resolves once the service worker answers this page's requests, or after 3 seconds
+// without one (private windows, old browsers): then the page works, but keeps nothing.
+const keeper = (async () => {
+  try {
+    await navigator.serviceWorker.register('/sw.js');
+    if (navigator.serviceWorker.controller) return;
+    await Promise.race([
+      new Promise(done => navigator.serviceWorker.addEventListener('controllerchange', done, { once: true })),
+      new Promise(done => setTimeout(done, 3000)),
+    ]);
+  } catch {}
+})();
+
+async function alreadyKept() {
+  try {
+    if (!navigator.serviceWorker.controller || !await caches.has(KEPT)) return false;
+    const cache = await caches.open(KEPT);
+    const manifest = await cache.match(WEB + 'manifest.json', { ignoreVary: true });
+    if (!manifest) return false;
+    for (const { file } of (await manifest.json()).weights ?? []) if (!await cache.match(WEB + file, { ignoreVary: true })) return false;
+    return true;
+  } catch { return false; }
+}
+
+// Phones: the component is tested on desktop browsers only and holds about 1.5 GB while it runs.
+if (navigator.userAgentData?.mobile ?? /Android|iPhone|iPad|Mobile/i.test(navigator.userAgent)) statusText.textContent = 'This live run is made for a desktop browser: about 580 MB to download and 1.5 GB of memory. Press RUN to try anyway.';
+
+let ready = null;
+function load(fromBrowser) {
+  if (ready) return ready;
+  status.className = '';
+  thermo.hidden = false;
+  thermo.classList.add('indeterminate');
+  fill.style.width = '';
+  statusText.textContent = fromBrowser ? 'Loading the copy kept in your browser…' : 'Warming up…';
+  loadingNote.hidden = fromBrowser;
+  ready = keeper.then(() => isYesP('warm up', 'Is this a warm-up?')).then(
+    () => { loadingNote.hidden = true; status.className = 'ready'; statusText.textContent = '🐊 Ready. Runs on your CPU; nothing leaves this page.'; },
+    (error) => { ready = null; loadingNote.hidden = true; status.className = 'failed'; thermo.classList.remove('indeterminate'); statusText.textContent = `Failed to load: ${error.message}. Press RUN to try again.`; throw error; },
+  );
+  return ready;
+}
+keeper.then(alreadyKept).then(kept => { if (kept) load(true).catch(() => {}); });
+
+// Counts the first finished run of a visit: an empty request with no text in it
+// (specs/marketing.md, step "run").
+let counted = false;
+function countRun() {
+  if (counted) return;
+  counted = true;
+  fetch('/ran.txt', { cache: 'no-store' }).catch(() => {});
+}
 
 function show(lines) {
   out.replaceChildren();
@@ -156,22 +208,26 @@ runButton.onclick = async () => {
   };
   runButton.disabled = true;
   runButton.textContent = 'Running…';
-  statusText.textContent = 'Running…';
-  const started = performance.now();
+  if (ready && status.className === 'ready') statusText.textContent = 'Running…';
+  let started = performance.now();
   try {
     show([['muted', 'Running…']]);
-    await ready;
+    await load(false);
+    statusText.textContent = 'Running…';
+    started = performance.now();
     const AsyncFunction = Object.getPrototypeOf(async function () {}).constructor;
     const program = new AsyncFunction('isYes', 'isYesP', 'choose', 'chooseP', 'print', codeBox.value);
     await program(isYes, isYesP, choose, chooseP, print);
     if (!lines.length) lines.push(['muted', '(the program printed nothing)']);
     lines.push(['muted', `Done in ${((performance.now() - started) / 1000).toFixed(1)} s.`]);
+    countRun();
   } catch (error) {
     lines.push(['err', `${error.code ?? error.name ?? 'Error'}: ${error.message}`]);
   } finally {
     show(lines);
-    if (status.className === 'ready') setReady('Ready.');
-    else { runButton.textContent = 'Failed'; }
+    runButton.textContent = 'Run';
+    runButton.disabled = false;
+    if (status.className === 'ready') statusText.textContent = 'Ready.';
   }
 };
 </script>
