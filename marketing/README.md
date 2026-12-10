@@ -4,6 +4,20 @@ How to market a product is in `MarkMan/specs/method.md`; the rules every campaig
 
 **Nothing is sent or posted without the owner's approval.** Agents draft; the owner approves; then the words move from `drafts/` to `posted/` and get a line in [log.md](log.md) the same day.
 
+**Who it lets you be:** because of DecisionGator, you are the programmer who ships the smart feature on Tuesday without asking anyone for an API key, a budget, or permission to send customers' words to another company.
+
+**The outcome (in the buyer's words):** "The customer's message came in, my code knew it was a booking request, and I never sent their words anywhere or paid for it."
+
+**Features and what they do for you:**
+
+- One library file, seven languages: you add it to the program you already have, in the language you already use, with no Python service beside it.
+- No network, no account, no API key: customers' words never leave your machine, and nobody can raise your price or switch you off.
+- A probability, not prose: you get a true or false back, never a paragraph to parse or JSON to beg for.
+- Open training data and recipes: when it gets one wrong, you add an example and retrain, instead of filing a ticket.
+- Runs in the browser too: you can try it on your own text in a minute before deciding anything.
+
+**The path, one step at a time:** a list entry, a forum post or a search result -> the try page (`/try.html`): press Run on your own sentence and see the answer on your own computer (the free quick win) -> star or clone on GitHub -> `fetch_released.py` and the one example in your language.
+
 ## Pages here
 
 | Page                             | What it holds                                          |
@@ -23,11 +37,11 @@ Set 2026-12-08; read on 2027-01-05. This product's own agent runs it daily ([how
 - **Needs the owner:** His yes on the post.
 - **Spending limit:** $100 a month, and nothing is spent without the owner's yes.
 
-## Daily run: status (2026-12-09)
+## Daily run: status (2026-12-10)
 
-- **Done today:** Main run: the try page no longer sends the 572 MB model until a visitor presses Run, the browser keeps it after that, and Run presses are counted; live and checked. Afternoon run: no answers from the owner and no open requests, so nothing to act on.
-- **Waiting on the owner:** 1. Write and post the one Show HN yourself, at a time when you can answer for a few hours (Hacker News wants the maker's own words; the agent will hand you the facts). 2. Time one decision on the try page on a real laptop, or say the page may drop "a fraction of a second" (the agent's machine took 4 to 6 seconds). 3. Say what the web host's monthly transfer allowance is (each first Run sends 572 MB). 4. Make the PyPI and npm accounts, or say no to publishing there. None of these has been sent to you as a request yet.
-- **Next run:** Send items 1 to 3 as one decision request with the facts for the Show HN drafted in `marketing/drafts/`, count the day's visits and runs, and do every other step that might bring attention.
+- **Done today:** No answers waiting. The try page now gives measured speeds instead of "a fraction of a second" (live, checks pass). Found the web host's traffic is unlimited (Contabo), so a crowd costs nothing but would queue. Drafted four list entries and the Show HN facts and sent both to you. Wrote the outcome, features with benefits, and the path at the top of this page. Counts: 7 visitors today, 1 did more than land, 0 runs; 4 stars, none new.
+- **Waiting on the owner:** 1. Say yes or no to opening four pull requests that add DecisionGator to the public lists of Jev-like models (request 1, sent today). 2. Say on which day you will write and post the Show HN yourself, or no (request 2, sent today; the facts are in `marketing/drafts/show-hn-facts.md`). 3. Make the PyPI and npm accounts, or say no to publishing there (not yet sent as a request).
+- **Next run:** Act on your answers the same afternoon (open the pull requests on a yes); write `listings.md` and a Hugging Face model card draft; look for more places (Java, C# and Go forums) and count again.
 
 ## Where it stands (2026-12-07; try page and counts updated 2026-12-09)
 
@@ -61,7 +75,7 @@ Every line below was checked today, and says how.
 - **Never posted anywhere.** Hacker News search (hn.algolia.com) finds nothing under the name. The project is in none of the four public lists of Jev-like decision models checked today, though rivals are (see [ideas.md](ideas.md)).
 - **The address is fixed (2026-12-06).** DecisionGator.com is registered at Cloudflare ($11.17 a year) and serves the site: https://DecisionGator.com/ and https://DecisionGator.com/try.html. The two pages at the old `62-84-178-253.sslip.io` address forward to it; the old `files/` address still serves for older copies of the download script. Every link in the repository, the GitHub homepage link and the resume site now use the new name. The pages carry sharing tags (a pasted link shows the title, a summary and the begging picture), and the site has `robots.txt`, `sitemap.xml` and `llms.txt`. Still open: the try page sends 572 MB on every visit, and the site has no page for search engines beyond the two.
 - **The try page's cost is fixed (2026-12-09).** Nothing large is sent until a visitor presses Run, and the browser then keeps the model, so a second visit costs nothing (checked in Chromium with `tests/try_page_check.py`, locally and on the live site; not yet checked in Firefox or Safari). A first Run still sends 572 MB, so 1,000 visitors who all press Run would still send half a terabyte; the web host's monthly transfer allowance is still not known. Run presses are now counted (step `run`). Before the fix: it loaded the 572 MB browser bundle on every visit (the server sends `Cache-Control: no-store`, checked today with `curl -I`; the `released/web` folder is 572 MB). A Show HN post that brings 1,000 visitors would send about half a terabyte. Check the server's monthly transfer allowance before any campaign points at the try page, and consider letting browsers keep the weights.
-- **Sharing tags missing.** The site's pages have a title and a description but no sharing tags (`og:` or `twitter:`), so a link pasted into Slack, LinkedIn or X shows no picture and no summary (checked with `curl`).
+- **Sharing tags are in place** (since 2026-12-06; an older line here said they were missing).
 
 ## Who it is for
 
@@ -107,7 +121,7 @@ Following `MarkMan/specs/method.md`, step by step. Marked **(owner)** where only
    - In place since 2026-12-09: runs on the try page (step `run`, the first finished run of a visit).
    - Tagged links: every link we post to the site carries `?s=<code>`, one code per place (`hn`, `r-localllama`, `gh-readme`, `resume`, ...). The codes and the report command are in [specs/marketing.md](../specs/marketing.md); add a code there before posting.
    - Once registered, publish to PyPI and npm (and Hugging Face): their download counts are free, public numbers. The bundles are large, so check each registry's size limit first.
-3. **Fix the address.** Done 2026-12-06 (see Where it stands). The browser keeps the model after the first Run since 2026-12-09. Left: find the server's transfer allowance (572 MB per first Run) before any post that could bring a crowd.
+3. **Fix the address.** Done 2026-12-06 (see Where it stands). The browser keeps the model after the first Run since 2026-12-09. The host's traffic is unlimited (Contabo, checked 2026-12-10); its port speed is the limit left.
 4. **Walk the path as a stranger** (method step 3). Write `first-visit.md`: an agent on a fresh desktop, from the GitHub page to the try page, then clone, `uv run code/fetch_released.py`, and one example in Python, Java and Node. Note every place a programmer would give up (the 620 MB download, the first slow call, the README's mixed message: its heading says "local AI" and a paragraph below shouts "not an AI"). Fix before sending anyone.
 5. **Read the first counts** (method step 4). A few days of the new log, so campaign visitors are not mixed with crawlers.
 6. **Be findable for free** (method step 5): sharing tags on both pages, `robots.txt`, `llms.txt` and a sitemap on the new name (done), plus structured data, Markdown forms and a facts page (done 2026-12-07; MarkMan's `agentcheck.py` finds nothing missing), a Hugging Face model page with a proper model card. Write `listings.md` (name, one line, short and long descriptions) once, and reuse it.
@@ -127,6 +141,8 @@ One row per thing tried. Write the expected result before it starts and the real
 
 ## Lessons
 
+- **2026-12-10: the try page now says what was measured.** It said "a fraction of a second on a laptop" for each browser decision; it now says 4 to 6 seconds on the agent's 6-core test machine, maybe quicker on the reader's, and 0.1 to 0.3 seconds for the native library. A real laptop's number would still be better; whoever has one can time it and replace ours.
+- **2026-12-10: a crowd costs no money, but it would queue.** The web host is a Contabo VPS (found with an IP lookup; 4 cores, 8 GB), sold with unlimited traffic, and 24.6 GB went out in its last 52 days. Its network port is limited (Contabo sells 200 Mbit/s to 1 Gbit/s; this plan's speed not checked), so twenty first Runs at once at 200 Mbit/s would each take about eight minutes. A smaller browser model, or the weights on a free host with a faster pipe (Hugging Face), would fix both waiting and size.
 - **2026-12-09: the try page's speed claim is not measured.** The page says each decision takes "a fraction of a second on a laptop". In headless Chromium on the agent's 6-core virtual machine, with all cores in use (cross-origin isolated), the example's one decision took 3.9 to 6.0 seconds in six runs (`tests/try_page_check.py`, local and live). The README's 115 to 300 milliseconds were measured with the native library on an M1 Pro, not in a browser. Nobody has timed the browser build on an ordinary laptop. A Show HN reader who waits for 580 MB and then reads "Done in 5 s" under that sentence will say so. Time it on a real laptop and put the real number on the page before the post.
 - **2026-12-09: the fix cuts the cost, it does not remove it.** A visitor who presses Run still gets 572 MB, once. Only those who press now cost anything (before, everyone who opened the page did), but a front-page post could still send hundreds of gigabytes, and the web host's monthly transfer allowance is not written anywhere the agent can read. A much smaller browser model would be the real cure; that is a product decision.
 - **2026-12-09: Hacker News wants the maker's own words** (`MarkMan/specs/places.md`). The experiment's one Show HN cannot be drafted and approved like other posts: the agent can only hand the owner the facts, and he writes and posts it, at a time when he can answer for a few hours.
