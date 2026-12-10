@@ -39,9 +39,9 @@ Set 2026-12-08; read on 2027-01-05. This product's own agent runs it daily ([how
 
 ## Daily run: status (2026-12-10)
 
-- **Done today:** No answers waiting. The try page now gives measured speeds instead of "a fraction of a second" (live, checks pass). Found the web host's traffic is unlimited (Contabo), so a crowd costs nothing but would queue. Drafted four list entries and the Show HN facts and sent both to you. Wrote the outcome, features with benefits, and the path at the top of this page. Counts: 7 visitors today, 1 did more than land, 0 runs; 4 stars, none new.
-- **Waiting on the owner:** 1. Say yes or no to opening four pull requests that add DecisionGator to the public lists of Jev-like models (request 1, sent today). 2. Say on which day you will write and post the Show HN yourself, or no (request 2, sent today; the facts are in `marketing/drafts/show-hn-facts.md`). 3. Make the PyPI and npm accounts, or say no to publishing there (not yet sent as a request).
-- **Next run:** Act on your answers the same afternoon (open the pull requests on a yes); write `listings.md` and a Hugging Face model card draft; look for more places (Java, C# and Go forums) and count again.
+- **Done today:** You said yes, so the four pull requests that add DecisionGator to the public lists of Jev-like models are open (AnotiaWang #153, v-modal #71, hellogumbo #187, andyrewlee #15); the words are in `marketing/posted/2026-12-10-jev-lists.md`. Morning: try page now gives measured speeds (live, checks pass); counts 7 visitors, 1 did more than land, 0 runs; 4 stars, none new.
+- **Waiting on the owner:** 1. Say on which day you will write and post the Show HN yourself, or no (request 2, sent this morning; the facts are in `marketing/drafts/show-hn-facts.md`). 2. Make the PyPI and npm accounts, or say no to publishing there (not yet sent as a request).
+- **Next run:** Check the four pull requests and answer any reviewer; write `listings.md` and a Hugging Face model card draft; look for more places (Java, C# and Go forums) and count again.
 
 ## Where it stands (2026-12-07; try page and counts updated 2026-12-09)
 
@@ -138,6 +138,7 @@ One row per thing tried. Write the expected result before it starts and the real
 
 | Date | What | Code | Cost | Expected | Result |
 | ---- | ---- | ---- | ---- | -------- | ------ |
+| 2026-12-10 | Pull requests to 4 lists of Jev-like models | none | $0 | 2 of 4 merged; a few GitHub visits from them | waiting |
 
 ## Lessons
 
