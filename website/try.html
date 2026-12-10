@@ -65,7 +65,7 @@
 
 <p>This is the same component that ships in the <a href="https://github.com/CarlFreeAiEngineer/DecisionGator">repository</a>, compiled to WebAssembly and running on YOUR CPU, inside this page. No API key. No server. No network call carries your text anywhere. Change the text or the question, then press RUN.</p>
 
-<p class="muted">The component is about 580 MB of weights and runtime, downloaded the first time you press RUN and then kept in your browser, so the next visit starts at once. After that, each decision takes a fraction of a second on a laptop. Each visit's first run is counted, with an empty request that carries none of your text. Desktop Chromium, Firefox, and Safari are supported.</p>
+<p class="muted">The component is about 580 MB of weights and runtime, downloaded the first time you press RUN and then kept in your browser, so the next visit starts at once. After that, each decision in the browser took 4 to 6 seconds on our modest 6-core test machine and may be quicker on yours; the native library, used from your own program, takes about 0.1 to 0.3 seconds. Each visit's first run is counted, with an empty request that carries none of your text. Desktop Chromium, Firefox, and Safari are supported.</p>
 
 <div class="bar">
   <button id="run">Run</button>
