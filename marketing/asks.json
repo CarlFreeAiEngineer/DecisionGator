@@ -1,29 +1,29 @@
 [
- {
-  "n": 1,
-  "kind": "post",
-  "title": "DecisionGator: open 4 pull requests adding it to the public lists of Jev-like models (775, 537, 231, 83 stars), from your CarlFreeAiEngineer account?",
-  "file": "marketing/drafts/lists.md",
-  "sent": "2026-12-10T06:23:37+00:00",
-  "answer": null,
-  "done": false
- },
- {
-  "n": 2,
-  "kind": "decision",
-  "title": "DecisionGator: will you write and post the Show HN yourself? The facts are ready, traffic costs nothing extra (unlimited at Contabo). Reply with a day, or no.",
-  "file": "marketing/drafts/show-hn-facts.md",
-  "sent": "2026-12-10T06:23:38+00:00",
-  "answer": null,
-  "done": false
- },
- {
-  "n": null,
-  "kind": "note",
-  "title": "Try page now says the measured 4 to 6 s per browser decision (0.1 to 0.3 s native) instead of 'a fraction of a second'",
-  "file": "",
-  "sent": "2026-12-10T06:24:12+00:00",
-  "answer": "",
-  "done": true
- }
+  {
+    "n": 1,
+    "kind": "post",
+    "title": "DecisionGator: open 4 pull requests adding it to the public lists of Jev-like models (775, 537, 231, 83 stars), from your CarlFreeAiEngineer account?",
+    "file": "marketing/drafts/lists.md",
+    "sent": "2026-12-10T06:23:37+00:00",
+    "answer": "Yes (owner, 2026-12-10, given through MarkMan)",
+    "done": false
+  },
+  {
+    "n": 2,
+    "kind": "decision",
+    "title": "DecisionGator: will you write and post the Show HN yourself? The facts are ready, traffic costs nothing extra (unlimited at Contabo). Reply with a day, or no.",
+    "file": "marketing/drafts/show-hn-facts.md",
+    "sent": "2026-12-10T06:23:38+00:00",
+    "answer": null,
+    "done": false
+  },
+  {
+    "n": null,
+    "kind": "note",
+    "title": "Try page now says the measured 4 to 6 s per browser decision (0.1 to 0.3 s native) instead of 'a fraction of a second'",
+    "file": "",
+    "sent": "2026-12-10T06:24:12+00:00",
+    "answer": "",
+    "done": true
+  }
 ]
