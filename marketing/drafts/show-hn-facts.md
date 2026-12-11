@@ -27,7 +27,7 @@ Flide (127 points) and Jevstiller (67) each led with one sharp, measurable claim
 - Accuracy: 435 of 480 held-out cases right (90.6%), on machine-written tests, not human-reviewed. (`reports/accuracy-v4.1.md`)
 - Speed, native: about 115 ms for a short input and 300 ms for 256 tokens, p50 on an M1 Pro. First call is slow (loading). (README)
 - Speed, browser: 3.9 to 6.0 s per decision in headless Chromium on the agent's 6-core virtual machine. Not yet timed on a real laptop. The page says "a fraction of a second on a laptop": fix the page or measure before posting.
-- The hard part, good for the comments: plain 8-bit dropped accuracy to 56%; mixed 4-bit and 8-bit kept it above 90%; shrank from 872 MB to 578 MB; answers matched across Apple, Intel and WebAssembly except borderline cases. (`reports/accuracy-v4.1.md`)
+- The hard part, good for the comments: plain 8-bit dropped accuracy to 56%; mixed 4-bit and 8-bit kept it above 90%; shrank from 872 MB to 578 MB; answers matched across Apple, Intel and WebAssembly except borderline cases. (`reports/accuracy-v4.1.md`) The whole story, readable on its own: https://DecisionGator.com/smaller.html (live 2026-12-11).
 - License: Apache-2.0 code; weights derive from an MIT-licensed checkpoint; a training-data caveat from the upstream model card is in `notices/`. (README)
 - Not in PyPI or npm yet; install is `uv run code/fetch_released.py` from a clone. (README)
 - English only (state it; not checked beyond the README's silence on other languages).

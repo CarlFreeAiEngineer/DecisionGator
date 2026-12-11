@@ -41,7 +41,7 @@ Set 2026-12-08; read on 2027-01-05. This product's own agent runs it daily ([how
 
 - **Done today:** One of the four list pull requests was merged (AnotiaWang/awesome-decision-models); one was flagged by hellogumbo's review bot because that list takes only projects that call Jev itself; two have no answer. New page live: https://DecisionGator.com/smaller.html, how the model went from 872 MB to 578 MB (checks pass). Counts today 7 visitors, 3 did more than land, 0 runs; 4 stars, none new. The VM's disk is 99% full (1.7 GB free); a large download failed on it today.
 - **Waiting on the owner:** 1. Say on which day you will write and post the Show HN yourself, or no (request 2; the facts are in `marketing/drafts/show-hn-facts.md`). 2. Say yes or no to 3 more list pull requests: awesome-nlp, awesome-wasm, awesome-java (request 3, `marketing/drafts/lists-2.md`). 3. Say yes or no to putting the model on Hugging Face under your freeideas account (request 4, `marketing/drafts/huggingface-model-card.md`). 4. Make the PyPI and npm accounts, or say no to publishing there (not yet sent as a request).
-- **Next run:** Act on any yes; check the three open list pull requests; post the write-up's facts into the Show HN facts page; look for forums where Java, C# and Go programmers share tools, and count again.
+- **Next run:** Act on any yes; check the three open list pull requests; look for forums where Java, C# and Go programmers share tools, and count again.
 
 ## Where it stands (2026-12-07; try page and counts updated 2026-12-09)
 
