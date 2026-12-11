@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Plain 8-bit broke the model: how DecisionGator went from 872 MB to 578 MB</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22>
+<meta name="description" content="Why 8-bit quantization took a yes/no text model from 92% to 56%, which layers broke and why, and the mix of 4-bit and 8-bit weights that shipped: 578 MB, 1.5 GB of memory, above 90% on held-out tests.">
+<link rel="canonical" href="https://DecisionGator.com/smaller.html">
+<link rel="alternate" type="text/markdown" href="https://DecisionGator.com/smaller.md">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="DecisionGator">
+<meta property="og:url" content="https://DecisionGator.com/smaller.html">
+<meta property="og:title" content="Plain 8-bit broke the model: how DecisionGator went from 872 MB to 578 MB">
+<meta property="og:description" content="Why 8-bit quantization took a yes/no text model from 92% to 56%, which layers broke and why, and the mix of 4-bit and 8-bit weights that shipped: 578 MB, 1.5 GB of memory, above 90% on held-out tests.">
+<meta property="og:image" content="https://DecisionGator.com/begging.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "TechArticle",
+ "headline": "Plain 8-bit broke the model: how DecisionGator went from 872 MB to 578 MB",
+ "description": "Why 8-bit quantization took a yes/no text model from 92% to 56%, which layers broke and why, and the mix of 4-bit and 8-bit weights that shipped: 578 MB, 1.5 GB of memory, above 90% on held-out tests.",
+ "url": "https://DecisionGator.com/smaller.html",
+ "datePublished": "2026-12-11",
+ "author": {"@type": "Person", "name": "Carl Free", "url": "https://ordinarydata.com/resume/", "sameAs": ["https://github.com/CarlFreeAiEngineer"]},
+ "about": {"@type": "SoftwareApplication", "name": "DecisionGator", "url": "https://DecisionGator.com/"}
+}
+</script>
+<style>
+  :root {
+    --bg: #fbfaf7; --ink: #1c1b18; --muted: #5d5a52; --accent: #b3361c;
+    --code-bg: #f1eee6; --rule: #e2ddd0; --yes: #1f7a3a;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #16150f; --ink: #ece8dd; --muted: #a8a294; --accent: #ff7a52; --code-bg: #23211a; --rule: #35322a; --yes: #6fd48a; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 18px/1.55 Georgia, "Times New Roman", serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 48px 20px 80px; }
+  h1 { font-size: 3.2rem; line-height: 1.05; margin: 0 0 .2em; letter-spacing: -.02em; }
+  h1 small { display: block; font-size: 1.15rem; font-weight: normal; color: var(--muted); margin-top: .4em; letter-spacing: 0; }
+  h2 { font-size: 1.7rem; margin: 2.2em 0 .5em; line-height: 1.15; }
+  h2.shout { font-size: 2.6rem; color: var(--accent); margin-top: .4em; }
+  p { margin: 0 0 1em; }
+  .muted { color: var(--muted); }
+  pre { background: var(--code-bg); border-radius: 8px; padding: 16px 18px; overflow-x: auto; font: 15px/1.45 ui-monospace, Menlo, Consolas, monospace; margin: 0 0 1.2em; }
+  code { font: 0.92em ui-monospace, Menlo, Consolas, monospace; background: var(--code-bg); padding: .1em .35em; border-radius: 4px; }
+  pre code { background: none; padding: 0; }
+  .c { color: var(--muted); }
+  .k { color: var(--accent); }
+  .y { color: var(--yes); font-weight: bold; }
+  hr { border: 0; border-top: 1px solid var(--rule); margin: 2.5em 0; }
+  a { color: var(--accent); }
+  footer { margin-top: 4em; color: var(--muted); font-size: .9rem; }
+  table { border-collapse: collapse; width: 100%; font-size: .9rem; margin: 0 0 1.2em; }
+  th, td { text-align: left; vertical-align: top; padding: 8px 10px; border-bottom: 1px solid var(--rule); }
+  th { font-size: .8rem; text-transform: uppercase; letter-spacing: .04em; color: var(--muted); }
+  .tablewrap { overflow-x: auto; margin: 0 -20px; padding: 0 20px; }
+  @media (max-width: 520px) { h1 { font-size: 2.3rem; } h2.shout { font-size: 2rem; } body { font-size: 17px; } }
+</style>
+</head>
+<body>
+<main>
+<h1>Plain 8-bit broke the model: how DecisionGator went from 872 MB to 578 MB</h1>
+<p>By Carl Free, the maker of DecisionGator. Version 0.4.1, measured 2026-09-23. Every number here is from the project's own reports, linked at the end.</p>
+<p>DecisionGator is a small AI model inside a library file: you give it some text and a yes/no question, and it answers on your own CPU, with no network. Version 0.4.0 worked, but its download was 872 MB and a running program held 5.2 GB of memory. Version 0.4.1 is the same model, not retrained, stored as 8-bit and 4-bit integers: 578 MB to download, about 1.5 GB in memory, faster on every native platform, and still above 90% on the held-out tests.</p>
+<p>The obvious way there failed first.</p>
+<h2>Plain 8-bit everywhere: 92% fell to 56%</h2>
+<p>The usual first step is 8-bit dynamic quantization of every layer. On the main held-out test (480 cases) it took accuracy from 92.3% to 55.8%, close to a coin toss on yes/no questions. The file also got bigger (1,036 MB), because the float16 weights it started from were already half size.</p>
+<table>
+<thead>
+<tr>
+<th>Version</th>
+<th style="text-align: right;">Main test, 480</th>
+<th style="text-align: right;">File</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0.4.0 as shipped, float16 storage</td>
+<td style="text-align: right;">92.3%</td>
+<td style="text-align: right;">872 MB</td>
+</tr>
+<tr>
+<td>Every layer 8-bit</td>
+<td style="text-align: right;">55.8%</td>
+<td style="text-align: right;">1,036 MB</td>
+</tr>
+<tr>
+<td>8-bit, feed-forward output of layers 6-17 kept float</td>
+<td style="text-align: right;">90.8%</td>
+<td style="text-align: right;">1,191 MB</td>
+</tr>
+<tr>
+<td>Same, word table also 8-bit</td>
+<td style="text-align: right;">91.7%</td>
+<td style="text-align: right;">797 MB</td>
+</tr>
+<tr>
+<td>Every layer 4-bit in blocks of 32</td>
+<td style="text-align: right;">91.2%</td>
+<td style="text-align: right;">482 MB</td>
+</tr>
+<tr>
+<td>8-bit, with layers 6-17 and the word table 4-bit (the mix)</td>
+<td style="text-align: right;">91.5%</td>
+<td style="text-align: right;">578 MB</td>
+</tr>
+</tbody>
+</table>
+<h2>Finding the layers that break</h2>
+<p>Quantizing one kind of layer at a time showed that only one kind breaks: the feed-forward output layers, and only in the middle of the network, layers 6 to 17. Quantizing layers 12 to 17 alone dropped validation accuracy from 96.9% to 67.5%.</p>
+<p>The reason: the inputs to those layers contain a few very large values. Dynamic 8-bit quantization uses one scale for a whole row of activations, so the few large values set the scale and everything else rounds to nothing. 4-bit weights in blocks of 32, with the activations scaled block by block, cope with it.</p>
+<h2>The mix that shipped</h2>
+<p>Feed-forward output layers 6 to 17 and the word-embedding table use 4-bit weights in blocks of 32 (ONNX Runtime <code>MatMulNBits</code> and <code>GatherBlockQuantized</code>). Every other weight multiplication uses 8-bit weights with per-channel scales (<code>MatMulInteger</code>), in a 7-bit range, which avoids an overflow in older Intel processors' 8-bit instructions.</p>
+<p>With the 7-bit range and a refitted calibration temperature, the released 0.4.1 scores 90.6% on the main test (0.4.0: 92.3%), 92.5% on a fresh test of 80 (unchanged) and 94.2% on the original test of 52 (unchanged).</p>
+<h2>What it bought</h2>
+<ul>
+<li>Download: 872 MB to 578 MB.</li>
+<li>Memory while running: 5.2 GB to 1.45 GB (the old model's ONNX Runtime kept a float32 copy of every float16 weight).</li>
+<li>Speed, warm median per call on an M1 Pro with 8 threads: 115 ms for a short input and about 300 ms at 256 tokens, against 121 and 322 ms before.</li>
+<li>On an Intel i7-10750H with 6 threads, short inputs take about half as long as before.</li>
+</ul>
+<h2>What it cost</h2>
+<ul>
+<li>Platforms no longer agree exactly. Float models gave the same probabilities everywhere to within 0.0001. Quantized arithmetic rounds differently on Apple silicon, Intel and WebAssembly. Over all 612 held-out cases, the Mac and an Intel Linux machine gave different answers on 9 (1.5%), all cases the model was unsure about. The release checks now allow a probability difference up to 0.25 and at most 5% changed decisions.</li>
+<li>Single-threaded browsers got about 20% slower, because WebAssembly lacks fast 8-bit kernels. A cross-origin-isolated page, which can use threads, more than wins it back.</li>
+</ul>
+<h2>The weak spots, said plainly</h2>
+<ul>
+<li>The tests are machine-written, not reviewed by people. 90.6% on them is not an independent benchmark.</li>
+<li>578 MB is still a lot for a yes/no answer. Accuracy was chosen over size.</li>
+</ul>
+<h2>See it answer</h2>
+<p><a href="https://DecisionGator.com/try.html">Try it in your browser</a>: change the text or the question, press Run, and it answers on your own computer. The first Run downloads the model once.</p>
+<p>Sources: <a href="https://github.com/CarlFreeAiEngineer/DecisionGator/blob/main/reports/quantization/README.md">the quantization report</a> and <a href="https://github.com/CarlFreeAiEngineer/DecisionGator/blob/main/reports/accuracy-v4.1.md">the 0.4.1 accuracy report</a>, with the commands to reproduce every number.</p>
+<footer>
+  <p><a href="/">DecisionGator home</a> &middot; <a href="/facts.html">Facts</a> &middot; <a href="/news/">News</a> &middot; <a href="/smaller.md">This page as Markdown</a></p>
+</footer>
+</main>
+</body>
+</html>

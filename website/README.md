@@ -7,6 +7,7 @@ The public page at <https://DecisionGator.com/>. Until 2026-12-06 it was at `62-
 - `sw.js` and `ran.txt` deploy to the site's top folder (above).
 - `robots.txt`, `sitemap.xml`, `llms.txt` (a plain description for AI assistants) and `begging.jpg` (the picture shown when a link to the site is pasted somewhere) deploy to the site's top folder.
 - `facts.html` (with `facts.md`) is the facts page for AI assistants: plain sentences, a working example, structured data. `index.md` is the home page as Markdown. Both `.md` files are linked from their page's head and served at `/` and `/facts.html` when a reader asks for `Accept: text/markdown` (a rule in the `@dgdomain` block of the Caddyfile). When the home page's words change, change `index.md` too; when a fact changes, change `facts.md` and `facts.html` together, and the JSON-LD in `index.html` and `facts.html`.
+- `smaller.html` (with `smaller.md`, its source: rebuild the HTML when the Markdown changes) is the write-up on how the model went from 872 MB to 578 MB, for programmers and search engines.
 - `files-index.html` deploys to `DecisionGator/files/index.html`, so the folder holding the large release bundles shows a pointer to the repository instead of a directory listing.
 
 The release bundles themselves live under `DecisionGator/files/<version>/` on the same server and are not in this repository; see [released/README.md](../released/README.md).

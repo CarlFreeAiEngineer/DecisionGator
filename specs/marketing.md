@@ -42,10 +42,10 @@ Open any page with `?s=own` once a day when testing. Links that leave out the co
 
 ## Reading the numbers
 
-From another machine:
+From another machine (the product agent's account in AgentVM reaches the host as `wellwater.net`; the bare IP address fails its host key check):
 
 ```
-ssh ace@62.84.178.253 '~/.local/bin/uv run --script ~/DecisionGatorCount/visitlog.py report ~/DecisionGatorCount/visits.sqlite3 --days 30'
+ssh wellwater.net '~/.local/bin/uv run --script ~/DecisionGatorCount/visitlog.py report ~/DecisionGatorCount/visits.sqlite3 --days 30'
 ```
 
 Add `--json` for a program to read.
