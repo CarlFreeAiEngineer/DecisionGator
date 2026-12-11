@@ -1,29 +1,56 @@
 [
-  {
-    "n": 1,
-    "kind": "post",
-    "title": "DecisionGator: open 4 pull requests adding it to the public lists of Jev-like models (775, 537, 231, 83 stars), from your CarlFreeAiEngineer account?",
-    "file": "marketing/posted/2026-12-10-jev-lists.md",
-    "sent": "2026-12-10T06:23:37+00:00",
-    "answer": "Yes (owner, 2026-12-10, given through MarkMan)",
-    "done": true
-  },
-  {
-    "n": 2,
-    "kind": "decision",
-    "title": "DecisionGator: will you write and post the Show HN yourself? The facts are ready, traffic costs nothing extra (unlimited at Contabo). Reply with a day, or no.",
-    "file": "marketing/drafts/show-hn-facts.md",
-    "sent": "2026-12-10T06:23:38+00:00",
-    "answer": null,
-    "done": false
-  },
-  {
-    "n": null,
-    "kind": "note",
-    "title": "Try page now says the measured 4 to 6 s per browser decision (0.1 to 0.3 s native) instead of 'a fraction of a second'",
-    "file": "",
-    "sent": "2026-12-10T06:24:12+00:00",
-    "answer": "",
-    "done": true
-  }
+ {
+  "n": 1,
+  "kind": "post",
+  "title": "DecisionGator: open 4 pull requests adding it to the public lists of Jev-like models (775, 537, 231, 83 stars), from your CarlFreeAiEngineer account?",
+  "file": "marketing/posted/2026-12-10-jev-lists.md",
+  "sent": "2026-12-10T06:23:37+00:00",
+  "answer": "Yes (owner, 2026-12-10, given through MarkMan)",
+  "done": true
+ },
+ {
+  "n": 2,
+  "kind": "decision",
+  "title": "DecisionGator: will you write and post the Show HN yourself? The facts are ready, traffic costs nothing extra (unlimited at Contabo). Reply with a day, or no.",
+  "file": "marketing/drafts/show-hn-facts.md",
+  "sent": "2026-12-10T06:23:38+00:00",
+  "answer": null,
+  "done": false
+ },
+ {
+  "n": null,
+  "kind": "note",
+  "title": "Try page now says the measured 4 to 6 s per browser decision (0.1 to 0.3 s native) instead of 'a fraction of a second'",
+  "file": "",
+  "sent": "2026-12-10T06:24:12+00:00",
+  "answer": "",
+  "done": true
+ },
+ {
+  "n": 3,
+  "kind": "post",
+  "title": "DecisionGator: shall I open 3 more pull requests adding it to public lists (awesome-nlp 19k stars, awesome-wasm 10k, awesome-java 50k), from CarlFreeAiEngineer? Yesterday's first one was merged.",
+  "file": "marketing/drafts/lists-2.md",
+  "sent": "2026-12-11T06:26:38+00:00",
+  "answer": null,
+  "done": false
+ },
+ {
+  "n": 4,
+  "kind": "post",
+  "title": "DecisionGator: shall I put the model on Hugging Face under your freeideas account, with the card in the draft, so people searching there find it? No new account, no cost.",
+  "file": "marketing/drafts/huggingface-model-card.md",
+  "sent": "2026-12-11T06:26:40+00:00",
+  "answer": null,
+  "done": false
+ },
+ {
+  "n": null,
+  "kind": "note",
+  "title": "New page live: DecisionGator.com/smaller.html, how the model went from 872 MB to 578 MB (why plain 8-bit fell to 56%)",
+  "file": "",
+  "sent": "2026-12-11T06:26:40+00:00",
+  "answer": "",
+  "done": true
+ }
 ]

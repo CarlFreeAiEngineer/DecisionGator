@@ -37,11 +37,11 @@ Set 2026-12-08; read on 2027-01-05. This product's own agent runs it daily ([how
 - **Needs the owner:** His yes on the post.
 - **Spending limit:** $100 a month, and nothing is spent without the owner's yes.
 
-## Daily run: status (2026-12-10)
+## Daily run: status (2026-12-11)
 
-- **Done today:** You said yes, so the four pull requests that add DecisionGator to the public lists of Jev-like models are open (AnotiaWang #153, v-modal #71, hellogumbo #187, andyrewlee #15); the words are in `marketing/posted/2026-12-10-jev-lists.md`. Morning: try page now gives measured speeds (live, checks pass); counts 7 visitors, 1 did more than land, 0 runs; 4 stars, none new.
-- **Waiting on the owner:** 1. Say on which day you will write and post the Show HN yourself, or no (request 2, sent this morning; the facts are in `marketing/drafts/show-hn-facts.md`). 2. Make the PyPI and npm accounts, or say no to publishing there (not yet sent as a request).
-- **Next run:** Check the four pull requests and answer any reviewer; write `listings.md` and a Hugging Face model card draft; look for more places (Java, C# and Go forums) and count again.
+- **Done today:** One of the four list pull requests was merged (AnotiaWang/awesome-decision-models); one was flagged by hellogumbo's review bot because that list takes only projects that call Jev itself; two have no answer. New page live: https://DecisionGator.com/smaller.html, how the model went from 872 MB to 578 MB (checks pass). Counts today 7 visitors, 3 did more than land, 0 runs; 4 stars, none new. The VM's disk is 99% full (1.7 GB free); a large download failed on it today.
+- **Waiting on the owner:** 1. Say on which day you will write and post the Show HN yourself, or no (request 2; the facts are in `marketing/drafts/show-hn-facts.md`). 2. Say yes or no to 3 more list pull requests: awesome-nlp, awesome-wasm, awesome-java (request 3, `marketing/drafts/lists-2.md`). 3. Say yes or no to putting the model on Hugging Face under your freeideas account (request 4, `marketing/drafts/huggingface-model-card.md`). 4. Make the PyPI and npm accounts, or say no to publishing there (not yet sent as a request).
+- **Next run:** Act on any yes; check the three open list pull requests; post the write-up's facts into the Show HN facts page; look for forums where Java, C# and Go programmers share tools, and count again.
 
 ## Where it stands (2026-12-07; try page and counts updated 2026-12-09)
 
@@ -138,9 +138,12 @@ One row per thing tried. Write the expected result before it starts and the real
 
 | Date | What | Code | Cost | Expected | Result |
 | ---- | ---- | ---- | ---- | -------- | ------ |
-| 2026-12-10 | Pull requests to 4 lists of Jev-like models | none | $0 | 2 of 4 merged; a few GitHub visits from them | waiting |
+| 2026-12-10 | Pull requests to 4 lists of Jev-like models | none | $0 | 2 of 4 merged; a few GitHub visits from them | 1 merged 2026-12-11 (AnotiaWang); hellogumbo out of scope; 2 waiting |
+| 2026-12-11 | Write-up page `smaller.html` (872 MB to 578 MB) | none yet | $0 | found by search and AI readers; a link for later posts | waiting |
 
 ## Lessons
+
+- **2026-12-11: "Jev-like" is not "Jev" to every list.** hellogumbo/awesome-jev lists only projects that "actually call Jev or the TypeSafe System One API, or is a faithful open replica, benchmark, or write-up about it"; its review bot flagged our pull request as promotional and out of scope. AnotiaWang's list of decision models merged ours within a day. Lists about a kind of tool take us; lists about one product do not.
 
 - **2026-12-10: the try page now says what was measured.** It said "a fraction of a second on a laptop" for each browser decision; it now says 4 to 6 seconds on the agent's 6-core test machine, maybe quicker on the reader's, and 0.1 to 0.3 seconds for the native library. A real laptop's number would still be better; whoever has one can time it and replace ours.
 - **2026-12-10: a crowd costs no money, but it would queue.** The web host is a Contabo VPS (found with an IP lookup; 4 cores, 8 GB), sold with unlimited traffic, and 24.6 GB went out in its last 52 days. Its network port is limited (Contabo sells 200 Mbit/s to 1 Gbit/s; this plan's speed not checked), so twenty first Runs at once at 200 Mbit/s would each take about eight minutes. A smaller browser model, or the weights on a free host with a faster pipe (Hugging Face), would fix both waiting and size.
