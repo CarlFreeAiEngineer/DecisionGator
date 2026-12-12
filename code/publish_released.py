@@ -32,6 +32,7 @@ SITE_PAGES = {'index.html': 'index.html', 'try.html': 'try.html', 'files-index.h
               'sw.js': 'sw.js', 'ran.txt': 'ran.txt',  # the try page's keeper and its run counter (website/README.md)
               'facts.html': 'facts.html', 'facts.md': 'facts.md', 'index.md': 'index.md',
               'smaller.html': 'smaller.html', 'smaller.md': 'smaller.md',  # the write-up on shrinking the model
+              'languages.html': 'languages.html', 'languages.md': 'languages.md',  # the page for Java, C#, Go and Node.js programmers
               # the home page's 3D drawing (website/study-3d/README.md)
               'study-3d/scene.js': 'study-3d/scene.js',
               'study-3d/three.module.min.js': 'study-3d/three.module.min.js', 'study-3d/three.LICENSE': 'study-3d/three.LICENSE'}  # website/ name -> path under DecisionGator/

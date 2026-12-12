@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sort text in Java, C# or Go without adding Python or an API</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22>
+<meta name="description" content="Ask a plain-English yes/no question about text from Java, C#, Go or Node.js and get a boolean back, on your own CPU: one library file, no Python service, no network, no API key. Examples, benefits and the weak spots.">
+<link rel="canonical" href="https://DecisionGator.com/languages.html">
+<link rel="alternate" type="text/markdown" href="https://DecisionGator.com/languages.md">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="DecisionGator">
+<meta property="og:url" content="https://DecisionGator.com/languages.html">
+<meta property="og:title" content="Sort text in Java, C# or Go without adding Python or an API">
+<meta property="og:description" content="Ask a plain-English yes/no question about text from Java, C#, Go or Node.js and get a boolean back, on your own CPU: one library file, no Python service, no network, no API key. Examples, benefits and the weak spots.">
+<meta property="og:image" content="https://DecisionGator.com/begging.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "TechArticle",
+ "headline": "Sort text in Java, C# or Go without adding Python or an API",
+ "description": "Ask a plain-English yes/no question about text from Java, C#, Go or Node.js and get a boolean back, on your own CPU: one library file, no Python service, no network, no API key. Examples, benefits and the weak spots.",
+ "url": "https://DecisionGator.com/languages.html",
+ "datePublished": "2026-12-12",
+ "author": {"@type": "Person", "name": "Carl Free", "url": "https://ordinarydata.com/resume/", "sameAs": ["https://github.com/CarlFreeAiEngineer"]},
+ "about": {"@type": "SoftwareApplication", "name": "DecisionGator", "url": "https://DecisionGator.com/"}
+}
+</script>
+<style>
+  :root {
+    --bg: #fbfaf7; --ink: #1c1b18; --muted: #5d5a52; --accent: #b3361c;
+    --code-bg: #f1eee6; --rule: #e2ddd0; --yes: #1f7a3a;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #16150f; --ink: #ece8dd; --muted: #a8a294; --accent: #ff7a52; --code-bg: #23211a; --rule: #35322a; --yes: #6fd48a; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 18px/1.55 Georgia, "Times New Roman", serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 48px 20px 80px; }
+  h1 { font-size: 3.2rem; line-height: 1.05; margin: 0 0 .2em; letter-spacing: -.02em; }
+  h1 small { display: block; font-size: 1.15rem; font-weight: normal; color: var(--muted); margin-top: .4em; letter-spacing: 0; }
+  h2 { font-size: 1.7rem; margin: 2.2em 0 .5em; line-height: 1.15; }
+  h2.shout { font-size: 2.6rem; color: var(--accent); margin-top: .4em; }
+  p { margin: 0 0 1em; }
+  .muted { color: var(--muted); }
+  pre { background: var(--code-bg); border-radius: 8px; padding: 16px 18px; overflow-x: auto; font: 15px/1.45 ui-monospace, Menlo, Consolas, monospace; margin: 0 0 1.2em; }
+  code { font: 0.92em ui-monospace, Menlo, Consolas, monospace; background: var(--code-bg); padding: .1em .35em; border-radius: 4px; }
+  pre code { background: none; padding: 0; }
+  .c { color: var(--muted); }
+  .k { color: var(--accent); }
+  .y { color: var(--yes); font-weight: bold; }
+  hr { border: 0; border-top: 1px solid var(--rule); margin: 2.5em 0; }
+  a { color: var(--accent); }
+  footer { margin-top: 4em; color: var(--muted); font-size: .9rem; }
+  table { border-collapse: collapse; width: 100%; font-size: .9rem; margin: 0 0 1.2em; }
+  th, td { text-align: left; vertical-align: top; padding: 8px 10px; border-bottom: 1px solid var(--rule); }
+  th { font-size: .8rem; text-transform: uppercase; letter-spacing: .04em; color: var(--muted); }
+  .tablewrap { overflow-x: auto; margin: 0 -20px; padding: 0 20px; }
+  @media (max-width: 520px) { h1 { font-size: 2.3rem; } h2.shout { font-size: 2rem; } body { font-size: 17px; } }
+</style>
+</head>
+<body>
+<main>
+<h1>Sort text in Java, C# or Go without adding Python or an API</h1>
+<p><em>Ask a plain-English question about a piece of text and get back a boolean, from the language your program is already written in. Carl Free, 2026-12-12.</em></p>
+<p>Most tools that answer questions about text are Python first. If your program is Java, C#, Go or Node.js, using them means one of three things: a Python service running beside your program, a GPU box, or sending your customers' words to someone else's API and paying per call.</p>
+<p>DecisionGator is a library file (<code>.dll</code> on Windows, <code>.so</code> on Linux, <code>.dylib</code> on a Mac) with a small model inside. Your program calls it like any other library. It answers on the computer's own processor: no network, no account, no API key, no bill per call. Your customers' words never leave your machine.</p>
+<h2>The same question in four languages</h2>
+<p>Every example below asks the same thing about the same support ticket, and every one prints <code>urgent: true</code> and <code>p_yes = 0.915</code> (numbers can differ slightly between computers). They are cut from the runnable programs in <a href="https://github.com/CarlFreeAiEngineer/DecisionGator/tree/main/examples">examples/</a>.</p>
+<p>Java 17+:</p>
+<pre><code class="language-java">import org.decisiongator.Decisions;
+
+String ticket = &quot;Our whole warehouse can't print shipping labels and trucks leave in an hour.&quot;;
+String question = &quot;Is the customer describing an urgent problem?&quot;;
+System.out.println(&quot;urgent: &quot; + Decisions.isYes(ticket, question));
+System.out.printf(&quot;p_yes = %.3f%n&quot;, Decisions.isYesP(ticket, question));
+</code></pre>
+<p>C# (.NET 8+):</p>
+<pre><code class="language-csharp">using DecisionGator;
+
+var ticket = &quot;Our whole warehouse can't print shipping labels and trucks leave in an hour.&quot;;
+var question = &quot;Is the customer describing an urgent problem?&quot;;
+Console.WriteLine($&quot;urgent: {Decisions.IsYes(ticket, question).ToString().ToLower()}&quot;);
+Console.WriteLine($&quot;p_yes = {Decisions.IsYesP(ticket, question):F3}&quot;);
+</code></pre>
+<p>Go, through the C interface (cgo); the example carries a short wrapper you can copy:</p>
+<pre><code class="language-go">ticket := &quot;Our whole warehouse can't print shipping labels and trucks leave in an hour.&quot;
+question := &quot;Is the customer describing an urgent problem?&quot;
+urgent, err := IsYes(ticket, question, nil, 0.5)
+if err != nil { log.Fatal(err) }
+fmt.Println(&quot;urgent:&quot;, urgent)
+</code></pre>
+<p>Node.js 24+:</p>
+<pre><code class="language-js">import { isYes, isYesP } from 'decisiongator';
+
+const ticket = &quot;Our whole warehouse can't print shipping labels and trucks leave in an hour.&quot;;
+const question = 'Is the customer describing an urgent problem?';
+console.log('urgent:', await isYes(ticket, question));
+console.log(`p_yes = ${(await isYesP(ticket, question)).toFixed(3)}`);
+</code></pre>
+<p>Python, Rust and C work the same way. Each language can also pick one option from a list ("Which team should handle this message?" with billing, technical support and sales), and take criteria that spell out what counts as yes.</p>
+<h2>What it does for you</h2>
+<ul>
+<li><strong>No second runtime.</strong> You add one library to the program you already have. No Python service to deploy, watch and restart.</li>
+<li><strong>No network.</strong> It works on a machine with no internet, and nobody can raise your price or switch you off.</li>
+<li><strong>A boolean, not prose.</strong> You get <code>true</code> or <code>false</code> and a probability, never a paragraph to parse or JSON to beg for.</li>
+<li><strong>Errors are errors.</strong> A failure throws an exception (Java, C#) or returns an error (Go, C); it is never disguised as "no".</li>
+<li><strong>Safe from many threads.</strong> Calls from any thread are allowed and run one at a time.</li>
+</ul>
+<h2>The weak spots, said plainly</h2>
+<ul>
+<li><strong>Size.</strong> The download for one platform is about 600 MB and a running process holds about 1.5 GB. Accuracy was chosen over size.</li>
+<li><strong>Speed.</strong> The first call loads the model and takes a few seconds. After that, about 0.1 to 0.3 seconds per call on a laptop processor (measured on an M1 Pro).</li>
+<li><strong>Accuracy.</strong> 435 of 480 held-out yes/no tests right (90.6%), but the tests are machine-written, not reviewed by people.</li>
+<li><strong>English only,</strong> for now.</li>
+<li><strong>Not in Maven Central, NuGet or npm yet.</strong> You fetch the prebuilt files with one command and add them from a local folder. Prebuilt for Apple silicon Macs, Linux x64 and Windows x64.</li>
+</ul>
+<h2>Try it</h2>
+<pre><code class="language-sh">git clone https://github.com/CarlFreeAiEngineer/DecisionGator.git
+cd DecisionGator
+uv run code/fetch_released.py --for java      # or csharp, go, node, python, rust, c
+</code></pre>
+<p>Then run the example for your language (<a href="https://github.com/CarlFreeAiEngineer/DecisionGator/blob/main/examples/README.md">how</a>). Or, before downloading anything, <a href="https://DecisionGator.com/try.html">try it in your browser</a> on your own sentence.</p>
+<p>DecisionGator is free and open (Apache-2.0), with open training data and recipes: when it gets one of your cases wrong, you add an example and retrain.</p>
+<footer>
+  <p><a href="/">DecisionGator home</a> &middot; <a href="/facts.html">Facts</a> &middot; <a href="/smaller.html">How it got smaller</a> &middot; <a href="/news/">News</a> &middot; <a href="/languages.md">This page as Markdown</a></p>
+</footer>
+</main>
+</body>
+</html>

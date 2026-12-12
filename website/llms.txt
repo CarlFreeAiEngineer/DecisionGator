@@ -12,6 +12,7 @@
 - [Home page as Markdown](https://DecisionGator.com/index.md)
 - [News](https://DecisionGator.com/news/): short pieces by the maker about AI news that matters to people who build software ([Markdown](https://DecisionGator.com/news/index.md))
 - [How the model went from 872 MB to 578 MB](https://DecisionGator.com/smaller.html): why plain 8-bit quantization dropped accuracy to 56% and the 4-bit and 8-bit mix that shipped ([Markdown](https://DecisionGator.com/smaller.md))
+- [Sort text in Java, C# or Go without adding Python or an API](https://DecisionGator.com/languages.html): the same yes/no call from Java, C#, Go and Node.js, what it does for you, and the weak spots ([Markdown](https://DecisionGator.com/languages.md))
 - [Try it in a browser](https://DecisionGator.com/try.html): runs on the visitor's own device
 - [Source, instructions and accuracy reports](https://github.com/CarlFreeAiEngineer/DecisionGator)
 - [Examples for every language](https://github.com/CarlFreeAiEngineer/DecisionGator/blob/main/EXAMPLE_USAGE.md)
