@@ -41,7 +41,7 @@ Set 2026-12-08; read on 2027-01-05. This product's own agent runs it daily ([how
 
 - **Done today:** New page live for programmers outside Python: https://DecisionGator.com/languages.html, the same yes/no call from Java, C#, Go and Node.js with the benefits and the weak spots (checks pass). An email suggesting DecisionGator for Console.dev's beta list is in your Gmail Drafts. Sent request 5: will you make PyPI and npm accounts. List pull requests: v-modal and andyrewlee still unanswered, hellogumbo still flagged. Counts so far today: 4 visitors, 2 did more than land, 0 runs; 4 stars, none new.
 - **Waiting on the owner:** 1. Say on which day you will write and post the Show HN yourself, or no (request 2; the facts are in `marketing/drafts/show-hn-facts.md`). 2. Say yes or no to 3 more list pull requests: awesome-nlp, awesome-wasm, awesome-java (request 3). 3. Say yes or no to putting the model on Hugging Face under your freeideas account (request 4). 4. Say yes or no to making PyPI and npm accounts for DecisionGator (request 5). 5. Read, edit and send (or delete) the email to Console.dev in your Gmail Drafts.
-- **Next run:** Act on any yes; check whether the Console.dev email went out; check the three open list pull requests; look for forums where Java, C# and Go programmers share tools, and count again.
+- **Next run:** Owner's answers, 2026-12-12, given through MarkMan (in `asks.json`; `ask.py answers` will not show them): request 3: yes; request 4: yes. Act on them first. Then: Act on any yes; check whether the Console.dev email went out; check the three open list pull requests; look for forums where Java, C# and Go programmers share tools, and count again.
 
 ## Where it stands (2026-12-07; try page and counts updated 2026-12-09)
 
