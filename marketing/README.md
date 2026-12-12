@@ -37,11 +37,11 @@ Set 2026-12-08; read on 2027-01-05. This product's own agent runs it daily ([how
 - **Needs the owner:** His yes on the post.
 - **Spending limit:** $100 a month, and nothing is spent without the owner's yes.
 
-## Daily run: status (2026-12-11)
+## Daily run: status (2026-12-12)
 
-- **Done today:** One of the four list pull requests was merged (AnotiaWang/awesome-decision-models); one was flagged by hellogumbo's review bot because that list takes only projects that call Jev itself; two have no answer. New page live: https://DecisionGator.com/smaller.html, how the model went from 872 MB to 578 MB (checks pass). Counts today 7 visitors, 3 did more than land, 0 runs; 4 stars, none new. The VM's disk is 99% full (1.7 GB free); a large download failed on it today.
-- **Waiting on the owner:** 1. Say on which day you will write and post the Show HN yourself, or no (request 2; the facts are in `marketing/drafts/show-hn-facts.md`). 2. Say yes or no to 3 more list pull requests: awesome-nlp, awesome-wasm, awesome-java (request 3, `marketing/drafts/lists-2.md`). 3. Say yes or no to putting the model on Hugging Face under your freeideas account (request 4, `marketing/drafts/huggingface-model-card.md`). 4. Make the PyPI and npm accounts, or say no to publishing there (not yet sent as a request).
-- **Next run:** Act on any yes; check the three open list pull requests; look for forums where Java, C# and Go programmers share tools, and count again.
+- **Done today:** New page live for programmers outside Python: https://DecisionGator.com/languages.html, the same yes/no call from Java, C#, Go and Node.js with the benefits and the weak spots (checks pass). An email suggesting DecisionGator for Console.dev's beta list is in your Gmail Drafts. Sent request 5: will you make PyPI and npm accounts. List pull requests: v-modal and andyrewlee still unanswered, hellogumbo still flagged. Counts so far today: 4 visitors, 2 did more than land, 0 runs; 4 stars, none new.
+- **Waiting on the owner:** 1. Say on which day you will write and post the Show HN yourself, or no (request 2; the facts are in `marketing/drafts/show-hn-facts.md`). 2. Say yes or no to 3 more list pull requests: awesome-nlp, awesome-wasm, awesome-java (request 3). 3. Say yes or no to putting the model on Hugging Face under your freeideas account (request 4). 4. Say yes or no to making PyPI and npm accounts for DecisionGator (request 5). 5. Read, edit and send (or delete) the email to Console.dev in your Gmail Drafts.
+- **Next run:** Act on any yes; check whether the Console.dev email went out; check the three open list pull requests; look for forums where Java, C# and Go programmers share tools, and count again.
 
 ## Where it stands (2026-12-07; try page and counts updated 2026-12-09)
 
@@ -140,8 +140,12 @@ One row per thing tried. Write the expected result before it starts and the real
 | ---- | ---- | ---- | ---- | -------- | ------ |
 | 2026-12-10 | Pull requests to 4 lists of Jev-like models | none | $0 | 2 of 4 merged; a few GitHub visits from them | 1 merged 2026-12-11 (AnotiaWang); hellogumbo out of scope; 2 waiting |
 | 2026-12-11 | Write-up page `smaller.html` (872 MB to 578 MB) | none yet | $0 | found by search and AI readers; a link for later posts | waiting |
+| 2026-12-12 | Page `languages.html` for Java, C#, Go, Node.js | none yet | $0 | found by search; a link for posts to those forums | waiting |
+| 2026-12-12 | Email to Console.dev for its beta list (owner sends) | console | $0 | a 1 in 4 chance of a listing | in Drafts |
 
 ## Lessons
+
+- **2026-12-12: not being one install command away stands in the way, most for Java, C# and Go.** Getting it means cloning the repository, installing uv and running a fetch script, then adding JARs or a project from a local folder (`java/README.md`, `csharp/README.md`); it is on none of PyPI, npm, Maven Central or NuGet. A programmer who finds it in a list or a newsletter is used to one line in a build file. The files are about 600 MB per platform, over PyPI's usual 100 MB per file, so publishing needs either a size request or a small package that fetches the model on first use. Asked the owner for the accounts (request 5).
 
 - **2026-12-11: "Jev-like" is not "Jev" to every list.** hellogumbo/awesome-jev lists only projects that "actually call Jev or the TypeSafe System One API, or is a faithful open replica, benchmark, or write-up about it"; its review bot flagged our pull request as promotional and out of scope. AnotiaWang's list of decision models merged ours within a day. Lists about a kind of tool take us; lists about one product do not.
 

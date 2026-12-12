@@ -52,5 +52,23 @@
   "sent": "2026-12-11T06:26:40+00:00",
   "answer": "",
   "done": true
+ },
+ {
+  "n": 5,
+  "kind": "decision",
+  "title": "DecisionGator: not being installable with one command (pip, npm) stands in the way. Will you make PyPI and npm accounts for it, yes or no? The files are 600 MB, over PyPI's usual 100 MB, so I would ask PyPI for room or fetch the model on first use.",
+  "file": "",
+  "sent": "2026-12-12T06:23:10+00:00",
+  "answer": null,
+  "done": false
+ },
+ {
+  "n": null,
+  "kind": "note",
+  "title": "DecisionGator: new page live, https://DecisionGator.com/languages.html (the same call from Java, C#, Go and Node.js, with the weak spots)",
+  "file": "",
+  "sent": "2026-12-12T06:23:10+00:00",
+  "answer": "",
+  "done": true
  }
 ]
