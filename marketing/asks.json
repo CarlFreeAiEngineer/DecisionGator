@@ -15,7 +15,7 @@
   "file": "marketing/drafts/show-hn-facts.md",
   "sent": "2026-12-10T06:23:38+00:00",
   "answer": "no: he will not write posts by hand, and Hacker News is on hold for every product (MarkMan specs/places.md); do not ask for Hacker News again",
-  "done": false,
+  "done": true,
   "answered": "2026-12-12T13:30:00+00:00"
  },
  {
@@ -31,20 +31,20 @@
   "n": 3,
   "kind": "post",
   "title": "DecisionGator: shall I open 3 more pull requests adding it to public lists (awesome-nlp 19k stars, awesome-wasm 10k, awesome-java 50k), from CarlFreeAiEngineer? Yesterday's first one was merged.",
-  "file": "marketing/drafts/lists-2.md",
+  "file": "marketing/posted/2026-12-12-lists-2.md",
   "sent": "2026-12-11T06:26:38+00:00",
   "answer": "yes",
-  "done": false,
+  "done": true,
   "answered": "2026-12-12T13:30:00+00:00"
  },
  {
   "n": 4,
   "kind": "post",
   "title": "DecisionGator: shall I put the model on Hugging Face under your freeideas account, with the card in the draft, so people searching there find it? No new account, no cost.",
-  "file": "marketing/drafts/huggingface-model-card.md",
+  "file": "marketing/posted/2026-12-12-huggingface.md",
   "sent": "2026-12-11T06:26:40+00:00",
   "answer": "yes",
-  "done": false,
+  "done": true,
   "answered": "2026-12-12T13:30:00+00:00"
  },
  {
@@ -62,8 +62,9 @@
   "title": "DecisionGator: not being installable with one command (pip, npm) stands in the way. Will you make PyPI and npm accounts for it, yes or no? The files are 600 MB, over PyPI's usual 100 MB, so I would ask PyPI for room or fetch the model on first use.",
   "file": "",
   "sent": "2026-12-12T06:23:10+00:00",
-  "answer": null,
-  "done": false
+  "answer": "Yes",
+  "done": false,
+  "answered": "2026-12-12T11:27:47Z"
  },
  {
   "n": null,

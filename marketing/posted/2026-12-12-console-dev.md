@@ -1,4 +1,5 @@
 Drafted: 2026-12-12T06:22Z
+Sent: 2026-12-12 11:54 UTC by the owner from Gmail, words unchanged from the draft (checked with maildraft.py; only the line wrapping differs). Link code: console.
 To: Console <hello@console.dev>
 From: Carl Free <carl@freeideas.com>
 Subject: Tool suggestion: DecisionGator, a yes/no text model as a plain library (beta, v0.4.1)

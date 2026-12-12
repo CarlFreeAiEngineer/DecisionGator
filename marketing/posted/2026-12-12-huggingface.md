@@ -1,6 +1,6 @@
 # Hugging Face model page: what would go up, and the card
 
-Delete this page when the model page is live (move the card to `posted/`) or the owner says no.
+Live 2026-12-12 at https://huggingface.co/freeideas/DecisionGator, uploaded by the agent with the freeideas token after the owner's yes (request 4); commit f282f6e. The card went up word for word. Files: `model.onnx` and `tokenizer.json` from `https://DecisionGator.com/files/0.4.1/linux-x64/` (their SHA-256 matched `manifest.json`), `manifest.json`, and every file in `notices/` under `notices/`. Link code on the card: `hf`.
 
 **Where:** a new model repository `freeideas/DecisionGator` under the owner's existing Hugging Face account `freeideas` (its token is in the credential store). No new account. If he prefers a separate `DecisionGator` organization, that is one more step on his account.
 

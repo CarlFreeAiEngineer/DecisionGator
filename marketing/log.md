@@ -13,6 +13,11 @@ One line for every post made and every message sent, newest first, written the s
 
 ## What went out
 
+- 2026-12-12 | agent (owner's yes) | Hugging Face, freeideas/DecisionGator | model page: the 0.4.1 ONNX model, tokenizer, manifest, notices and the approved card | hf | https://huggingface.co/freeideas/DecisionGator | posted/2026-12-12-huggingface.md
+- 2026-12-12 | agent (owner's yes) | GitHub, akullpp/awesome-java | pull request adding DecisionGator to Natural Language Processing | untagged | https://github.com/akullpp/awesome-java/pull/1415 | posted/2026-12-12-lists-2.md | no answer yet
+- 2026-12-12 | agent (owner's yes) | GitHub, mbasso/awesome-wasm | pull request adding DecisionGator to Projects > AI | untagged | https://github.com/mbasso/awesome-wasm/pull/424 | posted/2026-12-12-lists-2.md | no answer yet
+- 2026-12-12 | agent (owner's yes) | GitHub, keon/awesome-nlp | pull request adding DecisionGator to Text Classification | untagged | https://github.com/keon/awesome-nlp/pull/485 | posted/2026-12-12-lists-2.md | no answer yet
+- 2026-12-12 | owner | email, Console.dev (hello@console.dev) | tool suggestion for its beta list, sent from his Drafts at 11:54 UTC, words unchanged | console | (email) | posted/2026-12-12-console-dev.md | no answer yet
 - 2026-12-11 | AnotiaWang/awesome-decision-models | answer: pull request #153 merged | https://github.com/AnotiaWang/awesome-decision-models/pull/153
 - 2026-12-11 | hellogumbo/awesome-jev | answer: review bot says DecisionGator does not meet the listing rule (must call Jev) | https://github.com/hellogumbo/awesome-jev/pull/187
 - 2026-12-10 | agent (owner's yes) | GitHub, AnotiaWang/awesome-decision-models | pull request adding DecisionGator to the list | untagged | https://github.com/AnotiaWang/awesome-decision-models/pull/153 | posted/2026-12-10-jev-lists.md | no answer yet
