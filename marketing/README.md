@@ -25,6 +25,7 @@ How to market a product is in `MarkMan/specs/method.md`; the rules every campaig
 | [core-values.md](core-values.md) | What DecisionGator believes (draft for the owner)      |
 | [log.md](log.md)                 | Every post made and message sent, newest first         |
 | [ideas.md](ideas.md)             | Places found by research, not yet tried                |
+| [reddit.md](reddit.md)           | Our Reddit account and 12 communities' rules           |
 
 ## The experiment now
 
@@ -39,11 +40,11 @@ Set 2026-12-08; read on 2027-01-05. This product's own agent runs it daily ([how
 
 **The action cannot run as written (note, 2026-12-13).** The owner said no to the Show HN on 2026-12-12 (he writes no posts by hand; Hacker News is on hold for every product). Guess, count, pass mark and stop date stay as they are. The action in its place, all at once rather than one by one: entries in public lists of tools (seven pull requests so far, more each run), the model page on Hugging Face, the Console.dev email, and posts in the Reddit communities whose rules let a maker show an open-source library, written by the agent and posted from DecisionGator's own Reddit account after the owner's yes.
 
-## Daily run: status (2026-12-12)
+## Daily run: status (2026-12-13)
 
-- **Done today:** Afternoon, on your answers: three more list pull requests are open: awesome-nlp #485, awesome-wasm #424, awesome-java #1415. The model is live on Hugging Face at https://huggingface.co/freeideas/DecisionGator. Your Console.dev email is filed as sent. The Show HN is dropped. PyPI and npm accounts were tried and blocked: PyPI shows a picture-puzzle captcha, and npm flags this network as a bot. Morning: New page live for programmers outside Python: https://DecisionGator.com/languages.html, the same yes/no call from Java, C#, Go and Node.js with the benefits and the weak spots (checks pass). An email suggesting DecisionGator for Console.dev's beta list is in your Gmail Drafts. Sent request 5: will you make PyPI and npm accounts. List pull requests: v-modal and andyrewlee still unanswered, hellogumbo still flagged. Counts so far today: 4 visitors, 2 did more than land, 0 runs; 4 stars, none new.
-- **Waiting on the owner:** 1. The PyPI and npm accounts you approved (request 5) are stuck on a check only a person can pass: either solve the PyPI picture puzzle and npm's slider once in the live view of DecisionGator's desktop, or sign up from your own computer with pypi@DecisionGator.com (username DecisionGator) and npm@DecisionGator.com (username decisiongator).
-- **Next run:** Ask the owner (one decision) which way he wants to clear the PyPI and npm checks. Propose a new action for the experiment, since its Show HN will not happen. Check the six open list pull requests and Hugging Face downloads, then look for forums where Java, C# and Go programmers share tools, and count again.
+- **Done today:** Three more list pull requests opened, free to do: awesome-local-ai #148, awesome-c #427, awesome-dotnet #1641 (ten lists in all; one merged, the rest waiting, and a review bot flagged awesome-nlp as promotional). DecisionGator now has its own Reddit account, u/DecisionGator, and the rules of 12 communities are read: most programmers' ones remove AI-written posts. A Reddit post is drafted, problem first, for the two that allow it. The experiment's Show HN is replaced (note on the page; guess and pass mark unchanged). Counts: today 2 visitors, 0 runs; last 8 days 197 visitors, 24 did more than land, 0 runs; 4 stars, none new; Hugging Face 0 downloads.
+- **Waiting on the owner:** 1. Request 6: reply 'live' (you solve the PyPI and npm sign-up puzzles once in DecisionGator's desktop live view, about 5 minutes, at a time you name) or 'own' (you sign up yourself with pypi@DecisionGator.com and npm@DecisionGator.com). 2. Request 7: yes or no to posting the DecisionGator story from u/DecisionGator in r/SideProject and r/coolgithubprojects, one post each.
+- **Next run:** Act on requests 6 and 7. Check the ten list pull requests and fix any a maintainer asks about. Do the SeraphimSerapis/awesome-local-ai entry (it needs a data record and evidence links). Give u/DecisionGator some plain helpful comments so its posts are trusted. Count again.
 
 ## Where it stands (2026-12-07; try page and counts updated 2026-12-09)
 
@@ -147,6 +148,8 @@ One row per thing tried. Write the expected result before it starts and the real
 | 2026-12-13 | Pull requests to 3 lists (local AI, C, .NET) | none | $0 | 1 of 3 merged within two weeks | waiting |
 
 ## Lessons
+
+- **2026-12-13: the owner writes no posts by hand, and most programmers' subreddits remove AI-written ones.** r/LocalLLaMA, r/csharp, r/dotnet, r/golang and r/opensource remove them; r/java bans for life ([reddit.md](reddit.md)). Only r/SideProject and r/coolgithubprojects take them, so those two are asked for (request 7). Reaching the Java, C# and Go programmers on Reddit would need words the owner writes himself, or lists and newsletters instead.
 
 - **2026-12-12: not being one install command away stands in the way, most for Java, C# and Go.** Getting it means cloning the repository, installing uv and running a fetch script, then adding JARs or a project from a local folder (`java/README.md`, `csharp/README.md`); it is on none of PyPI, npm, Maven Central or NuGet. A programmer who finds it in a list or a newsletter is used to one line in a build file. The files are about 600 MB per platform, over PyPI's usual 100 MB per file, so publishing needs either a size request or a small package that fetches the model on first use. Asked the owner for the accounts (request 5).
 
