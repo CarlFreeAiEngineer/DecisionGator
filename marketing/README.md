@@ -143,7 +143,8 @@ One row per thing tried. Write the expected result before it starts and the real
 | 2026-12-10 | Pull requests to 4 lists of Jev-like models | none | $0 | 2 of 4 merged; a few GitHub visits from them | 1 merged 2026-12-11 (AnotiaWang); hellogumbo out of scope; 2 waiting |
 | 2026-12-11 | Write-up page `smaller.html` (872 MB to 578 MB) | none yet | $0 | found by search and AI readers; a link for later posts | waiting |
 | 2026-12-12 | Page `languages.html` for Java, C#, Go, Node.js | none yet | $0 | found by search; a link for posts to those forums | waiting |
-| 2026-12-12 | Email to Console.dev for its beta list (owner sends) | console | $0 | a 1 in 4 chance of a listing | in Drafts |
+| 2026-12-12 | Email to Console.dev for its beta list (owner sends) | console | $0 | a 1 in 4 chance of a listing | sent 2026-12-12, no answer yet |
+| 2026-12-13 | Pull requests to 3 lists (local AI, C, .NET) | none | $0 | 1 of 3 merged within two weeks | waiting |
 
 ## Lessons
 
