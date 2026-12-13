@@ -74,5 +74,23 @@
   "sent": "2026-12-12T06:23:10+00:00",
   "answer": "",
   "done": true
+ },
+ {
+  "n": 6,
+  "kind": "decision",
+  "title": "DecisionGator: PyPI and npm sign-up stop at a puzzle only a person may solve. Reply 'live' (you solve both once in my desktop's live view, 5 minutes, at a time you name) or 'own' (you sign up with pypi@ and npm@DecisionGator.com)?",
+  "file": "",
+  "sent": "2026-12-13T06:22:26+00:00",
+  "answer": null,
+  "done": false
+ },
+ {
+  "n": null,
+  "kind": "note",
+  "title": "DecisionGator: the experiment's Show HN is dropped; in its place, lists, Hugging Face, Console.dev and Reddit posts after your yes (guess and pass mark unchanged)",
+  "file": "",
+  "sent": "2026-12-13T06:22:27+00:00",
+  "answer": "",
+  "done": true
  }
 ]
