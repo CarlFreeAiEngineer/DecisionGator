@@ -35,6 +35,8 @@ Every link we post carries `?s=<code>`, one code per place. Add a row before pos
 | `own`          | the owner's own visits; reports leave that visitor out  |
 | `hn`           | Hacker News (Show HN)                                   |
 | `r-localllama` | Reddit r/LocalLLaMA                                     |
+| `r-sideproject`| Reddit r/SideProject                                    |
+| `r-coolgithub` | Reddit r/coolgithubprojects                             |
 | `gh-readme`    | the project README on GitHub                            |
 | `hf`           | the Hugging Face model page (if the owner says yes)     |
 | `resume`       | the owner's portfolio, https://freeideas.com/resume/    |
