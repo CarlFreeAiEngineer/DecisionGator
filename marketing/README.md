@@ -26,6 +26,7 @@ How to market a product is in `MarkMan/specs/method.md`; the rules every campaig
 | [log.md](log.md)                 | Every post made and message sent, newest first         |
 | [ideas.md](ideas.md)             | Places found by research, not yet tried                |
 | [reddit.md](reddit.md)           | Our Reddit account and 12 communities' rules           |
+| [stars.md](stars.md)             | The plan to earn GitHub stars honestly (working page)  |
 
 ## The experiment now
 
