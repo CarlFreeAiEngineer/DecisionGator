@@ -92,5 +92,14 @@
   "sent": "2026-12-13T06:22:27+00:00",
   "answer": "",
   "done": true
+ },
+ {
+  "n": 7,
+  "kind": "post",
+  "title": "Shall I post DecisionGator's story (begging an LLM for valid JSON vs one library call) from its new Reddit account in r/SideProject and r/coolgithubprojects, one post each?",
+  "file": "marketing/drafts/2026-12-13-reddit.md",
+  "sent": "2026-12-13T06:33:49+00:00",
+  "answer": null,
+  "done": false
  }
 ]
