@@ -54,7 +54,7 @@ Version 0.4.1 answered 435 of 480 held-out yes/no test cases right (90.6%), writ
 
 - The component runs entirely inside your application: no telemetry, no remote fallback, and the text you pass it never leaves the process.
 - The try page at https://DecisionGator.com/try.html runs the component in the visitor's own browser; nothing typed there leaves the page.
-- The website counts visits from its web server's access log. It sets no cookies, runs no tracking script, and keeps no IP address past 48 hours.
+- The website counts visits from its web server's access log. It sets no cookies and runs no tracking script. It keeps a visitor's IP address for 12 months, to tell the rough place and people from programs, then deletes it ([privacy](https://DecisionGator.com/privacy.html)).
 
 ## How to start
 

@@ -4,7 +4,7 @@ How visits to https://DecisionGator.com/, try-page loads and bundle downloads ar
 
 ## How it works
 
-The site is plain files served by Caddy on the web host (`ssh ace@62.84.178.253`, folder `/var/www/textautomationlib/DecisionGator`). Since 2026-12-06 Caddy writes an access log for decisiongator.com only, and every five minutes a copy of MarkMan's `visitlog.py` reads its new lines into a small database. No cookies, no script on the page, no IP address kept: the log itself holds IP addresses, so it stays at most 10 MiB plus one older file and nothing in it is kept past 48 hours.
+The site is plain files served by Caddy on the web host (`ssh ace@62.84.178.253`, folder `/var/www/textautomationlib/DecisionGator`). Since 2026-12-06 Caddy writes an access log for decisiongator.com only, and every five minutes a copy of MarkMan's `visitlog.py` reads its new lines into a small database. No cookies and no script on the page. Since 2026-12-14 (version 9) the database keeps each visitor's IP address and its rough place (DB-IP files in `~/DecisionGatorCount`, refreshed monthly by cron) for 12 months, then blanks the IP; the privacy page, https://DecisionGator.com/privacy.html, says so. The log itself also holds IP addresses, so it stays at most 10 MiB plus one older file and nothing in it is kept past 48 hours.
 
 Nothing changes in DNS: the name already points at this server.
 
@@ -57,6 +57,6 @@ Add `--json` for a program to read.
 ## Where everything lives (on the web host)
 
 - Caddy rules: `/etc/caddy/Caddyfile`, the `log decisiongator` block and `log_skip @notdecisiongator` at the top of the catch-all `https://` block. The log is `/var/log/caddy/decisiongator.log` (owner `caddy`, mode 0640). The file before this change: `/etc/caddy/Caddyfile.before-decisiongator-log-2026-12-06`.
-- Tool and database: `~/DecisionGatorCount/visitlog.py` (an unchanged copy of `MarkMan/tools/visitlog.py`, version 7; the version before (5) is kept beside it as `visitlog.py.v5-bak`; to update, copy it again) and `~/DecisionGatorCount/visits.sqlite3`.
+- Tool and database: `~/DecisionGatorCount/visitlog.py` (an unchanged copy of `MarkMan/tools/visitlog.py`, version 9 since 2026-12-14; version 7 is kept beside it as `visitlog.py.v7-bak`; to update, copy it again) and `~/DecisionGatorCount/visits.sqlite3`.
 - Timer: `/etc/systemd/system/visitlog-decisiongator.timer` runs `visitlog-decisiongator.service` every five minutes as `ace` with group `caddy`, which holds the exact command and step patterns (`model`, `run`, `download`). Its output: `sudo journalctl -u visitlog-decisiongator`.
 - When a new version's files get new names (say the weights are no longer `weights-1.bin`), change the patterns in the service and run `sudo systemctl daemon-reload`.

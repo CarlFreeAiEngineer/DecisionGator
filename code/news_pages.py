@@ -179,7 +179,7 @@ def frame(title: str, description: str, path: str, kind: str, data: dict, main: 
 <main>
 {main}
 <footer>
-  <p><a href="/">DecisionGator home</a> &middot; <a href="/news/">News</a> &middot; <a href="/try.html">Try it in your browser</a> &middot; <a href="/facts.html">Facts</a> &middot; <a href="index.md">This page as Markdown</a></p>
+  <p><a href="/">DecisionGator home</a> &middot; <a href="/news/">News</a> &middot; <a href="/try.html">Try it in your browser</a> &middot; <a href="/facts.html">Facts</a> &middot; <a href="index.md">This page as Markdown</a> &middot; <a href="/privacy.html">Privacy</a></p>
   {MAKER}
 </footer>
 </main>
