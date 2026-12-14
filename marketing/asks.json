@@ -81,7 +81,7 @@
   "title": "DecisionGator: PyPI and npm sign-up stop at a puzzle only a person may solve. Reply 'live' (you solve both once in my desktop's live view, 5 minutes, at a time you name) or 'own' (you sign up with pypi@ and npm@DecisionGator.com)?",
   "file": "",
   "sent": "2026-12-13T06:22:26+00:00",
-  "answer": "live (owner to MarkMan, 2026-12-14 00:55 UTC: 'yes, PyPI and npm'). He wants the agent to open the sign-up page in the live view and guide him step by step; send him the link when it is ready.",
+  "answer": "live (owner to MarkMan, 2026-12-14 00:55 UTC: 'yes, PyPI and npm'). He wants the agent to open the sign-up page in the live view and guide him step by step; send him the link when it is ready. 2026-12-14: the live view is local to the VM, so request 9 asks him for a time (16:30 Irish suggested) to connect over VNC.",
   "done": false,
   "answered": "2026-12-14T00:55:00Z"
  },
@@ -98,10 +98,37 @@
   "n": 7,
   "kind": "post",
   "title": "Shall I post DecisionGator's story (begging an LLM for valid JSON vs one library call) from its new Reddit account in r/SideProject and r/coolgithubprojects, one post each?",
-  "file": "marketing/drafts/2026-12-13-reddit.md",
+  "file": "marketing/posted/2026-12-14-reddit-sideproject.md",
   "sent": "2026-12-13T06:33:49+00:00",
   "answer": "Yes (owner, 2026-12-13 18:37 UTC; repeated to MarkMan 2026-12-14 00:55 UTC: post both from u/DecisionGator yourself; he will not post by hand).",
-  "done": false,
+  "done": true,
   "answered": "2026-12-13T18:37:11Z"
+ },
+ {
+  "n": 8,
+  "kind": "post",
+  "title": "Shall I post 2 helpful replies in r/LLMDevs from u/DecisionGator (to people fighting LLM JSON that is valid but empty or made up), and ask r/SideProject's moderators to restore yesterday's approved post, which Reddit's spam filter removed?",
+  "file": "marketing/drafts/2026-12-14-replies.md",
+  "sent": "2026-12-14T06:42:43+00:00",
+  "answer": null,
+  "done": false
+ },
+ {
+  "n": 9,
+  "kind": "decision",
+  "title": "PyPI and npm sign-ups: will you solve their two puzzles at 16:30 Irish time today, about 5 minutes, on DecisionGator's desktop (VNC to agentvm)? I will have both forms filled in and waiting. Reply yes, or another time.",
+  "file": "",
+  "sent": "2026-12-14T06:42:44+00:00",
+  "answer": null,
+  "done": false
+ },
+ {
+  "n": null,
+  "kind": "note",
+  "title": "DecisionGator.com: new privacy page (/privacy.html) linked from every footer; visit counter now keeps IPs 12 months with a rough place (visitlog 9, DB-IP files, monthly cron)",
+  "file": "",
+  "sent": "2026-12-14T06:42:48+00:00",
+  "answer": "",
+  "done": true
  }
 ]

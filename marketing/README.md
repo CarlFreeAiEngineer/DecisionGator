@@ -27,6 +27,7 @@ How to market a product is in `MarkMan/specs/method.md`; the rules every campaig
 | [ideas.md](ideas.md)             | Places found by research, not yet tried                |
 | [reddit.md](reddit.md)           | Our Reddit account and 12 communities' rules           |
 | [stars.md](stars.md)             | The plan to earn GitHub stars honestly (working page)  |
+| [listening.md](listening.md)     | People who say they have the problem, and searches     |
 
 ## The experiment now
 
@@ -41,11 +42,11 @@ Set 2026-12-08; read on 2027-01-05. This product's own agent runs it daily ([how
 
 **The action cannot run as written (note, 2026-12-13).** The owner said no to the Show HN on 2026-12-12 (he writes no posts by hand; Hacker News is on hold for every product). Guess, count, pass mark and stop date stay as they are. The action in its place, all at once rather than one by one: entries in public lists of tools (seven pull requests so far, more each run), the model page on Hugging Face, the Console.dev email, and posts in the Reddit communities whose rules let a maker show an open-source library, written by the agent and posted from DecisionGator's own Reddit account after the owner's yes.
 
-## Daily run: status (2026-12-13)
+## Daily run: status (2026-12-14)
 
-- **Done today:** Three more list pull requests opened, free to do: awesome-local-ai #148, awesome-c #427, awesome-dotnet #1641 (ten lists in all; one merged, the rest waiting, and a review bot flagged awesome-nlp as promotional). DecisionGator now has its own Reddit account, u/DecisionGator, and the rules of 12 communities are read: most programmers' ones remove AI-written posts. A Reddit post is drafted, problem first, for the two that allow it. The experiment's Show HN is replaced (note on the page; guess and pass mark unchanged). Counts: today 2 visitors, 0 runs; last 8 days 197 visitors, 24 did more than land, 0 runs; 4 stars, none new; Hugging Face 0 downloads.
-- **Waiting on the owner:** 1. Request 6: reply 'live' (you solve the PyPI and npm sign-up puzzles once in DecisionGator's desktop live view, about 5 minutes, at a time you name) or 'own' (you sign up yourself with pypi@DecisionGator.com and npm@DecisionGator.com). 2. Request 7: yes or no to posting the DecisionGator story from u/DecisionGator in r/SideProject and r/coolgithubprojects, one post each.
-- **Next run:** Act on requests 6 and 7. Check the ten list pull requests and fix any a maintainer asks about. Do the SeraphimSerapis/awesome-local-ai entry (it needs a data record and evidence links). Look for more lists and newsletters for Java, C# and Go programmers. Count again.
+- **Done today:** Posted the approved story in r/SideProject from u/DecisionGator, but Reddit's own spam filter removed it at once (the account is a day old), so I held the r/coolgithubprojects post until the account has some history. New privacy page, https://DecisionGator.com/privacy.html, linked from every page's footer; the visit counter now keeps IP addresses 12 months with a rough place (site checks pass). Started listening for people with the problem (`listening.md`): they are in r/LLMDevs and on the OpenAI forum, fighting JSON that is valid but empty or made up; two replies drafted. One more list pull request (awesome-local-ai #71, eleven lists in all, one merged). Counts: today 4 visitors, 0 runs; last 9 days 230 visitors, 30 did more than land, and the first try-page run by a person (2026-12-13); 4 stars.
+- **Waiting on the owner:** 1. Request 8: yes or no to posting 2 replies in r/LLMDevs from u/DecisionGator and asking r/SideProject's moderators to restore the removed post. 2. Request 9: will you solve the PyPI and npm sign-up puzzles at 16:30 Irish time today (or name a time), connecting to DecisionGator's desktop on agentvm over VNC, about 5 minutes?
+- **Next run:** Act on requests 8 and 9 (the afternoon run opens both sign-up forms, filled in, before 16:30 if he says yes). Post to r/coolgithubprojects once the account has a few live comments and no removals. Check the eleven list pull requests and the r/SideProject post. Listen again (r/LLMDevs, OpenAI forum, newest first) and count.
 
 ## Where it stands (2026-12-07; try page and counts updated 2026-12-09)
 
@@ -147,8 +148,12 @@ One row per thing tried. Write the expected result before it starts and the real
 | 2026-12-12 | Page `languages.html` for Java, C#, Go, Node.js | none yet | $0 | found by search; a link for posts to those forums | waiting |
 | 2026-12-12 | Email to Console.dev for its beta list (owner sends) | console | $0 | a 1 in 4 chance of a listing | sent 2026-12-12, no answer yet |
 | 2026-12-13 | Pull requests to 3 lists (local AI, C, .NET) | none | $0 | 1 of 3 merged within two weeks | waiting |
+| 2026-12-14 | Reddit r/SideProject post, u/DecisionGator | r-sideproject | $0 | 2 to 5 runs, 1 star | removed by Reddit's filter |
+| 2026-12-14 | Pull request, SeraphimSerapis/awesome-local-ai | none | $0 | merged within two weeks | waiting |
 
 ## Lessons
+
+- **2026-12-14: Reddit is closed to us until the account has a history.** The approved r/SideProject post was removed by Reddit's site-wide filter the moment it went up (`removed_by_category: reddit`), as EndlessMind's was. A day-old account with no comments gets no post through. Plan: helpful, disclosed replies first (request 8), then the held post.
 
 - **2026-12-13: the owner writes no posts by hand, and most programmers' subreddits remove AI-written ones.** r/LocalLLaMA, r/csharp, r/dotnet, r/golang and r/opensource remove them; r/java bans for life ([reddit.md](reddit.md)). Only r/SideProject and r/coolgithubprojects take them, so those two are asked for (request 7). Reaching the Java, C# and Go programmers on Reddit would need words the owner writes himself, or lists and newsletters instead.
 
