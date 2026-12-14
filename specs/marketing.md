@@ -41,6 +41,7 @@ Every link we post carries `?s=<code>`, one code per place. Add a row before pos
 | `hf`           | the Hugging Face model page (if the owner says yes)     |
 | `resume`       | the owner's portfolio, https://freeideas.com/resume/    |
 | `console`      | the email suggesting it to Console.dev (2026-12-12)     |
+| `r-llmdevs`    | replies in Reddit r/LLMDevs (2026-12-14)                 |
 
 Open any page with `?s=own` once a day when testing. Links that leave out the code are filed under the referring site or `(direct)`.
 

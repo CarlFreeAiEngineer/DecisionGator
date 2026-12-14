@@ -7,6 +7,8 @@ Reddit: DecisionGator's account and the rules of the communities we might post i
 - Sign-in email: reddit@DecisionGator.com (the catch-all forwards it to the owner's Gmail)
 - Password: in `~/creds` at `passwords/reddit.com/DecisionGator/password` (username beside it at `passwords/reddit.com/DecisionGator/username`)
 - Made: 2026-12-13, by email sign-up (not Google), from the `decisiongator` desktop in the AgentVM. The 6-digit code was read from the owner's Gmail by IMAP. The account was created at the username and password step; the optional birthday step after it did not submit and was skipped.
+- Birthday: set 2026-12-14 to January 1, 1990, when the submit page asked for one (the account is the product's, not a person's; Reddit requires a date).
+- 2026-12-14: the first post (r/SideProject, approved as request 7) was removed by Reddit's own site-wide filter the moment it went up (`removed_by_category: "reddit"` in `/user/DecisionGator/submitted.json`), as happened to EndlessMind's new account (MarkMan `specs/lessons.md`). old.reddit.com's submit form asks a new account for a captcha; the new site's form does not. The r/coolgithubprojects post is held until the account has some history (replies asked for 2026-12-14).
 - The account is new, with no karma and no history. Several communities below distrust that (drive-by posts, first post being your own project), so comment and take part for a while before posting the project.
 
 ## Communities
