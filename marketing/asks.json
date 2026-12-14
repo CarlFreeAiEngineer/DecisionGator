@@ -81,8 +81,9 @@
   "title": "DecisionGator: PyPI and npm sign-up stop at a puzzle only a person may solve. Reply 'live' (you solve both once in my desktop's live view, 5 minutes, at a time you name) or 'own' (you sign up with pypi@ and npm@DecisionGator.com)?",
   "file": "",
   "sent": "2026-12-13T06:22:26+00:00",
-  "answer": null,
-  "done": false
+  "answer": "live (owner to MarkMan, 2026-12-14 00:55 UTC: 'yes, PyPI and npm'). He wants the agent to open the sign-up page in the live view and guide him step by step; send him the link when it is ready.",
+  "done": false,
+  "answered": "2026-12-14T00:55:00Z"
  },
  {
   "n": null,
@@ -99,7 +100,8 @@
   "title": "Shall I post DecisionGator's story (begging an LLM for valid JSON vs one library call) from its new Reddit account in r/SideProject and r/coolgithubprojects, one post each?",
   "file": "marketing/drafts/2026-12-13-reddit.md",
   "sent": "2026-12-13T06:33:49+00:00",
-  "answer": null,
-  "done": false
+  "answer": "Yes (owner to MarkMan, 2026-12-14 00:55 UTC). Post both from u/DecisionGator yourself; he will not post by hand.",
+  "done": false,
+  "answered": "2026-12-14T00:55:00Z"
  }
 ]
