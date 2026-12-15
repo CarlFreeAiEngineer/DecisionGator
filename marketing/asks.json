@@ -141,5 +141,14 @@
   "sent": "2026-12-15T06:31:09+00:00",
   "answer": null,
   "done": false
+ },
+ {
+  "n": 11,
+  "kind": "post",
+  "title": "Shall I post 1 reply in r/LLMDevs tomorrow morning, from u/DecisionGator, to a team whose fine-tuned decision model made 4x more confident wrong answers, saying plainly I make DecisionGator? (Today's 2 there are used.)",
+  "file": "marketing/drafts/2026-12-16-llmdevs-reply.md",
+  "sent": "2026-12-15T06:39:45+00:00",
+  "answer": null,
+  "done": false
  }
 ]
