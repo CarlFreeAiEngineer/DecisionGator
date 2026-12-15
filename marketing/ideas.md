@@ -11,6 +11,8 @@ Since Jev launched (September 2026), programmers keep public lists of Jev-like m
 - **hellogumbo/awesome-jev**, 230 stars, updated 2026-12-06: add a project by pull request or by its "submit project" issue form; lists SDKs by language, which suits our seven. https://github.com/hellogumbo/awesome-jev (seen)
 - **andyrewlee/awesome-system-one**, 80 stars, updated 2026-12-03: open and hosted alternatives to Jev, with a CONTRIBUTING.md. https://github.com/andyrewlee/awesome-system-one (seen)
 
+- **imaurer/awesome-llm-json** (2,169 stars, the list about getting JSON out of LLMs, exactly our people): checked 2026-12-15 and skipped for now; its last 3 pull requests (2026-04 and 2026-05) were closed unmerged and nothing was merged since 2025-02. Try only if it wakes up. (seen)
+
 ## Hacker News
 
 - **Show HN.** Never posted (HN search, seen 2026-12-06). Jev stories draw large crowds: "Introducing System One Models and Jev" 1,989 points, "Jev in 25 Lines of Python" 692, "Ollaya: Ollama for open-source, Jev-style decision models" 618 (https://hn.algolia.com/?q=jev, seen). But Show HN posts of local Jev-like models mostly got 1 to 6 points; the best were Flide at 127 (https://news.ycombinator.com/item?id=50421155) and Jevstiller at 67 (https://news.ycombinator.com/item?id=49891769) (seen). Both led with one sharp, measurable claim. Ours: a library file from seven languages, no Python, no network. (found)
