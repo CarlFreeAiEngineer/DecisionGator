@@ -108,10 +108,11 @@
   "n": 8,
   "kind": "post",
   "title": "Shall I post 2 helpful replies in r/LLMDevs from u/DecisionGator (to people fighting LLM JSON that is valid but empty or made up), and ask r/SideProject's moderators to restore yesterday's approved post, which Reddit's spam filter removed?",
-  "file": "marketing/drafts/2026-12-14-replies.md",
+  "file": "marketing/posted/2026-12-15-llmdevs-replies.md",
   "sent": "2026-12-14T06:42:43+00:00",
-  "answer": null,
-  "done": false
+  "answer": "Yes",
+  "done": true,
+  "answered": "2026-12-14T23:01:06Z"
  },
  {
   "n": 9,
@@ -119,8 +120,9 @@
   "title": "PyPI and npm sign-ups: will you solve their two puzzles at 16:30 Irish time today, about 5 minutes, on DecisionGator's desktop (VNC to agentvm)? I will have both forms filled in and waiting. Reply yes, or another time.",
   "file": "",
   "sent": "2026-12-14T06:42:44+00:00",
-  "answer": null,
-  "done": false
+  "answer": "We need to figure out a better way to do this. Maybe ringing my phone or my MacBook Pro talking to me (2026-12-15: built MarkMan tools/callowner.py, his Mac speaks and his iPhone buzzes; asked again as request 10)",
+  "done": true,
+  "answered": "2026-12-14T23:01:47Z"
  },
  {
   "n": null,
@@ -130,5 +132,14 @@
   "sent": "2026-12-14T06:42:48+00:00",
   "answer": "",
   "done": true
+ },
+ {
+  "n": 10,
+  "kind": "decision",
+  "title": "Built what you asked: when an agent needs you live, your MacBook Pro speaks and your iPhone buzzes (free). Will you switch it on (2 minutes, steps in the file), so I can call you for the PyPI and npm puzzles this afternoon? Yes or no.",
+  "file": "marketing/drafts/2026-12-15-callowner.md",
+  "sent": "2026-12-15T06:31:09+00:00",
+  "answer": null,
+  "done": false
  }
 ]
