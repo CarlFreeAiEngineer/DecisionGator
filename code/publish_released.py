@@ -25,8 +25,8 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-DEFAULT_HOST = 'ace@62.84.178.253'
-DEFAULT_REMOTE_DIR = '/var/www/textautomationlib/DecisionGator/files'
+DEFAULT_HOST = 'ace@ordinarydata.com'  # contabix (154.12.248.173), since 2026-12-16; ClawdBix (62.84.178.253) is gone
+DEFAULT_REMOTE_DIR = '/home/ace/domains/decisiongator.com/files'
 SITE_PAGES = {'index.html': 'index.html', 'try.html': 'try.html', 'files-index.html': 'files/index.html',
               'robots.txt': 'robots.txt', 'sitemap.xml': 'sitemap.xml', 'llms.txt': 'llms.txt', 'begging.jpg': 'begging.jpg',
               'sw.js': 'sw.js', 'ran.txt': 'ran.txt',  # the try page's keeper and its run counter (website/README.md)

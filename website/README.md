@@ -1,12 +1,12 @@
 # Website
 
-The public page at <https://DecisionGator.com/>. Until 2026-12-06 it was at `62-84-178-253.sslip.io/DecisionGator/`; the two pages there now forward to the new name, and the old `files/` address still serves so that older copies of `fetch_released.py` keep working (the web server's Caddyfile has the rules). It brags about the project and sends people to the repository; it does not list downloads.
+The public page at <https://DecisionGator.com/>. The web host, its folder and its Caddy rules are in [../specs/web-host.md](../specs/web-host.md) (contabix since 2026-12-16; the old addresses on `62-84-178-253.sslip.io` died with ClawdBix). It brags about the project and sends people to the repository; it does not list downloads.
 
 - `index.html` deploys to `DecisionGator/index.html` on the server.
 - `try.html` deploys to `DecisionGator/try.html`: an editable, runnable JavaScript example. It imports the browser component from `files/<version>/web/index.js` on the same server (the version is written into the page; update it when publishing a new release) and downloads the 580 MB component only when the visitor first presses Run (since 2026-12-09; before that every visitor was sent all of it on opening the page). `sw.js`, a service worker at the site's top folder, then keeps the files of `files/<version>/web/` in the browser, so a second visit loads from the browser's own copy as the page opens and asks the server for nothing; a new version's files replace the old ones. The first finished run of a visit fetches `ran.txt`, an empty request that is counted as the step `run` ([../specs/marketing.md](../specs/marketing.md)). `uv run tests/try_page_check.py` checks all of this in a real browser (it downloads the component once; `--open-only` does not). The web host sends `Cache-Control: no-store` for everything under `DecisionGator/`: browsers do not keep files this large in their ordinary cache, and without one an update to a page is live at once.
 - `sw.js` and `ran.txt` deploy to the site's top folder (above).
 - `robots.txt`, `sitemap.xml`, `llms.txt` (a plain description for AI assistants) and `begging.jpg` (the picture shown when a link to the site is pasted somewhere) deploy to the site's top folder.
-- `facts.html` (with `facts.md`) is the facts page for AI assistants: plain sentences, a working example, structured data. `index.md` is the home page as Markdown. Both `.md` files are linked from their page's head and served at `/` and `/facts.html` when a reader asks for `Accept: text/markdown` (a rule in the `@dgdomain` block of the Caddyfile). When the home page's words change, change `index.md` too; when a fact changes, change `facts.md` and `facts.html` together, and the JSON-LD in `index.html` and `facts.html`.
+- `facts.html` (with `facts.md`) is the facts page for AI assistants: plain sentences, a working example, structured data. `index.md` is the home page as Markdown. Both `.md` files are linked from their page's head and served at `/` and `/facts.html` when a reader asks for `Accept: text/markdown` (a rule in the `@dgdomain` block, [../specs/web-host.md](../specs/web-host.md)). When the home page's words change, change `index.md` too; when a fact changes, change `facts.md` and `facts.html` together, and the JSON-LD in `index.html` and `facts.html`.
 - `smaller.html` (with `smaller.md`, its source: rebuild the HTML when the Markdown changes) is the write-up on how the model went from 872 MB to 578 MB, for programmers and search engines.
 - `languages.html` (with `languages.md`, its source, built the same way from `smaller.html`'s head and style) is the page for programmers outside Python: the same call from Java, C#, Go and Node.js, the benefits and the weak spots.
 - `files-index.html` deploys to `DecisionGator/files/index.html`, so the folder holding the large release bundles shows a pointer to the repository instead of a directory listing.
@@ -15,7 +15,7 @@ The release bundles themselves live under `DecisionGator/files/<version>/` on th
 
 - The news pages under `/news/` are not in this folder: they are built from [../news/](../news/README.md), see News below.
 
-Deploy the pages alone with `uv run code/publish_released.py --site-only` (from the product agent's account in AgentVM add `--host wellwater.net`, the name its ssh key is set up for), or together with a release using `--version X.Y.Z --site`. Both need SSH access to the web host, and both also rebuild the news pages (below) from what is pushed to GitHub, so push first. The pages are plain HTML with inline CSS and no build step; keep them that way.
+Deploy the pages alone with `uv run code/publish_released.py --site-only` (the web host is `ace@ordinarydata.com` by default; add `--host NAME` if your ssh key is set up under another name), or together with a release using `--version X.Y.Z --site`. Both need SSH access to the web host, and both also rebuild the news pages (below) from what is pushed to GitHub, so push first. The pages are plain HTML with inline CSS and no build step; keep them that way.
 
 Style: when a phrase needs emphasis, SHOUT IT IN CAPS. Bold is barely noticeable and is reserved for the lead-in words of a paragraph or list item.
 
@@ -33,16 +33,7 @@ They are plain files too, built by [../code/news_pages.py](../code/news_pages.py
 
 Not installed yet: the owner installs it. Until then a piece goes live at the next site deploy.
 
-The Markdown forms are at `/news/index.md` and `/news/<name>/index.md`. Answering `/news/` itself with Markdown for `Accept: text/markdown`, as `/` and `/facts.html` do, would need one more rule in the `@dgdomain` block of the Caddyfile, not added yet:
-
-```
-@dgmdnews {
-	path /news/ /news/*/
-	header Accept *text/markdown*
-}
-header @dgmdnews Content-Type "text/markdown; charset=utf-8"
-rewrite @dgmdnews {path}index.md
-```
+The Markdown forms are at `/news/index.md` and `/news/<name>/index.md`; `/news/` and each piece's folder answer with them for `Accept: text/markdown` (rule `@dgmdnews` in [../specs/web-host.md](../specs/web-host.md), part of the rules since the move to contabix).
 
 Checks: `uv run tests/news_check.py` (pages, escaping, pick-up, against temporary folders and git repositories) and `uv run tests/site_check.py` (the live site, `/news/` included).
 

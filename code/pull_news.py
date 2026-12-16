@@ -27,7 +27,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import news_pages  # noqa: E402 - beside this file, in the same folder
 
 ROOT = Path(__file__).resolve().parent.parent
-SITE = Path("/var/www/textautomationlib/DecisionGator")
+SITE = Path("/home/ace/domains/decisiongator.com")
 # Files whose change waits for a deploy: what the news checkout uses besides news/ itself.
 DEPLOYED = ("website/sitemap.xml", "code/news_pages.py", "code/news_markdown.py", "code/pull_news.py")
 

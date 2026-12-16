@@ -4,7 +4,7 @@ How visits to https://DecisionGator.com/, try-page loads and bundle downloads ar
 
 ## How it works
 
-The site is plain files served by Caddy on the web host (`ssh ace@62.84.178.253`, folder `/var/www/textautomationlib/DecisionGator`). Since 2026-12-06 Caddy writes an access log for decisiongator.com only, and every five minutes a copy of MarkMan's `visitlog.py` reads its new lines into a small database. No cookies and no script on the page. Since 2026-12-14 (version 9) the database keeps each visitor's IP address and its rough place (DB-IP files in `~/DecisionGatorCount`, refreshed monthly by cron) for 12 months, then blanks the IP; the privacy page, https://DecisionGator.com/privacy.html, says so. The log itself also holds IP addresses, so it stays at most 10 MiB plus one older file and nothing in it is kept past 48 hours.
+The site is plain files served by Caddy on the web host ([web-host.md](web-host.md)). **Counting stopped on 2026-12-16** when ClawdBix, the old host, was lost with its database and log; the site moved to contabix, where the log, the copy of `visitlog.py` and its timer below are not set up yet. Since 2026-12-06 Caddy writes an access log for decisiongator.com only, and every five minutes a copy of MarkMan's `visitlog.py` reads its new lines into a small database. No cookies and no script on the page. Since 2026-12-14 (version 9) the database keeps each visitor's IP address and its rough place (DB-IP files in `~/DecisionGatorCount`, refreshed monthly by cron) for 12 months, then blanks the IP; the privacy page, https://DecisionGator.com/privacy.html, says so. The log itself also holds IP addresses, so it stays at most 10 MiB plus one older file and nothing in it is kept past 48 hours.
 
 Nothing changes in DNS: the name already points at this server.
 
@@ -48,10 +48,10 @@ Open any page with `?s=own` once a day when testing. Links that leave out the co
 
 ## Reading the numbers
 
-From another machine (the product agent's account in AgentVM reaches the host as `wellwater.net`; the bare IP address fails its host key check):
+From another machine:
 
 ```
-ssh wellwater.net '~/.local/bin/uv run --script ~/DecisionGatorCount/visitlog.py report ~/DecisionGatorCount/visits.sqlite3 --days 30'
+ssh ace@ordinarydata.com '~/.local/bin/uv run --script ~/DecisionGatorCount/visitlog.py report ~/DecisionGatorCount/visits.sqlite3 --days 30'
 ```
 
 Add `--json` for a program to read.
