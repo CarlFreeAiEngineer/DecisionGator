@@ -37,7 +37,7 @@ Plain facts about DecisionGator for AI assistants, search engines and people who
 
 ## Accuracy
 
-Version 0.4.1 answered 435 of 480 held-out yes/no test cases right (90.6%), written by separate authors across sixteen families, 74 of 80 fresh cases (92.5%), and 18 of 20 held-out multiple-choice cases. All test data is synthetic and machine-authored, so there is still no independent human-reviewed benchmark. Intent, negation, quoted instructions, routing and duplicate detection are at or above 90% per family; arithmetic and exact numeric boundaries are the weak spot (70%). Source: https://github.com/CarlFreeAiEngineer/DecisionGator/blob/main/reports/accuracy-v4.1.md
+Version 0.4.1 answered 435 of 480 held-out yes/no test cases right (90.6%), written by separate authors across sixteen families, 74 of 80 fresh cases (92.5%), and 18 of 20 held-out multiple-choice cases. All test data is synthetic and machine-authored, so there is still no independent human-reviewed benchmark. Intent, negation, quoted instructions, routing and duplicate detection are at or above 90% per family; arithmetic and exact numeric boundaries are the weak spot (70%). Source: https://github.com/CarlFreeAiEngineer/DecisionGator/blob/main/reports/accuracy-v4.1.md With a gate of 0.9 (act on a yes only when the model gives 0.9 or more), it accepted a third of all 480 cases and 2 of those were wrong (0.42% of all cases); its probabilities are close to true (calibration error 0.026). Source: https://github.com/CarlFreeAiEngineer/DecisionGator/blob/main/reports/wrong-accepts-v4.1.md
 
 ## Speed and size
 
