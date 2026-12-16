@@ -8,13 +8,16 @@ Where people say, in their own words, that a language model will not give their 
 - community.openai.com (its Discourse search, last 30 days): invalid JSON, structured output, json_schema fails, malformed JSON. The one place with many fresh complaints, but about extraction, not decisions.
 - Hacker News (Algolia, by date), Stack Overflow, GitHub issues, Hugging Face and Google AI forums: nothing fresh from a person with the problem (2026-12-14).
 - 2026-12-15: Arctic Shift's `query` search timed out every time (422); pulling each subreddit's newest posts and filtering locally worked (posts only). r/LLMDevs again the best place; r/LangChain bans self-promotion outright (rule 2, permanent ban), so no maker replies there; r/AI_Agents, r/LocalLLaMA, r/ollama, community.openai.com, Stack Overflow and GitHub issues gave nothing worth answering this week.
+- 2026-12-16: Arctic Shift answered 422 for r/LLMDevs posts with `limit=100`, but `limit=50` with `after=` one day back worked (two calls cover two days). The signed-in page's `/r/<name>/new/.json` returned an HTML page, not JSON, though `/comments/<id>.json` still works. r/LLMDevs again the only place with someone asking our question; r/AI_Agents, r/PromptEngineering, r/LocalLLaMA and r/learnmachinelearning gave builders showing tools, not people with the problem.
 - Nobody found, in 30 days, saying in their own words "I just need a yes/no from text and an LLM is overkill". People describe the JSON pain; the yes/no need is ours to point out.
 
 ## Finds
 
 | Date | Place, person | Their words | What became of it |
 | --- | --- | --- | --- |
-| 2026-12-14 | [r/LLMDevs](https://www.reddit.com/r/LLMDevs/comments/1yl0w2c/), u/Toemking | "fewer mistakes overall, just way more confident ones that blew past the gate" | reply drafted for 2026-12-16, asked (request 11) |
+| 2026-12-15 | [r/LLMDevs](https://www.reddit.com/r/LLMDevs/comments/1yli18r/), u/Ok-Buyer-9421 | "what matters is cost per correct decision, false approvals, latency and unnecessary escalations" | reply drafted with our wrong-accepts number, asked (request 12) |
+| 2026-12-14 | [r/LLMDevs](https://www.reddit.com/r/LLMDevs/comments/1ykiefi/), u/angrathias | "the LLM came out better. But then a specially trained classifier could do it better and faster" | 2 days old, and r/LLMDevs's 2 a day are used; no reply |
+| 2026-12-14 | [r/LLMDevs](https://www.reddit.com/r/LLMDevs/comments/1yl0w2c/), u/Toemking | "fewer mistakes overall, just way more confident ones that blew past the gate" | reply drafted for 2026-12-16, asked (request 11); its last line updated 2026-12-16 with the measured number |
 | 2026-12-14 | [r/LangChain](https://www.reddit.com/r/LangChain/comments/1ykllhm/), u/Due-Particular-329 | "forcing json can make some models invent a value instead of saying they dont know" | advice, and r/LangChain bans makers; no reply |
 | 2026-12-11 | [r/LLMDevs](https://www.reddit.com/r/LLMDevs/comments/1yik5kx/), u/NotHerBot | "How many times do you rerun a small local model's JSON ... before trusting it" | well answered already; no reply |
 | 2026-11-29 | [r/LLMDevs](https://www.reddit.com/r/LLMDevs/comments/1y8ftwp/), u/Playful-Force5982 | "JSON that passes validation and says nothing" | reply posted 2026-12-15 (request 8) |

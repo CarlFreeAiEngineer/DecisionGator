@@ -150,5 +150,14 @@
   "sent": "2026-12-15T06:39:45+00:00",
   "answer": null,
   "done": false
+ },
+ {
+  "n": 12,
+  "kind": "post",
+  "title": "Shall I post 1 more reply in r/LLMDevs, from u/DecisionGator, to a builder asking whether 'cost per correct decision and false approvals' should replace cost per token, with the wrong-accepts number I measured this morning and a plain 'I make DecisionGator'? (With request 11, that is 2 there today.)",
+  "file": "marketing/drafts/2026-12-16-llmdevs-reply-2.md",
+  "sent": "2026-12-16T06:34:59+00:00",
+  "answer": null,
+  "done": false
  }
 ]
