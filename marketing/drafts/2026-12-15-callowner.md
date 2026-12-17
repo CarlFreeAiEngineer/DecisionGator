@@ -1,4 +1,4 @@
-# Calling the owner when a step needs him live (request 10)
+# Calling you when a step needs you live
 
 Your answer to request 9: "We need to figure out a better way to do this. Maybe ringing my phone or my MacBook Pro talking to me."
 

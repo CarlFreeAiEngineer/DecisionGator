@@ -139,8 +139,8 @@
   "title": "Built what you asked: when an agent needs you live, your MacBook Pro speaks and your iPhone buzzes (free). Will you switch it on (2 minutes, steps in the file), so I can call you for the PyPI and npm puzzles this afternoon? Yes or no.",
   "file": "marketing/drafts/2026-12-15-callowner.md",
   "sent": "2026-12-15T06:31:09+00:00",
-  "answer": null,
-  "done": false
+  "answer": "taken back by the agent",
+  "done": true
  },
  {
   "n": 11,
@@ -148,8 +148,8 @@
   "title": "Shall I post 1 reply in r/LLMDevs tomorrow morning, from u/DecisionGator, to a team whose fine-tuned decision model made 4x more confident wrong answers, saying plainly I make DecisionGator? (Today's 2 there are used.)",
   "file": "marketing/drafts/2026-12-16-llmdevs-reply.md",
   "sent": "2026-12-15T06:39:45+00:00",
-  "answer": null,
-  "done": false
+  "answer": "taken back by the agent",
+  "done": true
  },
  {
   "n": 12,
@@ -157,8 +157,8 @@
   "title": "Shall I post 1 more reply in r/LLMDevs, from u/DecisionGator, to a builder asking whether 'cost per correct decision and false approvals' should replace cost per token, with the wrong-accepts number I measured this morning and a plain 'I make DecisionGator'? (With request 11, that is 2 there today.)",
   "file": "marketing/drafts/2026-12-16-llmdevs-reply-2.md",
   "sent": "2026-12-16T06:34:59+00:00",
-  "answer": null,
-  "done": false
+  "answer": "taken back by the agent",
+  "done": true
  },
  {
   "n": 13,
@@ -166,8 +166,8 @@
   "title": "DecisionGator is weaker on real text than our tests said (79% on offensive tweets, and 1 in 5 of its confident yeses there were wrong), and a 19K-star list refused it for having no real-data benchmark: shall I make training it on public human-labeled data the next product work, before more posts?",
   "file": "",
   "sent": "2026-12-17T07:27:35+00:00",
-  "answer": null,
-  "done": false
+  "answer": "taken back by the agent",
+  "done": true
  },
  {
   "n": null,
