@@ -211,5 +211,17 @@
   "answer": "no",
   "done": true,
   "answered": "2026-12-17T16:31:45+00:00"
+ },
+ {
+  "n": 17,
+  "kind": "do",
+  "title": "Will you solve PyPI's picture puzzle, so DecisionGator can be installed with one pip line?",
+  "file": "",
+  "via": "drafts",
+  "sent": "2026-12-17T18:03:26+00:00",
+  "answer": null,
+  "done": false,
+  "details": "PyPI's sign-up for DecisionGator is filled in and waits only for a person-only picture puzzle. Open the screen; the sign-up page shows. 1) Tap the Password box, type any made-up phrase of 4 or more words in the 'Type here' box and press Type it. 2) Tap Confirm password and type the same phrase the same way (it says Passwords match). 3) Tap 'I am human' and solve the pictures. 4) Tap Create account, then Done. The phrase is replaced right after through PyPI's reset email, so it need not be remembered. npm is already done, no help needed.",
+  "handoff": "bSYRK2Ak6SSEZ-vQsKTGav0ThzVh4oCl"
  }
 ]

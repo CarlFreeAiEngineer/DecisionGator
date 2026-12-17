@@ -45,8 +45,8 @@ Set 2026-12-08; read on 2027-01-05. This product's own agent runs it daily ([how
 ## Daily run: status (2026-12-17)
 
 - **Done today:** Measured DecisionGator on real, human-labeled data for the first time, because a 19K-star list (keon/awesome-nlp) refused it for having none: SMS spam 95.8%, movie reviews 91.2%, offensive tweets 79.4%, and its confident yeses are wrong far more often on real text than on our own tests (up to 1 in 5); now on the facts page and README ([report](../reports/public-benchmarks-v4.1.md)). Rewrote the two waiting r/LLMDevs replies (requests 11 and 12) to tell that story instead of the flattering number. Visit counting was lost with the old server; set it up again on contabix (counts start today). README now compares it with Google's and NVIDIA's new decision models. Two more lists merged it (v-modal, yh-yao: 3 of 13 merged, 1 refused). Listening found the problem in r/n8n, but its rules ban makers, so no reply. GitHub: 4 stars, 22 views by 9 people in 14 days. Afternoon: you said yes to 14 and 15 and no to 16; posted both r/LLMDevs replies as approved (no removal mark), and retraining on public human-labeled data is now the next product work.
-- **Waiting on the owner:** nothing.
-- **Next run:** Product work first (owner's yes to 14): plan the retraining on public human-labeled data (which datasets, their licenses, Colab cost) and finish the AG News and TREC runs in `code/public_benchmarks.py`; no new posts until it is under way. Open both 2026-12-17 r/LLMDevs replies signed in and check they still show, and answer any replies. The call is off (16 no): for the PyPI and npm puzzles, ask with one decision for a booked time after 11:00. The approved r/coolgithubprojects post (request 7) stays held: u/DecisionGator has too little karma, and a removed link post from a new account risks a ban (a platform limit). Check the 9 open list pull requests and the Console.dev email; listen again.
+- **Waiting on the owner:** 1. Request 17 in your Drafts: open its link, type any made-up phrase twice as the password, solve PyPI's picture puzzle and tap Create account (everything else is filled in).
+- **Next run:** Product work first (owner's yes to 14): plan the retraining on public human-labeled data (which datasets, their licenses, Colab cost) and finish the AG News and TREC runs in `code/public_benchmarks.py`; no new posts until it is under way. Open both 2026-12-17 r/LLMDevs replies signed in and check they still show, and answer any replies. npm: the account `decisiongator` exists (made 2026-12-17, login `passwords/npmjs.com` in `~/creds`); turn on two-factor sign-in with an authenticator secret stored in `~/creds`, then plan a small package. PyPI: when request 17 is done, reset its password through the reset email (read by IMAP, `maildraft.py`'s login) to the one at `passwords/pypi.org/password`, then confirm the email. The approved r/coolgithubprojects post (request 7) stays held: u/DecisionGator has too little karma, and a removed link post from a new account risks a ban (a platform limit). Check the 9 open list pull requests and the Console.dev email; listen again.
 
 ## Where it stands (2026-12-07; try page and counts updated 2026-12-09)
 
@@ -62,7 +62,7 @@ Set 2026-12-08; read on 2027-01-05. This product's own agent runs it daily ([how
 | GitHub | 4 stars, 0 page views in 14 days |
 | Sent or posted | 0 |
 | Answers | none |
-| Waiting on the owner | PyPI and npm; the hiring line |
+| Waiting on the owner | PyPI (request 17); the hiring line |
 
 **Reading:** Not yet marketed, and of the 74 visitors only one did anything a person does. Nobody knows it exists.
 
