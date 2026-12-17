@@ -1,3 +1,5 @@
+Posted 2026-12-17 about 16:40 Irish time by the agent from u/DecisionGator (owner's yes, request 15, sent unedited), words exactly as below, as top-level comments. Reply 1: https://www.reddit.com/r/LLMDevs/comments/1yl0w2c/we_finetuned_kev4b_to_beat_jev_on_accuracy_96_vs/19u9mtknadpb4/ . Reply 2: https://www.reddit.com/r/LLMDevs/comments/1yli18r/are_we_overpaying_for_intelligence_in/19u9mtzwj1q90/ . Both showed no removal mark right after (score 1 each).
+
 ## r/LLMDevs, to u/Toemking: https://www.reddit.com/r/LLMDevs/comments/1yl0w2c/
 
 Fewer mistakes, louder mistakes. That's the nastiest kind of upgrade, because every dashboard you'd normally look at says you won.
