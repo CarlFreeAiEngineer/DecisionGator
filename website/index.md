@@ -85,7 +85,7 @@ Ratings and limits | version 0.4.1 | report dated 2026-09-26
 
 ## The weak spots first.
 
-- **Accuracy** 435 of 480 held-out yes/no cases right (90.6%); 18 of 20 multiple-choice. All test data is synthetic and machine-written; no independent human-reviewed benchmark yet. Weakest: arithmetic and exact numeric boundaries (70%).
+- **Accuracy** 435 of 480 held-out yes/no cases right (90.6%); 18 of 20 multiple-choice. On public human-labeled data (500 cases each): SMS spam 95.8%, movie reviews 91.2%, offensive tweets 79.4% (the first two may overlap the base model's training). Weakest: arithmetic and exact numeric boundaries (70%).
 - **Speed** About 115 ms (short input) to 300 ms (256 tokens) per call after the first, M1 Pro, native. About 150 to 400 ms in a browser. The first call loads the model and is slow.
 - **Size** About 620 MB on disk, about 580 MB in the browser, about 1.5 GB of memory while running.
 - **Limits** English only. 256 tokens of input per call (about 200 words). Apple silicon Macs, Windows x64, Linux x64, desktop browsers. Not yet in package registries. Phones untested.

@@ -15,7 +15,7 @@ Same held-out tests as [the 0.4.0 report](accuracy-v4.md), scored on the Mac wit
 | Spam test, 32 | 90.6% | 93.8% |
 | Email test, 40 | 82.5% | 85.0% |
 
-Log loss on the new test is 0.213 against 0.206. How often it is confidently wrong (wrong accepts at a gate, and calibration) is in [wrong-accepts-v4.1.md](wrong-accepts-v4.1.md). One case is 0.2 points on the new test and 5 points on the choice test.
+Log loss on the new test is 0.213 against 0.206. How often it is confidently wrong (wrong accepts at a gate, and calibration) is in [wrong-accepts-v4.1.md](wrong-accepts-v4.1.md). Results on public, human-labeled data (spam, movie reviews, offensive tweets) are in [public-benchmarks-v4.1.md](public-benchmarks-v4.1.md). One case is 0.2 points on the new test and 5 points on the choice test.
 
 ## What the model is
 
