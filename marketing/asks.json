@@ -159,5 +159,23 @@
   "sent": "2026-12-16T06:34:59+00:00",
   "answer": null,
   "done": false
+ },
+ {
+  "n": 13,
+  "kind": "decision",
+  "title": "DecisionGator is weaker on real text than our tests said (79% on offensive tweets, and 1 in 5 of its confident yeses there were wrong), and a 19K-star list refused it for having no real-data benchmark: shall I make training it on public human-labeled data the next product work, before more posts?",
+  "file": "",
+  "sent": "2026-12-17T07:27:35+00:00",
+  "answer": null,
+  "done": false
+ },
+ {
+  "n": null,
+  "kind": "note",
+  "title": "Facts page and README now show 0.4.1 on public human-labeled data (spam 95.8%, reviews 91.2%, offensive tweets 79.4%)",
+  "file": "",
+  "sent": "2026-12-17T07:27:35+00:00",
+  "answer": "",
+  "done": true
  }
 ]
