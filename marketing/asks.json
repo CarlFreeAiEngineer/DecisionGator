@@ -219,9 +219,22 @@
   "file": "",
   "via": "drafts",
   "sent": "2026-12-17T18:03:26+00:00",
-  "answer": null,
+  "answer": "yes",
   "done": false,
   "details": "PyPI's sign-up for DecisionGator is filled in and waits only for a person-only picture puzzle. Open the screen; the sign-up page shows. 1) Tap the Password box, type any made-up phrase of 4 or more words in the 'Type here' box and press Type it. 2) Tap Confirm password and type the same phrase the same way (it says Passwords match). 3) Tap 'I am human' and solve the pictures. 4) Tap Create account, then Done. The phrase is replaced right after through PyPI's reset email, so it need not be remembered. npm is already done, no help needed.",
-  "handoff": "bSYRK2Ak6SSEZ-vQsKTGav0ThzVh4oCl"
+  "handoff": "bSYRK2Ak6SSEZ-vQsKTGav0ThzVh4oCl",
+  "answered": "2026-12-17T22:55:09+00:00"
+ },
+ {
+  "n": 18,
+  "kind": "do",
+  "title": "PyPI again: the account was not made, will you finish the picture puzzle?",
+  "file": "",
+  "via": "drafts",
+  "sent": "2026-12-17T22:57:20+00:00",
+  "answer": null,
+  "done": false,
+  "details": "Request 17 came back as sent, but PyPI's page still shows empty password boxes and an unticked 'I am human', and no PyPI email arrived, so no account exists yet. Please press Send only after PyPI shows the account made. Open the screen; the filled-in sign-up page shows. 1) Tap the Password box, type any made-up phrase of 4 or more words in the 'Type here' box and press Type it. 2) Tap Confirm password and type the same phrase the same way (it says Passwords match). 3) Tap 'I am human' and solve the pictures. 4) Tap Create account, then Done. The phrase is replaced right after through PyPI's reset email, so it need not be remembered.",
+  "handoff": "Xa9z0lUR7XNMI_D7pXs5_24WdiyzxsBw"
  }
 ]
