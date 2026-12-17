@@ -177,5 +177,36 @@
   "sent": "2026-12-17T07:27:35+00:00",
   "answer": "",
   "done": true
+ },
+ {
+  "n": 14,
+  "kind": "decision",
+  "title": "DecisionGator is weaker on real text than our tests said (79% on offensive tweets, 1 in 5 confident yeses wrong there), and a 19K-star list refused it for lacking a real-data benchmark: shall I make training it on public human-labeled data the next product work, before more posts?",
+  "file": "",
+  "via": "drafts",
+  "sent": "2026-12-17T16:20:48+00:00",
+  "answer": null,
+  "done": false
+ },
+ {
+  "n": 15,
+  "kind": "post",
+  "title": "Shall I post these 2 replies in r/LLMDevs from u/DecisionGator, to builders whose decision gates let through confident wrong answers, each saying plainly I make DecisionGator?",
+  "file": "marketing/drafts/2026-12-17-llmdevs-replies.md",
+  "via": "drafts",
+  "sent": "2026-12-17T16:20:54+00:00",
+  "answer": null,
+  "done": false,
+  "asked_words": "## r/LLMDevs, to u/Toemking: https://www.reddit.com/r/LLMDevs/comments/1yl0w2c/\n\nFewer mistakes, louder mistakes. That's the nastiest kind of upgrade, because every dashboard you'd normally look at says you won.\n\nTo add to the threshold point above: re-tune the gate on wrong accepts, not accuracy. Replay the last few thousand decisions, sort them by the model's confidence, and pick the cutoff where wrong accepts in the accepted slice hit your old 0.4%. Then compare the two models on how much each auto-accepts at that same 0.4%. If the fine-tune has to send more to the slow verifier than Jev did, that's the honest score, and it's the one your API bill cares about.\n\nDisclosure: I make DecisionGator, a small open-source (Apache-2.0) decision model that runs locally and returns a probability per option, so I'm on the hook for the same question, and your post sent me to measure it. On our own synthetic tests a 0.9 gate looked great: a third auto-accepted, 1.2% of those wrong. On public human-labeled data the same gate let through 2.5% wrong on movie reviews, 6.5% on SMS spam and 20.5% on offensive tweets. Different cause from yours, same lesson: a gate is only as good as the data you set it on, so re-tune it on replayed production traffic. Tables and the script: https://github.com/CarlFreeAiEngineer/DecisionGator/blob/main/reports/public-benchmarks-v4.1.md\n\n## r/LLMDevs, to u/Ok-Buyer-9421: https://www.reddit.com/r/LLMDevs/comments/1yli18r/\n\nToken price is the cost of the ingredients. The bill that actually hurts is the one false approval that pays out a claim it shouldn't have, and no pricing page lists that.\n\nThe way I'd make \"cost per correct decision\" concrete: put a gate on the model's confidence and price the three outcomes separately. Above the gate, the model acts alone: count those, and count the wrong ones (your false approvals). Below it, the case goes to the slow path, a bigger model or a person: that's your escalation cost. Then cost per correct decision = (model calls + escalations x their price + false approvals x what one costs you) / correct decisions. Two models with the same accuracy can land far apart on that, because it depends on how much each one can auto-accept before false approvals cross your limit. It only works if the confidence means something, so check calibration first: bucket the answers by stated probability and see if the 0.8 bucket is right about 8 times in 10.\n\nDisclosure: I make DecisionGator, an open-source (Apache-2.0) yes/no model that runs inside your own program, no API, so this is my question too. And it bit me this week. On our own 480 machine-written test cases, a 0.9 gate auto-accepted a third of them and only 1.2% of those were false approvals. Then I ran the same gate on public, human-labeled data: 2.5% wrong among accepted movie reviews, 6.5% on SMS spam, and 20.5% on offensive tweets. Same model, same gate, up to 17 times more false approvals. So whatever your cost-per-correct-decision number is, measure the false approvals on your own real traffic, not on the test set the gate was tuned on. Tables and the script: https://github.com/CarlFreeAiEngineer/DecisionGator/blob/main/reports/public-benchmarks-v4.1.md"
+ },
+ {
+  "n": 16,
+  "kind": "decision",
+  "title": "Will you switch on the new free call (your Mac speaks, your iPhone buzzes; 2 minutes, steps in this email), so agents can call you for live steps like the PyPI and npm sign-up puzzles?",
+  "file": "marketing/drafts/2026-12-15-callowner.md",
+  "via": "drafts",
+  "sent": "2026-12-17T16:20:56+00:00",
+  "answer": null,
+  "done": false
  }
 ]
