@@ -158,6 +158,8 @@ Every row below can answer "is this person asking for an appointment?" The diffe
 | **DecisionGator** | Add a library | A boolean | Yes | [Add data, retrain](WRONG-ANSWER.md) |
 | **Jev** (TypeSafe AI) | API key, waitlist, network | Typed answer + probability | No | Can't; it's hosted |
 | **Laya** (Convai Innovations) | Python package, PyTorch | Typed answer + probability | Yes | Fine-tune in a notebook |
+| **Gemini Decision 2** (Google) | API key, billing, network | A probability per option | No | Can't; it's hosted |
+| **Nemotron 3.5 Decision** (NVIDIA) | 8B model, GPU, vLLM or similar | A probability per option | Yes | Fine-tune with NeMo |
 | **Regex / keywords** | None | A boolean, for cases you thought of | Yes | Add a pattern, break another |
 | **LLM API** | API key, billing, network | JSON, if you beg | No | Prompt harder and hope |
 | **Local LLM** (Ollama, llama.cpp) | Runtime, model files, GPU | JSON, if you beg | Yes | Prompt harder and hope |
@@ -166,12 +168,14 @@ Every row below can answer "is this person asking for an appointment?" The diffe
 
 \* Needle's engine binary sends telemetry unless you turn it off.
 
-Numbers are from each project's own published material as of September 2026 and will drift; check the source before relying on them.
+Numbers are from each project's own published material as of September 2026 (Google's and NVIDIA's rows: December 2026) and will drift; check the source before relying on them.
 
 What the table hides:
 
 - **Jev** answers the way DecisionGator does: a typed answer with a probability, no begging. But it is a hosted service with a waitlist and a per-call bill, your users' text leaves your machine every time, and you cannot retrain it.
 - **Laya** is the free, open version of Jev, and it runs on your own machine. In [our side-by-side test](reports/laya-comparison.md) on a laptop CPU it was less accurate (69% against DecisionGator's 90.6%) and no faster on yes/no questions. It needs Python and PyTorch, and downloads its model from Hugging Face on first use. DecisionGator is a file you drop into your project; any programming language.
+- **Gemini Decision 2** (Google DeepMind, released 2026-12-15) answers like DecisionGator, a probability per option and no text, and scores 79 on Artificial Analysis's Decision Index. It is reached only through Google's API: $0.10 per million input tokens, a network call each time, and your users' text on Google's servers ([announcement summary](https://hol.org/blog/gemini-decision-2)).
+- **Nemotron 3.5 Decision** (NVIDIA, released 2026-12-15) is open and can run on your own machines, but it has 8 billion parameters, about 18 times DecisionGator's 435 million, and NVIDIA's own speed figure is for a data-center GPU ([NVIDIA's post](https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/)). DecisionGator runs on an ordinary CPU, inside your program.
 - **Regex and keyword matching** works until someone writes "no rush, but could I come in Tuesday?" Every odd case needs another pattern, and each new pattern breaks an old one.
 - **A hosted LLM** is the most flexible option. It also means an API key, a bill, a network connection, your users' text on someone else's server, and begging for JSON.
 - **A local LLM** (Ollama, llama.cpp) removes the network and the bill, but you still install a runtime, manage model files, want a GPU, and beg for JSON.
