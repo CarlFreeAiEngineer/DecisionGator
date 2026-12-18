@@ -47,5 +47,5 @@ Only if all hold, on the compressed bundle as released, not just the training ch
 
 1. Done 2026-12-18: `data/build_human.py` downloads pinned versions and writes `data/human-v5.jsonl` (10,899 records, about 16,300 rows once choose records are expanded; 43 texts dropped for overlap with the five tests); details and open points in [human-v5.md](../data/human-v5.md). Open: Measuring Hate Speech holds Twitter, Reddit and YouTube comments, the same platform-terms question that held other sets back; decide before release. Add rhetorical-question and call-style lines (see `code/call_questions.py`).
 2. Questions written and committed before any scoring.
-3. Training runs on Colab (the owner's yes for the money first).
+3. Training runs on Colab (the owner's yes for the money first): `uv run training/retrain.py --no-corrections --epochs 3 --human data/human-v5.jsonl --human-ratio R --name human-R` for R = 1, 3 and 0 (0 keeps all: 12,905 human training rows beside 3,674 synthetic, about 3.5 to 1). `--check-only` checks the mix without training (passed for all three on 2026-12-18).
 4. The checks above, a report in `reports/`, then a release.

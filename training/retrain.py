@@ -15,6 +15,7 @@ training data plus your corrections (the 0.4.1 recipe), compresses and calibrate
 old and new models answer each of your corrections.
 """
 import argparse
+import random
 import datetime
 import hashlib
 import json
@@ -147,6 +148,33 @@ def correction_answers(bundle, corrections_file, output):
     return answers
 
 
+def rows_of(record):
+    """Training rows one record becomes: one per option for a choice, else one."""
+    return len(record.get('options') or [None])
+
+
+def pick_human(path, ratio):
+    """The human records to train on: all, or whole groups (a yes/no pair stays together) drawn with a fixed seed
+    until their rows reach ratio times the synthetic training rows. Splits are kept as the file gives them."""
+    records = [json.loads(line) for line in path.read_text(encoding='utf-8').splitlines() if line.strip()]
+    if not ratio:
+        return records
+    synthetic = sum(rows_of(r) for r in pipeline.read_data(DEFAULT_DATA + TRAINING_DATA) if r['split'] == 'train')
+    groups = {}
+    for r in records:
+        groups.setdefault(r.get('group_id') or r['id'], []).append(r)
+    order = sorted(groups)
+    random.Random('human-' + str(ratio)).shuffle(order)
+    kept, rows = [], 0
+    for key in order:
+        if rows >= ratio * synthetic:
+            break
+        kept += groups[key]
+        rows += sum(rows_of(r) for r in groups[key] if r['split'] == 'train')
+    print(f'human records: {len(kept)} of {len(records)} ({rows} training rows, {synthetic} synthetic)', flush=True)
+    return kept
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument('--name', default=time.strftime('retrain-%Y%m%d-%H%M%S'), help='run folder under runs/')
@@ -158,6 +186,10 @@ def main():
     parser.add_argument('--base', default=BASE, help='only for testing the script with a smaller model')
     parser.add_argument('--revision', default=REVISION)
     parser.add_argument('--skip-baseline', action='store_true', help='do not download 0.4.1 to compare corrections')
+    parser.add_argument('--human', type=Path, help='add public human-labeled records, e.g. data/human-v5.jsonl '
+                        '(specs/retraining-human-data.md)')
+    parser.add_argument('--human-ratio', type=float, default=0,
+                        help='with --human: keep about this many human rows per synthetic row (1, 3 or 5); 0 keeps all')
     args = parser.parse_args()
 
     run = ROOT / 'runs' / args.name
@@ -168,6 +200,12 @@ def main():
         corrections_file = run / 'corrections.records.jsonl'
         corrections_file.write_text(''.join(json.dumps(r, ensure_ascii=False) + '\n' for r in corrections), encoding='utf-8')
     training_files = TRAINING_DATA + ([corrections_file] if corrections else [])
+    if args.human:
+        run.mkdir(parents=True, exist_ok=True)
+        human_file = run / 'human.records.jsonl'
+        human_file.write_text(''.join(json.dumps(r, ensure_ascii=False) + '\n'
+                                      for r in pick_human(args.human, args.human_ratio)), encoding='utf-8')
+        training_files.append(human_file)
     counts = {}
     for row in pipeline.read_data(DEFAULT_DATA + training_files):  # also catches duplicates and conflicting labels
         counts[row['split']] = counts.get(row['split'], 0) + 1
