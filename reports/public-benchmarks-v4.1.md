@@ -10,6 +10,15 @@ Every earlier DecisionGator test was written by a machine. This report measures 
 | Rotten Tomatoes | Is this movie review positive? | 500 | 91.2% (88.4 to 93.4) | 91.4% | 53.6% |
 | TweetEval offensive | Is this tweet offensive? | 500 | 79.4% (75.6 to 82.7) | 67.9% | 72.6% |
 
+Picking one of several options with `choose` (run 2026-12-18, same machine and wheel, 300 cases each, the decision is the most likely option):
+
+| Dataset | Question | Options | n | Accuracy (95% interval) | Balanced | Majority |
+| --- | --- | ---: | ---: | ---: | ---: | ---: |
+| AG News | What is this news article about? | 4 | 300 | 92.0% (88.4 to 94.6) | 91.9% | 31.7% |
+| TREC question types | What kind of answer is this question asking for? | 6 | 300 | 68.3% (62.9 to 73.3) | 56.2% | 31.0% |
+
+**TREC is the weak one.** It answers "a description, definition, reason or way" for every question that really asks for one (93 of 93), but also for 37 of 55 questions that ask for a thing, 7 of 38 that ask for a person and 8 of 44 that ask for a place; abbreviations are found 1 time in 6. So for this kind of question it leans hard toward one option, and its "balanced" score is 56.2%. AG News is strong in every class (Business the lowest at 85.9%).
+
 "Balanced" is the average of the share of yeses answered yes and the share of noes answered no, so a model that always says no scores 50%. "Majority" is the accuracy of always giving the most common answer. The interval is the Wilson 95% interval for accuracy.
 
 With a 0.9 gate (accept a yes only when `p_yes >= 0.9`, as in [the wrong-accepts report](wrong-accepts-v4.1.md)):
@@ -50,5 +59,5 @@ File checksums are recorded in the saved results. The SMS collection has no offi
 - **The foundation model has seen two of these datasets.** DecisionGator 0.4.1 is fine-tuned from `MoritzLaurer/deberta-v3-large-zeroshot-v2.0`. Its model card says that model was trained on up to 500 examples per class from the training data of a list of public datasets, which includes Rotten Tomatoes and SMS Spam ([list](https://github.com/MoritzLaurer/zeroshot-classifier/blob/7f82e4ab88d7aa82a4776f161b368cc9fa778001/v1_human_data/datasets_overview.csv)). For Rotten Tomatoes that was the training split, not the test split used here, but the task is familiar to it. For SMS Spam there is no official split, so some of the 500 messages sampled here may have been among its training examples. Treat those two numbers as optimistic. TweetEval and OLID are not on that list, so the offensive-tweet result is the cleanest one, and it is the weakest.
 - **DecisionGator's own training data does not contain them.** The dataset names do not appear in `data/`, `training/` or `tests/`, and none of the first 30 characters of the 1,500 sampled texts appear there either.
 - **Not a comparison with other tools.** No other model was run on these samples. Published zero-shot results for the foundation model, measured differently (F1, full test sets, its own prompt), are on its model card.
-- **Two planned multiple-choice datasets were dropped for time.** AG News (pick one of four topics) and TREC question types (pick one of six) are defined in the script but were not run, so this report says nothing about `choose` on real data. Note that AG News is also on the foundation model's training list.
+- **AG News is on the foundation model's training list too** (its training split), so its number is optimistic in the same way. TREC is not.
 - 500 cases per dataset gives intervals of about plus or minus 2 to 4 points.
