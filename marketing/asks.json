@@ -63,7 +63,7 @@
   "file": "",
   "sent": "2026-12-12T06:23:10+00:00",
   "answer": "Yes",
-  "done": false,
+  "done": true,
   "answered": "2026-12-12T11:27:47Z"
  },
  {
@@ -82,7 +82,7 @@
   "file": "",
   "sent": "2026-12-13T06:22:26+00:00",
   "answer": "live (owner to MarkMan, 2026-12-14 00:55 UTC: 'yes, PyPI and npm'). He wants the agent to open the sign-up page in the live view and guide him step by step; send him the link when it is ready. 2026-12-14: the live view is local to the VM, so request 9 asks him for a time (16:30 Irish suggested) to connect over VNC.",
-  "done": false,
+  "done": true,
   "answered": "2026-12-14T00:55:00Z"
  },
  {
@@ -220,10 +220,11 @@
   "via": "drafts",
   "sent": "2026-12-17T18:03:26+00:00",
   "answer": "yes",
-  "done": false,
+  "done": true,
   "details": "PyPI's sign-up for DecisionGator is filled in and waits only for a person-only picture puzzle. Open the screen; the sign-up page shows. 1) Tap the Password box, type any made-up phrase of 4 or more words in the 'Type here' box and press Type it. 2) Tap Confirm password and type the same phrase the same way (it says Passwords match). 3) Tap 'I am human' and solve the pictures. 4) Tap Create account, then Done. The phrase is replaced right after through PyPI's reset email, so it need not be remembered. npm is already done, no help needed.",
   "handoff": "bSYRK2Ak6SSEZ-vQsKTGav0ThzVh4oCl",
-  "answered": "2026-12-17T22:55:09+00:00"
+  "answered": "2026-12-17T22:55:09+00:00",
+  "note": "Send came back but the account was not made; asked again as request 18"
  },
  {
   "n": 18,
