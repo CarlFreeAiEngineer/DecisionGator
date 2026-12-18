@@ -1,0 +1,51 @@
+# Plan: retraining on public, human-labeled data (version 0.5)
+
+Delete this page when a model trained this way is released or dropped; move what is still true into [model-and-training.md](model-and-training.md) and [open-training.md](open-training.md).
+
+Why: 0.4.1 was trained and tested only on machine-written text. On public human-labeled data it scored SMS spam 95.8%, movie reviews 91.2%, offensive tweets 79.4%, and up to 1 in 5 of its confident yeses were wrong ([report](../reports/public-benchmarks-v4.1.md)). The owner said yes to making this the next product work on 2026-12-17 (request 14). Research done 2026-12-18; licenses checked on each dataset's own page that day.
+
+## Training data
+
+First run, licenses that allow commercial use and passing the text on (the project publishes its training data and ships weights under Apache-2.0):
+
+| Dataset | License | Size | In base model's training | Use |
+|---|---|---:|---|---|
+| Civil Comments (Jigsaw) | CC0-1.0 | ~1.8M | no | toxic yes/no |
+| Measuring Hate Speech (Berkeley) | CC BY 4.0 | 39.5k | no | insult, hate yes/no |
+| YouTube Spam Collection (UCI 380) | CC BY 4.0 | 1,956 | no | spam yes/no |
+| CLINC150 (oos-eval) | CC BY 3.0 | 23.7k | no | choose, with "none of these" |
+| Banking77 | CC BY 4.0 | 13k | yes | choose |
+| MASSIVE (en-US) | CC BY 4.0 | 16.5k | yes | choose |
+| PAWS-Wiki | free for any purpose | 65k | no | same meaning yes/no |
+| WANLI | CC BY 4.0 | 108k | yes | "does the text say X?" |
+
+Held for later: BoolQ and DBpedia-14 (share-alike licenses, which might bind the weights), Davidson, HateXplain and GoEmotions (tweets and Reddit comments, whose platform terms may limit republishing the text).
+
+## Keeping the tests clean
+
+The five public test sets stay out of training: SMS Spam, Rotten Tomatoes, TweetEval offensive, AG News, TREC. So also no SST-2 (same snippets as Rotten Tomatoes), no TweetEval or SemEval-2019 task, nothing drawn from the AG News corpus. Every training text that matches a test text, whole or in long shared runs of words after normalizing, is removed. Questions are written before anything is scored, the benchmarks are scored once at the end, on new 500-case samples drawn with a new seed (the old samples kept for comparison).
+
+## Turning rows into questions
+
+- Yes/no: one fixed plain question per dataset, asked in pairs (for each text, one question whose answer is yes and one whose answer is no), so the model must read the question, as in `data/plain-questions.jsonl`. Where a dataset has its own rule (any profanity counts as offensive), say it in `criteria`.
+- Choose: 6 to 8 options per example, the right one always among them (the pipeline makes one row per option, so all 77 Banking77 intents would cost 77 rows).
+- Mix: at most about 2,000 rows per dataset, 15,000 to 20,000 human rows in all, with the 3,458 synthetic records repeated to stay 30 to 40% of rows. Try 1:1, 1:3 and 1:5 synthetic to human; 0.4.1's recipe otherwise, 3 epochs instead of 5.
+
+## Compute and cost
+
+0.4.0 trained on a Colab A100 at about 90 seconds an epoch on 3,700 rows; a whole `training/retrain.py` run is about half an hour on a 40 GB A100 (`colab/retrain.ipynb`). At about 20,000 rows: about an hour a run, 5 to 6 A100 hours for the three mixes plus two repeat seeds. Estimate $7 to $10 of Colab units, or $10 to $20 rented; budget $25, which needs the owner's yes before it is spent.
+
+## When it ships
+
+Only if all hold, on the compressed bundle as released, not just the training checkpoint:
+
+- No drop of more than 1 point on any held-out test in `retrain.py` (New test 480, Fresh, Original, Choice, Spam, Email), checked case by case (McNemar's test).
+- Probabilities no worse (log loss, calibration error), and no more wrong accepts at the 0.9 gate on those tests.
+- On the new samples: TweetEval offensive balanced accuracy clearly better, the other two not worse, wrong accepts at 0.9 lower on all three; AG News and TREC not worse.
+
+## Steps
+
+1. `data/build_human.py`: download pinned versions, write `data/human-v5.jsonl` with source, license and row number per record, and the overlap check against the five tests.
+2. Questions written and committed before any scoring.
+3. Training runs on Colab (the owner's yes for the money first).
+4. The checks above, a report in `reports/`, then a release.

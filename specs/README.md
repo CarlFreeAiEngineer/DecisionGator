@@ -11,6 +11,7 @@ The product goal is general reuse across question types, not a fixed refund dete
 ## Read in order
 
 1. [Behavior and interface](behavior.md): inputs, probability meaning, validation, and caller control.
+14. [Plan: retraining on human-labeled data](retraining-human-data.md): the datasets, their licenses, the clean tests and the bar for release (a plan for 0.5; goes when it ships).
 2. [Model and training](model-and-training.md): candidate architectures, data, calibration, and local experiments.
 3. [Runtime and distribution](runtime.md): native packaging, offline operation, portability, and licensing.
 4. [Evaluation and milestones](evaluation.md): evidence required to proceed and release.
