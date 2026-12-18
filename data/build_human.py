@@ -1,7 +1,7 @@
 #!/usr/bin/env -S uv run --script
 # /// script
 # requires-python = ">=3.11"
-# dependencies = ["pyarrow>=15"]
+# dependencies = ["pyarrow>=15", "tokenizers>=0.15,<1"]
 # ///
 """Build data/human-v5.jsonl: training records made from public, human-labeled datasets.
 
@@ -535,6 +535,24 @@ BUILDERS = {
 }
 
 
+MAX_TOKENS = 256  # training/pipeline.py: the model's input limit, content and question together
+TOKENIZER = Path(__file__).resolve().parent.parent / "released/macos-arm64/tokenizer.json"
+
+
+def fit_length(records):
+    """Drop every group with an input the model cannot take, measured as training/pipeline.py encodes it
+    (content, then the question with its criteria or one option), with the released tokenizer."""
+    from tokenizers import Tokenizer
+    tok = Tokenizer.from_file(str(TOKENIZER))
+    def longest(r):
+        q = r["question"] if not r.get("criteria") else r["question"] + "\nYes: " + r["criteria"]["yes"] + "\nNo: " + r["criteria"]["no"]
+        qs = [q + "\nAnswer: " + o for o in r["options"]] if r.get("options") else [q]
+        return max(len(tok.encode(r["content"], x).ids) for x in qs)
+    bad = {r["group_id"] for r in records if longest(r) > MAX_TOKENS - 6}
+    dropped = Counter(r["source"] for r in records if r["group_id"] in bad)
+    return [r for r in records if r["group_id"] not in bad], dict(dropped)
+
+
 def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     ap.add_argument("--data", required=True, type=Path, help="download folder, outside the repository, e.g. /tmp/dg-human-data")
@@ -561,6 +579,8 @@ def main() -> None:
     for name, build in BUILDERS.items():
         if name not in left_out:
             records += build(args.data, overlap)
+    records, too_long = fit_length(records)
+    log("dropped for length (whole groups):", too_long)
     records.sort(key=lambda r: r["id"])
     ids = [r["id"] for r in records]
     assert len(ids) == len(set(ids)), "duplicate ids"
