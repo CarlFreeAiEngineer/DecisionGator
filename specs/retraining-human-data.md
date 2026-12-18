@@ -45,7 +45,7 @@ Only if all hold, on the compressed bundle as released, not just the training ch
 
 ## Steps
 
-1. `data/build_human.py`: download pinned versions, write `data/human-v5.jsonl` with source, license and row number per record, and the overlap check against the five tests.
+1. Done 2026-12-18: `data/build_human.py` downloads pinned versions and writes `data/human-v5.jsonl` (10,899 records, about 16,300 rows once choose records are expanded; 43 texts dropped for overlap with the five tests); details and open points in [human-v5.md](../data/human-v5.md). Open: Measuring Hate Speech holds Twitter, Reddit and YouTube comments, the same platform-terms question that held other sets back; decide before release. Add rhetorical-question and call-style lines (see `code/call_questions.py`).
 2. Questions written and committed before any scoring.
 3. Training runs on Colab (the owner's yes for the money first).
 4. The checks above, a report in `reports/`, then a release.
