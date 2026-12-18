@@ -237,5 +237,17 @@
   "done": false,
   "details": "Request 17 came back as sent, but PyPI's page still shows empty password boxes and an unticked 'I am human', and no PyPI email arrived, so no account exists yet. Please press Send only after PyPI shows the account made. Open the screen; the filled-in sign-up page shows. 1) Tap the Password box, type any made-up phrase of 4 or more words in the 'Type here' box and press Type it. 2) Tap Confirm password and type the same phrase the same way (it says Passwords match). 3) Tap 'I am human' and solve the pictures. 4) Tap Create account, then Done. The phrase is replaced right after through PyPI's reset email, so it need not be remembered.",
   "handoff": "Xa9z0lUR7XNMI_D7pXs5_24WdiyzxsBw"
+ },
+ {
+  "n": 19,
+  "kind": "do",
+  "title": "Post this reply to u/Odd_Phone_5660 in r/ollama, who asks what small model can tell a real question from a rhetorical one (I tested DecisionGator on it: 13 of 15, misses the rhetorical ones)?",
+  "file": "marketing/drafts/2026-12-18-ollama-reply.md",
+  "via": "drafts",
+  "sent": "2026-12-18T06:33:36+00:00",
+  "answer": null,
+  "done": false,
+  "details": "Open the screen, tap the comment box, press Paste the text, then Comment. No link in it, because r/ollama allows only 1 link to your own work per 10 contributions.",
+  "handoff": "XMkeUOM5bKpQkVfg7gMQvsMLWQbvcO-z"
  }
 ]
