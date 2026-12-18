@@ -249,5 +249,16 @@
   "done": false,
   "details": "Open the screen, tap the comment box, press Paste the text, then Comment. No link in it, because r/ollama allows only 1 link to your own work per 10 contributions.",
   "handoff": "XMkeUOM5bKpQkVfg7gMQvsMLWQbvcO-z"
+ },
+ {
+  "n": 20,
+  "kind": "decision",
+  "title": "Google's Colab page says your Google AI plan already includes Colab Pro, so you may be paying for Colab twice: shall I cancel the separate Colab Pro subscription?",
+  "file": "",
+  "via": "drafts",
+  "sent": "2026-12-18T07:17:34+00:00",
+  "answer": null,
+  "done": false,
+  "details": "Seen 2026-12-18 at https://colab.research.google.com/signup while signed in as freeideas@gmail.com: 'Your Google AI Plan already includes Colab Pro's compute benefits, you may want to cancel your Colab Pro subscription to avoid duplicate charges.' Colab Pro is EUR 11.38 a month there. DecisionGator's training uses that compute (an A100 run started today); Google says the AI plan alone covers it. Send = yes, I cancel it; delete = keep both."
  }
 ]
