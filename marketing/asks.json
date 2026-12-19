@@ -260,5 +260,14 @@
   "answer": null,
   "done": false,
   "details": "Seen 2026-12-18 at https://colab.research.google.com/signup while signed in as freeideas@gmail.com: 'Your Google AI Plan already includes Colab Pro's compute benefits, you may want to cancel your Colab Pro subscription to avoid duplicate charges.' Colab Pro is EUR 11.38 a month there. DecisionGator's training uses that compute (an A100 run started today); Google says the AI plan alone covers it. Send = yes, I cancel it; delete = keep both."
+ },
+ {
+  "n": null,
+  "kind": "note",
+  "title": "Try page now shows real answers from 0.4.1 (one confident miss included) before the 580 MB download",
+  "file": "",
+  "sent": "2026-12-19T07:09:05+00:00",
+  "answer": "",
+  "done": true
  }
 ]
