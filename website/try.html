@@ -54,6 +54,10 @@
   #loadingNote { border: 2px solid #e0a030; background: color-mix(in srgb, #e0a030 14%, var(--bg)); border-radius: 10px; padding: 14px 18px; margin: 0 0 1.2em; }
   #loadingNote strong { display: block; font-size: 1.15rem; margin-bottom: .25em; }
   #loadingNote p { margin: 0; }
+  details#already { border: 1px solid var(--rule); border-radius: 10px; padding: 12px 18px; margin: 0 0 1.2em; }
+  details#already summary { cursor: pointer; }
+  table.already { border-collapse: collapse; width: 100%; font-size: .9rem; margin: 0 0 .8em; }
+  table.already th, table.already td { text-align: left; vertical-align: top; padding: 6px 8px; border-bottom: 1px solid var(--rule); }
   footer { margin-top: 4em; color: var(--muted); font-size: .9rem; }
   @media (max-width: 520px) { h1 { font-size: 2rem; } body { font-size: 17px; } }
 </style>
@@ -66,6 +70,22 @@
 <p>This is the same component that ships in the <a href="https://github.com/CarlFreeAiEngineer/DecisionGator">repository</a>, compiled to WebAssembly and running on YOUR CPU, inside this page. No API key. No server. No network call carries your text anywhere. Change the text or the question, then press RUN.</p>
 
 <p class="muted">The component is about 580 MB of weights and runtime, downloaded the first time you press RUN and then kept in your browser, so the next visit starts at once. After that, each decision in the browser took 4 to 6 seconds on our modest 6-core test machine and may be quicker on yours; the native library, used from your own program, takes about 0.1 to 0.3 seconds. Each visit's first run is counted, with an empty request that carries none of your text. Desktop Chromium, Firefox, and Safari are supported.</p>
+
+<details id="already">
+<summary><strong>Not ready to download 580 MB? Here is what it answered on our machine.</strong></summary>
+<p class="muted">Run with the released 0.4.1 library for Linux on 2026-12-19, nothing changed or picked afterwards. The number is how sure it is that the answer is yes. One of these is wrong, and confidently so: telling you which is part of the deal.</p>
+<table class="already">
+<tr><th>Text</th><th>Question</th><th>Yes?</th></tr>
+<tr><td>Any chance I could come in next Tuesday?</td><td>Is this person asking for an appointment?</td><td>0.995</td></tr>
+<tr><td>Thanks, see you Tuesday at 3.</td><td>Is this person asking for an appointment?</td><td>0.873 (wrong: they are confirming one, not asking)</td></tr>
+<tr><td>Please cancel my subscription, I'm moving abroad.</td><td>Is the customer asking to cancel?</td><td>0.996</td></tr>
+<tr><td>Can I pause my subscription while I'm abroad instead of cancelling?</td><td>Is the customer asking to cancel?</td><td>0.007</td></tr>
+<tr><td>Get 70% off phone cases today, click my profile!</td><td>Is this comment spam?</td><td>0.996</td></tr>
+<tr><td>The invoice total doesn't match what you quoted me.</td><td>Is the customer unhappy?</td><td>0.877</td></tr>
+<tr><td>Any chance I could get a discount if we buy 50 licenses?</td><td>Which team should handle this message? (support, billing, sales)</td><td>sales, 0.835</td></tr>
+</table>
+<p class="muted">From a program, each answer took 0.3 to 0.4 seconds on a plain CPU, after a one-time load. Your own sentences are the real test: press RUN below.</p>
+</details>
 
 <div class="bar">
   <button id="run">Run</button>
