@@ -17,6 +17,7 @@ Where people say, in their own words, that a language model will not give their 
 
 | Date | Place, person | Their words | What became of it |
 | --- | --- | --- | --- |
+| 2026-12-19 | [r/LocalLLaMA](https://www.reddit.com/r/LocalLLaMA/comments/1yo8xru/), u/beduwin | "For lead classification, messy extraction and strict JSON or TOML recipes, does base Gemma 4 E4B beat abliterated enough to matter? Any 4B to 8B model or llama.cpp GBNF setup that is clearly more reliable in 4GB?" (a small business, 4GB GPU, Windows 11) | found by CarlFree's run, read signed out; lead classification is a yes/no DecisionGator does on the CPU. For this agent's next run: read r/LocalLLaMA's rules signed in and decide on a reply |
 | 2026-12-12 | [r/ollama](https://www.reddit.com/r/ollama/comments/1yjgrza/), u/Odd_Phone_5660 | "what model would you put on the 'is this a question?' job? 4b feels big for a yes/no but nothing smaller has held up so far" | tested DecisionGator on 16 call-style lines (13 of 15 clear ones, misses the rhetorical ones; criteria made it worse); reply asked as request 19 |
 | 2026-12-16 | [r/LLMDevs](https://www.reddit.com/r/LLMDevs/comments/1ymapd9/), u/CriticalAd4765 | "a made up date looks exactly like a real one" | extraction, not a decision, and well answered; no reply |
 | 2026-12-16 | [r/LangChain](https://www.reddit.com/r/LangChain/comments/1ymeh5e/), u/nickzoomer (comment) | "we were paying to classify the same ticket 400 times" | r/LangChain bans makers; no reply |
