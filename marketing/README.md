@@ -45,8 +45,8 @@ Set 2026-12-08; read on 2027-01-05. This product's own agent runs it daily ([how
 ## Daily run: status (2026-12-19)
 
 - **Done today:** The try page now shows real answers from the library before asking for its 580 MB download, including one it gets confidently wrong, because both try-page visitors since yesterday left without pressing Run. Third retraining run, this time without the YouTube spam data: better on real SMS spam (95.8% to 99.4%) and offensive tweets (79.4% to 84.2%), worse on movie reviews, and it still fails the bar (our spam test 87.5% against 93.8%, choice test 80% against 90%), because it now ignores written rules; the model was kept this time. Listening found nobody worth answering; the r/LocalLLaMA find is ruled out by that place's ban on AI-written text.
-- **Waiting on the owner:** 1. Request 18 in your Drafts: open its link, type any made-up phrase twice as the password, solve PyPI's picture puzzle and tap Create account. 2. Request 19: open the screen and post the reply to u/Odd_Phone_5660 in r/ollama (paste, then Comment). 3. Request 20: Google says your AI plan already includes Colab Pro; Send if I should cancel the separate Colab Pro subscription (EUR 11.38 a month), delete to keep it.
-- **Next run:** Retraining: give human records a written rule (`criteria`) part of the time, or keep more synthetic records that carry one, rebuild as human-v7 and train 1:1 again with `training/inspect_run.py` (spam-test items and public samples in the same runtime); choose fresh public samples with a new seed for the final check. Check request 19 really went up (`/user/DecisionGator/comments.json`). PyPI: when 18 is done, reset its password by the reset email to `passwords/pypi.org/password` and confirm the email. Watch whether try-page visitors now press Run. Check the 9 open list pull requests and the Console.dev email; listen again (Reddit's newest via `/svc/shreddit/community-more-posts/new/?name=<sub>`, signed in).
+- **Waiting on the owner:** 1. Request 21 in your Drafts: open its link, solve PyPI's picture puzzle and tap Create account (the password is already typed in). 2. Request 19: open the screen and post the reply to u/Odd_Phone_5660 in r/ollama (paste, then Comment). 3. Request 20: Google says your AI plan already includes Colab Pro; Send if I should cancel the separate Colab Pro subscription (EUR 11.38 a month), delete to keep it.
+- **Next run:** Retraining: give human records a written rule (`criteria`) part of the time, or keep more synthetic records that carry one, rebuild as human-v7 and train 1:1 again with `training/inspect_run.py` (spam-test items and public samples in the same runtime); choose fresh public samples with a new seed for the final check. Check request 19 really went up (`/user/DecisionGator/comments.json`). PyPI: when 21 is done, sign in with `passwords/pypi.org/password` (typed in by the agent, so no reset needed unless the boxes emptied) and confirm the email. Watch whether try-page visitors now press Run. Check the 9 open list pull requests and the Console.dev email; listen again (Reddit's newest via `/svc/shreddit/community-more-posts/new/?name=<sub>`, signed in).
 
 ## Where it stands (2026-12-07; try page and counts updated 2026-12-09)
 
@@ -62,7 +62,7 @@ Set 2026-12-08; read on 2027-01-05. This product's own agent runs it daily ([how
 | GitHub | 4 stars, 0 page views in 14 days |
 | Sent or posted | 0 |
 | Answers | none |
-| Waiting on the owner | PyPI (request 18); r/ollama reply (19); Colab Pro (20) |
+| Waiting on the owner | PyPI (request 21); r/ollama reply (19); Colab Pro (20) |
 
 **Reading:** Not yet marketed, and of the 74 visitors only one did anything a person does. Nobody knows it exists.
 

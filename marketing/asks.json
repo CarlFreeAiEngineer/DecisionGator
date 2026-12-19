@@ -233,10 +233,11 @@
   "file": "",
   "via": "drafts",
   "sent": "2026-12-17T22:57:20+00:00",
-  "answer": null,
-  "done": false,
+  "answer": "yes",
+  "done": true,
   "details": "Request 17 came back as sent, but PyPI's page still shows empty password boxes and an unticked 'I am human', and no PyPI email arrived, so no account exists yet. Please press Send only after PyPI shows the account made. Open the screen; the filled-in sign-up page shows. 1) Tap the Password box, type any made-up phrase of 4 or more words in the 'Type here' box and press Type it. 2) Tap Confirm password and type the same phrase the same way (it says Passwords match). 3) Tap 'I am human' and solve the pictures. 4) Tap Create account, then Done. The phrase is replaced right after through PyPI's reset email, so it need not be remembered.",
-  "handoff": "Xa9z0lUR7XNMI_D7pXs5_24WdiyzxsBw"
+  "handoff": "Xa9z0lUR7XNMI_D7pXs5_24WdiyzxsBw",
+  "answered": "2026-12-19T21:46:47+00:00"
  },
  {
   "n": 19,
@@ -269,5 +270,17 @@
   "sent": "2026-12-19T07:09:05+00:00",
   "answer": "",
   "done": true
+ },
+ {
+  "n": 21,
+  "kind": "do",
+  "title": "PyPI a third time: will you solve the pictures and tap Create account?",
+  "file": "",
+  "via": "drafts",
+  "sent": "2026-12-19T21:49:27+00:00",
+  "answer": null,
+  "done": false,
+  "details": "Last time the password boxes were empty, so PyPI made no account. I have now typed the password in. Press Send only after PyPI shows the account made. Open the screen. 1) If a password box is empty, tap it, type any phrase of 4+ words in 'Type here', press Type it; same in both. 2) Tap 'I am human' and solve the pictures. 3) Within 2 minutes tap Create account, and Confirm if it asks about the email. 4) Tap Done once PyPI says the account is made.",
+  "handoff": "TGBwikQVrar9pfJkkmn2Z3Pqu29l6C8N"
  }
 ]
