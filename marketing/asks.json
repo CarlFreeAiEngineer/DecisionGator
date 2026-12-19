@@ -281,10 +281,11 @@
   "file": "",
   "via": "drafts",
   "sent": "2026-12-19T21:49:27+00:00",
-  "answer": null,
-  "done": false,
+  "answer": "yes",
+  "done": true,
   "details": "Last time the password boxes were empty, so PyPI made no account. I have now typed the password in. Press Send only after PyPI shows the account made. Open the screen. 1) If a password box is empty, tap it, type any phrase of 4+ words in 'Type here', press Type it; same in both. 2) Tap 'I am human' and solve the pictures. 3) Within 2 minutes tap Create account, and Confirm if it asks about the email. 4) Tap Done once PyPI says the account is made.",
-  "handoff": "TGBwikQVrar9pfJkkmn2Z3Pqu29l6C8N"
+  "handoff": "TGBwikQVrar9pfJkkmn2Z3Pqu29l6C8N",
+  "answered": "2026-12-19T23:52:43+00:00"
  },
  {
   "n": 22,
@@ -293,9 +294,21 @@
   "file": "",
   "via": "drafts",
   "sent": "2026-12-19T23:15:54+00:00",
+  "answer": "yes",
+  "done": true,
+  "details": "You said yes to cancelling it (request 20), but Google Payments asks for a tap on your iPhone 13 before it shows subscriptions, which I cannot do. 1. Open the screen: it shows Google Payments for freeideas@gmail.com. 2. Press 'Verify it's you', then on your iPhone open the Gmail app, tap Yes and the number shown. 3. Under Subscriptions, open 'Colab Pro' (EUR 11.38 a month) and press Cancel subscription, then confirm. Leave Google AI Pro alone: it is the one that keeps Colab's compute. Send this once it says cancelled; I will check.",
+  "handoff": "8iYDcbuY1y3oYKNBPScsCm7UD7cySdhR",
+  "answered": "Sat, 19 Dec 2026 23:45:53 +0000"
+ },
+ {
+  "n": 23,
+  "kind": "do",
+  "title": "PyPI, on your own phone this time: will you make the DecisionGator account?",
+  "file": "",
+  "via": "drafts",
+  "sent": "2026-12-19T23:58:38+00:00",
   "answer": null,
   "done": false,
-  "details": "You said yes to cancelling it (request 20), but Google Payments asks for a tap on your iPhone 13 before it shows subscriptions, which I cannot do. 1. Open the screen: it shows Google Payments for freeideas@gmail.com. 2. Press 'Verify it's you', then on your iPhone open the Gmail app, tap Yes and the number shown. 3. Under Subscriptions, open 'Colab Pro' (EUR 11.38 a month) and press Cancel subscription, then confirm. Leave Google AI Pro alone: it is the one that keeps Colab's compute. Send this once it says cancelled; I will check.",
-  "handoff": "8iYDcbuY1y3oYKNBPScsCm7UD7cySdhR"
+  "details": "Three tries through my screen failed: the browser restarts when you open it and empties the password boxes, so PyPI never made the account (no PyPI email has come, and its sign-in says no such user). This one needs no link to my screen. 1) On your phone open https://pypi.org/account/register/ 2) Name: DecisionGator. Email: pypi@decisiongator.com. Username: decisiongator. Password: any long phrase, twice (I replace it through PyPI's reset email, so you need not remember it). 3) Tick the terms box, tap 'I am human', solve the pictures, then tap Create account, and Confirm if it asks about the email. Send this only once PyPI says the account is made; I will confirm the email and set the password."
  }
 ]
