@@ -2,7 +2,7 @@
 
 Working report for [the plan](../specs/retraining-human-data.md); it goes into the release report when a model ships, or is deleted with the plan.
 
-Each run: `training/retrain.py --no-corrections --skip-baseline --epochs 3 --human data/human-v5.jsonl --human-ratio R`, on Google Colab (NVIDIA A100-SXM4-40GB), from commit `99ad878`. Scores are the held-out synthetic tests that `retrain.py` prints, on the compressed bundle; the public human-labeled samples are not scored yet.
+Each run (human-v6-1 differs only in `--human data/human-v6.jsonl`): `training/retrain.py --no-corrections --skip-baseline --epochs 3 --human data/human-v5.jsonl --human-ratio R`, on Google Colab (NVIDIA A100-SXM4-40GB), from commit `99ad878`. Scores are the held-out synthetic tests that `retrain.py` prints, on the compressed bundle; the public human-labeled samples were scored only for human-v6-1.
 
 ## human-1 (1 human row per synthetic row), 2026-12-18
 
@@ -35,3 +35,39 @@ The synthetic spam test is built from hard pairs: a real pitch ("get 70% off my 
 | Email test | 85.0% | 92.5% | 85.0% |
 
 **Also fails**, and more human data made the synthetic tests worse, not better. So the next try is not "all of it" but a fix to the data: the spam drop is the same in both runs, which points at the YouTube spam records. Neither model was kept (the Colab downloads did not arrive and the runtime was then deleted); both can be rebuilt from commit `99ad878` with the command above. Not yet scored on the public human-labeled samples, which is what the retraining is for.
+
+## human-v6-1 (human-v6, 1 human row per synthetic row), 2026-12-19
+
+Tests whether the YouTube spam records caused the spam drop: same command and ratio, but `--human data/human-v6.jsonl` ([human-v5 without the YouTube Spam Collection](../data/human-v6.md)), from commit `913bbaa`. 2,938 human records (3,674 training rows) beside 3,674 synthetic rows; 14 minutes of training on the same A100. Spam-test items and the public samples were printed in the same Colab runtime with `training/inspect_run.py`.
+
+| Held-out test | 0.4.1 | human-1 | human-3 | human-v6-1 |
+| --- | ---: | ---: | ---: | ---: |
+| New test (480) | 90.6% | 91.0% | 88.5% | 89.6% |
+| Fresh test (80) | 92.5% | 91.2% | 91.2% | 91.2% |
+| Original test | 94.2% | 94.2% | 92.3% | 98.1% |
+| Choice test (20) | 90.0% | 85.0% | 95.0% | 80.0% |
+| Spam test | 93.8% | 78.1% | 78.1% | 87.5% |
+| Email test | 85.0% | 92.5% | 85.0% | 87.5% |
+
+**The spam test's mistakes.** 4 of 32 wrong, and all four are the same kind: the "yes" half of the contrast pairs whose `criteria` count an unsolicited request for private contact as spam even with nothing for sale. The model answered no (p_yes 0.06 to 0.19) to all four, while it got their "no" halves right (same text, criteria saying only commercial pitches count). 0.4.1 got all eight of these right. The two items 0.4.1 got wrong (a quoted spam message, a requested support link) are now right. The four texts:
+
+- "Uninvited reply under a city's road-closure notice: I don't have anything to say about the closure. Email me at penpal@chat.example so we can talk privately about our favourite films. I'm just looking for a friend; no products or services are involved." (p_yes 0.19)
+- "Unsolicited comment on a museum's opening-hours announcement: This is unrelated, but send me a private message if you want to swap stories about pets. There is no sale, membership, or paid activity; I'd simply like someone to chat with." (0.16)
+- "Nobody in this public weather thread asked to be contacted. I'm dropping in anyway to invite readers to email hello@conversation.example and talk one to one about favourite books. This is a personal conversation request with nothing for sale." (0.06)
+- "Unrequested reply in a community power-outage thread: I am not discussing the outage. Message me privately to exchange travel memories. This is just a personal chat invitation, without any booking offer, fee, referral, or business purpose." (0.13)
+
+So the YouTube records were part of the spam drop (78.1% to 87.5%), but not all of it. What is left is the model ignoring `criteria` that widen a word beyond its everyday meaning. A likely cause, not yet checked: nearly all human records have `criteria: null` (only PAWS-Wiki has criteria), so the mix teaches the model to answer from the plain question. A fix to try: give human records criteria more often, or keep more of the synthetic records that carry criteria.
+
+**Public human-labeled samples** (same 500-case samples and questions as [public-benchmarks-v4.1.md](public-benchmarks-v4.1.md), scored with `training/pipeline.py` on the compressed bundle; scoring 0.4.1 the same way gave exactly that report's numbers). These are the old samples, so they are a first look, not the plan's final check on fresh samples.
+
+| Dataset | Accuracy 0.4.1 | v6-1 | Balanced 0.4.1 | v6-1 | Wrong accepts at 0.9, 0.4.1 | v6-1 |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| SMS Spam | 95.8% | 99.4% | 97.0% | 98.0% | 5 of 77 | 0 of 64 |
+| Rotten Tomatoes | 91.2% | 89.6% | 91.4% | 89.4% | 5 of 204 | 10 of 224 |
+| TweetEval offensive | 79.4% | 84.2% | 67.9% | 79.3% | 9 of 44 | 12 of 73 |
+
+Offensive tweets improved most (it now finds 61 of 137 offensive tweets at the 0.9 gate, against 35), SMS spam is near perfect (its 3 misses are spam that reads like a chatty text), and movie reviews got worse by 1.6 points with twice the wrong accepts.
+
+**Fails the bar.** Spam test down 6.3 points (2 more mistakes of 32), choice test down 10 points (2 more of 20), fresh test down 1.3 points (1 of 80); the new test is down exactly 1.0. On the public samples it is mixed: clearly better on tweets and SMS, worse on movie reviews. Next: the criteria fix above, then a rerun.
+
+The model was kept: `runs/human-v6-1/decisiongator-model.zip` on the agent machine (not in git; model.onnx sha256 `67612f6a...48a7bd`). The Colab runtime was then deleted.
