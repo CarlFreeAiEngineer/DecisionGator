@@ -246,10 +246,12 @@
   "file": "marketing/drafts/2026-12-18-ollama-reply.md",
   "via": "drafts",
   "sent": "2026-12-18T06:33:36+00:00",
-  "answer": null,
-  "done": false,
+  "answer": "yes",
+  "done": true,
   "details": "Open the screen, tap the comment box, press Paste the text, then Comment. No link in it, because r/ollama allows only 1 link to your own work per 10 contributions.",
-  "handoff": "XMkeUOM5bKpQkVfg7gMQvsMLWQbvcO-z"
+  "handoff": "XMkeUOM5bKpQkVfg7gMQvsMLWQbvcO-z",
+  "answered": "2026-12-19T22:55:54+00:00",
+  "link": "https://www.reddit.com/r/ollama/comments/1yjgrza/my_laptop_listens_to_the_other_side_of_a_call_and/19udn5iv8fbvk/"
  },
  {
   "n": 20,
@@ -258,9 +260,10 @@
   "file": "",
   "via": "drafts",
   "sent": "2026-12-18T07:17:34+00:00",
-  "answer": null,
-  "done": false,
-  "details": "Seen 2026-12-18 at https://colab.research.google.com/signup while signed in as freeideas@gmail.com: 'Your Google AI Plan already includes Colab Pro's compute benefits, you may want to cancel your Colab Pro subscription to avoid duplicate charges.' Colab Pro is EUR 11.38 a month there. DecisionGator's training uses that compute (an A100 run started today); Google says the AI plan alone covers it. Send = yes, I cancel it; delete = keep both."
+  "answer": "yes",
+  "done": true,
+  "details": "Seen 2026-12-18 at https://colab.research.google.com/signup while signed in as freeideas@gmail.com: 'Your Google AI Plan already includes Colab Pro's compute benefits, you may want to cancel your Colab Pro subscription to avoid duplicate charges.' Colab Pro is EUR 11.38 a month there. DecisionGator's training uses that compute (an A100 run started today); Google says the AI plan alone covers it. Send = yes, I cancel it; delete = keep both.",
+  "answered": "Sat, 19 Dec 2026 22:30:30 +0000"
  },
  {
   "n": null,
@@ -282,5 +285,17 @@
   "done": false,
   "details": "Last time the password boxes were empty, so PyPI made no account. I have now typed the password in. Press Send only after PyPI shows the account made. Open the screen. 1) If a password box is empty, tap it, type any phrase of 4+ words in 'Type here', press Type it; same in both. 2) Tap 'I am human' and solve the pictures. 3) Within 2 minutes tap Create account, and Confirm if it asks about the email. 4) Tap Done once PyPI says the account is made.",
   "handoff": "TGBwikQVrar9pfJkkmn2Z3Pqu29l6C8N"
+ },
+ {
+  "n": 22,
+  "kind": "do",
+  "title": "Will you cancel the separate Colab Pro subscription? Google wants a tap on your iPhone first",
+  "file": "",
+  "via": "drafts",
+  "sent": "2026-12-19T23:15:54+00:00",
+  "answer": null,
+  "done": false,
+  "details": "You said yes to cancelling it (request 20), but Google Payments asks for a tap on your iPhone 13 before it shows subscriptions, which I cannot do. 1. Open the screen: it shows Google Payments for freeideas@gmail.com. 2. Press 'Verify it's you', then on your iPhone open the Gmail app, tap Yes and the number shown. 3. Under Subscriptions, open 'Colab Pro' (EUR 11.38 a month) and press Cancel subscription, then confirm. Leave Google AI Pro alone: it is the one that keeps Colab's compute. Send this once it says cancelled; I will check.",
+  "handoff": "8iYDcbuY1y3oYKNBPScsCm7UD7cySdhR"
  }
 ]
