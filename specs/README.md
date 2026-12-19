@@ -23,7 +23,8 @@ The product goal is general reuse across question types, not a fixed refund dete
 11. [Guard check](guard-check.md): a worked safety check for an adults-only site, two yes/no questions combined in code, with background lines and long messages read in pieces.
 12. [Counting visits](marketing.md): how visits to DecisionGator.com, try-page loads and bundle downloads are counted, the source codes for links, and the report command.
 13. [The web host](web-host.md): where DecisionGator.com is served from, its folder, and the Caddy rules to put back if the host is lost.
-14. [Plan: retraining on human-labeled data](retraining-human-data.md): the datasets, their licenses, the clean tests and the bar for release (a plan for 0.5; goes when it ships).
+14. [Looking after the product](care.md): the weekly care run, where reports arrive, and how to read the site's errors.
+15. [Plan: retraining on human-labeled data](retraining-human-data.md): the datasets, their licenses, the clean tests and the bar for release (a plan for 0.5; goes when it ships).
 
 ## Firm requirements
 

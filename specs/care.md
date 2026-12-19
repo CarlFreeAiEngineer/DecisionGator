@@ -1,0 +1,29 @@
+# Looking after DecisionGator
+
+What a care run does here ([MarkMan's care.md](../../MarkMan/specs/care.md) is the order; this page is what is particular to this product). Written 2026-12-19.
+
+## Chores
+
+None but the reports and errors below. Once a week, Monday. (News and visit counting run by themselves from contabix's crontab; the daily run looks after marketing.)
+
+## Reports and messages
+
+DecisionGator.com is static files with no form and no database, so nothing reaches MailChek's site inbox. People write in two places:
+
+- GitHub issues and pull requests: `gh issue list --state open` and `gh pr list --state open` in this repo. Mark an issue done with `gh issue close <n> --comment "<what you did>"`; a comment is public, so write it as for a stranger and keep private details out. A pull request from a stranger is a question for the owner unless it is a plain typo fix.
+- Email to carl@freeideas.com, the address on every page: MailChek sorts that mail, not this run.
+
+## Errors
+
+The site has no service of its own; its errors are Caddy's. On contabix (`ssh ace@ordinarydata.com`) the access log is `/var/log/caddy/decisiongator.log` (JSON lines, kept about 48 hours). List what failed, leaving out the usual probes:
+
+`ssh ace@ordinarydata.com 'sudo cat /var/log/caddy/decisiongator.log | jq -r "select(.status>=400) | \"\(.status) \(.request.uri)\"" | grep -viE "wp-|xmlrpc|\.php|\.env|\.git|actuator|config|admin" | sort | uniq -c | sort -rn'`
+
+Most 404s are scanners. A scanner sends `Accept: */*` with no `Sec-Fetch-*` headers and also follows names it finds inside the JavaScript (for example `files/0.4.1/web/ort.wasm.bundle.min.mjs`, which the browser never asks for); a 404 like that is not a fault. A real browser sends `Sec-Fetch-Dest`. `/favicon.ico` 404s are harmless: every page names its own icon.
+
+The news job: `ssh ace@ordinarydata.com 'sudo journalctl -t decisiongator-news --since "8 days ago" --no-pager | grep -iE "error|traceback|fail" | tail'`. Where the site lives and how it is deployed: [web-host.md](web-host.md).
+
+## Wishes
+
+## Done
+- 2026-12-19: no care page yet; wrote this one. No open issues or pull requests. Site errors since 2026-12-17 were all scanners; news job healthy. Nothing to fix.
