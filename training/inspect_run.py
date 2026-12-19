@@ -7,7 +7,7 @@
 2. With --public-data: the same samples and questions as code/public_benchmarks.py (reports/public-benchmarks-v4.1.md),
    scored with training/pipeline.py on the bundle (default runs/<name>/model): accuracy, balanced accuracy, and
    accepts at the 0.9 gate. Scored through pipeline.evaluate, not the release wheel, so compare against 0.4.1
-   scored the same way (--bundle runs/baseline-0.4.1, which retrain.py --skip-baseline does not download).
+   scored the same way (--bundle runs/baseline-0.4.1 downloads it when missing).
 """
 import argparse
 import json
@@ -79,6 +79,9 @@ def main():
         spam_items(args.run)
     if args.public_data:
         bundle = args.bundle or args.run / 'model'
+        if args.bundle and not (bundle / 'manifest.json').is_file():
+            from training.retrain import fetch_baseline  # downloads released 0.4.1 (about 600 MB)
+            fetch_baseline(bundle)
         out = args.run / ('public-' + bundle.name)
         out.mkdir(parents=True, exist_ok=True)
         public(bundle, args.public_data, args.only or ['sms_spam', 'rotten_tomatoes', 'tweet_eval_offensive'], out)
