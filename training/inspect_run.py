@@ -43,12 +43,13 @@ def public(bundle, data, names, out):
         rows = pb.load(name, data)
         indexes = pb.sample(name, rows)
         texts = sorted({rows[i][0] for i in indexes})  # pipeline.read_data refuses repeated inputs
+        # ASCII-escaped JSON: pipeline.read_data splits on every Unicode line break, so raw U+2028 would cut a line
         records = out / f'{name}.records.jsonl'
         records.write_text(''.join(json.dumps({
             'schema_version': 1, 'id': f'{name}-{k}', 'group_id': f'{name}-{k}', 'content': t, 'question': spec['question'],
             'criteria': None, 'task_family': name, 'rationale': 'public sample', 'provenance': {'type': 'public'},
             'license': 'see code/public_benchmarks.py', 'review_status': 'public', 'split': 'test',
-            'label_type': 'binary', 'label': 0}, ensure_ascii=False) + '\n' for k, t in enumerate(texts)), encoding='utf-8')
+            'label_type': 'binary', 'label': 0}) + '\n' for k, t in enumerate(texts)), encoding='utf-8')
         output = out / f'{name}.scored.json'
         pipeline.evaluate(SimpleNamespace(command='evaluate', bundle=str(bundle), data=[str(records)], extra_data=[],
                                           split='test', output=str(output)))
