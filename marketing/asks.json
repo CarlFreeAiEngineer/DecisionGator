@@ -335,5 +335,14 @@
   "done": false,
   "details": "Open the screen: the title and the GitHub link are already filled in. Tap 'Switch to Markdown' under the body box, tap the body box, press Paste the text, then Post. Once a link post from this account was removed by Reddit's filter (12-14); the account now has a week and 5 comments.",
   "handoff": "-jmT4p8ljbBzD1iaRc7ZWjgogOZo4Nte"
+ },
+ {
+  "n": null,
+  "kind": "note",
+  "title": "One-line pip install from DecisionGator.com on README, home and facts pages; GitHub Release v0.4.1 with the 3 wheels",
+  "file": "",
+  "sent": "2026-12-20T07:34:50+00:00",
+  "answer": "",
+  "done": true
  }
 ]
