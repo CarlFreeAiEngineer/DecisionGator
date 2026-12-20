@@ -38,6 +38,7 @@ Every link we post carries `?s=<code>`, one code per place. Add a row before pos
 | `r-sideproject`| Reddit r/SideProject                                    |
 | `r-coolgithub` | Reddit r/coolgithubprojects                             |
 | `gh-readme`    | the project README on GitHub                            |
+| `gh-release` | the 0.4.1 release notes on GitHub                       |
 | `hf`           | the Hugging Face model page (if the owner says yes)     |
 | `resume`       | the owner's portfolio, https://freeideas.com/resume/    |
 | `console`      | the email suggesting it to Console.dev (2026-12-12)     |
