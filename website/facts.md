@@ -58,7 +58,7 @@ Version 0.4.1 answered 435 of 480 held-out yes/no test cases right (90.6%), writ
 
 ## How to start
 
-It is not yet in package registries (PyPI, npm). The prebuilt bundles are too large for GitHub, so they are downloaded from DecisionGator.com by a script, with checksums verified.
+For Python, one command installs it straight from DecisionGator.com (about 500 MB): `pip install https://DecisionGator.com/files/0.4.1/python/decisiongator-0.4.1-py3-none-linux_x86_64.whl` on Linux x64; end it in `macosx_14_0_arm64.whl` for an Apple silicon Mac or `win_amd64.whl` for Windows x64. `uv add` takes the same address. It is not yet in package registries (PyPI, npm). For the other languages, and for every bundle at once, the prebuilt files are downloaded from DecisionGator.com by a script, with checksums verified:
 
 1. Install `git` and `uv` (https://docs.astral.sh/uv/).
 2. `git clone https://github.com/CarlFreeAiEngineer/DecisionGator.git`

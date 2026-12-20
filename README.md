@@ -43,6 +43,8 @@ team = teams[choose(
 )]   # "sales"
 ```
 
+**Install it in one line** (Python, about 500 MB): `pip install https://DecisionGator.com/files/0.4.1/python/decisiongator-0.4.1-py3-none-linux_x86_64.whl` on Linux x64; end it in `macosx_14_0_arm64.whl` on an Apple silicon Mac or `win_amd64.whl` on Windows x64. Other languages: [below](#languages-and-platforms).
+
 **Don't take our word for it: [try it in your browser](https://DecisionGator.com/try.html).** Change the text or the question, press Run, and it answers on your own CPU. Nothing you type leaves the page.
 
 **DecisionGator is a SOFTWARE COMPONENT, not an AI!** OK, there is a small trained model inside, but it is so small and insulated that you don't need to know about it. There is no chat, no prompt, no agent, and nothing to "talk to": it's a function that takes text and a question and returns a boolean, or picks one option from a list. Ship it with your application and call a function. The same way your grandfather used software components: a library, some arguments, a return value. The kind of thing you did back in the 1990s.
