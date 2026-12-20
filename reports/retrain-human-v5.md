@@ -71,3 +71,26 @@ Offensive tweets improved most (it now finds 61 of 137 offensive tweets at the 0
 **Fails the bar.** Spam test down 6.3 points (2 more mistakes of 32), choice test down 10 points (2 more of 20), fresh test down 1.3 points (1 of 80); the new test is down exactly 1.0. On the public samples it is mixed: clearly better on tweets and SMS, worse on movie reviews. Next: the criteria fix above, then a rerun.
 
 The model was kept: `runs/human-v6-1/decisiongator-model.zip` on the agent machine (not in git; model.onnx sha256 `67612f6a...48a7bd`). The Colab runtime was then deleted.
+
+## human-v7-1 (human-v7, 1 human row per synthetic row), 2026-12-20
+
+Tests whether written rules on human records stop the model ignoring `criteria`: the same draw and ratio as human-v6-1, but `--human data/human-v7.jsonl`, where 2,000 of 4,000 yes/no groups carry a rule restating their dataset's labeling rule ([human-v7](../data/human-v7.md)). Commit `d7cb1d8`, `--skip-baseline`, A100 40 GB, 15 minutes of training.
+
+| Held-out test | 0.4.1 | human-v6-1 | human-v7-1 |
+| --- | ---: | ---: | ---: |
+| New test (480) | 90.6% | 89.6% | 90.8% |
+| Fresh test (80) | 92.5% | 91.2% | 91.2% |
+| Original test | 94.2% | 98.1% | 96.2% |
+| Choice test (20) | 90.0% | 80.0% | 90.0% |
+| Spam test (32) | 93.8% | 87.5% | 84.4% |
+| Email test (40) | 85.0% | 87.5% | 92.5% |
+
+**The rules did not fix the spam misses.** The same four "a stranger asking for private contact counts as spam" items are still wrong (p_yes 0.03 to 0.12), and a fifth is new: a quoted spam message ("Only three discounted seats left!") pasted as evidence, read as spam (0.79). So rules that restate a word's everyday meaning do not teach the model to follow a rule that widens it. Next to try: rules that change the answer, which only the synthetic contrast pairs have, so keep all of those (or more of them) in the mix rather than a 1:1 draw.
+
+| Dataset | Accuracy 0.4.1 / v6-1 / v7-1 | Balanced 0.4.1 / v7-1 | Wrong accepts at 0.9, 0.4.1 / v6-1 / v7-1 |
+| --- | --- | --- | --- |
+| SMS Spam | 95.8% / 99.4% / 99.4% | 97.0% / 98.0% | 5 of 77 / 0 of 64 / 0 of 64 |
+| Rotten Tomatoes | 91.2% / 89.6% / 89.2% | 91.4% / 88.9% | 5 of 204 / 10 of 224 / 7 of 210 |
+| TweetEval offensive | 79.4% / 84.2% / 82.6% | 67.9% / 73.2% | 9 of 44 / 12 of 73 / 5 of 42 |
+
+**Fails the bar** (spam test down 9.4 points, fresh test down 1.3). Better than human-v6-1 on choice (back to 90%), email and wrong accepts on tweets; worse on spam. Model kept: `runs/human-v7-1/decisiongator-model.zip` on the agent machine (not in git; model.onnx sha256 `82f9958d...0e1372`), with every test file and log in `runs/human-v7-1/results/`. Runtime deleted; 549 compute units left on the Google AI plan.
