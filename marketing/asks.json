@@ -307,8 +307,20 @@
   "file": "",
   "via": "drafts",
   "sent": "2026-12-19T23:58:38+00:00",
+  "answer": "done",
+  "done": true,
+  "details": "Three tries through my screen failed: the browser restarts when you open it and empties the password boxes, so PyPI never made the account (no PyPI email has come, and its sign-in says no such user). This one needs no link to my screen. 1) On your phone open https://pypi.org/account/register/ 2) Name: DecisionGator. Email: pypi@decisiongator.com. Username: decisiongator. Password: any long phrase, twice (I replace it through PyPI's reset email, so you need not remember it). 3) Tick the terms box, tap 'I am human', solve the pictures, then tap Create account, and Confirm if it asks about the email. Send this only once PyPI says the account is made; I will confirm the email and set the password.",
+  "answered": "Sun, 20 Dec 2026 00:32:47 +0000"
+ },
+ {
+  "n": 24,
+  "kind": "do",
+  "title": "PyPI still has no DecisionGator account: will you try once more on your phone?",
+  "file": "",
+  "via": "drafts",
+  "sent": "2026-12-20T00:42:02+00:00",
   "answer": null,
   "done": false,
-  "details": "Three tries through my screen failed: the browser restarts when you open it and empties the password boxes, so PyPI never made the account (no PyPI email has come, and its sign-in says no such user). This one needs no link to my screen. 1) On your phone open https://pypi.org/account/register/ 2) Name: DecisionGator. Email: pypi@decisiongator.com. Username: decisiongator. Password: any long phrase, twice (I replace it through PyPI's reset email, so you need not remember it). 3) Tick the terms box, tap 'I am human', solve the pictures, then tap Create account, and Confirm if it asks about the email. Send this only once PyPI says the account is made; I will confirm the email and set the password."
+  "details": "After 23, PyPI says 'No user found' for decisiongator and sent no email at all. 1) Open https://pypi.org/account/register/ 2) Name: DecisionGator. Email: pypi@decisiongator.com. Username: decisiongator. Password: any long phrase, twice. 3) Terms box, 'I am human', pictures, Create account. 4) The next page should say the account is made. If it says anything else, or you used another name or email last time, write that above the line."
  }
 ]
