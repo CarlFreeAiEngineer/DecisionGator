@@ -319,8 +319,9 @@
   "file": "",
   "via": "drafts",
   "sent": "2026-12-20T00:42:02+00:00",
-  "answer": null,
+  "answer": "no",
   "done": false,
-  "details": "After 23, PyPI says 'No user found' for decisiongator and sent no email at all. 1) Open https://pypi.org/account/register/ 2) Name: DecisionGator. Email: pypi@decisiongator.com. Username: decisiongator. Password: any long phrase, twice. 3) Terms box, 'I am human', pictures, Create account. 4) The next page should say the account is made. If it says anything else, or you used another name or email last time, write that above the line."
+  "details": "After 23, PyPI says 'No user found' for decisiongator and sent no email at all. 1) Open https://pypi.org/account/register/ 2) Name: DecisionGator. Email: pypi@decisiongator.com. Username: decisiongator. Password: any long phrase, twice. 3) Terms box, 'I am human', pictures, Create account. 4) The next page should say the account is made. If it says anything else, or you used another name or email last time, write that above the line.",
+  "answered": "2026-12-20T06:21:14+00:00"
  }
 ]
