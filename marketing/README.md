@@ -154,6 +154,8 @@ One row per thing tried. Write the expected result before it starts and the real
 | 2026-12-20 | One-line `pip install <url>` on README, home and facts pages | none | $0 | first `download` steps from people, not scripts | waiting |
 | 2026-12-20 | GitHub Release v0.4.1 with the 3 Python wheels | gh-release | $0 | a Releases box; 3+ wheel downloads in two weeks | waiting |
 | 2026-12-20 | r/coolgithubprojects link post (owner presses Post, request 25) | r-coolgithub | $0 | stays up; 2 to 5 runs, 1 to 3 stars | waiting |
+| 2026-12-21 | Pull request, rafska/awesome-local-llm (3.2K stars), Decision section | none | $0 | merged within two weeks; first referrer from it | waiting |
+| 2026-12-21 | Suggestion issue, vince-lam/awesome-local-llms (feeds llmrepos.com) | none | $0 | listed on llmrepos.com within two weeks | waiting |
 
 ## Lessons
 

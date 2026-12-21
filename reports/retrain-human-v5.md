@@ -85,7 +85,7 @@ Tests whether written rules on human records stop the model ignoring `criteria`:
 | Spam test (32) | 93.8% | 87.5% | 84.4% |
 | Email test (40) | 85.0% | 87.5% | 92.5% |
 
-**The rules did not fix the spam misses.** The same four "a stranger asking for private contact counts as spam" items are still wrong (p_yes 0.03 to 0.12), and a fifth is new: a quoted spam message ("Only three discounted seats left!") pasted as evidence, read as spam (0.79). So rules that restate a word's everyday meaning do not teach the model to follow a rule that widens it. Next to try: rules that change the answer, which only the synthetic contrast pairs have, so keep all of those (or more of them) in the mix rather than a 1:1 draw.
+**The rules did not fix the spam misses.** The same four "a stranger asking for private contact counts as spam" items are still wrong (p_yes 0.03 to 0.12), and a fifth is new: a quoted spam message ("Only three discounted seats left!") pasted as evidence, read as spam (0.79). So rules that restate a word's everyday meaning do not teach the model to follow a rule that widens it. Next to try: rules that change the answer, which only the synthetic contrast pairs have, so keep all of those (or more of them) in the mix rather than a 1:1 draw. (Corrected 2026-12-21: no such pairs exist. Of the 1,807 synthetic training groups, none holds the same text and question under two rules; v4 groups contrast questions or texts, never rules. Every synthetic record is already in every run, so there was nothing to keep. What was missing is training data where only the rule flips the answer, which the spam test's four pairs ask for: [policy-pairs-v1](../data/policy-pairs-v1.md), run human-v8-1 below.)
 
 | Dataset | Accuracy 0.4.1 / v6-1 / v7-1 | Balanced 0.4.1 / v7-1 | Wrong accepts at 0.9, 0.4.1 / v6-1 / v7-1 |
 | --- | --- | --- | --- |
@@ -94,3 +94,26 @@ Tests whether written rules on human records stop the model ignoring `criteria`:
 | TweetEval offensive | 79.4% / 84.2% / 82.6% | 67.9% / 73.2% | 9 of 44 / 12 of 73 / 5 of 42 |
 
 **Fails the bar** (spam test down 9.4 points, fresh test down 1.3). Better than human-v6-1 on choice (back to 90%), email and wrong accepts on tweets; worse on spam. Model kept: `runs/human-v7-1/decisiongator-model.zip` on the agent machine (not in git; model.onnx sha256 `82f9958d...0e1372`), with every test file and log in `runs/human-v7-1/results/`. Runtime deleted; 549 compute units left on the Google AI plan.
+
+## human-v8-1 (human-v7 1:1, plus 180 policy pairs), 2026-12-21
+
+Tests whether training data where only the rule flips the answer teaches the model to follow a rule that widens a word. Same draw and ratio as human-v7-1, plus `--add data/policy-pairs-v1.jsonl` ([policy-pairs-v1](../data/policy-pairs-v1.md): 180 groups of one text and one question under two rules with opposite answers; 150 train, 20 validation, 10 calibration). Commit `1310666`, `--skip-baseline --epochs 3`, A100 40 GB, 15 minutes of training.
+
+| Held-out test | 0.4.1 | human-v6-1 | human-v7-1 | human-v8-1 |
+| --- | ---: | ---: | ---: | ---: |
+| New test (480) | 90.6% | 89.6% | 90.8% | 90.2% |
+| Fresh test (80) | 92.5% | 91.2% | 91.2% | 91.2% |
+| Original test | 94.2% | 98.1% | 96.2% | 96.2% |
+| Choice test (20) | 90.0% | 80.0% | 90.0% | 90.0% |
+| Spam test (32) | 93.8% | 87.5% | 84.4% | 87.5% |
+| Email test (40) | 85.0% | 87.5% | 92.5% | 92.5% |
+
+**The policy pairs fixed what they aimed at.** All four "a stranger asking for private contact counts as spam under this rule" items, wrong in every human run (p_yes 0.03 to 0.19), are now right (0.55 to 0.82), and their "no" halves stay right. The four spam-test misses left are the opposite kind, false alarms on hard negatives: a member asking moderators to remove spam (0.52), the help account's own repair link the reader asked for (0.84), a printer manual the reader asked for (0.66), and a spam message quoted as evidence (0.76). 0.4.1 got the first three right. So the human data now pulls the model toward "a link or a sales phrase means spam" whatever the context.
+
+| Dataset | Accuracy 0.4.1 / v7-1 / v8-1 | Balanced 0.4.1 / v7-1 / v8-1 | Wrong accepts at 0.9, 0.4.1 / v7-1 / v8-1 |
+| --- | --- | --- | --- |
+| SMS Spam | 95.8% / 99.4% / 97.6% | 97.0% / 98.0% / 97.5% | 5 of 77 / 0 of 64 / 0 of 68 |
+| Rotten Tomatoes | 91.2% / 89.2% / 90.2% | 91.4% / 88.9% / 90.3% | 5 of 204 / 7 of 210 / 3 of 191 |
+| TweetEval offensive | 79.4% / 82.6% / 82.6% | 67.9% / 73.2% / 75.3% | 9 of 44 / 5 of 42 / 8 of 52 |
+
+**Fails the bar** (spam test down 6.3 points, fresh test down 1.3, new test down 0.4), but it is the best human run so far on the public samples taken together, and the first to follow widening rules. Next to try: hard negatives in training, texts that mention, quote, report or answer a request for the very thing the question asks about (a quoted scam, a link someone asked for, a complaint about ads), across families, written without reading the spam test. Model not downloaded (fails the bar); test files and logs in `runs/human-v8-1/results/` on the agent machine (not in git). Runtime deleted.
