@@ -190,6 +190,8 @@ def main():
                         '(specs/retraining-human-data.md)')
     parser.add_argument('--human-ratio', type=float, default=0,
                         help='with --human: keep about this many human rows per synthetic row (1, 3 or 5); 0 keeps all')
+    parser.add_argument('--add', type=Path, action='append', default=[],
+                        help='an extra training file kept whole, e.g. data/policy-pairs-v1.jsonl (may repeat)')
     args = parser.parse_args()
 
     run = ROOT / 'runs' / args.name
@@ -199,7 +201,7 @@ def main():
         run.mkdir(parents=True, exist_ok=True)
         corrections_file = run / 'corrections.records.jsonl'
         corrections_file.write_text(''.join(json.dumps(r, ensure_ascii=False) + '\n' for r in corrections), encoding='utf-8')
-    training_files = TRAINING_DATA + ([corrections_file] if corrections else [])
+    training_files = TRAINING_DATA + ([corrections_file] if corrections else []) + [p.resolve() for p in args.add]
     if args.human:
         run.mkdir(parents=True, exist_ok=True)
         human_file = run / 'human.records.jsonl'
