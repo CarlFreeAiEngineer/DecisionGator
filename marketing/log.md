@@ -36,6 +36,10 @@ One line for every post made and every message sent, newest first, written the s
 
 ## What went out
 
+- 2026-12-22 | agent (free: an upload to a model site) | Hugging Face Space, freeideas/DecisionGator | the try page, running in the visitor's browser | hf-space | https://huggingface.co/spaces/freeideas/DecisionGator | website/hf-space/README.md
+- 2026-12-21 | answer: vince-lam/awesome-local-llms | "I've added DecisionGator under Models for on-device classification"; issue #176 closed, on llmrepos.com after its next refresh | https://github.com/vince-lam/awesome-local-llms/issues/176
+- 2026-12-21 | owner | Reddit, r/coolgithubprojects, u/DecisionGator | link post to GitHub, request 25's title, no body text | untagged (GitHub link) | https://www.reddit.com/r/coolgithubprojects/comments/1yq9grx/ | up on 12-22, score 0, no comments
+- 2026-12-21 | owner | Reddit, r/OpenSourceAI, u/DecisionGator | the same link post | untagged (GitHub link) | https://www.reddit.com/r/OpenSourceAI/comments/1yq9h7k/ | up on 12-22, score 1, no comments
 - 2026-12-21 | agent (free: a list entry) | GitHub, rafska/awesome-local-llm | pull request adding DecisionGator to Large Language Models > Decision | untagged | https://github.com/rafska/awesome-local-llm/pull/544 | posted/2026-12-21-lists-5.md | no answer yet
 - 2026-12-21 | agent (free: a list entry) | GitHub, vince-lam/awesome-local-llms | issue suggesting DecisionGator for llmrepos.com | untagged | https://github.com/vince-lam/awesome-local-llms/issues/176 | posted/2026-12-21-lists-5.md | no answer yet
 - 2026-12-17 | agent (owner's yes, request 15) | Reddit, r/LLMDevs, u/DecisionGator | reply to u/Toemking (confident wrong accepts after a fine-tune) | untagged (GitHub link) | https://www.reddit.com/r/LLMDevs/comments/1yl0w2c/we_finetuned_kev4b_to_beat_jev_on_accuracy_96_vs/19u9mtknadpb4/ | posted/2026-12-17-llmdevs-replies.md

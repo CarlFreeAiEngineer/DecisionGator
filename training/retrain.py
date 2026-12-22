@@ -182,6 +182,8 @@ def main():
     parser.add_argument('--check-only', action='store_true', help='check data/corrections.jsonl and stop')
     parser.add_argument('--epochs', type=int, default=5)
     parser.add_argument('--batch-size', type=int, default=16)
+    parser.add_argument('--gradient-checkpointing', action='store_true',
+                        help='for a GPU under 40 GB: needs much less memory, trains slower, same mathematics')
     parser.add_argument('--device', choices=['cuda', 'mps', 'cpu'])
     parser.add_argument('--base', default=BASE, help='only for testing the script with a smaller model')
     parser.add_argument('--revision', default=REVISION)
@@ -220,8 +222,8 @@ def main():
     if device == 'cuda':
         memory = torch.cuda.get_device_properties(0).total_memory / 2**30
         print(f'GPU: {torch.cuda.get_device_name(0)}, {memory:.0f} GB', flush=True)
-        if memory < 35 and args.base == BASE:
-            print('Warning: the 0.4.1 recipe was run on a 40 GB A100; this GPU may run out of memory.', flush=True)
+        if memory < 35 and args.base == BASE and not args.gradient_checkpointing:
+            print('Warning: the 0.4.1 recipe was run on a 40 GB A100; if this GPU runs out of memory, add --gradient-checkpointing.', flush=True)
     elif args.base == BASE:
         print('Warning: no NVIDIA GPU found. Training the full model this way may take days or run out of memory.', flush=True)
 
@@ -230,7 +232,7 @@ def main():
     pipeline.train(SimpleNamespace(output=str(run / 'checkpoint'), extra_data=extra, data=None, epochs=args.epochs,
                                    batch_size=args.batch_size, learning_rate=1e-5, seed=42, device=device, start=None,
                                    resume=False, base=args.base, revision=args.revision, nli_head=True, template=2,
-                                   gradient_checkpointing=False, fixed_shapes=False))
+                                   gradient_checkpointing=args.gradient_checkpointing, fixed_shapes=False))
     model_id = f'decisiongator-0.4.1-{args.name}'
     pipeline.export(SimpleNamespace(checkpoint=str(run / 'checkpoint/best'), output=str(run / 'float'), model_id=model_id))
     bundle = run / 'model'
