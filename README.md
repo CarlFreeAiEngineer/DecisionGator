@@ -202,7 +202,7 @@ A wrong answer from a closed API is a dead end: you file a ticket and hope. A wr
 
 You need no GPU and no machine-learning expertise to contribute an example; only retraining needs the GPU. You can also retrain privately without sharing your data. A correction is useful evidence, not a guaranteed fix: the test scores show whether it helped without breaking anything else.
 
-We intend to publish releases and training assets, likely on Hugging Face alongside this repository. Our training data is open; that does not mean we possess the upstream pretraining corpus. See [contribution and training details](specs/open-training.md).
+The released model is also [on Hugging Face](https://huggingface.co/freeideas/DecisionGator), with [a page to try it in your browser](https://huggingface.co/spaces/freeideas/DecisionGator). Our training data is open; that does not mean we possess the upstream pretraining corpus. See [contribution and training details](specs/open-training.md).
 
 ## What you can use today
 
