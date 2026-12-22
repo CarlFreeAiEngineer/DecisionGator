@@ -140,3 +140,29 @@ Tests whether training on texts that only quote, report, complain about or answe
 | TweetEval offensive | 79.4% / 82.6% / 83.0% | 67.9% / 75.3% / 74.7% | 9 of 44 / 8 of 52 / 5 of 47 |
 
 **Fails the bar**, by one case in each of two tests: the choice test (17 of 20 against 18) and the fresh test (73 of 80 against 74). It is also worse than 0.4.1 on movie reviews, with 12 confident wrong yeses against 5, which the plan does not allow either.
+
+## human-v10-1 (human-v9-1 plus the choices-v2 records), 2026-12-22
+
+Tests whether the 160 multiple-choice records written for the unreleased 0.4.2 ([choices-v2](../data/choices-v2.md)) win back the choice test. Same command as human-v9-1 plus `--add data/choices-v2.jsonl`, same Colab L4 session, 36 minutes.
+
+| Test | 0.4.1 | human-v9-1 | human-v10-1 |
+| --- | ---: | ---: | ---: |
+| New test (480) | 90.6% | 90.4% | 90.6% |
+| Fresh test (80) | 92.5% | 91.2% | 93.8% |
+| Original test (52) | 94.2% | 96.2% | 90.4% |
+| Choice test (20) | 90.0% | 85.0% | 95.0% |
+| Spam test (32) | 93.8% | 93.8% | 93.8% |
+| Email test (40) | 85.0% | 92.5% | 77.5% |
+| Choices-v2 test (60, short option labels) | not run alone | 71.7% | 96.7% |
+
+| Public sample | Accuracy | Balanced | Wrong accepts at 0.9 |
+| --- | ---: | ---: | ---: |
+| SMS Spam | 98.8% | 98.2% | 1 of 72 |
+| Rotten Tomatoes | 90.2% | 90.5% | 0 of 184 |
+| TweetEval offensive | 82.2% | 78.7% | 17 of 76 |
+
+**Choosing among options is fixed, but it fails the bar** on the original test (2 more mistakes of 52) and the email test (3 more of 40, all "yes" to texts that hold no email address). Offensive tweets get 17 confident wrong yeses, against 9 for 0.4.1.
+
+**Why results swing from run to run.** In human-v8-1, v9-1 and v10-1 alike, the kept model is pass 1 of 3: `pipeline.py` keeps the pass with the lowest validation log loss, and that rises after pass 1 (v9-1: 0.182, 0.233, 0.283) while validation accuracy did not fall in v9-1 (92.6%, 93.1%, 93.6%). Rising log loss with steady accuracy usually means over-confidence, which the temperature fitted afterwards would correct, but the choice is made before that correction. So every run ships a model that has seen the data once, and small changes in the data move single tests by 5 to 15 points. Not yet shown: that a later pass, corrected, is better.
+
+Next: choose the pass by log loss after fitting a temperature on the calibration split, and score every data mix with at least two seeds before calling a difference real. Then, for movie reviews, human-labeled sentiment data (the human mix has none) that shares nothing with Rotten Tomatoes. Models not downloaded (both fail); test files and logs in `runs/human-v9-1/results/` and `runs/human-v10-1/results/` on the agent machine (not in git). Colab session deleted.
