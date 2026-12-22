@@ -117,3 +117,26 @@ Tests whether training data where only the rule flips the answer teaches the mod
 | TweetEval offensive | 79.4% / 82.6% / 82.6% | 67.9% / 73.2% / 75.3% | 9 of 44 / 5 of 42 / 8 of 52 |
 
 **Fails the bar** (spam test down 6.3 points, fresh test down 1.3, new test down 0.4), but it is the best human run so far on the public samples taken together, and the first to follow widening rules. Next to try: hard negatives in training, texts that mention, quote, report or answer a request for the very thing the question asks about (a quoted scam, a link someone asked for, a complaint about ads), across families, written without reading the spam test. Model not downloaded (fails the bar); test files and logs in `runs/human-v8-1/results/` on the agent machine (not in git). Runtime deleted.
+
+## human-v9-1 (human-v8-1 plus 160 hard-negative groups), 2026-12-22
+
+Tests whether training on texts that only quote, report, complain about or answer a request for the thing stops the false alarms of human-v8-1. Same command plus `--add data/hard-negatives-v1.jsonl` ([hard-negatives-v1](../data/hard-negatives-v1.md)), commit `7e2b567`, on a Colab L4 (24 GB; no A100 was free): 19 GB of GPU memory used, 32 minutes for the whole script. A different card than the earlier runs, so tiny differences are not evidence of anything.
+
+| Held-out test | 0.4.1 | human-v7-1 | human-v8-1 | human-v9-1 |
+| --- | ---: | ---: | ---: | ---: |
+| New test (480) | 90.6% | 90.8% | 90.2% | 90.4% |
+| Fresh test (80) | 92.5% | 91.2% | 91.2% | 91.2% |
+| Original test | 94.2% | 96.2% | 96.2% | 96.2% |
+| Choice test (20) | 90.0% | 90.0% | 90.0% | 85.0% |
+| Spam test (32) | 93.8% | 84.4% | 87.5% | 93.8% |
+| Email test (40) | 85.0% | 92.5% | 92.5% | 92.5% |
+
+**The hard negatives fixed what they aimed at.** Three of human-v8-1's four false alarms are gone; the quoted spam message ("Only three discounted seats left!") is still called spam, less surely (0.60, was 0.76). One widening-rule item slipped back (0.20). So 30 of 32, level with 0.4.1.
+
+| Dataset | Accuracy 0.4.1 / v8-1 / v9-1 | Balanced 0.4.1 / v8-1 / v9-1 | Wrong accepts at 0.9, 0.4.1 / v8-1 / v9-1 |
+| --- | --- | --- | --- |
+| SMS Spam | 95.8% / 97.6% / 99.2% | 97.0% / 97.5% / 98.4% | 5 of 77 / 0 of 68 / 0 of 64 |
+| Rotten Tomatoes | 91.2% / 90.2% / 89.8% | 91.4% / 90.3% / 89.5% | 5 of 204 / 3 of 191 / 12 of 233 |
+| TweetEval offensive | 79.4% / 82.6% / 83.0% | 67.9% / 75.3% / 74.7% | 9 of 44 / 8 of 52 / 5 of 47 |
+
+**Fails the bar**, by one case in each of two tests: the choice test (17 of 20 against 18) and the fresh test (73 of 80 against 74). It is also worse than 0.4.1 on movie reviews, with 12 confident wrong yeses against 5, which the plan does not allow either.

@@ -24,7 +24,7 @@ uv run training/retrain.py --check-only
 
 ## 3. Retrain (optional)
 
-You do not need to retrain to contribute examples. To build and test a model with your corrections, open [the retraining notebook](https://colab.research.google.com/github/CarlFreeAiEngineer/DecisionGator/blob/main/colab/retrain.ipynb) on a paid Colab A100, or on a Linux machine with an NVIDIA GPU of 40 GB or more run:
+You do not need to retrain to contribute examples. To build and test a model with your corrections, open [the retraining notebook](https://colab.research.google.com/github/CarlFreeAiEngineer/DecisionGator/blob/main/colab/retrain.ipynb) on a paid Colab A100 or L4, or on a Linux machine with an NVIDIA GPU of 24 GB or more run:
 
 ```text
 uv run training/retrain.py
