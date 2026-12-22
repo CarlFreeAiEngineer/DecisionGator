@@ -254,7 +254,7 @@ ranked = choose_p(message, &quot;Which team should handle this message?&quot;, t
 <h2>When it gives a wrong answer</h2>
 <ol>
 <li>Add one line to <code>data/corrections.jsonl</code> in the repository: the text, the question and the right answer.</li>
-<li>Retrain: run the retraining notebook on a paid Google Colab A100, or <code>uv run training/retrain.py</code> on your own machine with a large NVIDIA GPU. It takes about half an hour. Writing the example needs no GPU; retraining does.</li>
+<li>Retrain: run the retraining notebook on a paid Google Colab A100 or L4, or <code>uv run training/retrain.py</code> on your own machine with a large NVIDIA GPU. It takes about half an hour. Writing the example needs no GPU; retraining does.</li>
 <li>Send the new lines back in a pull request so the next release improves for everyone.</li>
 </ol>
 <p>Details: <a href="https://github.com/CarlFreeAiEngineer/DecisionGator/blob/main/WRONG-ANSWER.md">https://github.com/CarlFreeAiEngineer/DecisionGator/blob/main/WRONG-ANSWER.md</a></p>

@@ -195,7 +195,7 @@ What the table hides:
 A wrong answer from a closed API is a dead end: you file a ticket and hope. A wrong answer here is an improvement you can make yourself:
 
 1. **Write it down.** Add one line to [`data/corrections.jsonl`](data/corrections.jsonl): the text, the question, and the right answer. That is the only file you edit.
-2. **Retrain.** Open [the retraining notebook](https://colab.research.google.com/github/CarlFreeAiEngineer/DecisionGator/blob/main/colab/retrain.ipynb) on a paid Google Colab A100 and run all cells, or run `uv run training/retrain.py` on your own machine with a large NVIDIA GPU. About half an hour later you download a new model, with a table showing every test score next to the released model's.
+2. **Retrain.** Open [the retraining notebook](https://colab.research.google.com/github/CarlFreeAiEngineer/DecisionGator/blob/main/colab/retrain.ipynb) on a paid Google Colab A100 or L4 and run all cells, or run `uv run training/retrain.py` on your own machine with a large NVIDIA GPU. About half an hour later you download a new model, with a table showing every test score next to the released model's.
 3. **Share it.** Send your new lines in a pull request and the next release gets better for everyone.
 
 **Open weights. Open training data. Open recipes.**

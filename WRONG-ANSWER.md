@@ -40,9 +40,9 @@ You can edit the file on GitHub itself: fork the repository, open `data/correcti
 
 ### Retrain on Google Colab
 
-[Open the retraining notebook in Colab](https://colab.research.google.com/github/CarlFreeAiEngineer/DecisionGator/blob/main/colab/retrain.ipynb). Choose an A100 GPU (Runtime → Change runtime type; needs a paid Colab plan), point the notebook at your fork if you made one, and run all cells. It takes about half an hour and ends with a download of `decisiongator-model.zip`.
+[Open the retraining notebook in Colab](https://colab.research.google.com/github/CarlFreeAiEngineer/DecisionGator/blob/main/colab/retrain.ipynb). Choose an A100 GPU, or an L4 when no A100 is free: it also works, about half as fast (Runtime → Change runtime type; needs a paid Colab plan), point the notebook at your fork if you made one, and run all cells. It takes about half an hour and ends with a download of `decisiongator-model.zip`.
 
-Or, on your own Linux machine with an NVIDIA GPU of 40 GB or more:
+Or, on your own Linux machine with an NVIDIA GPU of 24 GB or more:
 
 ```text
 git clone https://github.com/CarlFreeAiEngineer/DecisionGator.git

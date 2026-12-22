@@ -120,7 +120,7 @@ Boolean calls return true when the probability of yes is at least 0.5 by default
 ## When it gives a wrong answer
 
 1. Add one line to `data/corrections.jsonl` in the repository: the text, the question and the right answer.
-2. Retrain: run the retraining notebook on a paid Google Colab A100, or `uv run training/retrain.py` on your own machine with a large NVIDIA GPU. It takes about half an hour. Writing the example needs no GPU; retraining does.
+2. Retrain: run the retraining notebook on a paid Google Colab A100 or L4, or `uv run training/retrain.py` on your own machine with a large NVIDIA GPU. It takes about half an hour. Writing the example needs no GPU; retraining does.
 3. Send the new lines back in a pull request so the next release improves for everyone.
 
 Details: https://github.com/CarlFreeAiEngineer/DecisionGator/blob/main/WRONG-ANSWER.md

@@ -3,7 +3,7 @@
     uv run training/retrain.py
 
 1. Add your examples to data/corrections.jsonl (one per line; see WRONG-ANSWER.md).
-2. Run this on a machine with an NVIDIA GPU of 40 GB or more (a paid Google Colab A100 works;
+2. Run this on a machine with an NVIDIA GPU of 24 GB or more (a paid Google Colab A100 or L4 works;
    colab/retrain.ipynb does everything for you). It takes about half an hour.
 3. Unzip the result into your DecisionGator bundle folder, replacing model.onnx, tokenizer.json
    and manifest.json. The one-file DLL, NuGet package and Java JAR carry the model inside and
@@ -183,7 +183,7 @@ def main():
     parser.add_argument('--epochs', type=int, default=5)
     parser.add_argument('--batch-size', type=int, default=16)
     parser.add_argument('--gradient-checkpointing', action='store_true',
-                        help='for a GPU under 40 GB: needs much less memory, trains slower, same mathematics')
+                        help='for a GPU under 24 GB: needs much less memory, trains slower, same mathematics')
     parser.add_argument('--device', choices=['cuda', 'mps', 'cpu'])
     parser.add_argument('--base', default=BASE, help='only for testing the script with a smaller model')
     parser.add_argument('--revision', default=REVISION)
@@ -222,8 +222,8 @@ def main():
     if device == 'cuda':
         memory = torch.cuda.get_device_properties(0).total_memory / 2**30
         print(f'GPU: {torch.cuda.get_device_name(0)}, {memory:.0f} GB', flush=True)
-        if memory < 35 and args.base == BASE and not args.gradient_checkpointing:
-            print('Warning: the 0.4.1 recipe was run on a 40 GB A100; if this GPU runs out of memory, add --gradient-checkpointing.', flush=True)
+        if memory < 20 and args.base == BASE and not args.gradient_checkpointing:
+            print('Warning: this recipe used 19 GB on a 24 GB L4; if this GPU runs out of memory, add --gradient-checkpointing.', flush=True)
     elif args.base == BASE:
         print('Warning: no NVIDIA GPU found. Training the full model this way may take days or run out of memory.', flush=True)
 
