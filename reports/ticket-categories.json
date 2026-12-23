@@ -1,0 +1,1265 @@
+{
+ "question": "What does the customer want?",
+ "options": {
+  "freeze_account": "to freeze their bank account",
+  "routing": "to know the bank's routing number",
+  "pin_change": "to change or reset their PIN",
+  "bill_due": "to know when a bill is due",
+  "pay_bill": "to pay a bill",
+  "account_blocked": "to know why their account is blocked or on hold",
+  "interest_rate": "to know an interest rate",
+  "min_payment": "to know the minimum payment on a bill",
+  "bill_balance": "to know how much a bill is",
+  "transfer": "to move money from one account to another",
+  "order_checks": "to order new checks",
+  "balance": "to know how much money is in their account",
+  "spending_history": "to know how much they spent on something",
+  "transactions": "to see their recent transactions",
+  "report_fraud": "to report fraud on their card or account"
+ },
+ "baseline_test_messages": 150,
+ "baseline": [
+  {
+   "examples_per_category": 5,
+   "accuracy_mean": 0.764,
+   "accuracy_min": 0.7466666666666667,
+   "accuracy_max": 0.8,
+   "ms_per_message": 1.076461146666361
+  },
+  {
+   "examples_per_category": 10,
+   "accuracy_mean": 0.8266666666666667,
+   "accuracy_min": 0.8,
+   "accuracy_max": 0.8533333333333334,
+   "ms_per_message": 1.3695456733330502
+  },
+  {
+   "examples_per_category": 20,
+   "accuracy_mean": 0.8653333333333333,
+   "accuracy_min": 0.8266666666666667,
+   "accuracy_max": 0.8933333333333333,
+   "ms_per_message": 1.3051026866666384
+  },
+  {
+   "examples_per_category": 50,
+   "accuracy_mean": 0.9,
+   "accuracy_min": 0.8733333333333333,
+   "accuracy_max": 0.9333333333333333,
+   "ms_per_message": 1.3522849866664426
+  },
+  {
+   "examples_per_category": 100,
+   "accuracy_mean": 0.9133333333333333,
+   "accuracy_min": 0.9133333333333333,
+   "accuracy_max": 0.9133333333333333,
+   "ms_per_message": 1.3152970266666368
+  }
+ ],
+ "decisiongator": {
+  "messages": 150,
+  "answers": [
+   {
+    "text": "i need to lock my account right now!",
+    "right": "freeze_account",
+    "answer": "freeze_account",
+    "p": 0.9981251647446794,
+    "second": "pin_change",
+    "seconds": 1.0105585009999913
+   },
+   {
+    "text": "can you freeze my bank account",
+    "right": "freeze_account",
+    "answer": "freeze_account",
+    "p": 0.9967347547042813,
+    "second": "account_blocked",
+    "seconds": 0.9481473509999887
+   },
+   {
+    "text": "i want my account locked out",
+    "right": "freeze_account",
+    "answer": "freeze_account",
+    "p": 0.9946312748305335,
+    "second": "pin_change",
+    "seconds": 0.9421588019999945
+   },
+   {
+    "text": "i need my bank account frozen",
+    "right": "freeze_account",
+    "answer": "freeze_account",
+    "p": 0.9990225007438297,
+    "second": "account_blocked",
+    "seconds": 0.9466013250000742
+   },
+   {
+    "text": "please allow my account to freeze",
+    "right": "freeze_account",
+    "answer": "freeze_account",
+    "p": 0.9899761667625795,
+    "second": "balance",
+    "seconds": 0.9681367620000856
+   },
+   {
+    "text": "please put a stop on my bank account",
+    "right": "freeze_account",
+    "answer": "freeze_account",
+    "p": 0.9994230304336873,
+    "second": "account_blocked",
+    "seconds": 1.0252540569999837
+   },
+   {
+    "text": "could you please put a stop on my bank account",
+    "right": "freeze_account",
+    "answer": "freeze_account",
+    "p": 0.9994605579058434,
+    "second": "spending_history",
+    "seconds": 1.1953842359999953
+   },
+   {
+    "text": "block my american saving bank for now",
+    "right": "freeze_account",
+    "answer": "freeze_account",
+    "p": 0.9991578508110205,
+    "second": "account_blocked",
+    "seconds": 1.0467741449999721
+   },
+   {
+    "text": "would you be able to freeze my bank account",
+    "right": "freeze_account",
+    "answer": "freeze_account",
+    "p": 0.994695048269729,
+    "second": "account_blocked",
+    "seconds": 0.9981246910000436
+   },
+   {
+    "text": "are you able to put a stop on my bank account",
+    "right": "freeze_account",
+    "answer": "freeze_account",
+    "p": 0.9971163706546214,
+    "second": "account_blocked",
+    "seconds": 1.0296758050000108
+   },
+   {
+    "text": "tell me my routing number at my bank, community trust",
+    "right": "routing",
+    "answer": "routing",
+    "p": 0.9996993879534949,
+    "second": "interest_rate",
+    "seconds": 1.0399527649999527
+   },
+   {
+    "text": "what is my routing number to my checking account at bb&t bankj",
+    "right": "routing",
+    "answer": "routing",
+    "p": 0.999600200620042,
+    "second": "spending_history",
+    "seconds": 1.1195746320000808
+   },
+   {
+    "text": "where do i go if i am seeking the routing number of dallas capital",
+    "right": "routing",
+    "answer": "routing",
+    "p": 0.99788370678809,
+    "second": "transactions",
+    "seconds": 1.086338742999942
+   },
+   {
+    "text": "i want to know what my routing number is",
+    "right": "routing",
+    "answer": "routing",
+    "p": 0.9995508640147543,
+    "second": "pin_change",
+    "seconds": 0.9992655309999918
+   },
+   {
+    "text": "what's my routing number",
+    "right": "routing",
+    "answer": "routing",
+    "p": 0.9991131883757868,
+    "second": "transfer",
+    "seconds": 0.9452382959999568
+   },
+   {
+    "text": "where can i find my routing number",
+    "right": "routing",
+    "answer": "routing",
+    "p": 0.9992835413414322,
+    "second": "spending_history",
+    "seconds": 0.9590052400000104
+   },
+   {
+    "text": "can you tell me the routing number to pnc",
+    "right": "routing",
+    "answer": "routing",
+    "p": 0.9662884664038225,
+    "second": "transfer",
+    "seconds": 1.0067965429999504
+   },
+   {
+    "text": "what is the location that td bank has their routing number listed",
+    "right": "routing",
+    "answer": "routing",
+    "p": 0.9859572820725568,
+    "second": "order_checks",
+    "seconds": 1.1244142350000175
+   },
+   {
+    "text": "where's the routing number for wells fargo",
+    "right": "routing",
+    "answer": "routing",
+    "p": 0.9994150970292501,
+    "second": "transfer",
+    "seconds": 1.050202010000021
+   },
+   {
+    "text": "what is the routing number of my checking account at first national bankj",
+    "right": "routing",
+    "answer": "routing",
+    "p": 0.9995560057637923,
+    "second": "min_payment",
+    "seconds": 1.1167588780000415
+   },
+   {
+    "text": "what's the pin number for my checking account",
+    "right": "pin_change",
+    "answer": "transfer",
+    "p": 0.4157377437369166,
+    "second": "pin_change",
+    "seconds": 1.0705690700000332
+   },
+   {
+    "text": "make 1234 a new pin for my savings account",
+    "right": "pin_change",
+    "answer": "pin_change",
+    "p": 0.9995654613695074,
+    "second": "bill_due",
+    "seconds": 1.072097605999943
+   },
+   {
+    "text": "i would like to change the name on my credit card account",
+    "right": "pin_change",
+    "answer": "pin_change",
+    "p": 0.15258733895078228,
+    "second": "order_checks",
+    "seconds": 1.053539838000006
+   },
+   {
+    "text": "what exactly is my pin",
+    "right": "pin_change",
+    "answer": "transactions",
+    "p": 0.18287862450186168,
+    "second": "order_checks",
+    "seconds": 0.9344448109999348
+   },
+   {
+    "text": "alter the pin on my savings account to be 1234",
+    "right": "pin_change",
+    "answer": "pin_change",
+    "p": 0.9993747651398234,
+    "second": "report_fraud",
+    "seconds": 1.0245283699999845
+   },
+   {
+    "text": "i need the pin number for my checking account",
+    "right": "pin_change",
+    "answer": "transfer",
+    "p": 0.35175232439994825,
+    "second": "pay_bill",
+    "seconds": 0.996868309999968
+   },
+   {
+    "text": "go my to checking account and switch my pin to 1234",
+    "right": "pin_change",
+    "answer": "pin_change",
+    "p": 0.99920532689639,
+    "second": "transfer",
+    "seconds": 1.0458581990000084
+   },
+   {
+    "text": "access my checking account and update my pin to 1234",
+    "right": "pin_change",
+    "answer": "pin_change",
+    "p": 0.999081755212073,
+    "second": "balance",
+    "seconds": 1.034278979000078
+   },
+   {
+    "text": "change the pin on my savings account to 1234",
+    "right": "pin_change",
+    "answer": "pin_change",
+    "p": 0.9995135305869448,
+    "second": "report_fraud",
+    "seconds": 1.0146818069999881
+   },
+   {
+    "text": "can you make 1234 the pin for my savings account",
+    "right": "pin_change",
+    "answer": "pin_change",
+    "p": 0.6889458352760549,
+    "second": "order_checks",
+    "seconds": 1.0356199819999574
+   },
+   {
+    "text": "how do i locate the due date for my bug bill",
+    "right": "bill_due",
+    "answer": "bill_due",
+    "p": 0.9991459610114927,
+    "second": "spending_history",
+    "seconds": 1.029278422999937
+   },
+   {
+    "text": "i need to know where my due date is for my lawn bill",
+    "right": "bill_due",
+    "answer": "bill_due",
+    "p": 0.9993777649419548,
+    "second": "min_payment",
+    "seconds": 1.1248460799999975
+   },
+   {
+    "text": "is the bill due",
+    "right": "bill_due",
+    "answer": "bill_due",
+    "p": 0.9597454870622483,
+    "second": "bill_balance",
+    "seconds": 0.975780775999965
+   },
+   {
+    "text": "i need to know when my water bill is due",
+    "right": "bill_due",
+    "answer": "bill_due",
+    "p": 0.9961855155090025,
+    "second": "bill_balance",
+    "seconds": 1.0332368809999934
+   },
+   {
+    "text": "how long until my water bill is due",
+    "right": "bill_due",
+    "answer": "bill_due",
+    "p": 0.9990020960767673,
+    "second": "bill_balance",
+    "seconds": 1.0105841789999204
+   },
+   {
+    "text": "where can i see the due date for auto loan bill",
+    "right": "bill_due",
+    "answer": "bill_due",
+    "p": 0.9987391063630073,
+    "second": "bill_balance",
+    "seconds": 1.0759188399999857
+   },
+   {
+    "text": "what's the latest i can pay my cellular bill",
+    "right": "bill_due",
+    "answer": "pay_bill",
+    "p": 0.9681479467853199,
+    "second": "min_payment",
+    "seconds": 1.04337434699994
+   },
+   {
+    "text": "what day of the month do i have to pay my mortgage",
+    "right": "bill_due",
+    "answer": "bill_due",
+    "p": 0.8784182437895066,
+    "second": "pay_bill",
+    "seconds": 1.0564040259999956
+   },
+   {
+    "text": "tell me when my water bill is due",
+    "right": "bill_due",
+    "answer": "bill_due",
+    "p": 0.9866388211579923,
+    "second": "bill_balance",
+    "seconds": 0.9878856839999344
+   },
+   {
+    "text": "what's the ultimate day for me to pay the internet bill",
+    "right": "bill_due",
+    "answer": "pay_bill",
+    "p": 0.9471758127418163,
+    "second": "bill_due",
+    "seconds": 1.0727669530000412
+   },
+   {
+    "text": "pay my light bill",
+    "right": "pay_bill",
+    "answer": "pay_bill",
+    "p": 0.9948234481257745,
+    "second": "spending_history",
+    "seconds": 0.9224637559999564
+   },
+   {
+    "text": "can you help me pay my electricity bill",
+    "right": "pay_bill",
+    "answer": "pay_bill",
+    "p": 0.9959009517877843,
+    "second": "spending_history",
+    "seconds": 0.9825357990000612
+   },
+   {
+    "text": "charge my internet bill to the corporate account",
+    "right": "pay_bill",
+    "answer": "pay_bill",
+    "p": 0.8863948351735391,
+    "second": "transfer",
+    "seconds": 0.9803532170000153
+   },
+   {
+    "text": "i am going to need help paying my rent bill",
+    "right": "pay_bill",
+    "answer": "pay_bill",
+    "p": 0.9922120209880883,
+    "second": "transfer",
+    "seconds": 1.0135360680000076
+   },
+   {
+    "text": "i need a hand getting this gas bill paid",
+    "right": "pay_bill",
+    "answer": "pay_bill",
+    "p": 0.998985226234918,
+    "second": "min_payment",
+    "seconds": 0.9934504469999865
+   },
+   {
+    "text": "i have a car payment that needs to be paid",
+    "right": "pay_bill",
+    "answer": "pay_bill",
+    "p": 0.98476795101673,
+    "second": "transfer",
+    "seconds": 1.053269357999966
+   },
+   {
+    "text": "please pay my sprint bill using my bank of america checking account",
+    "right": "pay_bill",
+    "answer": "pay_bill",
+    "p": 0.9524994949171799,
+    "second": "transfer",
+    "seconds": 1.0785961459999953
+   },
+   {
+    "text": "i want to pay my bill",
+    "right": "pay_bill",
+    "answer": "pay_bill",
+    "p": 0.996815968690141,
+    "second": "spending_history",
+    "seconds": 0.9528669160000618
+   },
+   {
+    "text": "pay my utility bill from my bank account",
+    "right": "pay_bill",
+    "answer": "pay_bill",
+    "p": 0.975396148751573,
+    "second": "transfer",
+    "seconds": 1.0032955770000171
+   },
+   {
+    "text": "i want to pay my electric bill, can you do it for me",
+    "right": "pay_bill",
+    "answer": "pay_bill",
+    "p": 0.9962881492432156,
+    "second": "transfer",
+    "seconds": 1.1606491549999873
+   },
+   {
+    "text": "is there a problem with my account, it appears to be blocked",
+    "right": "account_blocked",
+    "answer": "account_blocked",
+    "p": 0.9520851776931044,
+    "second": "report_fraud",
+    "seconds": 1.0694051699999818
+   },
+   {
+    "text": "check to see why us bank placed a hold on my account",
+    "right": "account_blocked",
+    "answer": "account_blocked",
+    "p": 0.9990240411253027,
+    "second": "transactions",
+    "seconds": 1.0473773180000308
+   },
+   {
+    "text": "is there a reason you put a hold on my chase account",
+    "right": "account_blocked",
+    "answer": "account_blocked",
+    "p": 0.9988410666364821,
+    "second": "routing",
+    "seconds": 1.0486152129999482
+   },
+   {
+    "text": "why is there a delay on my checking account",
+    "right": "account_blocked",
+    "answer": "account_blocked",
+    "p": 0.8526126204097836,
+    "second": "balance",
+    "seconds": 0.9928338869999607
+   },
+   {
+    "text": "why is there a stop on my deposit account",
+    "right": "account_blocked",
+    "answer": "account_blocked",
+    "p": 0.9969504447096948,
+    "second": "spending_history",
+    "seconds": 1.007836903999987
+   },
+   {
+    "text": "what is up with my account, why is it blocked",
+    "right": "account_blocked",
+    "answer": "account_blocked",
+    "p": 0.9991685289916914,
+    "second": "report_fraud",
+    "seconds": 1.0281788139999435
+   },
+   {
+    "text": "can you check what the problem with my account is, it seems to b e blocked",
+    "right": "account_blocked",
+    "answer": "account_blocked",
+    "p": 0.9990544031676711,
+    "second": "report_fraud",
+    "seconds": 1.138220457999978
+   },
+   {
+    "text": "how do i unlock my bank account",
+    "right": "account_blocked",
+    "answer": "pin_change",
+    "p": 0.29595322414698466,
+    "second": "balance",
+    "seconds": 0.9589749250000068
+   },
+   {
+    "text": "why does us bank have a hold on my account",
+    "right": "account_blocked",
+    "answer": "account_blocked",
+    "p": 0.9986304363551485,
+    "second": "transfer",
+    "seconds": 1.0226043170000594
+   },
+   {
+    "text": "reasons that us bank would place a hold on my account",
+    "right": "account_blocked",
+    "answer": "account_blocked",
+    "p": 0.9965529975863181,
+    "second": "report_fraud",
+    "seconds": 1.0794012269999484
+   },
+   {
+    "text": "i want the interest rate for my checking account",
+    "right": "interest_rate",
+    "answer": "interest_rate",
+    "p": 0.9992662802224088,
+    "second": "bill_balance",
+    "seconds": 1.122142791999977
+   },
+   {
+    "text": "what amount of interest does my checking account at chase earn",
+    "right": "interest_rate",
+    "answer": "interest_rate",
+    "p": 0.9987864374477096,
+    "second": "spending_history",
+    "seconds": 1.157552097000007
+   },
+   {
+    "text": "tell me the interest for my savings account",
+    "right": "interest_rate",
+    "answer": "interest_rate",
+    "p": 0.9995414767322119,
+    "second": "spending_history",
+    "seconds": 1.028797250000025
+   },
+   {
+    "text": "how do i find the interest rate for my checking account",
+    "right": "interest_rate",
+    "answer": "interest_rate",
+    "p": 0.9994596409314823,
+    "second": "bill_balance",
+    "seconds": 1.0876555979999694
+   },
+   {
+    "text": "what interest rate does my checking account come with",
+    "right": "interest_rate",
+    "answer": "interest_rate",
+    "p": 0.9991470563125667,
+    "second": "bill_balance",
+    "seconds": 1.0014301429999932
+   },
+   {
+    "text": "what's the interest rate on my savings account",
+    "right": "interest_rate",
+    "answer": "interest_rate",
+    "p": 0.9994241443693,
+    "second": "bill_balance",
+    "seconds": 1.0179604460000746
+   },
+   {
+    "text": "what's my checking account yielding in interest",
+    "right": "interest_rate",
+    "answer": "interest_rate",
+    "p": 0.9985658449629042,
+    "second": "spending_history",
+    "seconds": 1.008862324000006
+   },
+   {
+    "text": "what's my savings account interest rate",
+    "right": "interest_rate",
+    "answer": "interest_rate",
+    "p": 0.9995719685161488,
+    "second": "min_payment",
+    "seconds": 0.9955728720000252
+   },
+   {
+    "text": "what interest rate am i getting from citrix",
+    "right": "interest_rate",
+    "answer": "interest_rate",
+    "p": 0.9993957830661558,
+    "second": "bill_balance",
+    "seconds": 0.9975951820000546
+   },
+   {
+    "text": "what amount of interest does my checking account earn",
+    "right": "interest_rate",
+    "answer": "interest_rate",
+    "p": 0.9987671882233777,
+    "second": "spending_history",
+    "seconds": 0.9935420709999789
+   },
+   {
+    "text": "what's the minimum payment",
+    "right": "min_payment",
+    "answer": "min_payment",
+    "p": 0.9639351823553882,
+    "second": "bill_balance",
+    "seconds": 0.9472677899999553
+   },
+   {
+    "text": "what's the least i can pay this month",
+    "right": "min_payment",
+    "answer": "min_payment",
+    "p": 0.5840666299997433,
+    "second": "pay_bill",
+    "seconds": 1.0185781090000319
+   },
+   {
+    "text": "what is the minimum i can pay on my phone bill",
+    "right": "min_payment",
+    "answer": "min_payment",
+    "p": 0.9809940654726649,
+    "second": "pay_bill",
+    "seconds": 1.0383659620000572
+   },
+   {
+    "text": "i must pay verizon what minimum amount on my bill",
+    "right": "min_payment",
+    "answer": "min_payment",
+    "p": 0.7695995247703101,
+    "second": "pay_bill",
+    "seconds": 1.0580118139999968
+   },
+   {
+    "text": "what is the lowest amount i can pay for my car bill",
+    "right": "min_payment",
+    "answer": "min_payment",
+    "p": 0.9051751132510821,
+    "second": "pay_bill",
+    "seconds": 1.0872905139999602
+   },
+   {
+    "text": "what is the lowest amount i can pay for my insurance bill",
+    "right": "min_payment",
+    "answer": "min_payment",
+    "p": 0.9050281336486035,
+    "second": "pay_bill",
+    "seconds": 1.1869714079999767
+   },
+   {
+    "text": "what is the minimum amount i can pay on my gas bill",
+    "right": "min_payment",
+    "answer": "min_payment",
+    "p": 0.9671190186730384,
+    "second": "bill_balance",
+    "seconds": 1.1068414979999943
+   },
+   {
+    "text": "what is the minimum payable amount for my rent bill this month",
+    "right": "min_payment",
+    "answer": "min_payment",
+    "p": 0.684801733793191,
+    "second": "pay_bill",
+    "seconds": 1.1038998660000061
+   },
+   {
+    "text": "what must i pay, at a minimum, on my verizon bill",
+    "right": "min_payment",
+    "answer": "min_payment",
+    "p": 0.573298127546226,
+    "second": "bill_balance",
+    "seconds": 1.1280222579999872
+   },
+   {
+    "text": "what is the minimum i can pay on my heating bill",
+    "right": "min_payment",
+    "answer": "min_payment",
+    "p": 0.9730837750080046,
+    "second": "pay_bill",
+    "seconds": 1.027715986999965
+   },
+   {
+    "text": "what are my total bills this month",
+    "right": "bill_balance",
+    "answer": "spending_history",
+    "p": 0.5019726370215859,
+    "second": "bill_balance",
+    "seconds": 0.9657039589999385
+   },
+   {
+    "text": "how much are my rent and cable",
+    "right": "bill_balance",
+    "answer": "bill_balance",
+    "p": 0.5147015495401576,
+    "second": "spending_history",
+    "seconds": 0.9719308469999532
+   },
+   {
+    "text": "how expensive is my internet",
+    "right": "bill_balance",
+    "answer": "bill_balance",
+    "p": 0.6209915911816771,
+    "second": "spending_history",
+    "seconds": 0.9317161179999403
+   },
+   {
+    "text": "how much is due for my water bill",
+    "right": "bill_balance",
+    "answer": "bill_balance",
+    "p": 0.7431876325558286,
+    "second": "min_payment",
+    "seconds": 0.983999295999979
+   },
+   {
+    "text": "is the phone bill the same as last month",
+    "right": "bill_balance",
+    "answer": "spending_history",
+    "p": 0.7942073653426518,
+    "second": "bill_balance",
+    "seconds": 0.9970231710000235
+   },
+   {
+    "text": "tell me my water bill please",
+    "right": "bill_balance",
+    "answer": "spending_history",
+    "p": 0.5208978280981459,
+    "second": "bill_balance",
+    "seconds": 0.9490304260000357
+   },
+   {
+    "text": "what are my bills this month",
+    "right": "bill_balance",
+    "answer": "bill_balance",
+    "p": 0.5223604964099825,
+    "second": "spending_history",
+    "seconds": 0.9488455749999503
+   },
+   {
+    "text": "what would you say my gas and phone bills are at",
+    "right": "bill_balance",
+    "answer": "spending_history",
+    "p": 0.5286414922805215,
+    "second": "bill_balance",
+    "seconds": 1.0621271600000455
+   },
+   {
+    "text": "how much do you think my rent and electric bills are",
+    "right": "bill_balance",
+    "answer": "bill_balance",
+    "p": 0.5032393849979943,
+    "second": "spending_history",
+    "seconds": 1.0722855449999997
+   },
+   {
+    "text": "i think i owe about 100 left on my bills, am i forgetting anything",
+    "right": "bill_balance",
+    "answer": "bill_balance",
+    "p": 0.5748132589451133,
+    "second": "spending_history",
+    "seconds": 1.121503950000033
+   },
+   {
+    "text": "transfer ninety dollars between glacier checking and farmers accounts, please",
+    "right": "transfer",
+    "answer": "transfer",
+    "p": 0.9995988130733492,
+    "second": "pay_bill",
+    "seconds": 1.0644826280000643
+   },
+   {
+    "text": "help me transfer $100 from my checking to saving account",
+    "right": "transfer",
+    "answer": "transfer",
+    "p": 0.9996307200412267,
+    "second": "interest_rate",
+    "seconds": 1.108753782000008
+   },
+   {
+    "text": "how much money can i transfer today",
+    "right": "transfer",
+    "answer": "transfer",
+    "p": 0.9994980727143543,
+    "second": "pay_bill",
+    "seconds": 0.9747184830000606
+   },
+   {
+    "text": "can i make a transfer between my accounts",
+    "right": "transfer",
+    "answer": "transfer",
+    "p": 0.999622995288122,
+    "second": "pay_bill",
+    "seconds": 0.9931153420000101
+   },
+   {
+    "text": "i need to make a transfer of my money",
+    "right": "transfer",
+    "answer": "transfer",
+    "p": 0.9994768310323139,
+    "second": "routing",
+    "seconds": 1.003373388
+   },
+   {
+    "text": "i would like to distribute some money between my accounts",
+    "right": "transfer",
+    "answer": "transfer",
+    "p": 0.9996295992349677,
+    "second": "routing",
+    "seconds": 1.0239645620000601
+   },
+   {
+    "text": "please move $100 from my checking to saving account",
+    "right": "transfer",
+    "answer": "transfer",
+    "p": 0.9996928293756995,
+    "second": "balance",
+    "seconds": 1.026946501999987
+   },
+   {
+    "text": "transfer seventeen dollars from rbs to woodforest account, please",
+    "right": "transfer",
+    "answer": "transfer",
+    "p": 0.9989493513499843,
+    "second": "pay_bill",
+    "seconds": 1.0709764910000104
+   },
+   {
+    "text": "i would like assistance moving money from one account to another",
+    "right": "transfer",
+    "answer": "transfer",
+    "p": 0.999495562951527,
+    "second": "pay_bill",
+    "seconds": 1.0397601280000117
+   },
+   {
+    "text": "transfer seventy dollars between national and citizens accounts",
+    "right": "transfer",
+    "answer": "transfer",
+    "p": 0.9993429201739399,
+    "second": "spending_history",
+    "seconds": 0.9882125319999204
+   },
+   {
+    "text": "what do i do to order new checkbooks for my well's fargo account",
+    "right": "order_checks",
+    "answer": "order_checks",
+    "p": 0.9994465049292736,
+    "second": "routing",
+    "seconds": 1.1450743200000488
+   },
+   {
+    "text": "how do i order some more checks for my bank of the west account",
+    "right": "order_checks",
+    "answer": "order_checks",
+    "p": 0.9996563285737708,
+    "second": "routing",
+    "seconds": 1.1225087799999756
+   },
+   {
+    "text": "do you know how i order more checks for my well's fargo account",
+    "right": "order_checks",
+    "answer": "order_checks",
+    "p": 0.9996284203784856,
+    "second": "report_fraud",
+    "seconds": 1.1493902369999205
+   },
+   {
+    "text": "can i get some more checkbooks sent to me, please",
+    "right": "order_checks",
+    "answer": "order_checks",
+    "p": 0.9995742378761219,
+    "second": "bill_balance",
+    "seconds": 1.0752708150000672
+   },
+   {
+    "text": "where do i go to order more checks for my well's fargo account",
+    "right": "order_checks",
+    "answer": "order_checks",
+    "p": 0.9996072275130854,
+    "second": "spending_history",
+    "seconds": 1.176558784000008
+   },
+   {
+    "text": "can you overnight me a few checkbooks",
+    "right": "order_checks",
+    "answer": "order_checks",
+    "p": 0.9519399783995803,
+    "second": "pay_bill",
+    "seconds": 1.0230626320000056
+   },
+   {
+    "text": "how do i order some checkbooks for my chase account",
+    "right": "order_checks",
+    "answer": "order_checks",
+    "p": 0.9991070668931743,
+    "second": "bill_balance",
+    "seconds": 1.0324560549998978
+   },
+   {
+    "text": "may i order more checks for my well's fargo account",
+    "right": "order_checks",
+    "answer": "order_checks",
+    "p": 0.997540372046957,
+    "second": "spending_history",
+    "seconds": 1.0738588479999862
+   },
+   {
+    "text": "i'm out of all my checks can i get some new ones",
+    "right": "order_checks",
+    "answer": "order_checks",
+    "p": 0.999739952952378,
+    "second": "min_payment",
+    "seconds": 1.0832562660000349
+   },
+   {
+    "text": "could i get some more checkbooks sent to me",
+    "right": "order_checks",
+    "answer": "order_checks",
+    "p": 0.9996116833549311,
+    "second": "bill_balance",
+    "seconds": 1.0183390979999558
+   },
+   {
+    "text": "what's my current bank account total",
+    "right": "balance",
+    "answer": "balance",
+    "p": 0.5398114878178629,
+    "second": "spending_history",
+    "seconds": 0.9905964150000273
+   },
+   {
+    "text": "i want some nike's, is there enough in my wells fargo account",
+    "right": "balance",
+    "answer": "balance",
+    "p": 0.48588921106143185,
+    "second": "order_checks",
+    "seconds": 1.152675562000013
+   },
+   {
+    "text": "how much money is there in my bank accounts",
+    "right": "balance",
+    "answer": "balance",
+    "p": 0.9994549360855919,
+    "second": "interest_rate",
+    "seconds": 0.9978302920000033
+   },
+   {
+    "text": "whats the combined total of the money inside my bank accounts",
+    "right": "balance",
+    "answer": "balance",
+    "p": 0.999350837493006,
+    "second": "transactions",
+    "seconds": 1.0428340079999998
+   },
+   {
+    "text": "would you tell me my bank balance",
+    "right": "balance",
+    "answer": "balance",
+    "p": 0.9102853415855024,
+    "second": "bill_balance",
+    "seconds": 0.9644873490000236
+   },
+   {
+    "text": "tell me the current account balance",
+    "right": "balance",
+    "answer": "balance",
+    "p": 0.4406901953278799,
+    "second": "bill_balance",
+    "seconds": 1.0094105500000978
+   },
+   {
+    "text": "how much cash do i have in my various bank accounts",
+    "right": "balance",
+    "answer": "balance",
+    "p": 0.9995163553287295,
+    "second": "interest_rate",
+    "seconds": 1.119772242999943
+   },
+   {
+    "text": "whats my bank accounts look like",
+    "right": "balance",
+    "answer": "balance",
+    "p": 0.826318874037735,
+    "second": "interest_rate",
+    "seconds": 1.084350676999975
+   },
+   {
+    "text": "what's the balance in my bank accounts",
+    "right": "balance",
+    "answer": "balance",
+    "p": 0.9992531290791352,
+    "second": "bill_balance",
+    "seconds": 1.074067011000011
+   },
+   {
+    "text": "is there enough in my wells fargo account to buy some nike's",
+    "right": "balance",
+    "answer": "balance",
+    "p": 0.9922602603850218,
+    "second": "bill_balance",
+    "seconds": 1.1717547260000174
+   },
+   {
+    "text": "what's the total i've spent on shoes this month",
+    "right": "spending_history",
+    "answer": "spending_history",
+    "p": 0.5333116898435581,
+    "second": "bill_balance",
+    "seconds": 1.0662314400000241
+   },
+   {
+    "text": "how much have i spent on video games recently",
+    "right": "spending_history",
+    "answer": "spending_history",
+    "p": 0.4897351002369815,
+    "second": "transactions",
+    "seconds": 0.991464446000009
+   },
+   {
+    "text": "what did i spend on beer last month",
+    "right": "spending_history",
+    "answer": "spending_history",
+    "p": 0.7453118016940059,
+    "second": "transactions",
+    "seconds": 0.9774570870000616
+   },
+   {
+    "text": "what is the total amount i spent last week",
+    "right": "spending_history",
+    "answer": "spending_history",
+    "p": 0.49497199694442606,
+    "second": "bill_balance",
+    "seconds": 0.9961373670000739
+   },
+   {
+    "text": "do i spend too much on beer",
+    "right": "spending_history",
+    "answer": "spending_history",
+    "p": 0.9305085485287157,
+    "second": "transactions",
+    "seconds": 0.9716012459999774
+   },
+   {
+    "text": "have i gone over my entertainment budget",
+    "right": "spending_history",
+    "answer": "spending_history",
+    "p": 0.771943021196186,
+    "second": "bill_balance",
+    "seconds": 0.971557612999959
+   },
+   {
+    "text": "looking at this week only, have i overspent on hoagies",
+    "right": "spending_history",
+    "answer": "spending_history",
+    "p": 0.6824743079631851,
+    "second": "transactions",
+    "seconds": 1.0902122499999223
+   },
+   {
+    "text": "how much have i spent on tires this month",
+    "right": "spending_history",
+    "answer": "spending_history",
+    "p": 0.5372166760871386,
+    "second": "bill_balance",
+    "seconds": 0.9996418399999811
+   },
+   {
+    "text": "how much money have i spent on fast food lately",
+    "right": "spending_history",
+    "answer": "spending_history",
+    "p": 0.515945899833173,
+    "second": "bill_balance",
+    "seconds": 1.021796180000024
+   },
+   {
+    "text": "tell me how much money i've spent on fast food in the past week",
+    "right": "spending_history",
+    "answer": "spending_history",
+    "p": 0.4699181776940307,
+    "second": "bill_balance",
+    "seconds": 1.2264328759999898
+   },
+   {
+    "text": "what have i spent things on",
+    "right": "transactions",
+    "answer": "transactions",
+    "p": 0.575616964283792,
+    "second": "spending_history",
+    "seconds": 1.0235662110000021
+   },
+   {
+    "text": "show my transactions",
+    "right": "transactions",
+    "answer": "transactions",
+    "p": 0.5434857161649405,
+    "second": "spending_history",
+    "seconds": 0.993391900000006
+   },
+   {
+    "text": "what is the last transaction on my visa card",
+    "right": "transactions",
+    "answer": "spending_history",
+    "p": 0.530246799577595,
+    "second": "transactions",
+    "seconds": 1.1180378000000246
+   },
+   {
+    "text": "how many transactions do i have on flower shops from last wednesday between 2pm and 7pm",
+    "right": "transactions",
+    "answer": "transactions",
+    "p": 0.9982895505439521,
+    "second": "spending_history",
+    "seconds": 1.2686763890000066
+   },
+   {
+    "text": "how much have i spent on my debit card this month",
+    "right": "transactions",
+    "answer": "spending_history",
+    "p": 0.4565262780499806,
+    "second": "bill_balance",
+    "seconds": 1.116142114000013
+   },
+   {
+    "text": "show what i have spent things on",
+    "right": "transactions",
+    "answer": "spending_history",
+    "p": 0.5733534225487323,
+    "second": "transactions",
+    "seconds": 1.0431828140000334
+   },
+   {
+    "text": "how much did i spend on my most recent transaction",
+    "right": "transactions",
+    "answer": "spending_history",
+    "p": 0.5289028164706138,
+    "second": "bill_balance",
+    "seconds": 1.1154235640000252
+   },
+   {
+    "text": "when did i last make a purchase",
+    "right": "transactions",
+    "answer": "transactions",
+    "p": 0.9143770889436486,
+    "second": "spending_history",
+    "seconds": 1.1129816609999352
+   },
+   {
+    "text": "how much have i spent on my bank card sine i last paid my bill",
+    "right": "transactions",
+    "answer": "spending_history",
+    "p": 0.5308334432098707,
+    "second": "transactions",
+    "seconds": 1.2537883329999886
+   },
+   {
+    "text": "how much was my last target trip",
+    "right": "transactions",
+    "answer": "spending_history",
+    "p": 0.6402802548118951,
+    "second": "transactions",
+    "seconds": 0.9527776950000089
+   },
+   {
+    "text": "i want to report fraudulent activity on my navy federal card",
+    "right": "report_fraud",
+    "answer": "report_fraud",
+    "p": 0.9994827467235159,
+    "second": "pin_change",
+    "seconds": 1.1020174399999405
+   },
+   {
+    "text": "i have a bs transaction from ebay on my account",
+    "right": "report_fraud",
+    "answer": "report_fraud",
+    "p": 0.8238643997702928,
+    "second": "bill_balance",
+    "seconds": 1.2134354160000385
+   },
+   {
+    "text": "this charge is bs",
+    "right": "report_fraud",
+    "answer": "spending_history",
+    "p": 0.2310270541063652,
+    "second": "report_fraud",
+    "seconds": 1.0539563239999552
+   },
+   {
+    "text": "i've got a fraudulent purchase from kayak on my account",
+    "right": "report_fraud",
+    "answer": "report_fraud",
+    "p": 0.9940061286201785,
+    "second": "pin_change",
+    "seconds": 1.165234330999965
+   },
+   {
+    "text": "i would like to report fraudulent activity on my chase card",
+    "right": "report_fraud",
+    "answer": "report_fraud",
+    "p": 0.9994911950368321,
+    "second": "freeze_account",
+    "seconds": 1.2426009590000149
+   },
+   {
+    "text": "there's a false charge on my account from mcdonald's",
+    "right": "report_fraud",
+    "answer": "report_fraud",
+    "p": 0.9951925915515772,
+    "second": "spending_history",
+    "seconds": 1.2913946699999315
+   },
+   {
+    "text": "i think there's a fraudulent charge from mcdonald's on my account",
+    "right": "report_fraud",
+    "answer": "report_fraud",
+    "p": 0.9975773804271212,
+    "second": "spending_history",
+    "seconds": 1.1111146419999613
+   },
+   {
+    "text": "my bill shows a purchase from payless shoes but i didn't buy anything",
+    "right": "report_fraud",
+    "answer": "report_fraud",
+    "p": 0.5762841387627795,
+    "second": "spending_history",
+    "seconds": 1.3007647169999927
+   },
+   {
+    "text": "i have a fraudulent buy from dave's video on my account",
+    "right": "report_fraud",
+    "answer": "report_fraud",
+    "p": 0.9958077336219008,
+    "second": "pin_change",
+    "seconds": 1.352702342999919
+   },
+   {
+    "text": "who do i contact to report fraud on my visa",
+    "right": "report_fraud",
+    "answer": "report_fraud",
+    "p": 0.9968332467043105,
+    "second": "account_blocked",
+    "seconds": 1.0046714329999986
+   }
+  ],
+  "accuracy": 0.8866666666666667,
+  "median_seconds": 1.0349494805000177
+ }
+}
