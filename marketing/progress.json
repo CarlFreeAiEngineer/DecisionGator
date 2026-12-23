@@ -7,13 +7,12 @@
  },
  "plan": {
   "start": "2026-12-21",
-  "end": "2027-01-17",
   "aim": "Programmers find it in the lists and places where they already look for small models.",
   "steps": [
    {
     "what": "Submissions to public lists and model sites",
     "who": "agent",
-    "per_week": 3,
+    "total": 12,
     "done": [
      {
       "date": "2026-12-21",
@@ -36,7 +35,7 @@
    {
     "what": "Posts where makers may show their work",
     "who": "you",
-    "per_week": 1,
+    "total": 4,
     "done": [
      {
       "date": "2026-12-21",
@@ -61,7 +60,7 @@
    {
     "what": "New pages on the site that answer a programmer's question",
     "who": "agent",
-    "per_week": 1,
+    "total": 4,
     "done": [
      {
       "date": "2026-12-23",
