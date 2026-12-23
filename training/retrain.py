@@ -182,6 +182,7 @@ def main():
     parser.add_argument('--check-only', action='store_true', help='check data/corrections.jsonl and stop')
     parser.add_argument('--epochs', type=int, default=5)
     parser.add_argument('--batch-size', type=int, default=16)
+    parser.add_argument('--seed', type=int, default=42, help='the luck of the training order; compare data mixes over two or more seeds')
     parser.add_argument('--gradient-checkpointing', action='store_true',
                         help='for a GPU under 24 GB: needs much less memory, trains slower, same mathematics')
     parser.add_argument('--device', choices=['cuda', 'mps', 'cpu'])
@@ -230,7 +231,7 @@ def main():
     started = time.monotonic()
     extra = [str(f) for f in training_files]
     pipeline.train(SimpleNamespace(output=str(run / 'checkpoint'), extra_data=extra, data=None, epochs=args.epochs,
-                                   batch_size=args.batch_size, learning_rate=1e-5, seed=42, device=device, start=None,
+                                   batch_size=args.batch_size, learning_rate=1e-5, seed=args.seed, device=device, start=None,
                                    resume=False, base=args.base, revision=args.revision, nli_head=True, template=2,
                                    gradient_checkpointing=args.gradient_checkpointing, fixed_shapes=False))
     model_id = f'decisiongator-0.4.1-{args.name}'

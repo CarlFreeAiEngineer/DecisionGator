@@ -146,6 +146,24 @@ def metrics(rows, probabilities):
                           for family in sorted({r['task_family'] for r in rows})}}
 
 
+def fit_temperature(rows, probabilities):
+    """The divisor of the yes/no logit difference that gives binary rows the lowest log loss."""
+    import numpy as np
+    p = np.asarray(probabilities, dtype=float).clip(1e-7, 1-1e-7)
+    differences = np.log(p/(1-p))
+    labels = np.array([r['label'] for r in rows])
+    def loss(t):
+        logits = differences/t
+        return float((np.logaddexp(0, logits)-labels*logits).mean())
+    return float(min(np.exp(np.linspace(np.log(.1), np.log(10), 401)), key=loss))
+
+
+def apply_temperature(probabilities, temperature):
+    import numpy as np
+    p = np.asarray(probabilities, dtype=float).clip(1e-7, 1-1e-7)
+    return (1/(1+np.exp(-np.log(p/(1-p))/temperature))).tolist()
+
+
 def encode(tokenizer, rows, template=1):
     questions, contents = [prompt(r) for r in rows], [r['content'] for r in rows]
     first, second = (contents, questions) if template == 2 else (questions, contents)
@@ -183,6 +201,8 @@ def train(args):
     rows = expand(read_data(paths))
     train_rows = [r for r in rows if r['split'] == 'train']
     validation = [r for r in rows if r['split'] == 'validation']
+    # As in evaluate(): the temperature is fitted on yes/no records only, not on the options of a choice.
+    calibration = [r for r in rows if r['split'] == 'calibration' and not r.get('choice_of')]
     if not train_rows or not validation:
         raise ValueError('Both train and validation data required')
     output = Path(args.output)
@@ -234,7 +254,7 @@ def train(args):
     config = {'base':foundation_base,'revision':foundation_revision,'template_version':template,'nli_head':args.nli_head,'start':args.start,'seed':args.seed,'batch_size':args.batch_size,
               'learning_rate':args.learning_rate,'device':device,'max_tokens':MAX_TOKENS,
               'data':{str(p):digest(p) for p in paths}, 'parameter_count':sum(p.numel() for p in model.parameters()),
-              'torch':torch.__version__, 'epochs':args.epochs,
+              'torch':torch.__version__, 'epochs':args.epochs, 'kept_pass':'lowest validation log loss after temperature',
               'pipeline_sha256':digest(__file__), 'uv_lock_sha256':digest(ROOT/'uv.lock'),
               'start_sha256':digest(Path(args.start)/'model.safetensors') if args.start else None}
     first_epoch, best = 0, float('inf')
@@ -283,11 +303,16 @@ def train(args):
             extra = choice_metrics(list(crows), list(cprobs))
             score['choice_accuracy'], score['choice_count'] = extra['choice_accuracy'], extra['choice_count']
         train_score = metrics(train_rows, predict(model, tokenizer, train_rows, device))
+        # Later passes grow over-confident, which the temperature fitted after training corrects. Correct it here too
+        # before comparing passes, or the first pass wins every time (reports/retrain-human-v5.md, human-v10-1).
+        temperature = fit_temperature(calibration, predict(model, tokenizer, calibration, device)) if calibration else 1.
+        score['temperature'] = temperature
+        score['corrected_log_loss'] = metrics(validation, apply_temperature(validation_probabilities, temperature))['log_loss']
         result = {'epoch':epoch+1, 'train_loss':loss_sum/len(train_rows), 'training':train_score, 'validation':score, 'elapsed_seconds':time.monotonic()-start_time}
         history.append(result)
         print(json.dumps(result), flush=True)
-        if score['log_loss'] < best:
-            best = score['log_loss']
+        if score['corrected_log_loss'] < best:
+            best = score['corrected_log_loss']
             model.save_pretrained(output/'best')
             tokenizer.save_pretrained(output/'best')
         checkpoint = {'model':model.state_dict(),'optimizer':optimizer.state_dict(),'epoch':epoch+1,
@@ -380,18 +405,11 @@ def evaluate(args):
         p = np.exp(logits-logits.max()); p /= p.sum()
         probabilities.append(float(p[1])); timings.append(time.perf_counter()-start)
     if args.command == 'calibrate':
-        p = np.asarray(probabilities).clip(1e-7, 1-1e-7)
-        differences = np.log(p/(1-p))
-        temperatures = np.exp(np.linspace(np.log(.1), np.log(10), 401))
-        labels = np.array([r['label'] for r in binary_rows])
-        def loss(t):
-            logits = differences/t
-            return float((np.logaddexp(0, logits)-labels*logits).mean())
-        temperature = float(min(temperatures, key=loss))
+        temperature = fit_temperature(binary_rows, probabilities)
         manifest.update({'temperature':temperature, 'calibration':'temperature scaling on synthetic calibration split; not a reliability guarantee',
                          'calibration_data':{str(p):digest(p) for p in data_paths(args)}})
         (bundle/'manifest.json').write_text(json.dumps(manifest,indent=2)+'\n')
-        probabilities = (1/(1+np.exp(-differences/temperature))).tolist()
+        probabilities = apply_temperature(probabilities, temperature)
     # Choice probabilities reuse this same fitted/loaded temperature: z per option = (logit_yes-logit_no)/temperature, softmax over a record's options.
     choice_children = expand(choice_rows)
     choice_probabilities = []
