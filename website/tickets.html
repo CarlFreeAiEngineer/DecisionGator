@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sorting support tickets into 15 categories: do you need an LLM?</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22>
+<meta name="description" content="Sorting messages into 15 categories, measured on public data: a small model with no training against a plain classifier trained on 5 to 100 labeled examples per category. Where the line is, and what to do on day one.">
+<link rel="canonical" href="https://DecisionGator.com/tickets.html">
+<link rel="alternate" type="text/markdown" href="https://DecisionGator.com/tickets.md">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="DecisionGator">
+<meta property="og:url" content="https://DecisionGator.com/tickets.html">
+<meta property="og:title" content="Sorting support tickets into 15 categories: do you need an LLM?">
+<meta property="og:description" content="Sorting messages into 15 categories, measured on public data: a small model with no training against a plain classifier trained on 5 to 100 labeled examples per category. Where the line is, and what to do on day one.">
+<meta property="og:image" content="https://DecisionGator.com/begging.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "TechArticle",
+ "headline": "Sorting support tickets into 15 categories: do you need an LLM?",
+ "description": "Sorting messages into 15 categories, measured on public data: a small model with no training against a plain classifier trained on 5 to 100 labeled examples per category. Where the line is, and what to do on day one.",
+ "url": "https://DecisionGator.com/tickets.html",
+ "datePublished": "2026-12-23",
+ "author": {
+  "@type": "Person",
+  "name": "Carl Free",
+  "url": "https://ordinarydata.com/resume/",
+  "sameAs": [
+   "https://github.com/CarlFreeAiEngineer"
+  ]
+ },
+ "about": {
+  "@type": "SoftwareApplication",
+  "name": "DecisionGator",
+  "url": "https://DecisionGator.com/"
+ }
+}
+</script>
+<style>
+  :root {
+    --bg: #fbfaf7; --ink: #1c1b18; --muted: #5d5a52; --accent: #b3361c;
+    --code-bg: #f1eee6; --rule: #e2ddd0; --yes: #1f7a3a;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #16150f; --ink: #ece8dd; --muted: #a8a294; --accent: #ff7a52; --code-bg: #23211a; --rule: #35322a; --yes: #6fd48a; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 18px/1.55 Georgia, "Times New Roman", serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 48px 20px 80px; }
+  h1 { font-size: 3.2rem; line-height: 1.05; margin: 0 0 .2em; letter-spacing: -.02em; }
+  h1 small { display: block; font-size: 1.15rem; font-weight: normal; color: var(--muted); margin-top: .4em; letter-spacing: 0; }
+  h2 { font-size: 1.7rem; margin: 2.2em 0 .5em; line-height: 1.15; }
+  h2.shout { font-size: 2.6rem; color: var(--accent); margin-top: .4em; }
+  p { margin: 0 0 1em; }
+  .muted { color: var(--muted); }
+  pre { background: var(--code-bg); border-radius: 8px; padding: 16px 18px; overflow-x: auto; font: 15px/1.45 ui-monospace, Menlo, Consolas, monospace; margin: 0 0 1.2em; }
+  code { font: 0.92em ui-monospace, Menlo, Consolas, monospace; background: var(--code-bg); padding: .1em .35em; border-radius: 4px; }
+  pre code { background: none; padding: 0; }
+  .c { color: var(--muted); }
+  .k { color: var(--accent); }
+  .y { color: var(--yes); font-weight: bold; }
+  hr { border: 0; border-top: 1px solid var(--rule); margin: 2.5em 0; }
+  a { color: var(--accent); }
+  footer { margin-top: 4em; color: var(--muted); font-size: .9rem; }
+  table { border-collapse: collapse; width: 100%; font-size: .9rem; margin: 0 0 1.2em; }
+  th, td { text-align: left; vertical-align: top; padding: 8px 10px; border-bottom: 1px solid var(--rule); }
+  th { font-size: .8rem; text-transform: uppercase; letter-spacing: .04em; color: var(--muted); }
+  .tablewrap { overflow-x: auto; margin: 0 -20px; padding: 0 20px; }
+  @media (max-width: 520px) { h1 { font-size: 2.3rem; } h2.shout { font-size: 2rem; } body { font-size: 17px; } }
+</style>
+</head>
+<body>
+<main>
+<h1>Sorting support tickets into 15 categories: do you need an LLM?</h1>
+<p><em>For a day, maybe. After that, probably not. We measured where the line is. Carl Free, 2026-12-23.</em></p>
+<p>Every ticket goes to the big chat model. It reads your whole instruction sheet again, thinks, and writes back one word: "billing". On a quiet Tuesday nobody minds. Then something breaks, a thousand people write in at once, and the one part of your system that has to be fast is standing in a queue at somebody else's API.</p>
+<p>The advice you get is always the same: "Don't use an LLM for that, train a small classifier." It is good advice with a hole in it. A classifier needs labeled tickets, and you have none. So how many do you need, and what do you do until then?</p>
+<h2>The test</h2>
+<p>We took 150 real messages written by people, 10 from each of the 15 banking requests in the public CLINC150 set: "what's my routing number", "freeze my account", "this charge is bs". Two ways to sort them:</p>
+<ul>
+<li><strong>A small model with no training.</strong> DecisionGator, a library that runs on an ordinary processor, was given the message, the question "What does the customer want?" and 15 plain descriptions such as "to freeze their bank account". It was not trained on this set.</li>
+<li><strong>A plain old classifier.</strong> It counts words (TF-IDF) and fits a logistic regression, about ten lines of scikit-learn. We gave it 5 to 100 labeled examples per category.</li>
+</ul>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Method</th>
+<th style="text-align: right;">Labeled messages needed</th>
+<th style="text-align: right;">Right, of 150</th>
+<th style="text-align: right;">Time per message</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Word counting, 5 per category</td>
+<td style="text-align: right;">75</td>
+<td style="text-align: right;">76.4%</td>
+<td style="text-align: right;">about 1 ms</td>
+</tr>
+<tr>
+<td>Word counting, 10 per category</td>
+<td style="text-align: right;">150</td>
+<td style="text-align: right;">82.7%</td>
+<td style="text-align: right;">about 1 ms</td>
+</tr>
+<tr>
+<td>Word counting, 20 per category</td>
+<td style="text-align: right;">300</td>
+<td style="text-align: right;">86.5%</td>
+<td style="text-align: right;">about 1 ms</td>
+</tr>
+<tr>
+<td><strong>DecisionGator, no training</strong></td>
+<td style="text-align: right;"><strong>0</strong></td>
+<td style="text-align: right;"><strong>88.7%</strong></td>
+<td style="text-align: right;"><strong>about 1 second</strong></td>
+</tr>
+<tr>
+<td>Word counting, 50 per category</td>
+<td style="text-align: right;">750</td>
+<td style="text-align: right;">90.0%</td>
+<td style="text-align: right;">about 1 ms</td>
+</tr>
+<tr>
+<td>Word counting, 100 per category</td>
+<td style="text-align: right;">1,500</td>
+<td style="text-align: right;">91.3%</td>
+<td style="text-align: right;">about 1 ms</td>
+</tr>
+</tbody>
+</table></div>
+<p>The word-counting rows are the average of five random picks of which messages got labeled. With 150 messages, a gap of a few points between two rows can be luck.</p>
+<p>So the untrained model is worth somewhere between 300 and 750 labeled tickets. And once you have those, word counting catches up and is about a thousand times faster.</p>
+<h2>What we would do</h2>
+<ol>
+<li><strong>Today, with no labels:</strong> let a model that needs no training sort the tickets, and only trust it when it is sure. At 90% confidence or more, DecisionGator took 103 of the 150 messages on its own and got 101 right. Send the rest to a person or to your big model.</li>
+<li><strong>Keep every answer.</strong> The ones a person corrected are worth the most.</li>
+<li><strong>At about 50 checked tickets per category, train the plain classifier.</strong> Run it beside the first one for a while, compare where they disagree, then switch.</li>
+<li><strong>Keep the slow path</strong> for the tickets the classifier is unsure about, and for the category you invent next month, which has no labels again.</li>
+</ol>
+<h2>Where the small model falls down</h2>
+<ul>
+<li><strong>It is slow with many categories.</strong> It reads the message once per category, so 15 categories cost 15 readings: about 1 second on a 12-thread server processor that was also busy with other work. For a flood of tickets that is too slow. For two or three categories, or a yes/no question, it is a fraction of that.</li>
+<li><strong>It mixes up near neighbors.</strong> 10 of its 17 mistakes were "how much is my bill?" or "what was my last transaction?" sorted as "how much did I spend?". Two mistakes were confident ones (0.95 and 0.97): "what's the latest i can pay my cellular bill" was read as wanting to pay a bill, not asking when it is due.</li>
+<li><strong>This test is on the kind side.</strong> The messages are short and tidy, and the open model DecisionGator was built from had seen other bank messages in its training (the Banking77 set, not this one). Real tickets ramble, and your categories may be stranger than a bank's. Try it on 100 of your own before believing any table, this one included.</li>
+</ul>
+<p>We did not run a hosted LLM on these messages, so this page says nothing about how accurate one would be.</p>
+<h2>Try it</h2>
+<pre><code class="language-python">from decisiongator import choose_p
+
+wants = [&quot;to freeze their bank account&quot;, &quot;to report fraud on their card&quot;, &quot;to order new checks&quot;]
+ranked = choose_p(&quot;this charge is bs&quot;, &quot;What does the customer want?&quot;, wants)
+best, confidence = ranked[0]
+</code></pre>
+<p><a href="https://DecisionGator.com/try.html">Run it in your browser</a> on one of your own tickets first; nothing you type leaves the page. DecisionGator is free and open (Apache-2.0), and I make it, so weigh the advice with that in mind and <a href="https://github.com/CarlFreeAiEngineer/DecisionGator/blob/main/reports/ticket-categories.md">check the test yourself</a>: one script, public data, about three minutes.</p>
+<footer>
+  <p><a href="/">DecisionGator home</a> &middot; <a href="/facts.html">Facts</a> &middot; <a href="/smaller.html">How it got smaller</a> &middot; <a href="/news/">News</a> &middot; <a href="/tickets.md">This page as Markdown</a> &middot; <a href="/privacy.html">Privacy</a></p>
+</footer>
+</main>
+</body>
+</html>
