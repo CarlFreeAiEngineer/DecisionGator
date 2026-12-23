@@ -8,7 +8,7 @@ The advice you get is always the same: "Don't use an LLM for that, train a small
 
 ## The test
 
-We took 150 real messages written by people, 10 from each of the 15 banking requests in the public CLINC150 set: "what's my routing number", "freeze my account", "this charge is bs". Two ways to sort them:
+We took 150 messages written by people for a public test set, 10 from each of the 15 banking requests in CLINC150: "what's my routing number", "freeze my account for me", "this charge is bs". Two ways to sort them:
 
 - **A small model with no training.** DecisionGator, a library that runs on an ordinary processor, was given the message, the question "What does the customer want?" and 15 plain descriptions such as "to freeze their bank account". It was not trained on this set.
 - **A plain old classifier.** It counts words (TF-IDF) and fits a logistic regression, about ten lines of scikit-learn. We gave it 5 to 100 labeled examples per category.

@@ -78,7 +78,7 @@
 <p>Every ticket goes to the big chat model. It reads your whole instruction sheet again, thinks, and writes back one word: "billing". On a quiet Tuesday nobody minds. Then something breaks, a thousand people write in at once, and the one part of your system that has to be fast is standing in a queue at somebody else's API.</p>
 <p>The advice you get is always the same: "Don't use an LLM for that, train a small classifier." It is good advice with a hole in it. A classifier needs labeled tickets, and you have none. So how many do you need, and what do you do until then?</p>
 <h2>The test</h2>
-<p>We took 150 real messages written by people, 10 from each of the 15 banking requests in the public CLINC150 set: "what's my routing number", "freeze my account", "this charge is bs". Two ways to sort them:</p>
+<p>We took 150 messages written by people for a public test set, 10 from each of the 15 banking requests in CLINC150: "what's my routing number", "freeze my account for me", "this charge is bs". Two ways to sort them:</p>
 <ul>
 <li><strong>A small model with no training.</strong> DecisionGator, a library that runs on an ordinary processor, was given the message, the question "What does the customer want?" and 15 plain descriptions such as "to freeze their bank account". It was not trained on this set.</li>
 <li><strong>A plain old classifier.</strong> It counts words (TF-IDF) and fits a logistic regression, about ten lines of scikit-learn. We gave it 5 to 100 labeled examples per category.</li>

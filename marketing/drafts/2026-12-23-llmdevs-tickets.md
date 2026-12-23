@@ -1,4 +1,4 @@
-"Train a small classifier" is the right answer with a hole in it: a classifier needs labeled tickets, and on day one you have none. So I measured where the line is, on 150 public customer messages in 15 categories (the banking part of CLINC150).
+"Train a small classifier" is the right answer with a hole in it: a classifier needs labeled tickets, and on day one you have none. So I measured where the line is, on 150 bank-customer messages in 15 categories (from CLINC150, a public test set).
 
 Plain word counting plus logistic regression, about ten lines of scikit-learn:
 
