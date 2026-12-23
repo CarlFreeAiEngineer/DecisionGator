@@ -190,3 +190,29 @@ Next: choose the pass by log loss after fitting a temperature on the calibration
 | TweetEval offensive | 79.4% / 82.8% / 82.4% | 67.9% / 77.5% / 79.9% | 9 of 44 / 9 of 53 / 31 of 110 |
 
 **Seed 43 is the first human run to hold every synthetic test** (none below 0.4.1), but it fails the plan's public checks: movie reviews 3 points worse and far more confident wrong yeses (18 and 31, against 5 and 9). Seed 42 misses the new test by 0.2 of a point more than allowed and the spam test by one case. So the same data swings by up to 6 points on the small tests from luck alone, and movie reviews are worse in both.
+
+## human-v12 (human-v11 plus 600 human-labeled review sentences, two seeds), 2026-12-23
+
+Same command plus `--add data/reviews-v1.jsonl` ([reviews-v1](../data/reviews-v1.md)), same A100 session, seeds 42 (pass 1 kept) and 43 (pass 2 kept).
+
+| Held-out test | 0.4.1 | v11, s42 / s43 | v12, s42 / s43 |
+| --- | ---: | ---: | ---: |
+| New test (480) | 90.6% | 89.4% / 91.0% | 91.9% / 90.4% |
+| Fresh test (80) | 92.5% | 93.8% / 92.5% | 92.5% / 91.2% |
+| Original test (52) | 94.2% | 96.2% / 98.1% | 96.2% / 96.2% |
+| Choice test (20) | 90.0% | 100.0% / 95.0% | 95.0% / 100.0% |
+| Spam test (32) | 93.8% | 90.6% / 96.9% | 84.4% / 90.6% |
+| Email test (40) | 85.0% | 85.0% / 90.0% | 80.0% / 82.5% |
+| Choices-v2 test (60) | not run alone | 96.7% / 95.0% | 90.0% / 95.0% |
+
+| Public sample | Accuracy 0.4.1 | v11 | v12 | Wrong accepts at 0.9: 0.4.1, v11, v12 |
+| --- | ---: | ---: | ---: | --- |
+| SMS Spam | 95.8% | 97.0 / 98.4 | 97.2 / 94.2 | 5; 0 and 1; 0 and 11 |
+| Rotten Tomatoes | 91.2% | 89.6 / 88.2 | 89.6 / 90.8 | 5; 3 and 18; 14 and 9 |
+| TweetEval offensive | 79.4% | 82.8 / 82.4 | 79.2 / 81.6 | 9; 9 and 31; 39 and 32 |
+
+**Both seeds fail, and the review sentences are not the cure.** Movie reviews average 90.2% against 88.9% for v11, a gain smaller than the gap between seeds and still below 0.4.1; the spam and email tests are lower in both seeds, and confident wrong yeses did not fall.
+
+**What four runs say together.** Choosing among options is solved in this mix (95% or more on the choice test in all four). Accuracy on tweets is as good or better than 0.4.1 in all but one run. What keeps failing is the 0.9 gate: the new models accept many more tweets and reviews (up to 126 tweets against 44), and more of them wrongly. Not yet known: whether they are worse at the same number of accepted cases, or only surer of themselves, which a stricter gate would settle.
+
+Next, before any more data: (1) save every public-sample probability and compare wrong accepts at equal coverage; (2) average the weights of the two seeds, a standard way to cancel luck, and score that. Models not downloaded; test files in `runs/human-v11-1`, `-2`, `human-v12-1` and `-2` on the agent machine (not in git; 1 is seed 42, 2 is seed 43). Colab session deleted.
