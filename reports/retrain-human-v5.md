@@ -166,3 +166,27 @@ Tests whether the 160 multiple-choice records written for the unreleased 0.4.2 (
 **Why results swing from run to run.** In human-v8-1, v9-1 and v10-1 alike, the kept model is pass 1 of 3: `pipeline.py` keeps the pass with the lowest validation log loss, and that rises after pass 1 (v9-1: 0.182, 0.233, 0.283) while validation accuracy did not fall in v9-1 (92.6%, 93.1%, 93.6%). Rising log loss with steady accuracy usually means over-confidence, which the temperature fitted afterwards would correct, but the choice is made before that correction. So every run ships a model that has seen the data once, and small changes in the data move single tests by 5 to 15 points. Not yet shown: that a later pass, corrected, is better.
 
 Next: choose the pass by log loss after fitting a temperature on the calibration split, and score every data mix with at least two seeds before calling a difference real. Then, for movie reviews, human-labeled sentiment data (the human mix has none) that shares nothing with Rotten Tomatoes. Models not downloaded (both fail); test files and logs in `runs/human-v9-1/results/` and `runs/human-v10-1/results/` on the agent machine (not in git). Colab session deleted.
+
+## human-v11 (the human-v10-1 mix, new rule for keeping a pass, two seeds), 2026-12-23
+
+`training/pipeline.py` now fits the temperature on the calibration split after every pass and keeps the pass with the lowest corrected validation log loss; `retrain.py --seed` sets the luck of the order. Same data and command as human-v10-1, commit `4f2ab96`, both seeds side by side on one A100 40 GB (39 GB used), 26 minutes of training.
+
+**The first pass is no longer kept, and it should not have been.** Raw log loss still picks pass 1 for seed 42 (0.220, 0.239, 0.273), but corrected it is 0.197, 0.189, 0.195 (pass 2 kept). Seed 43: raw 0.235, 0.306, 0.305 (pass 1), corrected 0.231, 0.215, 0.199 (pass 3 kept), with validation accuracy up from 90.8% to 93.9%.
+
+| Held-out test | 0.4.1 | human-v10-1 | v11, seed 42 | v11, seed 43 |
+| --- | ---: | ---: | ---: | ---: |
+| New test (480) | 90.6% | 90.6% | 89.4% | 91.0% |
+| Fresh test (80) | 92.5% | 93.8% | 93.8% | 92.5% |
+| Original test (52) | 94.2% | 90.4% | 96.2% | 98.1% |
+| Choice test (20) | 90.0% | 95.0% | 100.0% | 95.0% |
+| Spam test (32) | 93.8% | 93.8% | 90.6% | 96.9% |
+| Email test (40) | 85.0% | 77.5% | 85.0% | 90.0% |
+| Choices-v2 test (60) | not run alone | 96.7% | 96.7% | 95.0% |
+
+| Public sample | Accuracy 0.4.1 / s42 / s43 | Balanced 0.4.1 / s42 / s43 | Wrong accepts at 0.9, 0.4.1 / s42 / s43 |
+| --- | --- | --- | --- |
+| SMS Spam | 95.8% / 97.0% / 98.4% | 97.0% / 98.2% / 97.9% | 5 of 77 / 0 of 72 / 1 of 71 |
+| Rotten Tomatoes | 91.2% / 89.6% / 88.2% | 91.4% / 89.7% / 87.9% | 5 of 204 / 3 of 152 / 18 of 244 |
+| TweetEval offensive | 79.4% / 82.8% / 82.4% | 67.9% / 77.5% / 79.9% | 9 of 44 / 9 of 53 / 31 of 110 |
+
+**Seed 43 is the first human run to hold every synthetic test** (none below 0.4.1), but it fails the plan's public checks: movie reviews 3 points worse and far more confident wrong yeses (18 and 31, against 5 and 9). Seed 42 misses the new test by 0.2 of a point more than allowed and the spam test by one case. So the same data swings by up to 6 points on the small tests from luck alone, and movie reviews are worse in both.
