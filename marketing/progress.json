@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "ready": {
   "use": true,
   "counted": true,
@@ -43,7 +43,8 @@
       "what": "r/coolgithubprojects",
       "link": "https://www.reddit.com/r/coolgithubprojects/comments/1yq9grx/",
       "got": {
-       "score": 0
+       "score": 0,
+       "comments": 0
       }
      },
      {
@@ -51,7 +52,8 @@
       "what": "r/OpenSourceAI",
       "link": "https://www.reddit.com/r/OpenSourceAI/comments/1yq9h7k/",
       "got": {
-       "score": 1
+       "score": 1,
+       "comments": 0
       }
      }
     ]
@@ -60,7 +62,14 @@
     "what": "New pages on the site that answer a programmer's question",
     "who": "agent",
     "per_week": 1,
-    "done": []
+    "done": [
+     {
+      "date": "2026-12-23",
+      "what": "Sorting support tickets into 15 categories: do you need an LLM?",
+      "link": "https://DecisionGator.com/tickets.html",
+      "code": "r-llmdevs"
+     }
+    ]
    }
   ]
  },

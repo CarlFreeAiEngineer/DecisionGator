@@ -139,6 +139,8 @@ ranked = choose_p(message, "Which team should handle this message?", teams)
 
 Java is `Decisions.choose(...)` and `Decisions.chooseP(...)`, JavaScript `choose`/`chooseP`, and C `dg_choose`/`dg_choose_p` with caller-owned output arrays and nothing to free. A deferred choice is `-1` outside Python.
 
+**`choose` reads the text once per option**, so 15 options take about 15 times as long as one yes/no question. With no training at all it sorted 133 of 150 customer messages (88.7%) into 15 categories, as well as a small classifier trained on 20 to 50 labeled examples of each; for a flood of messages, use it to get started and then train that classifier ([how, with the numbers](https://DecisionGator.com/tickets.html)).
+
 **P means probability of yes**, from zero to one. Boolean calls return true when that probability is at least **0.5** by default. Python accepts `threshold=0.90`; Java accepts a threshold overload, as above; C offers `dg_is_yes_at_threshold`. Choose a threshold using examples from your application, or use probabilities to reserve an uncertain range for review. Errors are reported separately, never disguised as “no.”
 
 **Getting started takes three commands and no compiler.** Clone the repository, download the prebuilt binaries for your platform (or all of them), then install the package for your language from `released/`:
