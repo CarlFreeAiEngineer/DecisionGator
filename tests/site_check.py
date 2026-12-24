@@ -49,6 +49,9 @@ CASES = [
 ]
 
 
+PAGES = {'/', '/try.html', '/facts.html', '/smaller.html', '/languages.html', '/tickets.html', '/exam.html', '/privacy.html'}
+
+
 def fetch(path, accept=None):
     req = urllib.request.Request(BASE + path, headers={'User-Agent': 'DecisionGator-site-check', **({'Accept': accept} if accept else {})})
     with urllib.request.urlopen(req, timeout=30) as resp:
@@ -61,6 +64,8 @@ def main():
         try:
             status, got_type, body = fetch(path, accept)
             problems = [p for p, bad in [(f'status {status}', status != 200), (f'type {got_type}', ctype not in got_type), (f'missing "{phrase}"', phrase not in body)] if bad]
+            if ctype == 'text/html' and not re.search(r'<link rel="icon" href="[^"]*</svg>">\s*<meta name="description" content="[^"]+">', body) and path in PAGES:
+                problems.append('icon or description tag broken')
             if path in ('/', '/facts.html', '/smaller.html', '/languages.html', '/tickets.html', '/exam.html', '/privacy.html') and not accept:
                 for block in re.findall(r'<script type="application/ld\+json">(.*?)</script>', body, re.S) or ['']:
                     try:
