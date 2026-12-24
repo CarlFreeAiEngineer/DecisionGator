@@ -1,3 +1,5 @@
+Posted 2026-12-24 by the agent from u/DecisionGator, at the owner's word (request 29: "Please post this yourself without my help"), words exactly as below, as a top-level comment: https://www.reddit.com/r/LLMDevs/comments/1yr631q/best_approach_for_llm_classification_at_high/19um1xggmtio2/
+
 Half this thread says "label a thousand or two tickets with the LLM you have, then train a small classifier", and I think they're right. What nobody can tell you is how many labels you really need, so I measured it. 15 categories of bank-customer messages (CLINC150, a public test set), plain word counting plus logistic regression, tested on 150 messages it hadn't seen:
 
 - 75 labels (5 per category): 76% right

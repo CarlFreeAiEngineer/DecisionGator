@@ -1,3 +1,5 @@
+Posted 2026-12-24 by the agent from u/DecisionGator, at the owner's word (request 30: "Please post this yourself without my help"), words exactly as below, under his post of 12-21: https://www.reddit.com/r/coolgithubprojects/comments/1yq9grx/your_code_needs_one_bit_from_a_customers_sentence/19um1yewl62v4/
+
 I made this one. It is free and open source, nothing for sale.
 
 What it is for: say you run a barber shop, and a customer texts "do you have anything open this week?" Your program needs one bit out of that: booking request, yes or no? The usual way is to send a stranger's words to someone else's server, and then beg for valid JSON.

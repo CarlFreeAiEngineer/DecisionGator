@@ -60,6 +60,11 @@
       "what": "Training data as a Hugging Face dataset",
       "link": "https://huggingface.co/datasets/freeideas/DecisionGator-yes-no",
       "code": "hf-data"
+     },
+     {
+      "date": "2026-12-24",
+      "what": "PyCoder's Weekly, suggested by its link form",
+      "link": "https://pycoders.com/submissions"
      }
     ]
    },
@@ -127,7 +132,7 @@
  "money": null,
  "last_move": {
   "date": "2026-12-24",
-  "what": "awesome-jev-gallery accepted the listing"
+  "what": "Reply on sorting tickets posted in r/LLMDevs"
  },
  "experiment": {
   "id": "2026-12-08",
