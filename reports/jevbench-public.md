@@ -17,7 +17,7 @@ How each kind of question becomes a call was fixed before scoring and is written
 
 **What it says about the product.**
 
-- The 256-token limit is the biggest single weakness: 82 of 111 hard questions could not be read at all.
+- The 256-token limit is the biggest single weakness: 82 of 111 hard questions could not be read at all. Raising the limit alone does not help: [longer-input.md](longer-input.md).
 - Confidence is worth more than accuracy here: 73 answers at 0.9 or more, 1 wrong (`hard-sol-a-trap-08`, on time against late, 0.93).
 - Routing among described specialists is weak: 6 of the 7 misses chose `coding_agent`.
 
