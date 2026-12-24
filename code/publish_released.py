@@ -33,6 +33,7 @@ SITE_PAGES = {'index.html': 'index.html', 'try.html': 'try.html', 'files-index.h
               'facts.html': 'facts.html', 'facts.md': 'facts.md', 'index.md': 'index.md',
               'smaller.html': 'smaller.html', 'smaller.md': 'smaller.md',  # the write-up on shrinking the model
               'tickets.html': 'tickets.html', 'tickets.md': 'tickets.md',  # sorting tickets: no training against a trained classifier
+              'exam.html': 'exam.html', 'exam.md': 'exam.md',  # the 231 public JevBench questions
               'languages.html': 'languages.html', 'languages.md': 'languages.md',  # the page for Java, C#, Go and Node.js programmers
               'privacy.html': 'privacy.html', 'privacy.md': 'privacy.md',  # what the site keeps about visitors
               # the home page's 3D drawing (website/study-3d/README.md)

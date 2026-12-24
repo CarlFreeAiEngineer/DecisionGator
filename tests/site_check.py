@@ -36,6 +36,9 @@ CASES = [
     ('/languages.md', None, 'markdown', 'Decisions.isYes'),
     ('/tickets.html', None, 'text/html', '88.7%'),
     ('/tickets.md', None, 'markdown', '88.7%'),
+    ('/exam.html', None, 'text/html', '72 of them'),
+    ('/exam.md', None, 'markdown', '72 of them'),
+    ('/llms.txt', None, 'text/plain', 'exam.html'),
     ('/llms.txt', None, 'text/plain', 'tickets.html'),
     ('/privacy.html', None, 'text/html', 'deleted after 12 months'),
     ('/privacy.md', None, 'markdown', 'deleted after 12 months'),
@@ -58,7 +61,7 @@ def main():
         try:
             status, got_type, body = fetch(path, accept)
             problems = [p for p, bad in [(f'status {status}', status != 200), (f'type {got_type}', ctype not in got_type), (f'missing "{phrase}"', phrase not in body)] if bad]
-            if path in ('/', '/facts.html', '/smaller.html', '/languages.html', '/tickets.html', '/privacy.html') and not accept:
+            if path in ('/', '/facts.html', '/smaller.html', '/languages.html', '/tickets.html', '/exam.html', '/privacy.html') and not accept:
                 for block in re.findall(r'<script type="application/ld\+json">(.*?)</script>', body, re.S) or ['']:
                     try:
                         json.loads(block)

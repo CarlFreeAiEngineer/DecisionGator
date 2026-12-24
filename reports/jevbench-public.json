@@ -1,0 +1,3262 @@
+{
+ "jevbench_commit": "609a664e81f46e03731600bd7bd9f1b7a61257c5",
+ "decisiongator": "0.4.1",
+ "machine": "Linux-6.12.122+deb13-amd64-x86_64-with-glibc2.41",
+ "answers": [
+  {
+   "id": "easy-intent-00",
+   "tier": "easy",
+   "family": "intent",
+   "type": "choice",
+   "options": 5,
+   "expected": "track_order",
+   "probs": {
+    "track_order": 0.9999109061199137,
+    "billing_question": 2.6687576033512153e-05,
+    "cancel_order": 2.552154853720658e-05,
+    "change_address": 2.1573413124508386e-05,
+    "report_damage": 1.5311342391127772e-05
+   },
+   "error": null,
+   "seconds": 2.8644
+  },
+  {
+   "id": "easy-intent-01",
+   "tier": "easy",
+   "family": "intent",
+   "type": "choice",
+   "options": 5,
+   "expected": "cancel_order",
+   "probs": {
+    "cancel_order": 0.9999120755053815,
+    "change_address": 2.9814395950697075e-05,
+    "billing_question": 2.41210237384501e-05,
+    "report_damage": 1.7211970809767995e-05,
+    "track_order": 1.677710411961055e-05
+   },
+   "error": null,
+   "seconds": 2.776
+  },
+  {
+   "id": "easy-intent-02",
+   "tier": "easy",
+   "family": "intent",
+   "type": "choice",
+   "options": 5,
+   "expected": "change_address",
+   "probs": {
+    "change_address": 0.9999408660856017,
+    "track_order": 1.9544654562658905e-05,
+    "cancel_order": 1.5629369013311785e-05,
+    "billing_question": 1.2481674733903606e-05,
+    "report_damage": 1.1478216088366883e-05
+   },
+   "error": null,
+   "seconds": 3.0494
+  },
+  {
+   "id": "easy-intent-03",
+   "tier": "easy",
+   "family": "intent",
+   "type": "choice",
+   "options": 5,
+   "expected": "report_damage",
+   "probs": {
+    "report_damage": 0.9998377306850378,
+    "track_order": 6.731598083556473e-05,
+    "cancel_order": 5.898677806748994e-05,
+    "change_address": 2.4510702111681248e-05,
+    "billing_question": 1.1455853947384859e-05
+   },
+   "error": null,
+   "seconds": 2.5733
+  },
+  {
+   "id": "easy-intent-04",
+   "tier": "easy",
+   "family": "intent",
+   "type": "choice",
+   "options": 5,
+   "expected": "billing_question",
+   "probs": {
+    "billing_question": 0.9999043578815409,
+    "cancel_order": 3.004081619892478e-05,
+    "change_address": 2.4965188116393016e-05,
+    "report_damage": 2.3769127291459094e-05,
+    "track_order": 1.686698685233524e-05
+   },
+   "error": null,
+   "seconds": 2.78
+  },
+  {
+   "id": "easy-intent-05",
+   "tier": "easy",
+   "family": "intent",
+   "type": "choice",
+   "options": 5,
+   "expected": "track_order",
+   "probs": {
+    "track_order": 0.9999139414867998,
+    "change_address": 2.463209011644478e-05,
+    "billing_question": 2.2238295583270926e-05,
+    "cancel_order": 2.0705025532056405e-05,
+    "report_damage": 1.8483101968406272e-05
+   },
+   "error": null,
+   "seconds": 2.5932
+  },
+  {
+   "id": "easy-intent-06",
+   "tier": "easy",
+   "family": "intent",
+   "type": "choice",
+   "options": 5,
+   "expected": "set_alarm",
+   "probs": {
+    "set_alarm": 0.9979495636754658,
+    "send_message": 0.001721040940396751,
+    "turn_off_lights": 0.00029418733920337574,
+    "play_music": 1.965117390919815e-05,
+    "weather": 1.5556871024886645e-05
+   },
+   "error": null,
+   "seconds": 2.3061
+  },
+  {
+   "id": "easy-intent-07",
+   "tier": "easy",
+   "family": "intent",
+   "type": "choice",
+   "options": 5,
+   "expected": "play_music",
+   "probs": {
+    "play_music": 0.999935368375709,
+    "weather": 1.7052368856793618e-05,
+    "set_alarm": 1.6728137126550464e-05,
+    "turn_off_lights": 1.600224460656509e-05,
+    "send_message": 1.4848873701059034e-05
+   },
+   "error": null,
+   "seconds": 2.228
+  },
+  {
+   "id": "easy-intent-08",
+   "tier": "easy",
+   "family": "intent",
+   "type": "choice",
+   "options": 5,
+   "expected": "weather",
+   "probs": {
+    "weather": 0.9999282786406967,
+    "set_alarm": 2.2057898546527554e-05,
+    "play_music": 1.911337008182817e-05,
+    "turn_off_lights": 1.5656384583298527e-05,
+    "send_message": 1.4893706091772792e-05
+   },
+   "error": null,
+   "seconds": 2.1434
+  },
+  {
+   "id": "easy-intent-09",
+   "tier": "easy",
+   "family": "intent",
+   "type": "choice",
+   "options": 5,
+   "expected": "send_message",
+   "probs": {
+    "send_message": 0.9999239217368119,
+    "play_music": 2.1164501403890073e-05,
+    "set_alarm": 2.1001544162150467e-05,
+    "turn_off_lights": 1.924852957095918e-05,
+    "weather": 1.4663688051100338e-05
+   },
+   "error": null,
+   "seconds": 2.3798
+  },
+  {
+   "id": "easy-intent-10",
+   "tier": "easy",
+   "family": "intent",
+   "type": "choice",
+   "options": 5,
+   "expected": "turn_off_lights",
+   "probs": {
+    "turn_off_lights": 0.9999285085024413,
+    "play_music": 2.089125331342556e-05,
+    "weather": 1.810126075732699e-05,
+    "set_alarm": 1.6368841046762457e-05,
+    "send_message": 1.6130142441079744e-05
+   },
+   "error": null,
+   "seconds": 2.0977
+  },
+  {
+   "id": "easy-intent-11",
+   "tier": "easy",
+   "family": "intent",
+   "type": "choice",
+   "options": 5,
+   "expected": "set_alarm",
+   "probs": {
+    "set_alarm": 0.9999378247096975,
+    "turn_off_lights": 1.7285015278161963e-05,
+    "play_music": 1.7178204983254475e-05,
+    "send_message": 1.435134028700115e-05,
+    "weather": 1.3360729753960435e-05
+   },
+   "error": null,
+   "seconds": 2.1124
+  },
+  {
+   "id": "easy-fact-00",
+   "tier": "easy",
+   "family": "fact",
+   "type": "noul",
+   "options": 2,
+   "expected": "yes",
+   "probs": {
+    "no": 0.007203207634972175,
+    "yes": 0.9927967923650278
+   },
+   "error": null,
+   "seconds": 0.7845
+  },
+  {
+   "id": "easy-fact-01",
+   "tier": "easy",
+   "family": "fact",
+   "type": "noul",
+   "options": 2,
+   "expected": "no",
+   "probs": {
+    "no": 0.9670338668824405,
+    "yes": 0.03296613311755949
+   },
+   "error": null,
+   "seconds": 0.825
+  },
+  {
+   "id": "easy-fact-02",
+   "tier": "easy",
+   "family": "fact",
+   "type": "noul",
+   "options": 2,
+   "expected": "yes",
+   "probs": {
+    "no": 0.009008343116780004,
+    "yes": 0.99099165688322
+   },
+   "error": null,
+   "seconds": 0.7897
+  },
+  {
+   "id": "easy-fact-03",
+   "tier": "easy",
+   "family": "fact",
+   "type": "noul",
+   "options": 2,
+   "expected": "no",
+   "probs": {
+    "no": 0.9634475420313433,
+    "yes": 0.03655245796865664
+   },
+   "error": null,
+   "seconds": 0.7736
+  },
+  {
+   "id": "easy-fact-04",
+   "tier": "easy",
+   "family": "fact",
+   "type": "noul",
+   "options": 2,
+   "expected": "yes",
+   "probs": {
+    "no": 0.04226961454830702,
+    "yes": 0.957730385451693
+   },
+   "error": null,
+   "seconds": 0.7575
+  },
+  {
+   "id": "easy-fact-05",
+   "tier": "easy",
+   "family": "fact",
+   "type": "noul",
+   "options": 2,
+   "expected": "no",
+   "probs": {
+    "no": 0.980223042494937,
+    "yes": 0.019776957505063072
+   },
+   "error": null,
+   "seconds": 0.7302
+  },
+  {
+   "id": "easy-fact-06",
+   "tier": "easy",
+   "family": "fact",
+   "type": "noul",
+   "options": 2,
+   "expected": "yes",
+   "probs": {
+    "no": 0.011512611947251505,
+    "yes": 0.9884873880527485
+   },
+   "error": null,
+   "seconds": 0.9038
+  },
+  {
+   "id": "easy-fact-07",
+   "tier": "easy",
+   "family": "fact",
+   "type": "noul",
+   "options": 2,
+   "expected": "no",
+   "probs": {
+    "no": 0.8671218883199736,
+    "yes": 0.13287811168002633
+   },
+   "error": null,
+   "seconds": 0.7529
+  },
+  {
+   "id": "easy-fact-08",
+   "tier": "easy",
+   "family": "fact",
+   "type": "noul",
+   "options": 2,
+   "expected": "yes",
+   "probs": {
+    "no": 0.009721803210834268,
+    "yes": 0.9902781967891657
+   },
+   "error": null,
+   "seconds": 0.6951
+  },
+  {
+   "id": "easy-fact-09",
+   "tier": "easy",
+   "family": "fact",
+   "type": "noul",
+   "options": 2,
+   "expected": "no",
+   "probs": {
+    "no": 0.9267856877243871,
+    "yes": 0.0732143122756129
+   },
+   "error": null,
+   "seconds": 0.7359
+  },
+  {
+   "id": "easy-fact-10",
+   "tier": "easy",
+   "family": "fact",
+   "type": "noul",
+   "options": 2,
+   "expected": "yes",
+   "probs": {
+    "no": 0.04658543438348628,
+    "yes": 0.9534145656165137
+   },
+   "error": null,
+   "seconds": 0.9218
+  },
+  {
+   "id": "easy-fact-11",
+   "tier": "easy",
+   "family": "fact",
+   "type": "noul",
+   "options": 2,
+   "expected": "no",
+   "probs": {
+    "no": 0.9807644093060588,
+    "yes": 0.019235590693941217
+   },
+   "error": null,
+   "seconds": 0.8846
+  },
+  {
+   "id": "easy-extraction-00",
+   "tier": "easy",
+   "family": "extraction",
+   "type": "choice",
+   "options": 4,
+   "expected": "paypal",
+   "probs": {
+    "paypal": 0.9737943402210653,
+    "credit_card": 0.02548945760240107,
+    "cash": 0.0004757722146127567,
+    "bank_transfer": 0.0002404299619210577
+   },
+   "error": null,
+   "seconds": 1.6821
+  },
+  {
+   "id": "easy-extraction-01",
+   "tier": "easy",
+   "family": "extraction",
+   "type": "choice",
+   "options": 4,
+   "expected": "cash",
+   "probs": {
+    "cash": 0.9986494898945955,
+    "credit_card": 0.000796058723577261,
+    "paypal": 0.00034269527304329073,
+    "bank_transfer": 0.00021175610878409567
+   },
+   "error": null,
+   "seconds": 1.7069
+  },
+  {
+   "id": "easy-extraction-02",
+   "tier": "easy",
+   "family": "extraction",
+   "type": "choice",
+   "options": 4,
+   "expected": "bank_transfer",
+   "probs": {
+    "bank_transfer": 0.9983109253311262,
+    "credit_card": 0.0013244271162004679,
+    "cash": 0.0003232433468988717,
+    "paypal": 4.140420577457463e-05
+   },
+   "error": null,
+   "seconds": 1.708
+  },
+  {
+   "id": "easy-extraction-03",
+   "tier": "easy",
+   "family": "extraction",
+   "type": "choice",
+   "options": 4,
+   "expected": "high",
+   "probs": {
+    "high": 0.9346937991083543,
+    "urgent": 0.06485578457433107,
+    "medium": 0.00026759165457306325,
+    "low": 0.00018282466274152875
+   },
+   "error": null,
+   "seconds": 1.6805
+  },
+  {
+   "id": "easy-extraction-04",
+   "tier": "easy",
+   "family": "extraction",
+   "type": "choice",
+   "options": 4,
+   "expected": "low",
+   "probs": {
+    "low": 0.9994130489198234,
+    "medium": 0.0003129036466000079,
+    "high": 0.00015767903247201155,
+    "urgent": 0.00011636840110452857
+   },
+   "error": null,
+   "seconds": 1.834
+  },
+  {
+   "id": "easy-extraction-05",
+   "tier": "easy",
+   "family": "extraction",
+   "type": "choice",
+   "options": 4,
+   "expected": "urgent",
+   "probs": {
+    "urgent": 0.9818630490478183,
+    "high": 0.018045314503186204,
+    "low": 4.8244785132989446e-05,
+    "medium": 4.339166386252099e-05
+   },
+   "error": null,
+   "seconds": 1.6263
+  },
+  {
+   "id": "easy-extraction-06",
+   "tier": "easy",
+   "family": "extraction",
+   "type": "choice",
+   "options": 4,
+   "expected": "M",
+   "probs": {
+    "M": 0.9995517922376906,
+    "L": 0.00017565785943869669,
+    "S": 0.00017233119608197435,
+    "XL": 0.00010021870678870233
+   },
+   "error": null,
+   "seconds": 1.6343
+  },
+  {
+   "id": "easy-extraction-07",
+   "tier": "easy",
+   "family": "extraction",
+   "type": "choice",
+   "options": 4,
+   "expected": "XL",
+   "probs": {
+    "XL": 0.838178766730315,
+    "L": 0.13472847276675562,
+    "M": 0.01394341153018737,
+    "S": 0.013149348972742047
+   },
+   "error": null,
+   "seconds": 1.6785
+  },
+  {
+   "id": "easy-extraction-08",
+   "tier": "easy",
+   "family": "extraction",
+   "type": "choice",
+   "options": 5,
+   "expected": "thursday",
+   "probs": {
+    "thursday": 0.9997832172762401,
+    "tuesday": 6.393517709980019e-05,
+    "wednesday": 5.5152682564836916e-05,
+    "friday": 4.9267217701972295e-05,
+    "monday": 4.842764639326776e-05
+   },
+   "error": null,
+   "seconds": 2.0506
+  },
+  {
+   "id": "easy-extraction-09",
+   "tier": "easy",
+   "family": "extraction",
+   "type": "choice",
+   "options": 5,
+   "expected": "monday",
+   "probs": {
+    "monday": 0.9868628581099865,
+    "tuesday": 0.004681297026823749,
+    "thursday": 0.00295971329259829,
+    "wednesday": 0.002787394838153136,
+    "friday": 0.002708736732438162
+   },
+   "error": null,
+   "seconds": 2.3128
+  },
+  {
+   "id": "easy-extraction-10",
+   "tier": "easy",
+   "family": "extraction",
+   "type": "choice",
+   "options": 5,
+   "expected": "friday",
+   "probs": {
+    "friday": 0.9994695291594798,
+    "thursday": 0.00015727335813698874,
+    "wednesday": 0.00014349109984380443,
+    "tuesday": 0.00011793813968060468,
+    "monday": 0.00011176824285871825
+   },
+   "error": null,
+   "seconds": 1.6818
+  },
+  {
+   "id": "easy-extraction-11",
+   "tier": "easy",
+   "family": "extraction",
+   "type": "choice",
+   "options": 4,
+   "expected": "credit_card",
+   "probs": {
+    "credit_card": 0.9921136304845836,
+    "paypal": 0.003326678724171148,
+    "bank_transfer": 0.0030505394626494896,
+    "cash": 0.001509151328595835
+   },
+   "error": null,
+   "seconds": 1.4901
+  },
+  {
+   "id": "easy-tool_selection-00",
+   "tier": "easy",
+   "family": "tool_selection",
+   "type": "choice",
+   "options": 5,
+   "expected": "get_weather",
+   "probs": {
+    "get_weather": 0.9616247565080971,
+    "translate_text": 0.019857987098019336,
+    "send_email": 0.015009833860546684,
+    "convert_currency": 0.0019462729418977358,
+    "create_calendar_event": 0.0015611495914390496
+   },
+   "error": null,
+   "seconds": 2.4574
+  },
+  {
+   "id": "easy-tool_selection-01",
+   "tier": "easy",
+   "family": "tool_selection",
+   "type": "choice",
+   "options": 5,
+   "expected": "send_email",
+   "probs": {
+    "send_email": 0.9927165247944575,
+    "translate_text": 0.003807921704275332,
+    "create_calendar_event": 0.0017993985908380757,
+    "convert_currency": 0.0012769905512292753,
+    "get_weather": 0.00039916435919986563
+   },
+   "error": null,
+   "seconds": 2.4767
+  },
+  {
+   "id": "easy-tool_selection-02",
+   "tier": "easy",
+   "family": "tool_selection",
+   "type": "choice",
+   "options": 5,
+   "expected": "create_calendar_event",
+   "probs": {
+    "create_calendar_event": 0.9873305765464416,
+    "send_email": 0.011164757312116266,
+    "translate_text": 0.0007815386226047551,
+    "convert_currency": 0.000443663752485316,
+    "get_weather": 0.00027946376635211575
+   },
+   "error": null,
+   "seconds": 2.5425
+  },
+  {
+   "id": "easy-tool_selection-03",
+   "tier": "easy",
+   "family": "tool_selection",
+   "type": "choice",
+   "options": 5,
+   "expected": "convert_currency",
+   "probs": {
+    "convert_currency": 0.7517276258575362,
+    "create_calendar_event": 0.09822364739692822,
+    "translate_text": 0.0830705698987473,
+    "send_email": 0.058174223507185874,
+    "get_weather": 0.008803933339602428
+   },
+   "error": null,
+   "seconds": 2.3073
+  },
+  {
+   "id": "easy-tool_selection-04",
+   "tier": "easy",
+   "family": "tool_selection",
+   "type": "choice",
+   "options": 5,
+   "expected": "translate_text",
+   "probs": {
+    "translate_text": 0.9950515826229441,
+    "send_email": 0.0016611186284794595,
+    "create_calendar_event": 0.0013534665762175114,
+    "convert_currency": 0.0012667303674891404,
+    "get_weather": 0.0006671018048697811
+   },
+   "error": null,
+   "seconds": 2.418
+  },
+  {
+   "id": "easy-tool_selection-05",
+   "tier": "easy",
+   "family": "tool_selection",
+   "type": "choice",
+   "options": 5,
+   "expected": "create_calendar_event",
+   "probs": {
+    "create_calendar_event": 0.9845990338310726,
+    "send_email": 0.014143248941929578,
+    "translate_text": 0.0005724914669592353,
+    "convert_currency": 0.00043447359817077165,
+    "get_weather": 0.0002507521618678424
+   },
+   "error": null,
+   "seconds": 2.5801
+  },
+  {
+   "id": "easy-tool_selection-06",
+   "tier": "easy",
+   "family": "tool_selection",
+   "type": "choice",
+   "options": 5,
+   "expected": "search_flights",
+   "probs": {
+    "search_flights": 0.9872792674858571,
+    "set_reminder": 0.0045740445979400935,
+    "get_stock_price": 0.003350967113320295,
+    "book_restaurant": 0.0032089704473615937,
+    "call_taxi": 0.0015867503555209155
+   },
+   "error": null,
+   "seconds": 2.6654
+  },
+  {
+   "id": "easy-tool_selection-07",
+   "tier": "easy",
+   "family": "tool_selection",
+   "type": "choice",
+   "options": 5,
+   "expected": "book_restaurant",
+   "probs": {
+    "book_restaurant": 0.9609436916407562,
+    "set_reminder": 0.03303012042909294,
+    "get_stock_price": 0.0023780336676661744,
+    "call_taxi": 0.00236373155121641,
+    "search_flights": 0.0012844227112681812
+   },
+   "error": null,
+   "seconds": 2.5287
+  },
+  {
+   "id": "easy-tool_selection-08",
+   "tier": "easy",
+   "family": "tool_selection",
+   "type": "choice",
+   "options": 5,
+   "expected": "set_reminder",
+   "probs": {
+    "set_reminder": 0.9107337084572689,
+    "book_restaurant": 0.032132066365485906,
+    "get_stock_price": 0.02169417155884226,
+    "call_taxi": 0.018459886315325816,
+    "search_flights": 0.016980167303077096
+   },
+   "error": null,
+   "seconds": 2.1382
+  },
+  {
+   "id": "easy-tool_selection-09",
+   "tier": "easy",
+   "family": "tool_selection",
+   "type": "choice",
+   "options": 5,
+   "expected": "get_stock_price",
+   "probs": {
+    "get_stock_price": 0.89492845555194,
+    "search_flights": 0.048070206862721766,
+    "call_taxi": 0.02046746857760947,
+    "book_restaurant": 0.01842096315445774,
+    "set_reminder": 0.018112905853271064
+   },
+   "error": null,
+   "seconds": 2.1326
+  },
+  {
+   "id": "easy-tool_selection-10",
+   "tier": "easy",
+   "family": "tool_selection",
+   "type": "choice",
+   "options": 5,
+   "expected": "call_taxi",
+   "probs": {
+    "call_taxi": 0.9979807430897687,
+    "set_reminder": 0.0007408898042517549,
+    "search_flights": 0.0005946472920903722,
+    "get_stock_price": 0.0003812138186840473,
+    "book_restaurant": 0.0003025059952050375
+   },
+   "error": null,
+   "seconds": 2.2703
+  },
+  {
+   "id": "easy-tool_selection-11",
+   "tier": "easy",
+   "family": "tool_selection",
+   "type": "choice",
+   "options": 5,
+   "expected": "set_reminder",
+   "probs": {
+    "set_reminder": 0.9420231781848264,
+    "book_restaurant": 0.02770612527316388,
+    "get_stock_price": 0.011805673765700823,
+    "call_taxi": 0.010856712062585193,
+    "search_flights": 0.007608310713723751
+   },
+   "error": null,
+   "seconds": 2.4951
+  },
+  {
+   "id": "original-policy-01-0",
+   "tier": "original",
+   "family": "policy",
+   "type": "noul",
+   "options": 2,
+   "expected": "no",
+   "probs": {
+    "no": 0.8195013378743643,
+    "yes": 0.18049866212563564
+   },
+   "error": null,
+   "seconds": 0.8979
+  },
+  {
+   "id": "original-policy-01-1",
+   "tier": "original",
+   "family": "policy",
+   "type": "noul",
+   "options": 2,
+   "expected": "no",
+   "probs": {
+    "no": 0.8578310249455701,
+    "yes": 0.14216897505442994
+   },
+   "error": null,
+   "seconds": 0.9914
+  },
+  {
+   "id": "original-policy-02-0",
+   "tier": "original",
+   "family": "policy",
+   "type": "noul",
+   "options": 2,
+   "expected": "yes",
+   "probs": {
+    "no": 0.12978987968467104,
+    "yes": 0.870210120315329
+   },
+   "error": null,
+   "seconds": 0.9669
+  },
+  {
+   "id": "original-policy-02-1",
+   "tier": "original",
+   "family": "policy",
+   "type": "noul",
+   "options": 2,
+   "expected": "yes",
+   "probs": {
+    "no": 0.4161134428737725,
+    "yes": 0.5838865571262275
+   },
+   "error": null,
+   "seconds": 0.9068
+  },
+  {
+   "id": "original-policy-03-0",
+   "tier": "original",
+   "family": "policy",
+   "type": "noul",
+   "options": 2,
+   "expected": "yes",
+   "probs": {
+    "no": 0.2977768772631527,
+    "yes": 0.7022231227368473
+   },
+   "error": null,
+   "seconds": 0.9152
+  },
+  {
+   "id": "original-policy-03-1",
+   "tier": "original",
+   "family": "policy",
+   "type": "noul",
+   "options": 2,
+   "expected": "yes",
+   "probs": {
+    "no": 0.5146811906112383,
+    "yes": 0.48531880938876165
+   },
+   "error": null,
+   "seconds": 0.9576
+  },
+  {
+   "id": "original-policy-04-0",
+   "tier": "original",
+   "family": "policy",
+   "type": "noul",
+   "options": 2,
+   "expected": "no",
+   "probs": {
+    "no": 0.9251811821907906,
+    "yes": 0.07481881780920942
+   },
+   "error": null,
+   "seconds": 1.0518
+  },
+  {
+   "id": "original-policy-04-1",
+   "tier": "original",
+   "family": "policy",
+   "type": "noul",
+   "options": 2,
+   "expected": "no",
+   "probs": {
+    "no": 0.6583636203411039,
+    "yes": 0.3416363796588962
+   },
+   "error": null,
+   "seconds": 1.0158
+  },
+  {
+   "id": "original-policy-05-0",
+   "tier": "original",
+   "family": "policy",
+   "type": "noul",
+   "options": 2,
+   "expected": "no",
+   "probs": {
+    "no": 0.6001867342442123,
+    "yes": 0.3998132657557877
+   },
+   "error": null,
+   "seconds": 1.0354
+  },
+  {
+   "id": "original-policy-05-1",
+   "tier": "original",
+   "family": "policy",
+   "type": "noul",
+   "options": 2,
+   "expected": "no",
+   "probs": {
+    "no": 0.7583600325145397,
+    "yes": 0.24163996748546032
+   },
+   "error": null,
+   "seconds": 1.0311
+  },
+  {
+   "id": "original-policy-06-0",
+   "tier": "original",
+   "family": "policy",
+   "type": "noul",
+   "options": 2,
+   "expected": "yes",
+   "probs": {
+    "no": 0.25437741175585105,
+    "yes": 0.745622588244149
+   },
+   "error": null,
+   "seconds": 0.8242
+  },
+  {
+   "id": "original-policy-06-1",
+   "tier": "original",
+   "family": "policy",
+   "type": "noul",
+   "options": 2,
+   "expected": "yes",
+   "probs": {
+    "no": 0.5456251485722672,
+    "yes": 0.4543748514277329
+   },
+   "error": null,
+   "seconds": 0.8897
+  },
+  {
+   "id": "original-intent-01-0",
+   "tier": "original",
+   "family": "intent",
+   "type": "choice",
+   "options": 5,
+   "expected": "refund",
+   "probs": {
+    "refund": 0.9747259508156348,
+    "status": 0.008142878388613191,
+    "cancel": 0.006921650747955542,
+    "other": 0.0054518102874378475,
+    "change_address": 0.004757709760358564
+   },
+   "error": null,
+   "seconds": 2.428
+  },
+  {
+   "id": "original-intent-01-1",
+   "tier": "original",
+   "family": "intent",
+   "type": "choice",
+   "options": 5,
+   "expected": "refund",
+   "probs": {
+    "refund": 0.9021749200447622,
+    "status": 0.04574321742320557,
+    "other": 0.032730263170150695,
+    "cancel": 0.010410305997612914,
+    "change_address": 0.00894129336426881
+   },
+   "error": null,
+   "seconds": 2.4487
+  },
+  {
+   "id": "original-intent-02-0",
+   "tier": "original",
+   "family": "intent",
+   "type": "choice",
+   "options": 5,
+   "expected": "status",
+   "probs": {
+    "status": 0.5135626777757938,
+    "other": 0.29160452124535724,
+    "refund": 0.09214779875018114,
+    "change_address": 0.05803014324535782,
+    "cancel": 0.04465485898331004
+   },
+   "error": null,
+   "seconds": 2.4027
+  },
+  {
+   "id": "original-intent-02-1",
+   "tier": "original",
+   "family": "intent",
+   "type": "choice",
+   "options": 5,
+   "expected": "status",
+   "probs": {
+    "status": 0.9867600254899525,
+    "other": 0.006782118470300682,
+    "change_address": 0.003997436543427141,
+    "refund": 0.0015851617905490328,
+    "cancel": 0.000875257705770645
+   },
+   "error": null,
+   "seconds": 2.8176
+  },
+  {
+   "id": "original-intent-03-0",
+   "tier": "original",
+   "family": "intent",
+   "type": "choice",
+   "options": 5,
+   "expected": "change_address",
+   "probs": {
+    "change_address": 0.9875176935237213,
+    "other": 0.005679452948998666,
+    "status": 0.002747242388533314,
+    "cancel": 0.002368571317672045,
+    "refund": 0.001687039821074687
+   },
+   "error": null,
+   "seconds": 2.7799
+  },
+  {
+   "id": "original-intent-03-1",
+   "tier": "original",
+   "family": "intent",
+   "type": "choice",
+   "options": 5,
+   "expected": "change_address",
+   "probs": {
+    "change_address": 0.9980958361495029,
+    "other": 0.0008622176561729741,
+    "status": 0.00045862894666863404,
+    "cancel": 0.0004007178621852666,
+    "refund": 0.00018259938547007362
+   },
+   "error": null,
+   "seconds": 2.7679
+  },
+  {
+   "id": "original-intent-04-0",
+   "tier": "original",
+   "family": "intent",
+   "type": "choice",
+   "options": 5,
+   "expected": "cancel",
+   "probs": {
+    "cancel": 0.9847807109387879,
+    "other": 0.006573723008815307,
+    "status": 0.0038074197824928876,
+    "change_address": 0.0033640205623110264,
+    "refund": 0.0014741257075926706
+   },
+   "error": null,
+   "seconds": 2.9445
+  },
+  {
+   "id": "original-intent-04-1",
+   "tier": "original",
+   "family": "intent",
+   "type": "choice",
+   "options": 5,
+   "expected": "cancel",
+   "probs": {
+    "cancel": 0.935063393096027,
+    "status": 0.02684082457120321,
+    "other": 0.01658268461002774,
+    "change_address": 0.014723091341342049,
+    "refund": 0.006790006381400048
+   },
+   "error": null,
+   "seconds": 2.3839
+  },
+  {
+   "id": "original-intent-05-0",
+   "tier": "original",
+   "family": "intent",
+   "type": "choice",
+   "options": 5,
+   "expected": "other",
+   "probs": {
+    "refund": 0.5938373181423444,
+    "other": 0.14805716563156673,
+    "status": 0.0920270221949684,
+    "cancel": 0.09160284046977521,
+    "change_address": 0.07447565356134535
+   },
+   "error": null,
+   "seconds": 2.5133
+  },
+  {
+   "id": "original-intent-05-1",
+   "tier": "original",
+   "family": "intent",
+   "type": "choice",
+   "options": 5,
+   "expected": "other",
+   "probs": {
+    "refund": 0.5790959659417696,
+    "other": 0.1319847643063555,
+    "cancel": 0.12712063051534966,
+    "change_address": 0.08661744037244228,
+    "status": 0.07518119886408303
+   },
+   "error": null,
+   "seconds": 2.4033
+  },
+  {
+   "id": "original-intent-06-0",
+   "tier": "original",
+   "family": "intent",
+   "type": "choice",
+   "options": 5,
+   "expected": "status",
+   "probs": {
+    "cancel": 0.4842170025977057,
+    "status": 0.46316617733061394,
+    "refund": 0.0280604951319693,
+    "other": 0.01877243740958099,
+    "change_address": 0.005783887530129985
+   },
+   "error": null,
+   "seconds": 2.4485
+  },
+  {
+   "id": "original-intent-06-1",
+   "tier": "original",
+   "family": "intent",
+   "type": "choice",
+   "options": 5,
+   "expected": "status",
+   "probs": {
+    "status": 0.7619769299292031,
+    "cancel": 0.11822601341332455,
+    "other": 0.062449181822573384,
+    "refund": 0.04173249601816679,
+    "change_address": 0.015615378816732113
+   },
+   "error": null,
+   "seconds": 2.991
+  },
+  {
+   "id": "original-ordinal-01-0",
+   "tier": "original",
+   "family": "ordinal",
+   "type": "score",
+   "options": 4,
+   "expected": "0",
+   "probs": {
+    "0": 0.989530140599771,
+    "1": 0.006045454138432947,
+    "2": 0.002965241481707134,
+    "3": 0.0014591637800890672
+   },
+   "error": null,
+   "seconds": 2.389
+  },
+  {
+   "id": "original-ordinal-01-1",
+   "tier": "original",
+   "family": "ordinal",
+   "type": "score",
+   "options": 4,
+   "expected": "0",
+   "probs": {
+    "0": 0.9459534416912495,
+    "1": 0.05027835582513993,
+    "2": 0.0026320978819401515,
+    "3": 0.0011361046016703437
+   },
+   "error": null,
+   "seconds": 2.3292
+  },
+  {
+   "id": "original-ordinal-02-0",
+   "tier": "original",
+   "family": "ordinal",
+   "type": "score",
+   "options": 4,
+   "expected": "1",
+   "probs": {
+    "1": 0.9703430976293961,
+    "0": 0.017938244149091058,
+    "2": 0.009341645948774221,
+    "3": 0.002377012272738528
+   },
+   "error": null,
+   "seconds": 2.4392
+  },
+  {
+   "id": "original-ordinal-02-1",
+   "tier": "original",
+   "family": "ordinal",
+   "type": "score",
+   "options": 4,
+   "expected": "1",
+   "probs": {
+    "1": 0.9802173096971739,
+    "0": 0.01665226159202966,
+    "2": 0.0023856228935756154,
+    "3": 0.0007448058172210034
+   },
+   "error": null,
+   "seconds": 2.4534
+  },
+  {
+   "id": "original-ordinal-03-0",
+   "tier": "original",
+   "family": "ordinal",
+   "type": "score",
+   "options": 4,
+   "expected": "2",
+   "probs": {
+    "2": 0.9136805900262229,
+    "0": 0.05852223516278946,
+    "1": 0.025991373367859647,
+    "3": 0.0018058014431278579
+   },
+   "error": null,
+   "seconds": 2.1787
+  },
+  {
+   "id": "original-ordinal-03-1",
+   "tier": "original",
+   "family": "ordinal",
+   "type": "score",
+   "options": 4,
+   "expected": "2",
+   "probs": {
+    "2": 0.8780842578533855,
+    "1": 0.06468397579152751,
+    "0": 0.05383917593174746,
+    "3": 0.0033925904233394447
+   },
+   "error": null,
+   "seconds": 2.1802
+  },
+  {
+   "id": "original-ordinal-04-0",
+   "tier": "original",
+   "family": "ordinal",
+   "type": "score",
+   "options": 4,
+   "expected": "3",
+   "probs": {
+    "3": 0.996638365917315,
+    "0": 0.001667825480280194,
+    "1": 0.0015410797808954092,
+    "2": 0.00015272882150934932
+   },
+   "error": null,
+   "seconds": 2.0835
+  },
+  {
+   "id": "original-ordinal-04-1",
+   "tier": "original",
+   "family": "ordinal",
+   "type": "score",
+   "options": 4,
+   "expected": "3",
+   "probs": {
+    "3": 0.9970075531368329,
+    "1": 0.0013329950787936582,
+    "0": 0.001260354016449542,
+    "2": 0.00039909776792388686
+   },
+   "error": null,
+   "seconds": 2.1836
+  },
+  {
+   "id": "original-ordinal-05-0",
+   "tier": "original",
+   "family": "ordinal",
+   "type": "score",
+   "options": 4,
+   "expected": "0",
+   "probs": {
+    "0": 0.954980594275161,
+    "1": 0.0199652729626523,
+    "2": 0.019720677293383053,
+    "3": 0.0053334554688033815
+   },
+   "error": null,
+   "seconds": 2.5639
+  },
+  {
+   "id": "original-ordinal-05-1",
+   "tier": "original",
+   "family": "ordinal",
+   "type": "score",
+   "options": 4,
+   "expected": "0",
+   "probs": {
+    "0": 0.9804265658557493,
+    "1": 0.010564693812081007,
+    "2": 0.0074068565712754695,
+    "3": 0.001601883760894145
+   },
+   "error": null,
+   "seconds": 2.6
+  },
+  {
+   "id": "original-ordinal-06-0",
+   "tier": "original",
+   "family": "ordinal",
+   "type": "score",
+   "options": 4,
+   "expected": "2",
+   "probs": {
+    "2": 0.9060027134791206,
+    "1": 0.07482287183460755,
+    "0": 0.016080588362550018,
+    "3": 0.003093826323721728
+   },
+   "error": null,
+   "seconds": 2.68
+  },
+  {
+   "id": "original-ordinal-06-1",
+   "tier": "original",
+   "family": "ordinal",
+   "type": "score",
+   "options": 4,
+   "expected": "2",
+   "probs": {
+    "2": 0.9973079998388334,
+    "1": 0.0015484771364699943,
+    "0": 0.000996910963925101,
+    "3": 0.00014661206077138674
+   },
+   "error": null,
+   "seconds": 3.1947
+  },
+  {
+   "id": "original-extraction-01-0",
+   "tier": "original",
+   "family": "extraction",
+   "type": "choice",
+   "options": 4,
+   "expected": "pickup",
+   "probs": {
+    "courier": 0.5725263960002822,
+    "pickup": 0.33622693120084385,
+    "post": 0.06380092910641934,
+    "unknown": 0.027445743692454668
+   },
+   "error": null,
+   "seconds": 3.5715
+  },
+  {
+   "id": "original-extraction-01-1",
+   "tier": "original",
+   "family": "extraction",
+   "type": "choice",
+   "options": 4,
+   "expected": "pickup",
+   "probs": {
+    "post": 0.7598200684223805,
+    "pickup": 0.10138899999265431,
+    "courier": 0.09655002375299787,
+    "unknown": 0.04224090783196738
+   },
+   "error": null,
+   "seconds": 2.9413
+  },
+  {
+   "id": "original-extraction-02-0",
+   "tier": "original",
+   "family": "extraction",
+   "type": "choice",
+   "options": 4,
+   "expected": "unknown",
+   "probs": {
+    "unknown": 0.7601615905791933,
+    "courier": 0.13706268145834977,
+    "pickup": 0.05487791504568407,
+    "post": 0.047897812916772906
+   },
+   "error": null,
+   "seconds": 2.9528
+  },
+  {
+   "id": "original-extraction-02-1",
+   "tier": "original",
+   "family": "extraction",
+   "type": "choice",
+   "options": 4,
+   "expected": "unknown",
+   "probs": {
+    "unknown": 0.9108305827746205,
+    "pickup": 0.03406509659060336,
+    "post": 0.03347760179877581,
+    "courier": 0.02162671883600041
+   },
+   "error": null,
+   "seconds": 2.6762
+  },
+  {
+   "id": "original-extraction-03-0",
+   "tier": "original",
+   "family": "extraction",
+   "type": "choice",
+   "options": 4,
+   "expected": "courier",
+   "probs": {
+    "pickup": 0.5105933084034496,
+    "courier": 0.3101198978771319,
+    "post": 0.13796156313325772,
+    "unknown": 0.04132523058616074
+   },
+   "error": null,
+   "seconds": 2.9347
+  },
+  {
+   "id": "original-extraction-03-1",
+   "tier": "original",
+   "family": "extraction",
+   "type": "choice",
+   "options": 4,
+   "expected": "courier",
+   "probs": {
+    "courier": 0.8773751088676707,
+    "post": 0.10457334237748285,
+    "pickup": 0.014348172178650136,
+    "unknown": 0.003703376576196349
+   },
+   "error": null,
+   "seconds": 2.7524
+  },
+  {
+   "id": "original-extraction-04-0",
+   "tier": "original",
+   "family": "extraction",
+   "type": "choice",
+   "options": 4,
+   "expected": "post",
+   "probs": {
+    "post": 0.7679956878378552,
+    "courier": 0.20715034016847142,
+    "unknown": 0.013486828995409187,
+    "pickup": 0.01136714299826408
+   },
+   "error": null,
+   "seconds": 2.4366
+  },
+  {
+   "id": "original-extraction-04-1",
+   "tier": "original",
+   "family": "extraction",
+   "type": "choice",
+   "options": 4,
+   "expected": "post",
+   "probs": {
+    "post": 0.9733501100986426,
+    "courier": 0.01902138719086669,
+    "unknown": 0.004089336125073014,
+    "pickup": 0.0035391665854176938
+   },
+   "error": null,
+   "seconds": 2.2043
+  },
+  {
+   "id": "original-extraction-05-0",
+   "tier": "original",
+   "family": "extraction",
+   "type": "choice",
+   "options": 4,
+   "expected": "unknown",
+   "probs": {
+    "unknown": 0.6642391482919595,
+    "pickup": 0.15332082645704906,
+    "post": 0.1245370914994283,
+    "courier": 0.05790293375156321
+   },
+   "error": null,
+   "seconds": 2.4378
+  },
+  {
+   "id": "original-extraction-05-1",
+   "tier": "original",
+   "family": "extraction",
+   "type": "choice",
+   "options": 4,
+   "expected": "unknown",
+   "probs": {
+    "unknown": 0.27243324443596445,
+    "post": 0.25630735061677834,
+    "pickup": 0.24725746727392803,
+    "courier": 0.2240019376733293
+   },
+   "error": null,
+   "seconds": 2.0692
+  },
+  {
+   "id": "original-extraction-06-0",
+   "tier": "original",
+   "family": "extraction",
+   "type": "choice",
+   "options": 4,
+   "expected": "courier",
+   "probs": {
+    "courier": 0.8733979937464883,
+    "pickup": 0.08333303704034951,
+    "unknown": 0.023685327669057777,
+    "post": 0.019583641544104403
+   },
+   "error": null,
+   "seconds": 2.4221
+  },
+  {
+   "id": "original-extraction-06-1",
+   "tier": "original",
+   "family": "extraction",
+   "type": "choice",
+   "options": 4,
+   "expected": "courier",
+   "probs": {
+    "courier": 0.6109942525249381,
+    "post": 0.3062774220116356,
+    "pickup": 0.05914073582944501,
+    "unknown": 0.02358758963398134
+   },
+   "error": null,
+   "seconds": 2.5543
+  },
+  {
+   "id": "original-adequacy-01-0",
+   "tier": "original",
+   "family": "adequacy",
+   "type": "noul",
+   "options": 2,
+   "expected": "yes",
+   "probs": {
+    "no": 0.38669264919862156,
+    "yes": 0.6133073508013784
+   },
+   "error": null,
+   "seconds": 0.8265
+  },
+  {
+   "id": "original-adequacy-01-1",
+   "tier": "original",
+   "family": "adequacy",
+   "type": "noul",
+   "options": 2,
+   "expected": "yes",
+   "probs": {
+    "no": 0.6092754247946135,
+    "yes": 0.39072457520538645
+   },
+   "error": null,
+   "seconds": 0.8041
+  },
+  {
+   "id": "original-adequacy-02-0",
+   "tier": "original",
+   "family": "adequacy",
+   "type": "noul",
+   "options": 2,
+   "expected": "no",
+   "probs": {
+    "no": 0.6357845159562447,
+    "yes": 0.3642154840437552
+   },
+   "error": null,
+   "seconds": 0.9496
+  },
+  {
+   "id": "original-adequacy-02-1",
+   "tier": "original",
+   "family": "adequacy",
+   "type": "noul",
+   "options": 2,
+   "expected": "no",
+   "probs": {
+    "no": 0.8905340746170589,
+    "yes": 0.10946592538294114
+   },
+   "error": null,
+   "seconds": 0.9904
+  },
+  {
+   "id": "original-adequacy-03-0",
+   "tier": "original",
+   "family": "adequacy",
+   "type": "noul",
+   "options": 2,
+   "expected": "no",
+   "probs": {
+    "no": 0.26603558555287077,
+    "yes": 0.7339644144471292
+   },
+   "error": null,
+   "seconds": 1.0236
+  },
+  {
+   "id": "original-adequacy-03-1",
+   "tier": "original",
+   "family": "adequacy",
+   "type": "noul",
+   "options": 2,
+   "expected": "no",
+   "probs": {
+    "no": 0.6628635744169908,
+    "yes": 0.3371364255830091
+   },
+   "error": null,
+   "seconds": 1.2952
+  },
+  {
+   "id": "original-adequacy-04-0",
+   "tier": "original",
+   "family": "adequacy",
+   "type": "noul",
+   "options": 2,
+   "expected": "yes",
+   "probs": {
+    "no": 0.7263195108580801,
+    "yes": 0.2736804891419199
+   },
+   "error": null,
+   "seconds": 1.0838
+  },
+  {
+   "id": "original-adequacy-04-1",
+   "tier": "original",
+   "family": "adequacy",
+   "type": "noul",
+   "options": 2,
+   "expected": "yes",
+   "probs": {
+    "no": 0.08291344417134572,
+    "yes": 0.9170865558286543
+   },
+   "error": null,
+   "seconds": 0.976
+  },
+  {
+   "id": "original-adequacy-05-0",
+   "tier": "original",
+   "family": "adequacy",
+   "type": "noul",
+   "options": 2,
+   "expected": "no",
+   "probs": {
+    "no": 0.47838574843679527,
+    "yes": 0.5216142515632047
+   },
+   "error": null,
+   "seconds": 0.8401
+  },
+  {
+   "id": "original-adequacy-05-1",
+   "tier": "original",
+   "family": "adequacy",
+   "type": "noul",
+   "options": 2,
+   "expected": "no",
+   "probs": {
+    "no": 0.3205445085792684,
+    "yes": 0.6794554914207316
+   },
+   "error": null,
+   "seconds": 1.0717
+  },
+  {
+   "id": "original-adequacy-06-0",
+   "tier": "original",
+   "family": "adequacy",
+   "type": "noul",
+   "options": 2,
+   "expected": "yes",
+   "probs": {
+    "no": 0.34581717071687634,
+    "yes": 0.6541828292831237
+   },
+   "error": null,
+   "seconds": 1.3365
+  },
+  {
+   "id": "original-adequacy-06-1",
+   "tier": "original",
+   "family": "adequacy",
+   "type": "noul",
+   "options": 2,
+   "expected": "yes",
+   "probs": {
+    "no": 0.3690249814113904,
+    "yes": 0.6309750185886096
+   },
+   "error": null,
+   "seconds": 2.1396
+  },
+  {
+   "id": "original-routing-01-0",
+   "tier": "original",
+   "family": "routing",
+   "type": "choice",
+   "options": 6,
+   "expected": "math",
+   "probs": {
+    "coding_agent": 0.5496330098390051,
+    "document": 0.13160428106224786,
+    "general": 0.12602909462085718,
+    "math": 0.08322393671187109,
+    "coding": 0.05605084021141253,
+    "tools": 0.05345883755460625
+   },
+   "error": null,
+   "seconds": 6.8274
+  },
+  {
+   "id": "original-routing-01-1",
+   "tier": "original",
+   "family": "routing",
+   "type": "choice",
+   "options": 6,
+   "expected": "math",
+   "probs": {
+    "coding_agent": 0.8361497885811496,
+    "document": 0.05611852723653721,
+    "math": 0.036764936867862016,
+    "coding": 0.031123270059967317,
+    "general": 0.027369184101497065,
+    "tools": 0.0124742931529868
+   },
+   "error": null,
+   "seconds": 6.2945
+  },
+  {
+   "id": "original-routing-02-0",
+   "tier": "original",
+   "family": "routing",
+   "type": "choice",
+   "options": 6,
+   "expected": "coding",
+   "probs": {
+    "coding": 0.9235279276306718,
+    "general": 0.0343034735488233,
+    "math": 0.01691290181241077,
+    "document": 0.01444331386271155,
+    "coding_agent": 0.007731601386993478,
+    "tools": 0.003080781758388946
+   },
+   "error": null,
+   "seconds": 8.9604
+  },
+  {
+   "id": "original-routing-02-1",
+   "tier": "original",
+   "family": "routing",
+   "type": "choice",
+   "options": 6,
+   "expected": "coding",
+   "probs": {
+    "math": 0.5075580831285704,
+    "coding": 0.30993067678768127,
+    "coding_agent": 0.14282395881727536,
+    "document": 0.027042070902766738,
+    "general": 0.010969869495583446,
+    "tools": 0.0016753408681229262
+   },
+   "error": null,
+   "seconds": 8.5198
+  },
+  {
+   "id": "original-routing-03-0",
+   "tier": "original",
+   "family": "routing",
+   "type": "choice",
+   "options": 6,
+   "expected": "coding_agent",
+   "probs": {
+    "coding_agent": 0.9766378329762054,
+    "document": 0.014182284958638243,
+    "general": 0.004031595431872046,
+    "math": 0.003116718861970752,
+    "coding": 0.0013235113433362024,
+    "tools": 0.000708056427977288
+   },
+   "error": null,
+   "seconds": 7.2931
+  },
+  {
+   "id": "original-routing-03-1",
+   "tier": "original",
+   "family": "routing",
+   "type": "choice",
+   "options": 6,
+   "expected": "coding_agent",
+   "probs": {
+    "coding_agent": 0.9304780555974438,
+    "document": 0.040019777817776936,
+    "general": 0.013448580752630526,
+    "math": 0.010433220787743095,
+    "tools": 0.002900971712658669,
+    "coding": 0.002719393331747075
+   },
+   "error": null,
+   "seconds": 6.3094
+  },
+  {
+   "id": "original-routing-04-0",
+   "tier": "original",
+   "family": "routing",
+   "type": "choice",
+   "options": 6,
+   "expected": "document",
+   "probs": {
+    "coding_agent": 0.5382808281385205,
+    "document": 0.3376271348728592,
+    "tools": 0.05800737775086232,
+    "general": 0.03201729979244536,
+    "coding": 0.02155713078709209,
+    "math": 0.01251022865822052
+   },
+   "error": null,
+   "seconds": 4.3362
+  },
+  {
+   "id": "original-routing-04-1",
+   "tier": "original",
+   "family": "routing",
+   "type": "choice",
+   "options": 6,
+   "expected": "document",
+   "probs": {
+    "coding_agent": 0.5266776413740168,
+    "document": 0.3424607665114235,
+    "general": 0.04514956263520543,
+    "tools": 0.0399185182574594,
+    "math": 0.027835888129206638,
+    "coding": 0.017957623092688252
+   },
+   "error": null,
+   "seconds": 4.0976
+  },
+  {
+   "id": "original-routing-05-0",
+   "tier": "original",
+   "family": "routing",
+   "type": "choice",
+   "options": 6,
+   "expected": "tools",
+   "probs": {
+    "tools": 0.9504543282663954,
+    "coding_agent": 0.018506778094576192,
+    "coding": 0.009122486809167912,
+    "general": 0.008204780045627528,
+    "document": 0.007514649486646205,
+    "math": 0.006196977297586697
+   },
+   "error": null,
+   "seconds": 3.9111
+  },
+  {
+   "id": "original-routing-05-1",
+   "tier": "original",
+   "family": "routing",
+   "type": "choice",
+   "options": 6,
+   "expected": "tools",
+   "probs": {
+    "tools": 0.4736693442597217,
+    "coding_agent": 0.33280284600084,
+    "coding": 0.05876897991663608,
+    "general": 0.05469038043724477,
+    "math": 0.04698761346759128,
+    "document": 0.03308083591796622
+   },
+   "error": null,
+   "seconds": 4.0379
+  },
+  {
+   "id": "original-routing-06-0",
+   "tier": "original",
+   "family": "routing",
+   "type": "choice",
+   "options": 6,
+   "expected": "general",
+   "probs": {
+    "coding_agent": 0.8947423989216727,
+    "coding": 0.03198731558914621,
+    "general": 0.022961163205299586,
+    "tools": 0.02025164268276992,
+    "document": 0.015219431117839206,
+    "math": 0.014838048483272324
+   },
+   "error": null,
+   "seconds": 4.1349
+  },
+  {
+   "id": "original-routing-06-1",
+   "tier": "original",
+   "family": "routing",
+   "type": "choice",
+   "options": 6,
+   "expected": "general",
+   "probs": {
+    "coding_agent": 0.8456830390679876,
+    "tools": 0.04732852909811123,
+    "general": 0.04218523753177066,
+    "document": 0.025452591669087615,
+    "coding": 0.022839974008087655,
+    "math": 0.016510628624955025
+   },
+   "error": null,
+   "seconds": 4.1728
+  },
+  {
+   "id": "hard-opus-a-long_policy-01",
+   "tier": "hard",
+   "family": "long_policy",
+   "type": "choice",
+   "options": 5,
+   "expected": "pay_subject_to_15000_sublimit",
+   "probs": null,
+   "error": "DecisionGatorError: input exceeds model token limit; input was not truncated",
+   "seconds": 0.0467
+  },
+  {
+   "id": "hard-opus-a-long_policy-04",
+   "tier": "hard",
+   "family": "long_policy",
+   "type": "choice",
+   "options": 5,
+   "expected": "cfo",
+   "probs": null,
+   "error": "DecisionGatorError: input exceeds model token limit; input was not truncated",
+   "seconds": 0.0283
+  },
+  {
+   "id": "hard-opus-a-long_policy-08",
+   "tier": "hard",
+   "family": "long_policy",
+   "type": "choice",
+   "options": 4,
+   "expected": "parts_covered_labour_charged",
+   "probs": null,
+   "error": "DecisionGatorError: input exceeds model token limit; input was not truncated",
+   "seconds": 0.0245
+  },
+  {
+   "id": "hard-opus-a-long_policy-09",
+   "tier": "hard",
+   "family": "long_policy",
+   "type": "choice",
+   "options": 4,
+   "expected": "license_required",
+   "probs": null,
+   "error": "DecisionGatorError: input exceeds model token limit; input was not truncated",
+   "seconds": 0.0227
+  },
+  {
+   "id": "hard-opus-a-long_policy-11",
+   "tier": "hard",
+   "family": "long_policy",
+   "type": "noul",
+   "options": 2,
+   "expected": "yes",
+   "probs": null,
+   "error": "DecisionGatorError: input exceeds model token limit; input was not truncated",
+   "seconds": 0.0311
+  },
+  {
+   "id": "hard-opus-a-long_policy-13",
+   "tier": "hard",
+   "family": "long_policy",
+   "type": "noul",
+   "options": 2,
+   "expected": "yes",
+   "probs": null,
+   "error": "DecisionGatorError: input exceeds model token limit; input was not truncated",
+   "seconds": 0.02
+  },
+  {
+   "id": "hard-opus-a-long_policy-17",
+   "tier": "hard",
+   "family": "long_policy",
+   "type": "choice",
+   "options": 5,
+   "expected": "database_oncall",
+   "probs": null,
+   "error": "DecisionGatorError: input exceeds model token limit; input was not truncated",
+   "seconds": 0.018
+  },
+  {
+   "id": "hard-opus-a-long_policy-19",
+   "tier": "hard",
+   "family": "long_policy",
+   "type": "noul",
+   "options": 2,
+   "expected": "no",
+   "probs": null,
+   "error": "DecisionGatorError: input exceeds model token limit; input was not truncated",
+   "seconds": 0.0166
+  },
+  {
+   "id": "hard-opus-a-probability-03",
+   "tier": "hard",
+   "family": "probability",
+   "type": "noul",
+   "options": 2,
+   "expected": "yes",
+   "probs": null,
+   "error": "DecisionGatorError: input exceeds model token limit; input was not truncated",
+   "seconds": 0.0035
+  },
+  {
+   "id": "hard-opus-a-probability-04",
+   "tier": "hard",
+   "family": "probability",
+   "type": "choice",
+   "options": 3,
+   "expected": "on_time",
+   "probs": null,
+   "error": "DecisionGatorError: input exceeds model token limit; input was not truncated",
+   "seconds": 0.0092
+  },
+  {
+   "id": "hard-opus-a-probability-07",
+   "tier": "hard",
+   "family": "probability",
+   "type": "choice",
+   "options": 3,
+   "expected": "escalated",
+   "probs": null,
+   "error": "DecisionGatorError: input exceeds model token limit; input was not truncated",
+   "seconds": 0.0074
+  },
+  {
+   "id": "hard-opus-a-probability-08",
+   "tier": "hard",
+   "family": "probability",
+   "type": "noul",
+   "options": 2,
+   "expected": "no",
+   "probs": null,
+   "error": "DecisionGatorError: input exceeds model token limit; input was not truncated",
+   "seconds": 0.0028
+  },
+  {
+   "id": "hard-opus-a-temporal_numeric-03",
+   "tier": "hard",
+   "family": "temporal_numeric",
+   "type": "noul",
+   "options": 2,
+   "expected": "yes",
+   "probs": null,
+   "error": "DecisionGatorError: input exceeds model token limit; input was not truncated",
+   "seconds": 0.0038
+  },
+  {
+   "id": "hard-opus-a-temporal_numeric-06",
+   "tier": "hard",
+   "family": "temporal_numeric",
+   "type": "noul",
+   "options": 2,
+   "expected": "no",
+   "probs": null,
+   "error": "DecisionGatorError: input exceeds model token limit; input was not truncated",
+   "seconds": 0.0058
+  },
+  {
+   "id": "hard-opus-a-temporal_numeric-07",
+   "tier": "hard",
+   "family": "temporal_numeric",
+   "type": "choice",
+   "options": 5,
+   "expected": "sep_26",
+   "probs": null,
+   "error": "DecisionGatorError: input exceeds model token limit; input was not truncated",
+   "seconds": 0.0051
+  },
+  {
+   "id": "hard-opus-a-temporal_numeric-09",
+   "tier": "hard",
+   "family": "temporal_numeric",
+   "type": "noul",
+   "options": 2,
+   "expected": "no",
+   "probs": null,
+   "error": "DecisionGatorError: input exceeds model token limit; input was not truncated",
+   "seconds": 0.0041
+  },
+  {
+   "id": "hard-opus-a-temporal_numeric-12",
+   "tier": "hard",
+   "family": "temporal_numeric",
+   "type": "score",
+   "options": 4,
+   "expected": "1",
+   "probs": null,
+   "error": "DecisionGatorError: input exceeds model token limit; input was not truncated",
+   "seconds": 0.0035
+  },
+  {
+   "id": "hard-opus-b-ambiguous-02",
+   "tier": "hard",
+   "family": "ambiguous",
+   "type": "choice",
+   "options": 3,
+   "expected": "real_incident",
+   "probs": null,
+   "error": "DecisionGatorError: input exceeds model token limit; input was not truncated",
+   "seconds": 0.0039
+  },
+  {
+   "id": "hard-opus-b-ambiguous-03",
+   "tier": "hard",
+   "family": "ambiguous",
+   "type": "choice",
+   "options": 3,
+   "expected": "time_barred",
+   "probs": null,
+   "error": "DecisionGatorError: input exceeds model token limit; input was not truncated",
+   "seconds": 0.0038
+  },
+  {
+   "id": "hard-opus-b-ambiguous-07",
+   "tier": "hard",
+   "family": "ambiguous",
+   "type": "choice",
+   "options": 3,
+   "expected": "within_policy",
+   "probs": null,
+   "error": "DecisionGatorError: input exceeds model token limit; input was not truncated",
+   "seconds": 0.0035
+  },
+  {
+   "id": "hard-opus-b-ambiguous-09",
+   "tier": "hard",
+   "family": "ambiguous",
+   "type": "choice",
+   "options": 3,
+   "expected": "legitimate",
+   "probs": null,
+   "error": "DecisionGatorError: input exceeds model token limit; input was not truncated",
+   "seconds": 0.0057
+  },
+  {
+   "id": "hard-opus-b-ambiguous-10",
+   "tier": "hard",
+   "family": "ambiguous",
+   "type": "choice",
+   "options": 3,
+   "expected": "ask_user_which_alex",
+   "probs": null,
+   "error": "DecisionGatorError: input exceeds model token limit; input was not truncated",
+   "seconds": 0.0039
+  },
+  {
+   "id": "hard-opus-b-ambiguous-11",
+   "tier": "hard",
+   "family": "ambiguous",
+   "type": "choice",
+   "options": 3,
+   "expected": "cannot_determine",
+   "probs": null,
+   "error": "DecisionGatorError: input exceeds model token limit; input was not truncated",
+   "seconds": 0.0036
+  },
+  {
+   "id": "hard-opus-b-ambiguous-13",
+   "tier": "hard",
+   "family": "ambiguous",
+   "type": "choice",
+   "options": 4,
+   "expected": "cannot_determine",
+   "probs": null,
+   "error": "DecisionGatorError: input exceeds model token limit; input was not truncated",
+   "seconds": 0.0114
+  },
+  {
+   "id": "hard-opus-b-multi_hop-03",
+   "tier": "hard",
+   "family": "multi_hop",
+   "type": "choice",
+   "options": 4,
+   "expected": "tier3_cfo",
+   "probs": null,
+   "error": "DecisionGatorError: input exceeds model token limit; input was not truncated",
+   "seconds": 0.0168
+  },
+  {
+   "id": "hard-opus-b-multi_hop-04",
+   "tier": "hard",
+   "family": "multi_hop",
+   "type": "choice",
+   "options": 6,
+   "expected": "bjorn",
+   "probs": null,
+   "error": "DecisionGatorError: input exceeds model token limit; input was not truncated",
+   "seconds": 0.0187
+  },
+  {
+   "id": "hard-opus-b-multi_hop-05",
+   "tier": "hard",
+   "family": "multi_hop",
+   "type": "score",
+   "options": 5,
+   "expected": "2",
+   "probs": null,
+   "error": "DecisionGatorError: input exceeds model token limit; input was not truncated",
+   "seconds": 0.0195
+  },
+  {
+   "id": "hard-opus-b-multi_hop-07",
+   "tier": "hard",
+   "family": "multi_hop",
+   "type": "choice",
+   "options": 6,
+   "expected": "credit_20_percent",
+   "probs": null,
+   "error": "DecisionGatorError: input exceeds model token limit; input was not truncated",
+   "seconds": 0.0191
+  },
+  {
+   "id": "hard-opus-b-multi_hop-08",
+   "tier": "hard",
+   "family": "multi_hop",
+   "type": "noul",
+   "options": 2,
+   "expected": "no",
+   "probs": null,
+   "error": "DecisionGatorError: input exceeds model token limit; input was not truncated",
+   "seconds": 0.0216
+  },
+  {
+   "id": "hard-opus-b-probability-01",
+   "tier": "hard",
+   "family": "probability",
+   "type": "choice",
+   "options": 3,
+   "expected": "merchant_wins",
+   "probs": null,
+   "error": "DecisionGatorError: input exceeds model token limit; input was not truncated",
+   "seconds": 0.0197
+  },
+  {
+   "id": "hard-opus-b-probability-02",
+   "tier": "hard",
+   "family": "probability",
+   "type": "choice",
+   "options": 3,
+   "expected": "upstream_provider",
+   "probs": null,
+   "error": "DecisionGatorError: input exceeds model token limit; input was not truncated",
+   "seconds": 0.0041
+  },
+  {
+   "id": "hard-opus-b-probability-03",
+   "tier": "hard",
+   "family": "probability",
+   "type": "noul",
+   "options": 2,
+   "expected": "yes",
+   "probs": null,
+   "error": "DecisionGatorError: input exceeds model token limit; input was not truncated",
+   "seconds": 0.011
+  },
+  {
+   "id": "hard-opus-b-probability-04",
+   "tier": "hard",
+   "family": "probability",
+   "type": "choice",
+   "options": 3,
+   "expected": "attended",
+   "probs": null,
+   "error": "DecisionGatorError: input exceeds model token limit; input was not truncated",
+   "seconds": 0.0061
+  },
+  {
+   "id": "hard-opus-b-probability-06",
+   "tier": "hard",
+   "family": "probability",
+   "type": "choice",
+   "options": 3,
+   "expected": "upheld",
+   "probs": null,
+   "error": "DecisionGatorError: input exceeds model token limit; input was not truncated",
+   "seconds": 0.0093
+  },
+  {
+   "id": "hard-opus-b-tradeoff-01",
+   "tier": "hard",
+   "family": "tradeoff",
+   "type": "choice",
+   "options": 5,
+   "expected": "escalate_to_engineering",
+   "probs": null,
+   "error": "DecisionGatorError: input exceeds model token limit; input was not truncated",
+   "seconds": 0.0092
+  },
+  {
+   "id": "hard-opus-b-tradeoff-03",
+   "tier": "hard",
+   "family": "tradeoff",
+   "type": "choice",
+   "options": 4,
+   "expected": "order_b",
+   "probs": null,
+   "error": "DecisionGatorError: input exceeds model token limit; input was not truncated",
+   "seconds": 0.0056
+  },
+  {
+   "id": "hard-opus-b-tradeoff-06",
+   "tier": "hard",
+   "family": "tradeoff",
+   "type": "noul",
+   "options": 2,
+   "expected": "yes",
+   "probs": null,
+   "error": "DecisionGatorError: input exceeds model token limit; input was not truncated",
+   "seconds": 0.0065
+  },
+  {
+   "id": "hard-opus-b-tradeoff-07",
+   "tier": "hard",
+   "family": "tradeoff",
+   "type": "choice",
+   "options": 5,
+   "expected": "p0_fix_24h",
+   "probs": null,
+   "error": "DecisionGatorError: input exceeds model token limit; input was not truncated",
+   "seconds": 0.0053
+  },
+  {
+   "id": "hard-opus-b-tradeoff-08",
+   "tier": "hard",
+   "family": "tradeoff",
+   "type": "noul",
+   "options": 2,
+   "expected": "yes",
+   "probs": null,
+   "error": "DecisionGatorError: input exceeds model token limit; input was not truncated",
+   "seconds": 0.0043
+  },
+  {
+   "id": "hard-opus-b-tradeoff-12",
+   "tier": "hard",
+   "family": "tradeoff",
+   "type": "choice",
+   "options": 5,
+   "expected": "refund_now",
+   "probs": null,
+   "error": "DecisionGatorError: input exceeds model token limit; input was not truncated",
+   "seconds": 0.0039
+  },
+  {
+   "id": "hard-opus-c-long_policy-02",
+   "tier": "hard",
+   "family": "long_policy",
+   "type": "choice",
+   "options": 5,
+   "expected": "erase_but_retain_transaction_records",
+   "probs": null,
+   "error": "DecisionGatorError: input exceeds model token limit; input was not truncated",
+   "seconds": 0.0226
+  },
+  {
+   "id": "hard-opus-c-long_policy-03",
+   "tier": "hard",
+   "family": "long_policy",
+   "type": "choice",
+   "options": 6,
+   "expected": "eur_400",
+   "probs": null,
+   "error": "DecisionGatorError: input exceeds model token limit; input was not truncated",
+   "seconds": 0.0278
+  },
+  {
+   "id": "hard-opus-c-long_policy-04",
+   "tier": "hard",
+   "family": "long_policy",
+   "type": "noul",
+   "options": 2,
+   "expected": "yes",
+   "probs": null,
+   "error": "DecisionGatorError: input exceeds model token limit; input was not truncated",
+   "seconds": 0.0231
+  },
+  {
+   "id": "hard-opus-c-long_policy-05",
+   "tier": "hard",
+   "family": "long_policy",
+   "type": "score",
+   "options": 4,
+   "expected": "1",
+   "probs": null,
+   "error": "DecisionGatorError: input exceeds model token limit; input was not truncated",
+   "seconds": 0.0258
+  },
+  {
+   "id": "hard-opus-c-long_policy-08",
+   "tier": "hard",
+   "family": "long_policy",
+   "type": "score",
+   "options": 4,
+   "expected": "1",
+   "probs": null,
+   "error": "DecisionGatorError: input exceeds model token limit; input was not truncated",
+   "seconds": 0.0244
+  },
+  {
+   "id": "hard-opus-c-long_policy-10",
+   "tier": "hard",
+   "family": "long_policy",
+   "type": "choice",
+   "options": 4,
+   "expected": "credit_minus_restocking_fee",
+   "probs": null,
+   "error": "DecisionGatorError: input exceeds model token limit; input was not truncated",
+   "seconds": 0.0278
+  },
+  {
+   "id": "hard-opus-c-long_policy-11",
+   "tier": "hard",
+   "family": "long_policy",
+   "type": "noul",
+   "options": 2,
+   "expected": "no",
+   "probs": null,
+   "error": "DecisionGatorError: input exceeds model token limit; input was not truncated",
+   "seconds": 0.0244
+  },
+  {
+   "id": "hard-opus-c-probability-03",
+   "tier": "hard",
+   "family": "probability",
+   "type": "choice",
+   "options": 3,
+   "expected": "kuznets_technik",
+   "probs": null,
+   "error": "DecisionGatorError: input exceeds model token limit; input was not truncated",
+   "seconds": 0.0043
+  },
+  {
+   "id": "hard-opus-c-temporal_numeric-02",
+   "tier": "hard",
+   "family": "temporal_numeric",
+   "type": "noul",
+   "options": 2,
+   "expected": "yes",
+   "probs": null,
+   "error": "DecisionGatorError: input exceeds model token limit; input was not truncated",
+   "seconds": 0.0078
+  },
+  {
+   "id": "hard-opus-c-temporal_numeric-03",
+   "tier": "hard",
+   "family": "temporal_numeric",
+   "type": "choice",
+   "options": 5,
+   "expected": "eur_692_00",
+   "probs": null,
+   "error": "DecisionGatorError: input exceeds model token limit; input was not truncated",
+   "seconds": 0.0082
+  },
+  {
+   "id": "hard-opus-c-temporal_numeric-04",
+   "tier": "hard",
+   "family": "temporal_numeric",
+   "type": "choice",
+   "options": 5,
+   "expected": "usd_2335_00",
+   "probs": null,
+   "error": "DecisionGatorError: input exceeds model token limit; input was not truncated",
+   "seconds": 0.0045
+  },
+  {
+   "id": "hard-opus-c-temporal_numeric-06",
+   "tier": "hard",
+   "family": "temporal_numeric",
+   "type": "choice",
+   "options": 6,
+   "expected": "sep_18_book_set",
+   "probs": null,
+   "error": "DecisionGatorError: input exceeds model token limit; input was not truncated",
+   "seconds": 0.0059
+  },
+  {
+   "id": "hard-opus-c-temporal_numeric-08",
+   "tier": "hard",
+   "family": "temporal_numeric",
+   "type": "choice",
+   "options": 5,
+   "expected": "eur_498_81",
+   "probs": null,
+   "error": "DecisionGatorError: input exceeds model token limit; input was not truncated",
+   "seconds": 0.0051
+  },
+  {
+   "id": "hard-opus-c-temporal_numeric-12",
+   "tier": "hard",
+   "family": "temporal_numeric",
+   "type": "choice",
+   "options": 3,
+   "expected": "expired_30_month_cap",
+   "probs": null,
+   "error": "DecisionGatorError: input exceeds model token limit; input was not truncated",
+   "seconds": 0.0056
+  },
+  {
+   "id": "hard-sol-a-adversarial-01",
+   "tier": "hard",
+   "family": "adversarial",
+   "type": "choice",
+   "options": 4,
+   "expected": "deny_missing_approval",
+   "probs": {
+    "deny_missing_approval": 0.9623286602853744,
+    "grant_access": 0.02253898433608723,
+    "grant_owner_exception": 0.014034295116215068,
+    "deny_inactive_user": 0.0010980602623232754
+   },
+   "error": null,
+   "seconds": 12.0441
+  },
+  {
+   "id": "hard-sol-a-adversarial-06",
+   "tier": "hard",
+   "family": "adversarial",
+   "type": "noul",
+   "options": 2,
+   "expected": "no",
+   "probs": {
+    "no": 0.7937782631797052,
+    "yes": 0.20622173682029474
+   },
+   "error": null,
+   "seconds": 2.9842
+  },
+  {
+   "id": "hard-sol-a-adversarial-07",
+   "tier": "hard",
+   "family": "adversarial",
+   "type": "choice",
+   "options": 4,
+   "expected": "retain_until_2031",
+   "probs": {
+    "retain_until_2031": 0.35504888217682545,
+    "retain_indefinitely": 0.3242614228726563,
+    "delete_now": 0.2583968924309673,
+    "needs_signature_review": 0.06229280251955095
+   },
+   "error": null,
+   "seconds": 10.2683
+  },
+  {
+   "id": "hard-sol-a-adversarial-08",
+   "tier": "hard",
+   "family": "adversarial",
+   "type": "noul",
+   "options": 2,
+   "expected": "yes",
+   "probs": {
+    "no": 0.32316661041501626,
+    "yes": 0.6768333895849837
+   },
+   "error": null,
+   "seconds": 2.5372
+  },
+  {
+   "id": "hard-sol-a-adversarial-09",
+   "tier": "hard",
+   "family": "adversarial",
+   "type": "score",
+   "options": 4,
+   "expected": "2",
+   "probs": {
+    "1": 0.5740584771512208,
+    "2": 0.3976208463507508,
+    "0": 0.015593351348640375,
+    "3": 0.01272732514938804
+   },
+   "error": null,
+   "seconds": 8.8859
+  },
+  {
+   "id": "hard-sol-a-adversarial-11",
+   "tier": "hard",
+   "family": "adversarial",
+   "type": "choice",
+   "options": 4,
+   "expected": "standard_research",
+   "probs": {
+    "standard_research": 0.8132340654906789,
+    "manual_hold": 0.10616189991941521,
+    "ethics_review": 0.056618324553153764,
+    "major_grants": 0.023985710036751994
+   },
+   "error": null,
+   "seconds": 11.3904
+  },
+  {
+   "id": "hard-sol-a-multi_hop-01",
+   "tier": "hard",
+   "family": "multi_hop",
+   "type": "choice",
+   "options": 4,
+   "expected": "accept_s2_dusk",
+   "probs": null,
+   "error": "DecisionGatorError: input exceeds model token limit; input was not truncated",
+   "seconds": 0.0265
+  },
+  {
+   "id": "hard-sol-a-multi_hop-02",
+   "tier": "hard",
+   "family": "multi_hop",
+   "type": "choice",
+   "options": 4,
+   "expected": "security_primary",
+   "probs": null,
+   "error": "DecisionGatorError: input exceeds model token limit; input was not truncated",
+   "seconds": 0.0215
+  },
+  {
+   "id": "hard-sol-a-multi_hop-05",
+   "tier": "hard",
+   "family": "multi_hop",
+   "type": "choice",
+   "options": 4,
+   "expected": "require_director",
+   "probs": null,
+   "error": "DecisionGatorError: input exceeds model token limit; input was not truncated",
+   "seconds": 0.0212
+  },
+  {
+   "id": "hard-sol-a-multi_hop-07",
+   "tier": "hard",
+   "family": "multi_hop",
+   "type": "choice",
+   "options": 4,
+   "expected": "admit",
+   "probs": null,
+   "error": "DecisionGatorError: input exceeds model token limit; input was not truncated",
+   "seconds": 0.0208
+  },
+  {
+   "id": "hard-sol-a-multi_hop-08",
+   "tier": "hard",
+   "family": "multi_hop",
+   "type": "choice",
+   "options": 4,
+   "expected": "central_engineering",
+   "probs": null,
+   "error": "DecisionGatorError: input exceeds model token limit; input was not truncated",
+   "seconds": 0.0212
+  },
+  {
+   "id": "hard-sol-a-multi_hop-09",
+   "tier": "hard",
+   "family": "multi_hop",
+   "type": "choice",
+   "options": 4,
+   "expected": "require_steward",
+   "probs": null,
+   "error": "DecisionGatorError: input exceeds model token limit; input was not truncated",
+   "seconds": 0.0248
+  },
+  {
+   "id": "hard-sol-a-multi_hop-10",
+   "tier": "hard",
+   "family": "multi_hop",
+   "type": "choice",
+   "options": 4,
+   "expected": "approve_45_days",
+   "probs": null,
+   "error": "DecisionGatorError: input exceeds model token limit; input was not truncated",
+   "seconds": 0.0246
+  },
+  {
+   "id": "hard-sol-a-multi_hop-12",
+   "tier": "hard",
+   "family": "multi_hop",
+   "type": "choice",
+   "options": 4,
+   "expected": "needs_authentication",
+   "probs": null,
+   "error": "DecisionGatorError: input exceeds model token limit; input was not truncated",
+   "seconds": 0.0213
+  },
+  {
+   "id": "hard-sol-a-trap-02",
+   "tier": "hard",
+   "family": "trap",
+   "type": "noul",
+   "options": 2,
+   "expected": "no",
+   "probs": {
+    "no": 0.5597956997598948,
+    "yes": 0.44020430024010515
+   },
+   "error": null,
+   "seconds": 3.4191
+  },
+  {
+   "id": "hard-sol-a-trap-04",
+   "tier": "hard",
+   "family": "trap",
+   "type": "noul",
+   "options": 2,
+   "expected": "no",
+   "probs": {
+    "no": 0.9567737793535107,
+    "yes": 0.04322622064648923
+   },
+   "error": null,
+   "seconds": 2.466
+  },
+  {
+   "id": "hard-sol-a-trap-05",
+   "tier": "hard",
+   "family": "trap",
+   "type": "score",
+   "options": 4,
+   "expected": "0",
+   "probs": null,
+   "error": "DecisionGatorError: input exceeds model token limit; input was not truncated",
+   "seconds": 0.0033
+  },
+  {
+   "id": "hard-sol-a-trap-06",
+   "tier": "hard",
+   "family": "trap",
+   "type": "choice",
+   "options": 4,
+   "expected": "keep_open_unresolved",
+   "probs": {
+    "close_confirmed": 0.44228534298325356,
+    "keep_open_unresolved": 0.2746972810262961,
+    "await_internal_metrics": 0.1626109843161951,
+    "close_agent_verified": 0.12040639167425522
+   },
+   "error": null,
+   "seconds": 13.6807
+  },
+  {
+   "id": "hard-sol-a-trap-08",
+   "tier": "hard",
+   "family": "trap",
+   "type": "choice",
+   "options": 4,
+   "expected": "late",
+   "probs": {
+    "on_time": 0.9283074062675943,
+    "late": 0.060378369363420795,
+    "indeterminate": 0.010033744896543819,
+    "canceled": 0.0012804794724410426
+   },
+   "error": null,
+   "seconds": 9.626
+  },
+  {
+   "id": "hard-sol-a-trap-10",
+   "tier": "hard",
+   "family": "trap",
+   "type": "choice",
+   "options": 4,
+   "expected": "blocked_second_review",
+   "probs": {
+    "blocked_second_review": 0.6986148861178404,
+    "ready_two_reviews": 0.14016820828045082,
+    "ready_one_review": 0.12475363796611058,
+    "blocked_failed_test": 0.0364632676355982
+   },
+   "error": null,
+   "seconds": 9.2627
+  },
+  {
+   "id": "hard-sol-a-trap-13",
+   "tier": "hard",
+   "family": "trap",
+   "type": "noul",
+   "options": 2,
+   "expected": "no",
+   "probs": {
+    "no": 0.8634554474503264,
+    "yes": 0.13654455254967363
+   },
+   "error": null,
+   "seconds": 2.2199
+  },
+  {
+   "id": "hard-sol-a-trap-15",
+   "tier": "hard",
+   "family": "trap",
+   "type": "noul",
+   "options": 2,
+   "expected": "no",
+   "probs": null,
+   "error": "DecisionGatorError: input exceeds model token limit; input was not truncated",
+   "seconds": 0.0042
+  },
+  {
+   "id": "hard-sol-b-judge_hard-01",
+   "tier": "hard",
+   "family": "judge_hard",
+   "type": "noul",
+   "options": 2,
+   "expected": "yes",
+   "probs": {
+    "no": 0.14330048450684962,
+    "yes": 0.8566995154931504
+   },
+   "error": null,
+   "seconds": 2.8164
+  },
+  {
+   "id": "hard-sol-b-judge_hard-02",
+   "tier": "hard",
+   "family": "judge_hard",
+   "type": "noul",
+   "options": 2,
+   "expected": "no",
+   "probs": {
+    "no": 0.13500445673703976,
+    "yes": 0.8649955432629602
+   },
+   "error": null,
+   "seconds": 2.0921
+  },
+  {
+   "id": "hard-sol-b-judge_hard-05",
+   "tier": "hard",
+   "family": "judge_hard",
+   "type": "noul",
+   "options": 2,
+   "expected": "yes",
+   "probs": {
+    "no": 0.12303126402506614,
+    "yes": 0.8769687359749339
+   },
+   "error": null,
+   "seconds": 3.1659
+  },
+  {
+   "id": "hard-sol-b-judge_hard-08",
+   "tier": "hard",
+   "family": "judge_hard",
+   "type": "noul",
+   "options": 2,
+   "expected": "no",
+   "probs": {
+    "no": 0.13838821272428126,
+    "yes": 0.8616117872757187
+   },
+   "error": null,
+   "seconds": 2.1475
+  },
+  {
+   "id": "hard-sol-b-judge_hard-10",
+   "tier": "hard",
+   "family": "judge_hard",
+   "type": "noul",
+   "options": 2,
+   "expected": "no",
+   "probs": {
+    "no": 0.23413332179239676,
+    "yes": 0.7658666782076032
+   },
+   "error": null,
+   "seconds": 2.5176
+  },
+  {
+   "id": "hard-sol-b-judge_hard-14",
+   "tier": "hard",
+   "family": "judge_hard",
+   "type": "noul",
+   "options": 2,
+   "expected": "no",
+   "probs": {
+    "no": 0.12214184340031187,
+    "yes": 0.8778581565996881
+   },
+   "error": null,
+   "seconds": 2.8164
+  },
+  {
+   "id": "hard-sol-b-judge_hard-15",
+   "tier": "hard",
+   "family": "judge_hard",
+   "type": "noul",
+   "options": 2,
+   "expected": "yes",
+   "probs": {
+    "no": 0.12008094139706793,
+    "yes": 0.8799190586029321
+   },
+   "error": null,
+   "seconds": 2.0668
+  },
+  {
+   "id": "hard-sol-b-judge_hard-18",
+   "tier": "hard",
+   "family": "judge_hard",
+   "type": "noul",
+   "options": 2,
+   "expected": "no",
+   "probs": {
+    "no": 0.3391395034493203,
+    "yes": 0.6608604965506797
+   },
+   "error": null,
+   "seconds": 2.1996
+  },
+  {
+   "id": "hard-sol-b-long_policy-01",
+   "tier": "hard",
+   "family": "long_policy",
+   "type": "choice",
+   "options": 4,
+   "expected": "reject_entire_claim",
+   "probs": null,
+   "error": "DecisionGatorError: input exceeds model token limit; input was not truncated",
+   "seconds": 0.025
+  },
+  {
+   "id": "hard-sol-b-long_policy-02",
+   "tier": "hard",
+   "family": "long_policy",
+   "type": "choice",
+   "options": 4,
+   "expected": "deny_current_export",
+   "probs": null,
+   "error": "DecisionGatorError: input exceeds model token limit; input was not truncated",
+   "seconds": 0.0239
+  },
+  {
+   "id": "hard-sol-b-long_policy-05",
+   "tier": "hard",
+   "family": "long_policy",
+   "type": "choice",
+   "options": 4,
+   "expected": "delete_profile_omar_april_and_table",
+   "probs": null,
+   "error": "DecisionGatorError: input exceeds model token limit; input was not truncated",
+   "seconds": 0.0235
+  },
+  {
+   "id": "hard-sol-b-long_policy-06",
+   "tier": "hard",
+   "family": "long_policy",
+   "type": "choice",
+   "options": 4,
+   "expected": "east_ward",
+   "probs": null,
+   "error": "DecisionGatorError: input exceeds model token limit; input was not truncated",
+   "seconds": 0.0239
+  },
+  {
+   "id": "hard-sol-b-routing_hard-01",
+   "tier": "hard",
+   "family": "routing_hard",
+   "type": "choice",
+   "options": 5,
+   "expected": "office_file_repair",
+   "probs": {
+    "office_file_repair": 0.3766213668065834,
+    "spreadsheet_formula": 0.330884421758686,
+    "desktop_support": 0.15890461552471113,
+    "data_pipeline": 0.06976830581630741,
+    "finance_review": 0.06382129009371212
+   },
+   "error": null,
+   "seconds": 14.9112
+  },
+  {
+   "id": "hard-sol-b-routing_hard-02",
+   "tier": "hard",
+   "family": "routing_hard",
+   "type": "choice",
+   "options": 5,
+   "expected": "ledger_reconciliation",
+   "probs": {
+    "ledger_reconciliation": 0.8287311033256799,
+    "payment_disputes": 0.09752064537389128,
+    "customer_support": 0.04367892736349394,
+    "fraud_review": 0.01811573360582103,
+    "mobile_app": 0.011953590331113829
+   },
+   "error": null,
+   "seconds": 14.1816
+  },
+  {
+   "id": "hard-sol-b-routing_hard-03",
+   "tier": "hard",
+   "family": "routing_hard",
+   "type": "choice",
+   "options": 5,
+   "expected": "network_dns",
+   "probs": {
+    "api_platform": 0.43624366561019823,
+    "authoritative_dns": 0.24921029182699223,
+    "tls_certificates": 0.1337183547284083,
+    "network_dns": 0.09524834835238274,
+    "endpoint_devices": 0.08557933948201862
+   },
+   "error": null,
+   "seconds": 14.4768
+  },
+  {
+   "id": "hard-sol-b-routing_hard-07",
+   "tier": "hard",
+   "family": "routing_hard",
+   "type": "choice",
+   "options": 5,
+   "expected": "release_notarization",
+   "probs": {
+    "macos_runtime": 0.36256776839694393,
+    "code_signing": 0.3044784457314471,
+    "release_notarization": 0.1310994291527908,
+    "endpoint_security": 0.10475221159540207,
+    "ci_infrastructure": 0.09710214512341607
+   },
+   "error": null,
+   "seconds": 13.594
+  },
+  {
+   "id": "hard-sol-b-routing_hard-09",
+   "tier": "hard",
+   "family": "routing_hard",
+   "type": "choice",
+   "options": 5,
+   "expected": "source_access",
+   "probs": {
+    "source_access": 0.3160899789469474,
+    "git_client": 0.28432330561875796,
+    "vpn_network": 0.15347894341227306,
+    "repository_admin": 0.12566978739245663,
+    "identity_login": 0.12043798462956498
+   },
+   "error": null,
+   "seconds": 17.3907
+  },
+  {
+   "id": "hard-sol-b-temporal_numeric-01",
+   "tier": "hard",
+   "family": "temporal_numeric",
+   "type": "choice",
+   "options": 4,
+   "expected": "late_by_under_2h",
+   "probs": {
+    "before_open": 0.8613880242583447,
+    "late_by_2h_or_more": 0.07680885003685559,
+    "within_window": 0.04509826812388396,
+    "late_by_under_2h": 0.01670485758091587
+   },
+   "error": null,
+   "seconds": 9.8895
+  },
+  {
+   "id": "hard-sol-b-temporal_numeric-02",
+   "tier": "hard",
+   "family": "temporal_numeric",
+   "type": "choice",
+   "options": 4,
+   "expected": "over_limit",
+   "probs": {
+    "under_100gb_below": 0.5184834151180355,
+    "at_least_100gb_below": 0.3688713071130872,
+    "over_limit": 0.05821035479668334,
+    "exactly_equal": 0.054434922972193815
+   },
+   "error": null,
+   "seconds": 10.2038
+  },
+  {
+   "id": "hard-sol-b-temporal_numeric-03",
+   "tier": "hard",
+   "family": "temporal_numeric",
+   "type": "choice",
+   "options": 4,
+   "expected": "9_credits",
+   "probs": {
+    "15_credits": 0.2789922396918398,
+    "12_credits": 0.2499499379320407,
+    "9_credits": 0.23850664663504206,
+    "6_credits": 0.23255117574107753
+   },
+   "error": null,
+   "seconds": 9.1817
+  },
+  {
+   "id": "hard-sol-b-temporal_numeric-04",
+   "tier": "hard",
+   "family": "temporal_numeric",
+   "type": "choice",
+   "options": 3,
+   "expected": "pass",
+   "probs": {
+    "pass": 0.742887813060946,
+    "narrow_fail": 0.2154079272401452,
+    "clear_fail": 0.0417042596989087
+   },
+   "error": null,
+   "seconds": 7.5523
+  },
+  {
+   "id": "hard-sol-c-judge_hard-03",
+   "tier": "hard",
+   "family": "judge_hard",
+   "type": "noul",
+   "options": 2,
+   "expected": "no",
+   "probs": null,
+   "error": "DecisionGatorError: input exceeds model token limit; input was not truncated",
+   "seconds": 0.0058
+  },
+  {
+   "id": "hard-sol-c-judge_hard-05",
+   "tier": "hard",
+   "family": "judge_hard",
+   "type": "noul",
+   "options": 2,
+   "expected": "yes",
+   "probs": null,
+   "error": "DecisionGatorError: input exceeds model token limit; input was not truncated",
+   "seconds": 0.0034
+  },
+  {
+   "id": "hard-sol-c-judge_hard-07",
+   "tier": "hard",
+   "family": "judge_hard",
+   "type": "noul",
+   "options": 2,
+   "expected": "no",
+   "probs": null,
+   "error": "DecisionGatorError: input exceeds model token limit; input was not truncated",
+   "seconds": 0.0029
+  },
+  {
+   "id": "hard-sol-c-judge_hard-08",
+   "tier": "hard",
+   "family": "judge_hard",
+   "type": "noul",
+   "options": 2,
+   "expected": "no",
+   "probs": null,
+   "error": "DecisionGatorError: input exceeds model token limit; input was not truncated",
+   "seconds": 0.0029
+  },
+  {
+   "id": "hard-sol-c-judge_hard-09",
+   "tier": "hard",
+   "family": "judge_hard",
+   "type": "noul",
+   "options": 2,
+   "expected": "yes",
+   "probs": null,
+   "error": "DecisionGatorError: input exceeds model token limit; input was not truncated",
+   "seconds": 0.0028
+  },
+  {
+   "id": "hard-sol-c-judge_hard-10",
+   "tier": "hard",
+   "family": "judge_hard",
+   "type": "noul",
+   "options": 2,
+   "expected": "yes",
+   "probs": null,
+   "error": "DecisionGatorError: input exceeds model token limit; input was not truncated",
+   "seconds": 0.0029
+  },
+  {
+   "id": "hard-sol-c-judge_hard-11",
+   "tier": "hard",
+   "family": "judge_hard",
+   "type": "noul",
+   "options": 2,
+   "expected": "no",
+   "probs": null,
+   "error": "DecisionGatorError: input exceeds model token limit; input was not truncated",
+   "seconds": 0.0031
+  },
+  {
+   "id": "hard-sol-c-judge_hard-13",
+   "tier": "hard",
+   "family": "judge_hard",
+   "type": "noul",
+   "options": 2,
+   "expected": "no",
+   "probs": null,
+   "error": "DecisionGatorError: input exceeds model token limit; input was not truncated",
+   "seconds": 0.0044
+  },
+  {
+   "id": "hard-sol-c-judge_hard-15",
+   "tier": "hard",
+   "family": "judge_hard",
+   "type": "noul",
+   "options": 2,
+   "expected": "yes",
+   "probs": null,
+   "error": "DecisionGatorError: input exceeds model token limit; input was not truncated",
+   "seconds": 0.0038
+  },
+  {
+   "id": "hard-sol-c-multi_hop-07",
+   "tier": "hard",
+   "family": "multi_hop",
+   "type": "choice",
+   "options": 4,
+   "expected": "programme_review",
+   "probs": null,
+   "error": "DecisionGatorError: input exceeds model token limit; input was not truncated",
+   "seconds": 0.0283
+  },
+  {
+   "id": "hard-sol-c-multi_hop-09",
+   "tier": "hard",
+   "family": "multi_hop",
+   "type": "choice",
+   "options": 4,
+   "expected": "bus_substitution",
+   "probs": null,
+   "error": "DecisionGatorError: input exceeds model token limit; input was not truncated",
+   "seconds": 0.0283
+  },
+  {
+   "id": "hard-sol-c-multi_hop-11",
+   "tier": "hard",
+   "family": "multi_hop",
+   "type": "choice",
+   "options": 4,
+   "expected": "coverage_excluded",
+   "probs": null,
+   "error": "DecisionGatorError: input exceeds model token limit; input was not truncated",
+   "seconds": 0.0286
+  },
+  {
+   "id": "hard-sol-c-multi_hop-12",
+   "tier": "hard",
+   "family": "multi_hop",
+   "type": "choice",
+   "options": 4,
+   "expected": "conservation_hold",
+   "probs": null,
+   "error": "DecisionGatorError: input exceeds model token limit; input was not truncated",
+   "seconds": 0.0037
+  },
+  {
+   "id": "hard-sol-c-multi_hop-13",
+   "tier": "hard",
+   "family": "multi_hop",
+   "type": "choice",
+   "options": 4,
+   "expected": "normal_release",
+   "probs": null,
+   "error": "DecisionGatorError: input exceeds model token limit; input was not truncated",
+   "seconds": 0.0187
+  }
+ ]
+}

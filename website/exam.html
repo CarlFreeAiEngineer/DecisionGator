@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Can a small offline model make your program&#x27;s decisions? We sat the exam</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22>
+<meta name="description" content="We ran a small offline decision model on the 231 public JevBench questions: 100% of the easy ones, 72% of the medium, most of the hard ones too long to read, and 72 of 73 right when it was sure.">
+<link rel="canonical" href="https://DecisionGator.com/exam.html">
+<link rel="alternate" type="text/markdown" href="https://DecisionGator.com/exam.md">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="DecisionGator">
+<meta property="og:url" content="https://DecisionGator.com/exam.html">
+<meta property="og:title" content="Can a small offline model make your program&#x27;s decisions? We sat the exam">
+<meta property="og:description" content="We ran a small offline decision model on the 231 public JevBench questions: 100% of the easy ones, 72% of the medium, most of the hard ones too long to read, and 72 of 73 right when it was sure.">
+<meta property="og:image" content="https://DecisionGator.com/begging.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "TechArticle",
+ "headline": "Can a small offline model make your program's decisions? We sat the exam",
+ "description": "We ran a small offline decision model on the 231 public JevBench questions: 100% of the easy ones, 72% of the medium, most of the hard ones too long to read, and 72 of 73 right when it was sure.",
+ "url": "https://DecisionGator.com/exam.html",
+ "datePublished": "2026-12-24",
+ "author": {
+  "@type": "Person",
+  "name": "Carl Free",
+  "url": "https://ordinarydata.com/resume/",
+  "sameAs": [
+   "https://github.com/CarlFreeAiEngineer"
+  ]
+ },
+ "about": {
+  "@type": "SoftwareApplication",
+  "name": "DecisionGator",
+  "url": "https://DecisionGator.com/"
+ }
+}
+</script>
+<style>
+  :root {
+    --bg: #fbfaf7; --ink: #1c1b18; --muted: #5d5a52; --accent: #b3361c;
+    --code-bg: #f1eee6; --rule: #e2ddd0; --yes: #1f7a3a;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #16150f; --ink: #ece8dd; --muted: #a8a294; --accent: #ff7a52; --code-bg: #23211a; --rule: #35322a; --yes: #6fd48a; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 18px/1.55 Georgia, "Times New Roman", serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 48px 20px 80px; }
+  h1 { font-size: 3.2rem; line-height: 1.05; margin: 0 0 .2em; letter-spacing: -.02em; }
+  h1 small { display: block; font-size: 1.15rem; font-weight: normal; color: var(--muted); margin-top: .4em; letter-spacing: 0; }
+  h2 { font-size: 1.7rem; margin: 2.2em 0 .5em; line-height: 1.15; }
+  h2.shout { font-size: 2.6rem; color: var(--accent); margin-top: .4em; }
+  p { margin: 0 0 1em; }
+  .muted { color: var(--muted); }
+  pre { background: var(--code-bg); border-radius: 8px; padding: 16px 18px; overflow-x: auto; font: 15px/1.45 ui-monospace, Menlo, Consolas, monospace; margin: 0 0 1.2em; }
+  code { font: 0.92em ui-monospace, Menlo, Consolas, monospace; background: var(--code-bg); padding: .1em .35em; border-radius: 4px; }
+  pre code { background: none; padding: 0; }
+  .c { color: var(--muted); }
+  .k { color: var(--accent); }
+  .y { color: var(--yes); font-weight: bold; }
+  hr { border: 0; border-top: 1px solid var(--rule); margin: 2.5em 0; }
+  a { color: var(--accent); }
+  footer { margin-top: 4em; color: var(--muted); font-size: .9rem; }
+  table { border-collapse: collapse; width: 100%; font-size: .9rem; margin: 0 0 1.2em; }
+  th, td { text-align: left; vertical-align: top; padding: 8px 10px; border-bottom: 1px solid var(--rule); }
+  th { font-size: .8rem; text-transform: uppercase; letter-spacing: .04em; color: var(--muted); }
+  .tablewrap { overflow-x: auto; margin: 0 -20px; padding: 0 20px; }
+  @media (max-width: 520px) { h1 { font-size: 2.3rem; } h2.shout { font-size: 2rem; } body { font-size: 17px; } }
+</style>
+</head>
+<body>
+<main>
+<h1>Can a small offline model make your program's decisions? We sat the exam</h1>
+<p><em>It got every easy question right, 72% of the medium ones, and could not even finish reading most of the hard ones. Carl Free, 2026-12-24.</em></p>
+<p>Your program needs a yes or a no. "Is this person asking for a refund?" The big hosted models will answer it beautifully, for a fee, once you have sent them your customer's words. The small ones that run on your own machine all say they are nearly as good. Somebody is not telling you something.</p>
+<p>There is an exam for this. JevBench is an independent, open benchmark for decision models: models that answer a fixed question with a probability instead of writing prose. 231 of its questions are public. So we sat our own model down in front of all of them, one time, with the rules fixed beforehand, and wrote down whatever happened.</p>
+<h2>The result</h2>
+<p>DecisionGator is a 435-million-parameter model inside an ordinary library file. It runs on a normal processor with no network.</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Part of the exam</th>
+<th style="text-align: right;">Questions</th>
+<th style="text-align: right;">Right</th>
+<th style="text-align: right;">By guessing</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Easy: one short message, one clear answer</td>
+<td style="text-align: right;">48</td>
+<td style="text-align: right;"><strong>48 (100%)</strong></td>
+<td style="text-align: right;">28%</td>
+</tr>
+<tr>
+<td>Medium: rules, routing, "is this answer good enough?"</td>
+<td style="text-align: right;">72</td>
+<td style="text-align: right;"><strong>52 (72%)</strong></td>
+<td style="text-align: right;">31%</td>
+</tr>
+<tr>
+<td>Hard: long policies, several steps, traps</td>
+<td style="text-align: right;">111</td>
+<td style="text-align: right;"><strong>16 (14%)</strong></td>
+<td style="text-align: right;">34%</td>
+</tr>
+</tbody>
+</table></div>
+<p>That last line is worse than guessing, and here is why: <strong>82 of the 111 hard questions are too long for it.</strong> It reads 256 tokens at a time, about 200 words, and some of those questions run past 2,000 words. It does not guess at what it could not read. It returns an error, and we counted every error as wrong. Of the 29 hard questions that did fit, it got 16.</p>
+<h2>How the big ones did</h2>
+<p>On the same 72 medium questions, JevBench published these scores in September 2026:</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Model</th>
+<th style="text-align: right;">Right, of 72</th>
+<th>Where it runs</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Jev 1.13.0 (TypeSafe AI)</td>
+<td style="text-align: right;">98.6%</td>
+<td>their servers</td>
+</tr>
+<tr>
+<td>GPT-5.6 Luna, low effort</td>
+<td style="text-align: right;">97.2%</td>
+<td>their servers</td>
+</tr>
+<tr>
+<td><strong>DecisionGator 0.4.1</strong> (our own run)</td>
+<td style="text-align: right;"><strong>72.2%</strong></td>
+<td>your program, no network</td>
+</tr>
+<tr>
+<td>open-jev-deberta-v3-large</td>
+<td style="text-align: right;">43.1%</td>
+<td>your computer</td>
+</tr>
+<tr>
+<td>Always giving the most common answer</td>
+<td style="text-align: right;">16.7%</td>
+<td>nowhere</td>
+</tr>
+</tbody>
+</table></div>
+<p>If your questions look like the medium set and you may send the text away, use one of the big ones. Really.</p>
+<h2>The number that surprised us</h2>
+<p>A wrong answer is annoying. A wrong answer said with confidence is what costs you money. So we looked at the 73 questions where DecisionGator was at least 90% sure of itself.</p>
+<p><strong>It was right on 72 of them.</strong></p>
+<p>It knew what it knew. On the easy and medium questions together, it was that sure on 70 of 120 and right on all 70. The other 50 it got right 30 times, and it had told us, with a low number, that they were the shaky ones.</p>
+<p>That is a plan, not just a score:</p>
+<ol>
+<li>Ask the small model first. It costs nothing and the words stay on your machine.</li>
+<li>If it is 90% sure, act.</li>
+<li>If it is not, send that one to a person, or to the expensive model.</li>
+</ol>
+<p>In this exam that would have settled 58% of the easy and medium questions on the spot, without a mistake. 70 questions is a small sample, though, and our <a href="https://github.com/CarlFreeAiEngineer/DecisionGator/blob/main/reports/public-benchmarks-v4.1.md">tests on real tweets</a> let more wrong answers through that gate, so check it on 100 examples of your own.</p>
+<h2>Where it falls down</h2>
+<ul>
+<li><strong>Long text.</strong> Anything past about 200 words has to be cut into pieces first.</li>
+<li><strong>"Which specialist should take this?"</strong> 5 of 12 on the medium set. It kept choosing "coding agent" for things that were not code.</li>
+<li><strong>"Is this answer good enough?"</strong> 7 of 12, hardly better than a coin.</li>
+<li><strong>Speed with many options.</strong> It reads the text once per option. On a 6-core server, a yes/no took about 0.9 seconds and a five-way choice about 2.5. An Apple M1 Pro laptop needs 0.1 to 0.3 seconds for a yes/no (<a href="https://github.com/CarlFreeAiEngineer/DecisionGator/blob/main/reports/accuracy-v4.1.md">measured</a>).</li>
+</ul>
+<h2>Where it is good</h2>
+<p>Short messages with a plain question: what the customer wants (21 of 24), pulling out a stated fact (21 of 24), checking a fact against a text (12 of 12), rating on a described scale (12 of 12), and choosing the right tool for a request (12 of 12).</p>
+<h2>Try to break it</h2>
+<pre><code class="language-python">from decisiongator import is_yes_p
+
+p = is_yes_p(&quot;Any chance I could come in next Tuesday?&quot;, &quot;Is this person asking for an appointment?&quot;)
+if p &gt;= 0.9:   book()
+elif p &lt;= 0.1: ignore()
+else:          ask_a_person()
+</code></pre>
+<p><a href="https://DecisionGator.com/try.html">Run it in your browser</a> with a sentence of your own. Nothing you type leaves the page.</p>
+<p>I make DecisionGator (free, Apache-2.0), so do not take my word for the table: <a href="https://github.com/CarlFreeAiEngineer/DecisionGator/blob/main/reports/jevbench-public.md">the script, every answer and the exact version of the exam</a> are public. JevBench also keeps a hidden set of questions that only its maintainers can score. We have asked them to.</p>
+<footer>
+  <p><a href="/">DecisionGator home</a> &middot; <a href="/facts.html">Facts</a> &middot; <a href="/smaller.html">How it got smaller</a> &middot; <a href="/news/">News</a> &middot; <a href="/exam.md">This page as Markdown</a> &middot; <a href="/privacy.html">Privacy</a></p>
+</footer>
+</main>
+</body>
+</html>
