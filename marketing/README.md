@@ -155,12 +155,19 @@ One row per thing tried. Write the expected result before it starts and the real
 | 2026-12-20 | GitHub Release v0.4.1 with the 3 Python wheels | gh-release | $0 | a Releases box; 3+ wheel downloads in two weeks | waiting |
 | 2026-12-21 | Link posts, r/coolgithubprojects and r/OpenSourceAI (owner) | none | $0 | stays up; 2 to 5 runs, 1 to 3 stars | both up; score 0 and 1, no star by 12-22 |
 | 2026-12-21 | Pull request, rafska/awesome-local-llm (3.2K stars), Decision section | none | $0 | merged within two weeks; first referrer from it | waiting |
-| 2026-12-21 | Suggestion issue, vince-lam/awesome-local-llms (feeds llmrepos.com) | none | $0 | listed on llmrepos.com within two weeks | accepted the same day |
+| 2026-12-21 | Suggestion issue, vince-lam/awesome-local-llms (feeds llmrepos.com) | none | $0 | listed on llmrepos.com within two weeks | Hit: accepted the same day |
 | 2026-12-22 | Try page as a Hugging Face Space | hf-space | $0 | 1 like and 5 visits to our site in two weeks | waiting |
-| 2026-12-23 | Page `tickets.html`, and a reply linking it (request 28) | r-llmdevs | $0 | 5 visits, 1 run from the reply in a week | page live; reply waiting on owner |
+| 2026-12-23 | Page `tickets.html`, and a reply linking it (request 29) | r-llmdevs | $0 | 5 visits, 1 run from the reply in a week | page live; reply waiting on owner |
+| 2026-12-24 | 4 list entries: OmniJev, cobanov, CastelDazur, huytieu | none | $0 | 2 of 4 in within two weeks | 1 in within the hour (OmniJev) |
+| 2026-12-24 | Our training data as a Hugging Face dataset | hf-data | $0 | 20 downloads, 2 visits in two weeks | waiting |
+| 2026-12-24 | Ask JevBench to score us on its sealed questions | none | $0 | a row on its board by 2027-01-15 | waiting |
+| 2026-12-24 | Pages `exam.html` and `threshold.html` | none | $0 | 5 visits from search in a month | waiting |
 
 ## Lessons
 
+- **2026-12-24: the 256-token limit (about 180 words) is our biggest weakness.** On JevBench's 231 public questions, 82 of the 111 hard ones were too long to ask at all, and each counts as wrong. On the 149 that fit it got 116 ([report](../reports/jevbench-public.md)). Better training cannot fix this; a longer-reading base model could.
+- **2026-12-24: its confidence is worth more than its score, but only after you check it on your own text.** On JevBench, 72 of 73 answers at 0.9 or more were right. On our public samples the same 0.9 let through 2.5% wrong yeses on movie reviews, 6.5% on spam and 20.5% on tweets, and no cutoff rescued tweets ([page](https://DecisionGator.com/threshold.html)). Say both together, never the first alone.
+- **2026-12-24: an unclosed icon tag had hidden the search description on five pages.** They looked right in a browser. `tests/site_check.py` now looks for it.
 - **2026-12-23: `choose` is worth about 300 to 750 labeled examples, and is too slow for a flood.** On 150 messages in 15 categories it got 88.7% with no training; word counting plus logistic regression passed it at 50 labels per category and is about a thousand times faster, because `choose` reads the text once per option. So the honest pitch for sorting is "start today without labels, then train the small classifier", not "replace your classifier" ([report](../reports/ticket-categories.md)).
 - **2026-12-23: the pass fix works, and luck is still bigger than our data changes.** Choosing the pass after the temperature kept pass 2 or 3 in three of four runs. But two seeds of the same data differ by up to 6 points on the small tests, more than the review sentences changed anything ([report](../reports/retrain-human-v5.md)).
 - **2026-12-22: our training keeps only its first pass, so one run proves little.** In the last three runs the first of three passes was kept, because the pass is chosen before the confidence correction. Two mixes that differ by 160 records moved the email test from 92.5% to 77.5%. Until that is changed and each mix is run with two seeds, a gain or loss of a few cases on the small tests says nothing about the data ([report](../reports/retrain-human-v5.md)).

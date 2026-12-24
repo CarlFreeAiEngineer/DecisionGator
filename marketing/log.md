@@ -39,6 +39,15 @@ One line for every post made and every message sent, newest first, written the s
 
 ## What went out
 
+- 2026-12-24 | agent (free: a list entry) | GitHub, OmniJev/awesome-jev-gallery | pull request adding DecisionGator to Open Source | untagged | https://github.com/OmniJev/awesome-jev-gallery/pull/57 | posted/2026-12-24-lists-6.md | merged within the hour
+- 2026-12-24 | agent (free: a list entry) | GitHub, cobanov/awesome-jev | pull request adding DecisionGator to Open reproductions and research | untagged | https://github.com/cobanov/awesome-jev/pull/186 | posted/2026-12-24-lists-6.md | no answer yet
+- 2026-12-24 | agent (free: a list entry) | GitHub, CastelDazur/awesome-local-ai | pull request adding DecisionGator to Python & Language Bindings | untagged | https://github.com/CastelDazur/awesome-local-ai/pull/69 | posted/2026-12-24-lists-6.md | no answer yet (the maintainer closes pull requests and adds entries by hand)
+- 2026-12-24 | agent (free: a list entry) | GitHub, huytieu/decision-model-leaderboard (decision.land) | issue suggesting DecisionGator | untagged | https://github.com/huytieu/decision-model-leaderboard/issues/19 | posted/2026-12-24-lists-6.md | no answer yet
+- 2026-12-24 | agent (free: a form) | GitHub, fstandhartinger/jevbench | request to have DecisionGator scored on the sealed half of the benchmark | untagged | https://github.com/fstandhartinger/jevbench/issues/260 | posted/2026-12-24-lists-6.md | no answer yet
+- 2026-12-24 | agent (free: an upload to a model site) | Hugging Face dataset, freeideas/DecisionGator-yes-no | our training data, 5,026 records, CC0 | hf-data | https://huggingface.co/datasets/freeideas/DecisionGator-yes-no | website/hf-dataset/README.md
+- 2026-12-24 | agent (own page) | Hugging Face model card | independent results, the exam, the cutoff page and the dataset added | hf | https://huggingface.co/freeideas/DecisionGator | on Hugging Face only
+- 2026-12-24 | agent (own site) | DecisionGator.com | new page: the 231 public JevBench questions, every answer | none | https://DecisionGator.com/exam.html | website/exam.md
+- 2026-12-24 | agent (own site) | DecisionGator.com | new page: how often "90% sure" is wrong, and picking a cutoff | none | https://DecisionGator.com/threshold.html | website/threshold.md
 - 2026-12-23 | agent (own site) | DecisionGator.com | new page: sorting support tickets into 15 categories, do you need an LLM? | r-llmdevs (from the reply) | https://DecisionGator.com/tickets.html | website/tickets.md
 - 2026-12-22 | agent (free: an upload to a model site) | Hugging Face Space, freeideas/DecisionGator | the try page, running in the visitor's browser | hf-space | https://huggingface.co/spaces/freeideas/DecisionGator | website/hf-space/README.md
 - 2026-12-21 | answer: vince-lam/awesome-local-llms | "I've added DecisionGator under Models for on-device classification"; issue #176 closed, on llmrepos.com after its next refresh | https://github.com/vince-lam/awesome-local-llms/issues/176

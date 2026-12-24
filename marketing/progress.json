@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "ready": {
   "use": true,
   "counted": true,
@@ -29,6 +29,37 @@
       "what": "Try page as a Hugging Face Space",
       "link": "https://huggingface.co/spaces/freeideas/DecisionGator",
       "code": "hf-space"
+     },
+     {
+      "date": "2026-12-24",
+      "what": "OmniJev/awesome-jev-gallery, accepted",
+      "link": "https://github.com/OmniJev/awesome-jev-gallery/pull/57"
+     },
+     {
+      "date": "2026-12-24",
+      "what": "cobanov/awesome-jev",
+      "link": "https://github.com/cobanov/awesome-jev/pull/186"
+     },
+     {
+      "date": "2026-12-24",
+      "what": "CastelDazur/awesome-local-ai",
+      "link": "https://github.com/CastelDazur/awesome-local-ai/pull/69"
+     },
+     {
+      "date": "2026-12-24",
+      "what": "huytieu/decision-model-leaderboard",
+      "link": "https://github.com/huytieu/decision-model-leaderboard/issues/19"
+     },
+     {
+      "date": "2026-12-24",
+      "what": "JevBench, asked to be scored",
+      "link": "https://github.com/fstandhartinger/jevbench/issues/260"
+     },
+     {
+      "date": "2026-12-24",
+      "what": "Training data as a Hugging Face dataset",
+      "link": "https://huggingface.co/datasets/freeideas/DecisionGator-yes-no",
+      "code": "hf-data"
      }
     ]
    },
@@ -67,6 +98,16 @@
       "what": "Sorting support tickets into 15 categories: do you need an LLM?",
       "link": "https://DecisionGator.com/tickets.html",
       "code": "r-llmdevs"
+     },
+     {
+      "date": "2026-12-24",
+      "what": "DecisionGator on 231 public benchmark questions, every answer",
+      "link": "https://DecisionGator.com/exam.html"
+     },
+     {
+      "date": "2026-12-24",
+      "what": "How often is \"90% sure\" wrong? Picking a cutoff",
+      "link": "https://DecisionGator.com/threshold.html"
      }
     ]
    }
@@ -85,8 +126,8 @@
  ],
  "money": null,
  "last_move": {
-  "date": "2026-12-22",
-  "what": "llmrepos.com accepted the listing"
+  "date": "2026-12-24",
+  "what": "awesome-jev-gallery accepted the listing"
  },
  "experiment": {
   "id": "2026-12-08",
