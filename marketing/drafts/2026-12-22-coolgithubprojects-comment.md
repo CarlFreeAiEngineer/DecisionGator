@@ -1,4 +1,6 @@
-"Any chance I could come in next Tuesday?" Your program needs one bit out of that: booking request, yes or no? The usual way is to send a stranger's words to someone else's server, and then beg for valid JSON.
+I made this one. It is free and open source, nothing for sale.
+
+What it is for: say you run a barber shop, and a customer texts "do you have anything open this week?" Your program needs one bit out of that: booking request, yes or no? The usual way is to send a stranger's words to someone else's server, and then beg for valid JSON.
 
 So this is a library file and a function call: `is_yes(text, "Is this person asking for an appointment?")`. It runs on your own CPU, from Python, Java, JavaScript, C#, C, Rust or Go.
 
@@ -10,4 +12,4 @@ You can try it on your own sentence in the browser, and what you type stays in t
 
 What sentence breaks it? Those are the ones I want.
 
-(I made it. It is free and open source, nothing for sale. AI tools helped with the code and with this comment.)
+(AI tools helped with the code and with this comment.)
