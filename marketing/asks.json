@@ -377,8 +377,8 @@
   "file": "marketing/drafts/2026-12-23-llmdevs-tickets.md",
   "via": "drafts",
   "sent": "2026-12-23T06:49:28+00:00",
-  "answer": null,
-  "done": false,
+  "answer": "taken back by the agent",
+  "done": true,
   "details": "Open the screen, tap the comment box, press Paste the text, then Comment.",
   "handoff": "V4lv57zcSa7E92Uj6OK2kXCBTumTqo4h",
   "asked_words": "\"Train a small classifier\" is the right answer with a hole in it: a classifier needs labeled tickets, and on day one you have none. So I measured where the line is, on 150 bank-customer messages in 15 categories (from CLINC150, a public test set).\n\nPlain word counting plus logistic regression, about ten lines of scikit-learn:\n\n- 5 labeled examples per category: 76% right\n- 20 per category: 87%\n- 50 per category: 90%, at about a millisecond a message\n\nA small decision model with zero labels got 89%. It was sure (90% confidence or more) about 103 of the 150, and 101 of those were right.\n\nSo this is the order I'd do it in. Today, let something that needs no training sort the tickets, act only on the confident ones, and send the rest to the chat model you already have. Keep every answer a person has checked. At about 50 checked tickets per category, train the boring classifier and put it in front. Your volume spikes stop mattering, because it runs inside your own process.\n\nI made the decision model in that test (DecisionGator, open source, runs on your own CPU). It reads the ticket once per category, so 15 categories took it about a second each. That's fine for getting started and wrong for a flood, which is why I'd still move to the classifier. All the numbers and the mistakes: https://DecisionGator.com/tickets.html?s=r-llmdevs\n\nDo you have any tickets that were already routed by hand? A few hundred of those and you could skip the first step."
@@ -391,5 +391,18 @@
   "sent": "2026-12-23T07:56:32+00:00",
   "answer": "",
   "done": true
+ },
+ {
+  "n": 29,
+  "kind": "do",
+  "title": "Post this reply to a developer in r/LLMDevs who sorts support tickets into 15 categories? (It replaces yesterday's, shorter and up to date with the thread)",
+  "file": "marketing/drafts/2026-12-24-llmdevs-tickets.md",
+  "via": "drafts",
+  "sent": "2026-12-24T06:33:43+00:00",
+  "answer": null,
+  "done": false,
+  "details": "Open the screen, tap the comment box, press Paste the text, then Comment.",
+  "handoff": "7L7-gnqcADOeRR27FrlZVjB9V2RTDDG-",
+  "asked_words": "Half this thread says \"label a thousand or two tickets with the LLM you have, then train a small classifier\", and I think they're right. What nobody can tell you is how many labels you really need, so I measured it. 15 categories of bank-customer messages (CLINC150, a public test set), plain word counting plus logistic regression, tested on 150 messages it hadn't seen:\n\n- 75 labels (5 per category): 76% right\n- 300 labels: 87%\n- 750 labels: 90%\n- 1,500 labels: 91%\n\nSo the second pile of 750 buys about one point. Start small. It answers in about a millisecond inside your own process, and a volume spike stops being an event. Those labels were made by people, though. If your LLM makes them, the classifier learns its mistakes too, so check a handful in every category by hand.\n\nThat leaves the category somebody invents next month, with no labels at all. For that you want something that works untrained. I make one (DecisionGator, open source, runs on your own CPU): with zero labels it got 89% on the same 150 messages. It takes about a second a ticket with 15 categories, so I'd use it to get started and for the new categories, and let the little classifier take the flood.\n\nAll the numbers, and the mistakes: https://DecisionGator.com/tickets.html?s=r-llmdevs"
  }
 ]
