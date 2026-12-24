@@ -41,6 +41,7 @@ Every link we post carries `?s=<code>`, one code per place. Add a row before pos
 | `gh-release` | the 0.4.1 release notes on GitHub                       |
 | `hf`           | the Hugging Face model page (if the owner says yes)     |
 | `hf-space`     | the try page on Hugging Face (2026-12-22)               |
+| `hf-data`                | the training data on Hugging Face (2026-12-24)          |
 | `resume`       | the owner's portfolio, https://freeideas.com/resume/    |
 | `console`      | the email suggesting it to Console.dev (2026-12-12)     |
 | `r-llmdevs`    | replies in Reddit r/LLMDevs (2026-12-14); also on `/tickets.html` (2026-12-23) |

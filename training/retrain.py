@@ -175,6 +175,23 @@ def pick_human(path, ratio):
     return kept
 
 
+def average_checkpoints(runs, output):
+    """Write the plain mean of the runs' kept weights to output, with the first run's config and tokenizer."""
+    from safetensors.torch import load_file, save_file
+    sources = [run / 'checkpoint/best' for run in runs]
+    if len(sources) < 2:
+        sys.exit('--average needs at least two runs')
+    states = [load_file(source / 'model.safetensors') for source in sources]
+    for run, state in zip(runs, states):
+        if state.keys() != states[0].keys() or any(state[k].shape != states[0][k].shape for k in state):
+            sys.exit(f'{run} does not hold the same model as {runs[0]}')
+    shutil.copytree(sources[0], output)
+    mean = {k: (sum(s[k].double() for s in states) / len(states)).to(v.dtype).contiguous() if v.is_floating_point() else v
+            for k, v in states[0].items()}
+    save_file(mean, output / 'model.safetensors', metadata={'format': 'pt'})
+    print(f'Averaged {len(states)} runs: {", ".join(str(r) for r in runs)}', flush=True)
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument('--name', default=time.strftime('retrain-%Y%m%d-%H%M%S'), help='run folder under runs/')
@@ -195,6 +212,9 @@ def main():
                         help='with --human: keep about this many human rows per synthetic row (1, 3 or 5); 0 keeps all')
     parser.add_argument('--add', type=Path, action='append', default=[],
                         help='an extra training file kept whole, e.g. data/policy-pairs-v1.jsonl (may repeat)')
+    parser.add_argument('--average', type=Path, nargs='+', metavar='RUN',
+                        help='do not train: average the kept weights of these finished runs (same data and base, other seeds), '
+                        'then compress, calibrate and score that; give the same data arguments as those runs')
     args = parser.parse_args()
 
     run = ROOT / 'runs' / args.name
@@ -230,10 +250,13 @@ def main():
 
     started = time.monotonic()
     extra = [str(f) for f in training_files]
-    pipeline.train(SimpleNamespace(output=str(run / 'checkpoint'), extra_data=extra, data=None, epochs=args.epochs,
-                                   batch_size=args.batch_size, learning_rate=1e-5, seed=args.seed, device=device, start=None,
-                                   resume=False, base=args.base, revision=args.revision, nli_head=True, template=2,
-                                   gradient_checkpointing=args.gradient_checkpointing, fixed_shapes=False))
+    if args.average:
+        average_checkpoints(args.average, run / 'checkpoint/best')
+    else:
+        pipeline.train(SimpleNamespace(output=str(run / 'checkpoint'), extra_data=extra, data=None, epochs=args.epochs,
+                                       batch_size=args.batch_size, learning_rate=1e-5, seed=args.seed, device=device, start=None,
+                                       resume=False, base=args.base, revision=args.revision, nli_head=True, template=2,
+                                       gradient_checkpointing=args.gradient_checkpointing, fixed_shapes=False))
     model_id = f'decisiongator-0.4.1-{args.name}'
     pipeline.export(SimpleNamespace(checkpoint=str(run / 'checkpoint/best'), output=str(run / 'float'), model_id=model_id))
     bundle = run / 'model'

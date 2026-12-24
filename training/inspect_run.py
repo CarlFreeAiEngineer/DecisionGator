@@ -55,6 +55,7 @@ def public(bundle, data, names, out):
                                           split='test', output=str(output)))
         p_of = {texts[int(p['id'].rsplit('-', 1)[1])]: p['p_yes'] for p in json.loads(output.read_text())['predictions']}
         pairs = [(rows[i][1], p_of[rows[i][0]], rows[i][0]) for i in indexes]
+        (out / f'{name}.public.json').write_text(json.dumps([[y, round(p, 5)] for y, p, _ in pairs]))  # for coverage.py
         n = len(pairs)
         right = sum((p >= .5) == bool(y) for y, p, _ in pairs)
         yes = [p for y, p, _ in pairs if y]
