@@ -15,6 +15,7 @@
 - [Sort text in Java, C# or Go without adding Python or an API](https://DecisionGator.com/languages.html): the same yes/no call from Java, C#, Go and Node.js, what it does for you, and the weak spots ([Markdown](https://DecisionGator.com/languages.md))
 - [Sorting support tickets into 15 categories: do you need an LLM?](https://DecisionGator.com/tickets.html): measured on public data, DecisionGator with no labels (88.7%) against a small classifier trained on 5 to 100 labels per category ([Markdown](https://DecisionGator.com/tickets.md))
 - [Can a small offline model make your program's decisions? We sat the exam](https://DecisionGator.com/exam.html): DecisionGator on the 231 public questions of the JevBench benchmark, with other models' published scores ([Markdown](https://DecisionGator.com/exam.md))
+- [Your model says it is 90% sure. How often is it wrong?](https://DecisionGator.com/threshold.html): 2.5% to 20.5% on three human-labeled sets, and how to pick a cutoff from 50 to 200 labeled texts, with code ([Markdown](https://DecisionGator.com/threshold.md))
 - [Try it in a browser](https://DecisionGator.com/try.html): runs on the visitor's own device (also [on Hugging Face](https://huggingface.co/spaces/freeideas/DecisionGator))
 - [Source, instructions and accuracy reports](https://github.com/CarlFreeAiEngineer/DecisionGator)
 - [Examples for every language](https://github.com/CarlFreeAiEngineer/DecisionGator/blob/main/EXAMPLE_USAGE.md)

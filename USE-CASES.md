@@ -4,7 +4,7 @@ The obvious uses are classifying customer messages: is this a refund request, wh
 
 Keep in mind what DecisionGator is good and bad at when you pick a use:
 
-- It reads up to 256 tokens (roughly 200 words) of content per call; longer text is cut off.
+- It reads up to 256 tokens (roughly 200 words) of content per call; longer text raises an error, so split it first.
 - A yes/no call takes roughly 100 to 300 milliseconds on a laptop CPU. A multiple-choice call runs once per option, so 10 options cost about 10 calls.
 - It is strong on intent, meaning, negation, and "is this the same thing?" questions, and weak on arithmetic and exact number boundaries.
 - English only, for now.
@@ -22,7 +22,7 @@ models = ["small fast model: chit-chat, simple facts, rewording",
 best = choose_p(prompt, "Which model should answer this request?", models)[0]
 ```
 
-Most traffic in a chat product is simple, so sending it to a cheap model saves real money, and the routing decision costs nothing per call and never leaves the machine. Below a confidence cutoff, send it to the large model rather than risk a poor answer. Prompts longer than about 200 words are judged on their beginning only.
+Most traffic in a chat product is simple, so sending it to a cheap model saves real money, and the routing decision costs nothing per call and never leaves the machine. Below a confidence cutoff, send it to the large model rather than risk a poor answer. Prompts longer than about 200 words raise an error: pass the first 150 words, or send them straight to the large model.
 
 ## Does this LLM answer actually answer the question?
 

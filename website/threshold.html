@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Your model says it is 90% sure. How often is it wrong?</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🐊</text></svg>">
+<meta name="description" content="The same 0.9 cutoff was wrong 2.5% of the time on movie reviews and 20.5% on tweets. How to pick your own from 50 to 200 labeled texts, with code.">
+<link rel="canonical" href="https://DecisionGator.com/threshold.html">
+<link rel="alternate" type="text/markdown" href="https://DecisionGator.com/threshold.md">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="DecisionGator">
+<meta property="og:url" content="https://DecisionGator.com/threshold.html">
+<meta property="og:title" content="Your model says it is 90% sure. How often is it wrong?">
+<meta property="og:description" content="The same 0.9 cutoff was wrong 2.5% of the time on movie reviews and 20.5% on tweets. How to pick your own from 50 to 200 labeled texts, with code.">
+<meta property="og:image" content="https://DecisionGator.com/begging.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "TechArticle",
+ "headline": "Your model says it is 90% sure. How often is it wrong?",
+ "description": "The same 0.9 cutoff was wrong 2.5% of the time on movie reviews and 20.5% on tweets. How to pick your own from 50 to 200 labeled texts, with code.",
+ "url": "https://DecisionGator.com/threshold.html",
+ "datePublished": "2026-12-24",
+ "author": {
+  "@type": "Person",
+  "name": "Carl Free",
+  "url": "https://ordinarydata.com/resume/",
+  "sameAs": [
+   "https://github.com/CarlFreeAiEngineer"
+  ]
+ },
+ "about": {
+  "@type": "SoftwareApplication",
+  "name": "DecisionGator",
+  "url": "https://DecisionGator.com/"
+ }
+}
+</script>
+<style>
+  :root {
+    --bg: #fbfaf7; --ink: #1c1b18; --muted: #5d5a52; --accent: #b3361c;
+    --code-bg: #f1eee6; --rule: #e2ddd0; --yes: #1f7a3a;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #16150f; --ink: #ece8dd; --muted: #a8a294; --accent: #ff7a52; --code-bg: #23211a; --rule: #35322a; --yes: #6fd48a; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 18px/1.55 Georgia, "Times New Roman", serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 48px 20px 80px; }
+  h1 { font-size: 3.2rem; line-height: 1.05; margin: 0 0 .2em; letter-spacing: -.02em; }
+  h1 small { display: block; font-size: 1.15rem; font-weight: normal; color: var(--muted); margin-top: .4em; letter-spacing: 0; }
+  h2 { font-size: 1.7rem; margin: 2.2em 0 .5em; line-height: 1.15; }
+  h2.shout { font-size: 2.6rem; color: var(--accent); margin-top: .4em; }
+  p { margin: 0 0 1em; }
+  .muted { color: var(--muted); }
+  pre { background: var(--code-bg); border-radius: 8px; padding: 16px 18px; overflow-x: auto; font: 15px/1.45 ui-monospace, Menlo, Consolas, monospace; margin: 0 0 1.2em; }
+  code { font: 0.92em ui-monospace, Menlo, Consolas, monospace; background: var(--code-bg); padding: .1em .35em; border-radius: 4px; }
+  pre code { background: none; padding: 0; }
+  .c { color: var(--muted); }
+  .k { color: var(--accent); }
+  .y { color: var(--yes); font-weight: bold; }
+  hr { border: 0; border-top: 1px solid var(--rule); margin: 2.5em 0; }
+  a { color: var(--accent); }
+  footer { margin-top: 4em; color: var(--muted); font-size: .9rem; }
+  table { border-collapse: collapse; width: 100%; font-size: .9rem; margin: 0 0 1.2em; }
+  th, td { text-align: left; vertical-align: top; padding: 8px 10px; border-bottom: 1px solid var(--rule); }
+  th { font-size: .8rem; text-transform: uppercase; letter-spacing: .04em; color: var(--muted); }
+  .tablewrap { overflow-x: auto; margin: 0 -20px; padding: 0 20px; }
+  @media (max-width: 520px) { h1 { font-size: 2.3rem; } h2.shout { font-size: 2rem; } body { font-size: 17px; } }
+</style>
+</head>
+<body>
+<main>
+<h1>Your model says it is 90% sure. How often is it wrong?</h1>
+<p><em>On movie reviews, 1 time in 40. On angry tweets, 1 time in 5. Same model, same 90%. Carl Free, 2026-12-24.</em></p>
+<p>You did the careful thing. You did not let the program act on every answer; you wrote <code>if p &gt;= 0.9</code>. It looks like safety. Then a customer's perfectly polite message gets blocked as abuse, you open the log, and there it is: 0.94.</p>
+<p>Where did your 0.9 come from? For most of us: nowhere. It is a round number that feels strict.</p>
+<h2>We checked ours</h2>
+<p>DecisionGator is our small open model that answers yes/no questions about a text with a probability. We ran it on 1,500 texts that people had labeled by hand, 500 of each kind, and looked only at the yeses it was at least 90% sure of.</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Question</th>
+<th style="text-align: right;">Yeses at 0.9 or more</th>
+<th style="text-align: right;">Wrong</th>
+<th style="text-align: right;">How often</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>"Is this movie review positive?"</td>
+<td style="text-align: right;">204</td>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">2.5%</td>
+</tr>
+<tr>
+<td>"Is this message spam?"</td>
+<td style="text-align: right;">77</td>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">6.5%</td>
+</tr>
+<tr>
+<td>"Is this tweet offensive?"</td>
+<td style="text-align: right;">44</td>
+<td style="text-align: right;">9</td>
+<td style="text-align: right;"><strong>20.5%</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p>One cutoff, three different promises. This is not only our model's problem: a probability is only as good as the likeness between your text and what the model learned from. A big language model asked for a "confidence from 0 to 1" owes you the same check.</p>
+<h2>The fix is an hour with a spreadsheet</h2>
+<p>Take real texts from your own program. Label them yes or no by hand. Then let those labels choose the cutoff: the lowest one where no more than, say, 5% of the accepted yeses are wrong.</p>
+<pre><code class="language-python">def cutoff(labeled, allowed_wrong=0.05):
+    &quot;&quot;&quot;labeled: (probability of yes, was it really a yes) for each text you labeled.&quot;&quot;&quot;
+    best, wrong = None, 0
+    ranked = sorted(labeled, key=lambda x: -x[0])
+    for i, (p, yes) in enumerate(ranked, 1):
+        wrong += not yes
+        if wrong &lt;= allowed_wrong * i and (i == len(ranked) or ranked[i][0] &lt; p):
+            best = p
+    return best   # None: no cutoff is good enough
+</code></pre>
+<p>How many texts? We played it out 2,000 times for each size: label some, pick the cutoff, then see what happens on the texts nobody had labeled.</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Texts</th>
+<th style="text-align: right;">You label</th>
+<th style="text-align: right;">Cutoff it usually picks</th>
+<th style="text-align: right;">Wrong yeses afterwards</th>
+<th style="text-align: right;">Real yeses it still catches</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Movie reviews</td>
+<td style="text-align: right;">50</td>
+<td style="text-align: right;">0.61</td>
+<td style="text-align: right;">5.6%</td>
+<td style="text-align: right;">84%</td>
+</tr>
+<tr>
+<td>Movie reviews</td>
+<td style="text-align: right;">200</td>
+<td style="text-align: right;">0.60</td>
+<td style="text-align: right;">5.2%</td>
+<td style="text-align: right;">86%</td>
+</tr>
+<tr>
+<td>Spam</td>
+<td style="text-align: right;">50</td>
+<td style="text-align: right;">0.99</td>
+<td style="text-align: right;">1.4%</td>
+<td style="text-align: right;">83%</td>
+</tr>
+<tr>
+<td>Spam</td>
+<td style="text-align: right;">200</td>
+<td style="text-align: right;">0.96</td>
+<td style="text-align: right;">4.2%</td>
+<td style="text-align: right;">94%</td>
+</tr>
+<tr>
+<td>Offensive tweets</td>
+<td style="text-align: right;">50</td>
+<td style="text-align: right;">0.95</td>
+<td style="text-align: right;">19.2%</td>
+<td style="text-align: right;">21%</td>
+</tr>
+<tr>
+<td>Offensive tweets</td>
+<td style="text-align: right;">200</td>
+<td style="text-align: right;">0.99</td>
+<td style="text-align: right;">15.6%</td>
+<td style="text-align: right;">8%</td>
+</tr>
+</tbody>
+</table></div>
+<p>Three different stories:</p>
+<ul>
+<li><strong>Movie reviews: 0.9 was too strict.</strong> The right cutoff is about 0.6. At 0.9 we were throwing away good answers: it caught 74% of the positive reviews, and could have caught 86%.</li>
+<li><strong>Spam: 0.9 was a little too loose.</strong> Something near 0.96 keeps the promise and still catches nearly all of it. Fifty labels already get you a safe cutoff, only a stricter one than you need.</li>
+<li><strong>Offensive tweets: no cutoff saves it.</strong> Label 50 or label 200, the promise of 5% is broken three times over. The model does not see what those people meant by "offensive", and being pickier about its confident answers does not teach it.</li>
+</ul>
+<p>That third one is the reason to do this at all. An hour of labeling told us not to ship.</p>
+<h2>What we would do</h2>
+<ol>
+<li><strong>Label 100 texts</strong> from your own program, not from a public set, and picked at random, not the interesting ones.</li>
+<li><strong>Pick the cutoff on them,</strong> and a second one for a confident no, the same way.</li>
+<li><strong>Send everything in between to a person</strong> or to a bigger model, and keep those answers. They are your next 100 labels.</li>
+<li><strong>If no cutoff works, stop.</strong> Ask a narrower question ("does this message insult a person?"), add training examples, or use another model.</li>
+<li><strong>Do it again when the texts change.</strong> A new product, a new country, a new kind of customer.</li>
+</ol>
+<p>Allow for luck: with 100 labels, the unluckiest tenth of our spam and review draws ended with 5% to 9% wrong or more, not the 5% that was asked for. If a wrong yes is expensive, ask for 2% and expect more than that.</p>
+<h2>Try it</h2>
+<p><a href="https://DecisionGator.com/try.html">Run DecisionGator in your browser</a> on a few of your own sentences and watch the probability, not just the answer. Nothing you type leaves the page. It is free and open (Apache-2.0), and I make it. The numbers above come from <a href="https://github.com/CarlFreeAiEngineer/DecisionGator/blob/main/code/pick_threshold.py">one script</a> you can run in 20 seconds, on <a href="https://github.com/CarlFreeAiEngineer/DecisionGator/blob/main/reports/public-benchmarks-v4.1.md">saved answers</a> you can read one by one.</p>
+<footer>
+  <p><a href="/">DecisionGator home</a> &middot; <a href="/facts.html">Facts</a> &middot; <a href="/smaller.html">How it got smaller</a> &middot; <a href="/news/">News</a> &middot; <a href="/threshold.md">This page as Markdown</a> &middot; <a href="/privacy.html">Privacy</a></p>
+</footer>
+</main>
+</body>
+</html>

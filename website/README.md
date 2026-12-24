@@ -12,6 +12,7 @@ The public page at <https://DecisionGator.com/>. The web host, its folder and it
 - `languages.html` (with `languages.md`, its source, built the same way from `smaller.html`'s head and style) is the page for programmers outside Python: the same call from Java, C#, Go and Node.js, the benefits and the weak spots.
 - `tickets.html` (with `tickets.md`, its source, built by `code/build_page.py`) answers "do I need an LLM to sort support tickets?" with [a measurement](../reports/ticket-categories.md).
 - `exam.html` (with `exam.md`, its source, built the same way) is DecisionGator on the 231 public questions of JevBench ([report](../reports/jevbench-public.md)).
+- `threshold.html` (with `threshold.md`, its source, built the same way) shows how often "90% sure" is wrong on real text and how to pick a cutoff; its numbers come from `code/pick_threshold.py`.
 - `hf-dataset/README.md` is the card of our own training data on Hugging Face, https://huggingface.co/datasets/freeideas/DecisionGator-yes-no; `code/publish_hf_dataset.py` builds and uploads it.
 - `files-index.html` deploys to `DecisionGator/files/index.html`, so the folder holding the large release bundles shows a pointer to the repository instead of a directory listing.
 
