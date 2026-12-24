@@ -51,7 +51,7 @@ Three different stories:
 - **Spam: 0.9 was a little too loose.** Something near 0.96 keeps the promise and still catches nearly all of it. Fifty labels already get you a safe cutoff, only a stricter one than you need.
 - **Offensive tweets: no cutoff saves it.** Label 50 or label 200, the promise of 5% is broken three times over. The model does not see what those people meant by "offensive", and being pickier about its confident answers does not teach it.
 
-That third one is the reason to do this at all. An hour of labeling told us not to ship.
+That third one is the reason to do this at all. An hour of labeling tells you not to ship that one, before a customer does.
 
 ## What we would do
 
