@@ -216,3 +216,40 @@ Same command plus `--add data/reviews-v1.jsonl` ([reviews-v1](../data/reviews-v1
 **What four runs say together.** Choosing among options is solved in this mix (95% or more on the choice test in all four). Accuracy on tweets is as good or better than 0.4.1 in all but one run. What keeps failing is the 0.9 gate: the new models accept many more tweets and reviews (up to 126 tweets against 44), and more of them wrongly. Not yet known: whether they are worse at the same number of accepted cases, or only surer of themselves, which a stricter gate would settle.
 
 Next, before any more data: (1) save every public-sample probability and compare wrong accepts at equal coverage; (2) average the weights of the two seeds, a standard way to cancel luck, and score that. Models not downloaded; test files in `runs/human-v11-1`, `-2`, `human-v12-1` and `-2` on the agent machine (not in git; 1 is seed 42, 2 is seed 43). Colab session deleted.
+
+## human-v13 (human-v11 again, on an L4), 2026-12-24
+
+The plan was to train human-v11's two seeds again, average their weights, and compare all four at equal coverage. **The averaging did not happen:** a command meant to download seed 42's model ran the notebook's old first cell again, which begins by deleting the project folder. Seed 42's model and files were lost; its numbers below had already been printed. Seed 43 was still training and was saved by giving it its folders back. Same data and command as human-v11, commit `21010c5`.
+
+| Held-out test | 0.4.1 | Seed 42 | Seed 43 |
+| --- | ---: | ---: | ---: |
+| New test (480) | 90.6% | 89.4% | 90.4% |
+| Fresh test (80) | 92.5% | 96.2% | 96.2% |
+| Original test (52) | 94.2% | 96.2% | 96.2% |
+| Choice test (20) | 90.0% | 100.0% | 95.0% |
+| Spam test (32) | 93.8% | 93.8% | 93.8% |
+| Email test (40) | 85.0% | 85.0% | 87.5% |
+
+0.4.1 was scored again in the same way on the same GPU; that differs by a few cases from the numbers above.
+
+| Public sample (500 each) | Accuracy 0.4.1 / s42 / s43 | Wrong yeses at 0.9 of all accepted, 0.4.1 / s42 / s43 |
+| --- | --- | --- |
+| SMS Spam | 95.4% / 98.8% / 99.0% | 6 of 78 / 1 of 69 / 0 of 66 |
+| Rotten Tomatoes | 91.4% / 89.4% / 89.0% | 4 of 202 / 2 of 201 / 1 of 175 |
+| TweetEval offensive | 78.8% / 83.6% / 83.4% | 8 of 41 / 3 of 41 / 8 of 52 |
+
+**Both seeds beat 0.4.1 on spam and tweets, and both miss the bar on movie reviews.** Seed 43 is the first run with no other failure: it holds all six of our own tests and has no more confident wrong yeses on any public sample. Text by text against 0.4.1 it gained 19 and lost 1 on spam (p < 0.001), gained 40 and lost 17 on tweets (p = 0.003), and gained 10 and lost 22 on movie reviews (p = 0.05).
+
+**Seed 42**, in the same comparison: It gained 17 and lost none on spam (p < 0.001), gained 40 and lost 16 on tweets (p = 0.002), and gained 8 and lost 18 on movie reviews (p = 0.08). It made fewer confident wrong yeses on all three. It fails on the new test by one case (1.2 points down, 1 allowed) and on movie reviews.
+
+**Equal coverage settles yesterday's question: these models order tweets better, they are not only surer or less sure of themselves.** Taking each model's surest yeses, as many as 0.4.1 accepts at 0.9:
+
+| Sample | How many | Wrong, 0.4.1 / s42 / s43 | Ordering (AUC), 0.4.1 / s42 / s43 |
+| --- | ---: | --- | --- |
+| SMS Spam | 78 | 6 / 6 / 6 | 0.998 / 0.998 / 0.997 |
+| Rotten Tomatoes | 202 | 4 / 2 / 3 | 0.971 / 0.962 / 0.963 |
+| TweetEval offensive | 41 | 8 / 3 / 4 | 0.862 / 0.901 / 0.896 |
+
+(AUC is the chance that a random yes text gets a higher probability than a random no text; 1 is perfect.) On spam the 78 surest cannot all be right, as only 74 are spam.
+
+**Next:** train both seeds again (an A100 fits them side by side; an L4 takes them one after the other), copy each finished model aside at once, and average the weights. Movie reviews are the one thing left to win back: about 2 points in both seeds. Seed 43 kept pass 3 (corrected validation loss 0.208, 0.207, 0.175). Its last steps (compressing, tests) were run by hand after the folder was lost, with the same functions. Colab session deleted, no model downloaded.
