@@ -42,6 +42,11 @@ One line for every post made and every message sent, newest first, written the s
 
 ## What went out
 
+- 2026-12-25 | request 31 to the owner (he presses the button) | Reddit, r/LLMDevs, u/DecisionGator | post: what we measured on prompt injection | r-llmdevs-inj | (not posted yet) | drafts/2026-12-25-llmdevs-injection-post.md
+- 2026-12-25 | agent (own site) | DecisionGator.com | new page: prompt injection, as a detector and as a target, measured | none | https://DecisionGator.com/injection.html | website/injection.md
+- 2026-12-25 | agent (free: a list entry) | GitHub, promacanthus/awesome-golang-ai | pull request adding DecisionGator to NLP | untagged | https://github.com/promacanthus/awesome-golang-ai/pull/22 | posted/2026-12-25-lists-7.md | no answer yet
+- 2026-12-25 | agent (free: a list entry) | GitHub, e-tornike/best-of-ml-rust | pull request adding DecisionGator to nlp | untagged | https://github.com/e-tornike/best-of-ml-rust/pull/156 | posted/2026-12-25-lists-7.md | no answer yet
+- 2026-12-25 | agent (answer to a maintainer) | GitHub, SeraphimSerapis/awesome-local-ai | the four changes they asked for on 12-14, and a request to reopen | untagged | https://github.com/SeraphimSerapis/awesome-local-ai/pull/71#issuecomment-8058384516 | posted/2026-12-25-lists-7.md | no answer yet
 - 2026-12-24 | agent (owner's word, request 29) | Reddit, r/LLMDevs, u/DecisionGator | reply to u/Suresh935 (sorting tickets into 15 categories) | r-llmdevs | https://www.reddit.com/r/LLMDevs/comments/1yr631q/best_approach_for_llm_classification_at_high/19um1xggmtio2/ | posted/2026-12-24-llmdevs-tickets.md
 - 2026-12-24 | agent (owner's word, request 30) | Reddit, r/coolgithubprojects, u/DecisionGator | first comment under his post of 12-21, saying we made it | r-coolgithub | https://www.reddit.com/r/coolgithubprojects/comments/1yq9grx/your_code_needs_one_bit_from_a_customers_sentence/19um1yewl62v4/ | posted/2026-12-22-coolgithubprojects-comment.md
 - 2026-12-24 | agent (owner's yes, request 27) | PyCoder's Weekly, its link form | suggested the GitHub project | untagged (GitHub link) | (form) | posted/2026-12-22-pycoders.md | no answer yet

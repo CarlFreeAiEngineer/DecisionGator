@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "ready": {
   "use": true,
   "counted": true,
@@ -65,6 +65,16 @@
       "date": "2026-12-24",
       "what": "PyCoder's Weekly, suggested by its link form",
       "link": "https://pycoders.com/submissions"
+     },
+     {
+      "date": "2026-12-25",
+      "what": "promacanthus/awesome-golang-ai",
+      "link": "https://github.com/promacanthus/awesome-golang-ai/pull/22"
+     },
+     {
+      "date": "2026-12-25",
+      "what": "e-tornike/best-of-ml-rust",
+      "link": "https://github.com/e-tornike/best-of-ml-rust/pull/156"
      }
     ]
    },
@@ -79,7 +89,7 @@
       "link": "https://www.reddit.com/r/coolgithubprojects/comments/1yq9grx/",
       "got": {
        "score": 0,
-       "comments": 0
+       "comments": 1
       }
      },
      {
@@ -113,6 +123,12 @@
       "date": "2026-12-24",
       "what": "How often is \"90% sure\" wrong? Picking a cutoff",
       "link": "https://DecisionGator.com/threshold.html"
+     },
+     {
+      "date": "2026-12-25",
+      "what": "Prompt injection: as a detector and as a target, measured",
+      "link": "https://DecisionGator.com/injection.html",
+      "code": "r-llmdevs-inj"
      }
     ]
    }
@@ -131,8 +147,8 @@
  ],
  "money": null,
  "last_move": {
-  "date": "2026-12-24",
-  "what": "Reply on sorting tickets posted in r/LLMDevs"
+  "date": "2026-12-25",
+  "what": "Page on prompt injection, and two more public lists asked"
  },
  "experiment": {
   "id": "2026-12-08",

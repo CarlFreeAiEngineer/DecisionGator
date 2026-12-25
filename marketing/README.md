@@ -149,7 +149,7 @@ One row per thing tried. Write the expected result before it starts and the real
 | 2026-12-12 | Email to Console.dev for its beta list (owner sends) | console | $0 | a 1 in 4 chance of a listing | sent 2026-12-12, no answer yet |
 | 2026-12-13 | Pull requests to 3 lists (local AI, C, .NET) | none | $0 | 1 of 3 merged within two weeks | waiting |
 | 2026-12-14 | Reddit r/SideProject post, u/DecisionGator | r-sideproject | $0 | 2 to 5 runs, 1 star | removed by Reddit's filter |
-| 2026-12-14 | Pull request, SeraphimSerapis/awesome-local-ai | none | $0 | merged within two weeks | waiting |
+| 2026-12-14 | Pull request, SeraphimSerapis/awesome-local-ai | none | $0 | merged within two weeks | closed 12-24 for our silence; fixed 12-25, asked to reopen |
 | 2026-12-16 | Pull requests, 2 on-device AI lists (jeho-lee, yh-yao) | none | $0 | 1 of 2 merged within two weeks | waiting |
 | 2026-12-20 | One-line `pip install <url>` on README, home and facts pages | none | $0 | first `download` steps from people, not scripts | waiting |
 | 2026-12-20 | GitHub Release v0.4.1 with the 3 Python wheels | gh-release | $0 | a Releases box; 3+ wheel downloads in two weeks | waiting |
@@ -164,8 +164,14 @@ One row per thing tried. Write the expected result before it starts and the real
 | 2026-12-24 | Our training data as a Hugging Face dataset | hf-data | $0 | 20 downloads, 2 visits in two weeks | waiting |
 | 2026-12-24 | Ask JevBench to score us on its sealed questions | none | $0 | a row on its board by 2027-01-15 | queued by its maintainer the same day |
 | 2026-12-24 | Pages `exam.html` and `threshold.html` | none | $0 | 5 visits from search in a month | waiting |
+| 2026-12-25 | Pull requests, 2 lists: awesome-golang-ai, best-of-ml-rust | none | $0 | 1 of 2 merged within two weeks | waiting |
+| 2026-12-25 | Page `injection.html` | none | $0 | found by search; a link for the r/LLMDevs post | live |
+| 2026-12-25 | r/LLMDevs post on prompt injection (request 31) | r-llmdevs-inj | $0 | 20 visits, 2 runs, 1 star in a week | waiting on the owner |
 
 ## Lessons
+
+- **2026-12-25: measure our own advice before giving it.** `USE-CASES.md` recommended DecisionGator for spotting prompt injection. Measured with two questions, it caught 65 and 79 of 112 simple attacks and 21 and 9 of 60 varied ones; a plain word list caught 73 and 9, and a model trained for the job 112 and 22. The advice is withdrawn, and the measurement made a more interesting page than the claim did ([report](../reports/prompt-injection.md)).
+- **2026-12-25: read the review on each pull request, not just its state and comments.** SeraphimSerapis asked for four changes on 2026-12-14 in a review; our daily check read only state and issue comments, so it was missed for 11 days and closed. Check `gh pr view N --json reviews,comments,state` for every open one.
 
 - **2026-12-24: a finished model lives in one place until it is copied.** The agent re-ran a notebook cell that starts with `rm -rf` and lost half an hour of training. The rule is in the [training plan](../specs/retraining-human-data.md).
 - **2026-12-24: the 256-token limit (about 180 words) is our biggest weakness.** On JevBench's 231 public questions, 82 of the 111 hard ones were too long to ask at all, and each counts as wrong. On the 149 that fit it got 116 ([report](../reports/jevbench-public.md)). The model can take 512 with a one-line change, and judges long movie reviews as well as short ones (97 of 100 each), but on JevBench's longer hard questions it got 7 of 31, worse than guessing, while sure of itself ([test](../reports/longer-input.md)). So the limit stays until a model has been trained on long, reasoned examples.
