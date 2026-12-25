@@ -79,7 +79,7 @@ def widen(sizes, first, last, low, high, rng):
     return (first, last, total) if total >= low else None
 
 
-def cases(split, documents, labels, count):
+def cases(split, documents, labels, count, seen):
     rng = random.Random(20261225)
     found = {(q, y): [] for q in QUESTIONS for y in (0, 1)}
     for doc in documents:
@@ -99,6 +99,9 @@ def cases(split, documents, labels, count):
             long = short and widen(sizes, short[0], short[1], *LONG, rng)
             if long:
                 pieces = [" ".join(text[doc["spans"][a][0]:doc["spans"][b][1]].split()) for a, b, _ in (short, long)]
+                if any(p in seen for p in pieces):  # contracts copy each other's wording
+                    continue
+                seen.update(pieces)
                 found[q, int(mark["choice"] == "Entailment")].append((doc["id"], mark["choice"], pieces))
     used, out = {}, []
     for q in sorted(QUESTIONS, key=lambda q: min(len(found[q, 0]), len(found[q, 1]))):  # rarest first
@@ -142,10 +145,11 @@ def main():
     if hashlib.sha256(file.read_bytes()).hexdigest() != SHA256:
         raise SystemExit(f"{file} is not the pinned version")
     with zipfile.ZipFile(file) as z:
-        for split in ("train", "test"):
+        seen = set()
+        for split in ("test", "train"):  # test first, so that no training piece repeats one
             d = json.loads(z.read(f"contract-nli/{split}.json"))
             rows = cases(split, d["documents"], d["labels"],
-                         lambda parts: [len(e.ids) for e in tok.encode_batch(parts, add_special_tokens=False)])
+                         lambda parts: [len(e.ids) for e in tok.encode_batch(parts, add_special_tokens=False)], seen)
             out = HERE / f"contracts-v1-{split}.jsonl"
             out.write_text("".join(json.dumps(r, ensure_ascii=False) + "\n" for r in rows), encoding="utf-8")
             for size in ("short", "long"):

@@ -202,6 +202,9 @@ def main():
     parser.add_argument('--seed', type=int, default=42, help='the luck of the training order; compare data mixes over two or more seeds')
     parser.add_argument('--gradient-checkpointing', action='store_true',
                         help='for a GPU under 24 GB: needs much less memory, trains slower, same mathematics')
+    parser.add_argument('--max-tokens', type=int, default=pipeline.MAX_TOKENS, choices=[256, 384, 512],
+                        help='longest input to train on and to write into the bundle (the library accepts up to 512); more than '
+                        '256 needs more memory: on a 24 GB GPU add --gradient-checkpointing')
     parser.add_argument('--device', choices=['cuda', 'mps', 'cpu'])
     parser.add_argument('--base', default=BASE, help='only for testing the script with a smaller model')
     parser.add_argument('--revision', default=REVISION)
@@ -216,6 +219,7 @@ def main():
                         help='do not train: average the kept weights of these finished runs (same data and base, other seeds), '
                         'then compress, calibrate and score that; give the same data arguments as those runs')
     args = parser.parse_args()
+    pipeline.MAX_TOKENS = args.max_tokens
 
     run = ROOT / 'runs' / args.name
     corrections = [] if args.no_corrections else read_corrections(CORRECTIONS)
