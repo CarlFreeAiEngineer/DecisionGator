@@ -45,6 +45,7 @@ Every link we post carries `?s=<code>`, one code per place. Add a row before pos
 | `resume`       | the owner's portfolio, https://freeideas.com/resume/    |
 | `console`      | the email suggesting it to Console.dev (2026-12-12)     |
 | `r-llmdevs`    | replies in Reddit r/LLMDevs (2026-12-14); also on `/tickets.html` (2026-12-23) |
+| `r-llmdevs-inj` | a post in Reddit r/LLMDevs on prompt injection (asked for 2026-12-25) |
 | `li-p1`        | a LinkedIn post, not ours; first seen 2026-12-15 (5 visitors), likely CarlFree's |
 
 Open any page with `?s=own` once a day when testing. Links that leave out the code are filed under the referring site or `(direct)`.
