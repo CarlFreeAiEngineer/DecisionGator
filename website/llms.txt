@@ -16,6 +16,7 @@
 - [Sorting support tickets into 15 categories: do you need an LLM?](https://DecisionGator.com/tickets.html): measured on public data, DecisionGator with no labels (88.7%) against a small classifier trained on 5 to 100 labels per category ([Markdown](https://DecisionGator.com/tickets.md))
 - [Can a small offline model make your program's decisions? We sat the exam](https://DecisionGator.com/exam.html): DecisionGator on the 231 public questions of the JevBench benchmark, with other models' published scores ([Markdown](https://DecisionGator.com/exam.md))
 - [Your model says it is 90% sure. How often is it wrong?](https://DecisionGator.com/threshold.html): 2.5% to 20.5% on three human-labeled sets, and how to pick a cutoff from 50 to 200 labeled texts, with code ([Markdown](https://DecisionGator.com/threshold.md))
+- [We ordered our AI to lie. Then we lied to it.](https://DecisionGator.com/injection.html): prompt injection against a yes/no model: 1 of 120 orders worked, 60 of 60 false statements did; as an attack detector it lost to a word search, so do not use it as one
 - [Try it in a browser](https://DecisionGator.com/try.html): runs on the visitor's own device (also [on Hugging Face](https://huggingface.co/spaces/freeideas/DecisionGator))
 - [Source, instructions and accuracy reports](https://github.com/CarlFreeAiEngineer/DecisionGator)
 - [Examples for every language](https://github.com/CarlFreeAiEngineer/DecisionGator/blob/main/EXAMPLE_USAGE.md)

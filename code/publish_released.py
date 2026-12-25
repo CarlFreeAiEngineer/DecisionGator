@@ -35,6 +35,7 @@ SITE_PAGES = {'index.html': 'index.html', 'try.html': 'try.html', 'files-index.h
               'tickets.html': 'tickets.html', 'tickets.md': 'tickets.md',  # sorting tickets: no training against a trained classifier
               'exam.html': 'exam.html', 'exam.md': 'exam.md',  # the 231 public JevBench questions
               'threshold.html': 'threshold.html', 'threshold.md': 'threshold.md',  # how often "90% sure" is wrong, and picking a cutoff
+              'injection.html': 'injection.html', 'injection.md': 'injection.md',  # prompt injection: spotting it, and being fooled by it
               'languages.html': 'languages.html', 'languages.md': 'languages.md',  # the page for Java, C#, Go and Node.js programmers
               'privacy.html': 'privacy.html', 'privacy.md': 'privacy.md',  # what the site keeps about visitors
               # the home page's 3D drawing (website/study-3d/README.md)
