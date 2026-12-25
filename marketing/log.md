@@ -42,6 +42,7 @@ One line for every post made and every message sent, newest first, written the s
 
 ## What went out
 
+- 2026-12-25 | agent (answer to a maintainer) | GitHub, keon/awesome-nlp | the public, human-labeled results they asked for on 12-17 | untagged | https://github.com/keon/awesome-nlp/pull/485#issuecomment-8058928590 | posted/2026-12-25-lists-7.md | no answer yet
 - 2026-12-25 | request 31 to the owner (he presses the button) | Reddit, r/LLMDevs, u/DecisionGator | post: what we measured on prompt injection | r-llmdevs-inj | (not posted yet) | drafts/2026-12-25-llmdevs-injection-post.md
 - 2026-12-25 | agent (own site) | DecisionGator.com | new page: prompt injection, as a detector and as a target, measured | none | https://DecisionGator.com/injection.html | website/injection.md
 - 2026-12-25 | agent (free: a list entry) | GitHub, promacanthus/awesome-golang-ai | pull request adding DecisionGator to NLP | untagged | https://github.com/promacanthus/awesome-golang-ai/pull/22 | posted/2026-12-25-lists-7.md | no answer yet
