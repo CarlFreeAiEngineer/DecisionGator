@@ -253,3 +253,30 @@ The plan was to train human-v11's two seeds again, average their weights, and co
 (AUC is the chance that a random yes text gets a higher probability than a random no text; 1 is perfect.) On spam the 78 surest cannot all be right, as only 74 are spam.
 
 **Next:** train both seeds again (an A100 fits them side by side; an L4 takes them one after the other), copy each finished model aside at once, and average the weights. Movie reviews are the one thing left to win back: about 2 points in both seeds. Seed 43 kept pass 3 (corrected validation loss 0.208, 0.207, 0.175). Its last steps (compressing, tests) were run by hand after the folder was lost, with the same functions. Colab session deleted, no model downloaded.
+
+## human-v14 (human-v13's two seeds again, and their average), 2026-12-25
+
+Same data and command as human-v13, commit `0dccf8d`, Colab L4. Both seeds gave exactly yesterday's numbers on all six of our tests, so a run can be repeated from its seed and nothing is lost when a model is not kept. Then `retrain.py --average`: the plain mean of the two seeds' weights, compressed, calibrated and scored like any other run.
+
+| Held-out test | 0.4.1 | Seed 42 | Seed 43 | Average |
+| --- | ---: | ---: | ---: | ---: |
+| New test (480) | 90.6% | 89.4% | 90.4% | 90.2% |
+| Fresh test (80) | 92.5% | 96.2% | 96.2% | 95.0% |
+| Original test (52) | 94.2% | 96.2% | 96.2% | 98.1% |
+| Choice test (20) | 90.0% | 100.0% | 95.0% | 100.0% |
+| Spam test (32) | 93.8% | 93.8% | 93.8% | 96.9% |
+| Email test (40) | 85.0% | 85.0% | 87.5% | 85.0% |
+
+Public samples (500 each), the average against the released 0.4.1 library's answers of [2026-12-17](public-benchmarks-v4.1.md), text by text:
+
+| Sample | 0.4.1 | Average | Gained / lost | p | Wrong yeses at 0.9, average |
+| --- | ---: | ---: | --- | ---: | --- |
+| SMS Spam | 95.8% | 99.0% | 17 / 1 | < 0.001 | 0 of 67 |
+| Rotten Tomatoes | 91.2% | 89.8% | 9 / 16 | 0.23 | 2 of 193 |
+| TweetEval offensive | 79.4% | 83.2% | 40 / 21 | 0.02 | 8 of 54 |
+
+At equal coverage (as many surest yeses as 0.4.1 accepts at 0.9), wrong ones 0.4.1 / average: spam 5 / 5 of 77, reviews 5 / 3 of 204, tweets 9 / 4 of 44. Ordering (AUC): 0.998 / 0.998, 0.971 / 0.964, 0.861 / 0.903. It chose right in 58 of 60 cases of the choices-v2 test.
+
+**The best model so far, and it still misses the bar, by movie reviews alone.** It holds all six of our own tests, where only seed 43 did before. On reviews it is better than either seed (89.4% and 89.0%) and now within luck of 0.4.1, but the rule was written as "not worse", and it is 1.4 points lower. Not released. The same rule is met on confident answers: fewer wrong yeses on reviews than 0.4.1.
+
+**Next:** the same recipe plus the contract questions (`--max-tokens 512 --add data/contracts-v1-train.jsonl --gradient-checkpointing`), two seeds and their average, scored on everything here and on the [160 contract questions](longer-input.md). If reviews are still the only miss, score all 1,066 Rotten Tomatoes test texts instead of 500 before deciding. AG News and TREC, which the bar also names, were not scored. Not kept: the model (a browser download of 587 MB did not start). Colab session deleted.
