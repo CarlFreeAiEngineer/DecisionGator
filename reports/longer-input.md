@@ -15,3 +15,16 @@ The library already accepts a limit of up to 512; the released bundle sets 256 i
 - **Time:** 4.7 seconds a long review against 2.5 for a short one, on the agent's 6-core virtual machine.
 
 **What follows.** Raising the limit is a one-line change but would add confident wrong answers, so it waits for a model trained on some long, reasoned examples and a test of its own. Until then, split a long text and ask about each piece, which suits "does it mention X anywhere?" and does not suit "all in all, ...?".
+
+## The same question on a short and a long piece (2026-12-25)
+
+The tests above mixed length with difficulty. This one does not: 160 questions about real contracts, half yes and half no, each asked of a short piece (190 tokens on average with the question) and a long one (432) that holds the same proof ([data](../data/contracts-v1.md), [code](../code/contracts_test.py), [every answer](longer-input-contracts.json); 0.4.1 with the limit set to 512, one run).
+
+| Piece | Right | Yes found | No found | Yes at 0.9 or more | Wrong among those | Seconds each |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| Short | 120 of 160 (75.0%) | 54 of 80 | 66 of 80 | 28 | 3 | 2.5 |
+| Long | 111 of 160 (69.4%) | 49 of 80 | 62 of 80 | 11 | 2 | 6.1 |
+
+**Length costs a little; contracts cost more.** 16 questions were right only on the short piece and 7 only on the long one, a difference that could still be luck (p = 0.09). On the long piece the model is above all less sure: 11 confident yeses instead of 28. But even on short pieces it is right only 3 times in 4, against 90.6% on our own test, so legal wording is a weak spot by itself. Do not use 0.4.1 to read contracts unsupervised.
+
+**Next:** train with the matching training set (`training/retrain.py --max-tokens 512 --add data/contracts-v1-train.jsonl`) and ask the same 160 questions again.

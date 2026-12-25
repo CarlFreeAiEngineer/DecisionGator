@@ -1,0 +1,2242 @@
+[
+{
+"id": "contracts-v1-test-58-nda-20-short",
+"label": 1,
+"mark": "Entailment",
+"p": 0.7043,
+"seconds": 30.66
+},
+{
+"id": "contracts-v1-test-58-nda-20-long",
+"label": 1,
+"mark": "Entailment",
+"p": 0.6953,
+"seconds": 5.68
+},
+{
+"id": "contracts-v1-test-307-nda-20-short",
+"label": 0,
+"mark": "Contradiction",
+"p": 0.2854,
+"seconds": 2.8
+},
+{
+"id": "contracts-v1-test-307-nda-20-long",
+"label": 0,
+"mark": "Contradiction",
+"p": 0.3563,
+"seconds": 6.07
+},
+{
+"id": "contracts-v1-test-6-nda-16-short",
+"label": 1,
+"mark": "Entailment",
+"p": 0.9058,
+"seconds": 2.26
+},
+{
+"id": "contracts-v1-test-6-nda-16-long",
+"label": 1,
+"mark": "Entailment",
+"p": 0.9422,
+"seconds": 7.19
+},
+{
+"id": "contracts-v1-test-31-nda-5-short",
+"label": 1,
+"mark": "Entailment",
+"p": 0.099,
+"seconds": 3.24
+},
+{
+"id": "contracts-v1-test-31-nda-5-long",
+"label": 1,
+"mark": "Entailment",
+"p": 0.1771,
+"seconds": 6.15
+},
+{
+"id": "contracts-v1-test-611-nda-20-short",
+"label": 1,
+"mark": "Entailment",
+"p": 0.7838,
+"seconds": 2.76
+},
+{
+"id": "contracts-v1-test-611-nda-20-long",
+"label": 1,
+"mark": "Entailment",
+"p": 0.8161,
+"seconds": 6.93
+},
+{
+"id": "contracts-v1-test-395-nda-8-short",
+"label": 0,
+"mark": "NotMentioned",
+"p": 0.4593,
+"seconds": 2.75
+},
+{
+"id": "contracts-v1-test-395-nda-8-long",
+"label": 0,
+"mark": "NotMentioned",
+"p": 0.6489,
+"seconds": 6.41
+},
+{
+"id": "contracts-v1-test-433-nda-17-short",
+"label": 1,
+"mark": "Entailment",
+"p": 0.1942,
+"seconds": 2.39
+},
+{
+"id": "contracts-v1-test-433-nda-17-long",
+"label": 1,
+"mark": "Entailment",
+"p": 0.1613,
+"seconds": 6.26
+},
+{
+"id": "contracts-v1-test-18-nda-5-short",
+"label": 0,
+"mark": "NotMentioned",
+"p": 0.0385,
+"seconds": 2.21
+},
+{
+"id": "contracts-v1-test-18-nda-5-long",
+"label": 0,
+"mark": "NotMentioned",
+"p": 0.0941,
+"seconds": 5.33
+},
+{
+"id": "contracts-v1-test-444-nda-4-short",
+"label": 0,
+"mark": "NotMentioned",
+"p": 0.8843,
+"seconds": 2.29
+},
+{
+"id": "contracts-v1-test-444-nda-4-long",
+"label": 0,
+"mark": "NotMentioned",
+"p": 0.7906,
+"seconds": 5.88
+},
+{
+"id": "contracts-v1-test-400-nda-1-short",
+"label": 0,
+"mark": "Contradiction",
+"p": 0.1023,
+"seconds": 2.18
+},
+{
+"id": "contracts-v1-test-400-nda-1-long",
+"label": 0,
+"mark": "Contradiction",
+"p": 0.7672,
+"seconds": 6.67
+},
+{
+"id": "contracts-v1-test-432-nda-18-short",
+"label": 1,
+"mark": "Entailment",
+"p": 0.94,
+"seconds": 2.08
+},
+{
+"id": "contracts-v1-test-432-nda-18-long",
+"label": 1,
+"mark": "Entailment",
+"p": 0.9271,
+"seconds": 4.95
+},
+{
+"id": "contracts-v1-test-55-nda-3-short",
+"label": 0,
+"mark": "Contradiction",
+"p": 0.1211,
+"seconds": 2.52
+},
+{
+"id": "contracts-v1-test-55-nda-3-long",
+"label": 0,
+"mark": "Contradiction",
+"p": 0.3303,
+"seconds": 5.87
+},
+{
+"id": "contracts-v1-test-26-nda-17-short",
+"label": 0,
+"mark": "Contradiction",
+"p": 0.0185,
+"seconds": 2.02
+},
+{
+"id": "contracts-v1-test-26-nda-17-long",
+"label": 0,
+"mark": "Contradiction",
+"p": 0.0203,
+"seconds": 6.66
+},
+{
+"id": "contracts-v1-test-212-nda-1-short",
+"label": 1,
+"mark": "Entailment",
+"p": 0.9771,
+"seconds": 2.22
+},
+{
+"id": "contracts-v1-test-212-nda-1-long",
+"label": 1,
+"mark": "Entailment",
+"p": 0.9586,
+"seconds": 6.1
+},
+{
+"id": "contracts-v1-test-401-nda-11-short",
+"label": 1,
+"mark": "Entailment",
+"p": 0.9199,
+"seconds": 2.74
+},
+{
+"id": "contracts-v1-test-401-nda-11-long",
+"label": 1,
+"mark": "Entailment",
+"p": 0.8664,
+"seconds": 6.3
+},
+{
+"id": "contracts-v1-test-190-nda-19-short",
+"label": 0,
+"mark": "NotMentioned",
+"p": 0.2162,
+"seconds": 2.5
+},
+{
+"id": "contracts-v1-test-190-nda-19-long",
+"label": 0,
+"mark": "NotMentioned",
+"p": 0.277,
+"seconds": 6.16
+},
+{
+"id": "contracts-v1-test-452-nda-16-short",
+"label": 0,
+"mark": "Contradiction",
+"p": 0.962,
+"seconds": 2.48
+},
+{
+"id": "contracts-v1-test-452-nda-16-long",
+"label": 0,
+"mark": "Contradiction",
+"p": 0.8174,
+"seconds": 5.36
+},
+{
+"id": "contracts-v1-test-493-nda-1-short",
+"label": 1,
+"mark": "Entailment",
+"p": 0.7391,
+"seconds": 2.53
+},
+{
+"id": "contracts-v1-test-493-nda-1-long",
+"label": 1,
+"mark": "Entailment",
+"p": 0.921,
+"seconds": 6.44
+},
+{
+"id": "contracts-v1-test-540-nda-4-short",
+"label": 0,
+"mark": "Contradiction",
+"p": 0.0091,
+"seconds": 2.4
+},
+{
+"id": "contracts-v1-test-540-nda-4-long",
+"label": 0,
+"mark": "Contradiction",
+"p": 0.0382,
+"seconds": 5.14
+},
+{
+"id": "contracts-v1-test-521-nda-12-short",
+"label": 1,
+"mark": "Entailment",
+"p": 0.453,
+"seconds": 2.23
+},
+{
+"id": "contracts-v1-test-521-nda-12-long",
+"label": 1,
+"mark": "Entailment",
+"p": 0.3216,
+"seconds": 5.61
+},
+{
+"id": "contracts-v1-test-596-nda-10-short",
+"label": 0,
+"mark": "NotMentioned",
+"p": 0.0341,
+"seconds": 2.7
+},
+{
+"id": "contracts-v1-test-596-nda-10-long",
+"label": 0,
+"mark": "NotMentioned",
+"p": 0.2007,
+"seconds": 5.97
+},
+{
+"id": "contracts-v1-test-48-nda-4-short",
+"label": 1,
+"mark": "Entailment",
+"p": 0.9233,
+"seconds": 2.35
+},
+{
+"id": "contracts-v1-test-48-nda-4-long",
+"label": 1,
+"mark": "Entailment",
+"p": 0.9045,
+"seconds": 6.83
+},
+{
+"id": "contracts-v1-test-52-nda-5-short",
+"label": 0,
+"mark": "NotMentioned",
+"p": 0.1255,
+"seconds": 2.44
+},
+{
+"id": "contracts-v1-test-52-nda-5-long",
+"label": 0,
+"mark": "NotMentioned",
+"p": 0.2463,
+"seconds": 6.11
+},
+{
+"id": "contracts-v1-test-465-nda-13-short",
+"label": 1,
+"mark": "Entailment",
+"p": 0.2721,
+"seconds": 2.41
+},
+{
+"id": "contracts-v1-test-465-nda-13-long",
+"label": 1,
+"mark": "Entailment",
+"p": 0.0732,
+"seconds": 5.63
+},
+{
+"id": "contracts-v1-test-11-nda-15-short",
+"label": 1,
+"mark": "Entailment",
+"p": 0.9393,
+"seconds": 2.34
+},
+{
+"id": "contracts-v1-test-11-nda-15-long",
+"label": 1,
+"mark": "Entailment",
+"p": 0.7632,
+"seconds": 6.24
+},
+{
+"id": "contracts-v1-test-523-nda-5-short",
+"label": 1,
+"mark": "Entailment",
+"p": 0.3915,
+"seconds": 2.04
+},
+{
+"id": "contracts-v1-test-523-nda-5-long",
+"label": 1,
+"mark": "Entailment",
+"p": 0.1431,
+"seconds": 5.92
+},
+{
+"id": "contracts-v1-test-85-nda-5-short",
+"label": 1,
+"mark": "Entailment",
+"p": 0.177,
+"seconds": 2.84
+},
+{
+"id": "contracts-v1-test-85-nda-5-long",
+"label": 1,
+"mark": "Entailment",
+"p": 0.5496,
+"seconds": 6.17
+},
+{
+"id": "contracts-v1-test-585-nda-16-short",
+"label": 0,
+"mark": "NotMentioned",
+"p": 0.4745,
+"seconds": 2.18
+},
+{
+"id": "contracts-v1-test-585-nda-16-long",
+"label": 0,
+"mark": "NotMentioned",
+"p": 0.5201,
+"seconds": 6.36
+},
+{
+"id": "contracts-v1-test-544-nda-15-short",
+"label": 1,
+"mark": "Entailment",
+"p": 0.9112,
+"seconds": 2.84
+},
+{
+"id": "contracts-v1-test-544-nda-15-long",
+"label": 1,
+"mark": "Entailment",
+"p": 0.4941,
+"seconds": 5.48
+},
+{
+"id": "contracts-v1-test-181-nda-12-short",
+"label": 0,
+"mark": "NotMentioned",
+"p": 0.0829,
+"seconds": 1.79
+},
+{
+"id": "contracts-v1-test-181-nda-12-long",
+"label": 0,
+"mark": "NotMentioned",
+"p": 0.2259,
+"seconds": 5.43
+},
+{
+"id": "contracts-v1-test-413-nda-3-short",
+"label": 0,
+"mark": "Contradiction",
+"p": 0.1504,
+"seconds": 2.19
+},
+{
+"id": "contracts-v1-test-413-nda-3-long",
+"label": 0,
+"mark": "Contradiction",
+"p": 0.1439,
+"seconds": 5.65
+},
+{
+"id": "contracts-v1-test-76-nda-17-short",
+"label": 1,
+"mark": "Entailment",
+"p": 0.0548,
+"seconds": 2.59
+},
+{
+"id": "contracts-v1-test-76-nda-17-long",
+"label": 1,
+"mark": "Entailment",
+"p": 0.275,
+"seconds": 6.24
+},
+{
+"id": "contracts-v1-test-596-nda-18-short",
+"label": 1,
+"mark": "Entailment",
+"p": 0.8651,
+"seconds": 1.96
+},
+{
+"id": "contracts-v1-test-596-nda-18-long",
+"label": 1,
+"mark": "Entailment",
+"p": 0.8942,
+"seconds": 6.29
+},
+{
+"id": "contracts-v1-test-46-nda-11-short",
+"label": 0,
+"mark": "NotMentioned",
+"p": 0.7213,
+"seconds": 2.35
+},
+{
+"id": "contracts-v1-test-46-nda-11-long",
+"label": 0,
+"mark": "NotMentioned",
+"p": 0.4116,
+"seconds": 5.77
+},
+{
+"id": "contracts-v1-test-50-nda-12-short",
+"label": 0,
+"mark": "NotMentioned",
+"p": 0.0966,
+"seconds": 2.18
+},
+{
+"id": "contracts-v1-test-50-nda-12-long",
+"label": 0,
+"mark": "NotMentioned",
+"p": 0.1485,
+"seconds": 5.86
+},
+{
+"id": "contracts-v1-test-84-nda-3-short",
+"label": 0,
+"mark": "NotMentioned",
+"p": 0.2114,
+"seconds": 2.01
+},
+{
+"id": "contracts-v1-test-84-nda-3-long",
+"label": 0,
+"mark": "NotMentioned",
+"p": 0.4705,
+"seconds": 5.76
+},
+{
+"id": "contracts-v1-test-60-nda-18-short",
+"label": 0,
+"mark": "NotMentioned",
+"p": 0.3522,
+"seconds": 2.68
+},
+{
+"id": "contracts-v1-test-60-nda-18-long",
+"label": 0,
+"mark": "NotMentioned",
+"p": 0.2372,
+"seconds": 6.0
+},
+{
+"id": "contracts-v1-test-62-nda-13-short",
+"label": 0,
+"mark": "NotMentioned",
+"p": 0.1066,
+"seconds": 2.47
+},
+{
+"id": "contracts-v1-test-62-nda-13-long",
+"label": 0,
+"mark": "NotMentioned",
+"p": 0.1911,
+"seconds": 6.21
+},
+{
+"id": "contracts-v1-test-433-nda-10-short",
+"label": 1,
+"mark": "Entailment",
+"p": 0.9135,
+"seconds": 2.22
+},
+{
+"id": "contracts-v1-test-433-nda-10-long",
+"label": 1,
+"mark": "Entailment",
+"p": 0.6372,
+"seconds": 6.63
+},
+{
+"id": "contracts-v1-test-357-nda-18-short",
+"label": 0,
+"mark": "NotMentioned",
+"p": 0.207,
+"seconds": 2.55
+},
+{
+"id": "contracts-v1-test-357-nda-18-long",
+"label": 0,
+"mark": "NotMentioned",
+"p": 0.375,
+"seconds": 6.63
+},
+{
+"id": "contracts-v1-test-57-nda-13-short",
+"label": 1,
+"mark": "Entailment",
+"p": 0.2686,
+"seconds": 2.06
+},
+{
+"id": "contracts-v1-test-57-nda-13-long",
+"label": 1,
+"mark": "Entailment",
+"p": 0.2756,
+"seconds": 6.57
+},
+{
+"id": "contracts-v1-test-558-nda-4-short",
+"label": 1,
+"mark": "Entailment",
+"p": 0.6247,
+"seconds": 2.45
+},
+{
+"id": "contracts-v1-test-558-nda-4-long",
+"label": 1,
+"mark": "Entailment",
+"p": 0.5327,
+"seconds": 5.96
+},
+{
+"id": "contracts-v1-test-212-nda-10-short",
+"label": 1,
+"mark": "Entailment",
+"p": 0.0719,
+"seconds": 2.86
+},
+{
+"id": "contracts-v1-test-212-nda-10-long",
+"label": 1,
+"mark": "Entailment",
+"p": 0.0593,
+"seconds": 7.43
+},
+{
+"id": "contracts-v1-test-289-nda-15-short",
+"label": 1,
+"mark": "Entailment",
+"p": 0.3809,
+"seconds": 2.76
+},
+{
+"id": "contracts-v1-test-289-nda-15-long",
+"label": 1,
+"mark": "Entailment",
+"p": 0.2013,
+"seconds": 6.46
+},
+{
+"id": "contracts-v1-test-55-nda-11-short",
+"label": 1,
+"mark": "Entailment",
+"p": 0.9753,
+"seconds": 1.97
+},
+{
+"id": "contracts-v1-test-55-nda-11-long",
+"label": 1,
+"mark": "Entailment",
+"p": 0.842,
+"seconds": 5.6
+},
+{
+"id": "contracts-v1-test-4-nda-8-short",
+"label": 0,
+"mark": "NotMentioned",
+"p": 0.3651,
+"seconds": 2.39
+},
+{
+"id": "contracts-v1-test-4-nda-8-long",
+"label": 0,
+"mark": "NotMentioned",
+"p": 0.4631,
+"seconds": 5.89
+},
+{
+"id": "contracts-v1-test-78-nda-16-short",
+"label": 1,
+"mark": "Entailment",
+"p": 0.6245,
+"seconds": 2.21
+},
+{
+"id": "contracts-v1-test-78-nda-16-long",
+"label": 1,
+"mark": "Entailment",
+"p": 0.4015,
+"seconds": 6.13
+},
+{
+"id": "contracts-v1-test-336-nda-15-short",
+"label": 0,
+"mark": "NotMentioned",
+"p": 0.106,
+"seconds": 2.16
+},
+{
+"id": "contracts-v1-test-336-nda-15-long",
+"label": 0,
+"mark": "NotMentioned",
+"p": 0.285,
+"seconds": 6.42
+},
+{
+"id": "contracts-v1-test-190-nda-15-short",
+"label": 1,
+"mark": "Entailment",
+"p": 0.6391,
+"seconds": 2.97
+},
+{
+"id": "contracts-v1-test-190-nda-15-long",
+"label": 1,
+"mark": "Entailment",
+"p": 0.7177,
+"seconds": 5.49
+},
+{
+"id": "contracts-v1-test-429-nda-7-short",
+"label": 0,
+"mark": "Contradiction",
+"p": 0.0526,
+"seconds": 2.34
+},
+{
+"id": "contracts-v1-test-429-nda-7-long",
+"label": 0,
+"mark": "Contradiction",
+"p": 0.0942,
+"seconds": 7.77
+},
+{
+"id": "contracts-v1-test-564-nda-18-short",
+"label": 1,
+"mark": "Entailment",
+"p": 0.6193,
+"seconds": 1.76
+},
+{
+"id": "contracts-v1-test-564-nda-18-long",
+"label": 1,
+"mark": "Entailment",
+"p": 0.7865,
+"seconds": 5.77
+},
+{
+"id": "contracts-v1-test-74-nda-17-short",
+"label": 0,
+"mark": "Contradiction",
+"p": 0.0565,
+"seconds": 2.53
+},
+{
+"id": "contracts-v1-test-74-nda-17-long",
+"label": 0,
+"mark": "Contradiction",
+"p": 0.0284,
+"seconds": 6.36
+},
+{
+"id": "contracts-v1-test-606-nda-4-short",
+"label": 0,
+"mark": "Contradiction",
+"p": 0.0224,
+"seconds": 2.51
+},
+{
+"id": "contracts-v1-test-606-nda-4-long",
+"label": 0,
+"mark": "Contradiction",
+"p": 0.0167,
+"seconds": 6.23
+},
+{
+"id": "contracts-v1-test-68-nda-7-short",
+"label": 0,
+"mark": "Contradiction",
+"p": 0.0903,
+"seconds": 2.21
+},
+{
+"id": "contracts-v1-test-68-nda-7-long",
+"label": 0,
+"mark": "Contradiction",
+"p": 0.0343,
+"seconds": 5.91
+},
+{
+"id": "contracts-v1-test-225-nda-1-short",
+"label": 0,
+"mark": "Contradiction",
+"p": 0.9196,
+"seconds": 2.49
+},
+{
+"id": "contracts-v1-test-225-nda-1-long",
+"label": 0,
+"mark": "Contradiction",
+"p": 0.9115,
+"seconds": 5.58
+},
+{
+"id": "contracts-v1-test-117-nda-7-short",
+"label": 1,
+"mark": "Entailment",
+"p": 0.0345,
+"seconds": 2.64
+},
+{
+"id": "contracts-v1-test-117-nda-7-long",
+"label": 1,
+"mark": "Entailment",
+"p": 0.0416,
+"seconds": 6.08
+},
+{
+"id": "contracts-v1-test-53-nda-17-short",
+"label": 1,
+"mark": "Entailment",
+"p": 0.8963,
+"seconds": 2.36
+},
+{
+"id": "contracts-v1-test-53-nda-17-long",
+"label": 1,
+"mark": "Entailment",
+"p": 0.8219,
+"seconds": 6.48
+},
+{
+"id": "contracts-v1-test-296-nda-17-short",
+"label": 0,
+"mark": "Contradiction",
+"p": 0.12,
+"seconds": 2.29
+},
+{
+"id": "contracts-v1-test-296-nda-17-long",
+"label": 0,
+"mark": "Contradiction",
+"p": 0.0678,
+"seconds": 6.86
+},
+{
+"id": "contracts-v1-test-542-nda-4-short",
+"label": 1,
+"mark": "Entailment",
+"p": 0.6329,
+"seconds": 1.64
+},
+{
+"id": "contracts-v1-test-542-nda-4-long",
+"label": 1,
+"mark": "Entailment",
+"p": 0.8721,
+"seconds": 5.83
+},
+{
+"id": "contracts-v1-test-451-nda-19-short",
+"label": 1,
+"mark": "Entailment",
+"p": 0.8654,
+"seconds": 2.46
+},
+{
+"id": "contracts-v1-test-451-nda-19-long",
+"label": 1,
+"mark": "Entailment",
+"p": 0.9287,
+"seconds": 5.41
+},
+{
+"id": "contracts-v1-test-23-nda-20-short",
+"label": 1,
+"mark": "Entailment",
+"p": 0.1167,
+"seconds": 2.18
+},
+{
+"id": "contracts-v1-test-23-nda-20-long",
+"label": 1,
+"mark": "Entailment",
+"p": 0.0522,
+"seconds": 6.1
+},
+{
+"id": "contracts-v1-test-497-nda-3-short",
+"label": 1,
+"mark": "Entailment",
+"p": 0.9115,
+"seconds": 2.37
+},
+{
+"id": "contracts-v1-test-497-nda-3-long",
+"label": 1,
+"mark": "Entailment",
+"p": 0.7938,
+"seconds": 5.46
+},
+{
+"id": "contracts-v1-test-228-nda-7-short",
+"label": 0,
+"mark": "Contradiction",
+"p": 0.1385,
+"seconds": 1.86
+},
+{
+"id": "contracts-v1-test-228-nda-7-long",
+"label": 0,
+"mark": "Contradiction",
+"p": 0.1357,
+"seconds": 6.65
+},
+{
+"id": "contracts-v1-test-213-nda-3-short",
+"label": 1,
+"mark": "Entailment",
+"p": 0.9169,
+"seconds": 2.15
+},
+{
+"id": "contracts-v1-test-213-nda-3-long",
+"label": 1,
+"mark": "Entailment",
+"p": 0.8877,
+"seconds": 6.78
+},
+{
+"id": "contracts-v1-test-354-nda-12-short",
+"label": 1,
+"mark": "Entailment",
+"p": 0.5806,
+"seconds": 2.41
+},
+{
+"id": "contracts-v1-test-354-nda-12-long",
+"label": 1,
+"mark": "Entailment",
+"p": 0.3794,
+"seconds": 6.28
+},
+{
+"id": "contracts-v1-test-408-nda-19-short",
+"label": 0,
+"mark": "NotMentioned",
+"p": 0.6532,
+"seconds": 2.48
+},
+{
+"id": "contracts-v1-test-408-nda-19-long",
+"label": 0,
+"mark": "NotMentioned",
+"p": 0.4013,
+"seconds": 5.89
+},
+{
+"id": "contracts-v1-test-127-nda-8-short",
+"label": 1,
+"mark": "Entailment",
+"p": 0.9678,
+"seconds": 1.8
+},
+{
+"id": "contracts-v1-test-127-nda-8-long",
+"label": 1,
+"mark": "Entailment",
+"p": 0.9447,
+"seconds": 6.38
+},
+{
+"id": "contracts-v1-test-99-nda-3-short",
+"label": 1,
+"mark": "Entailment",
+"p": 0.9336,
+"seconds": 3.06
+},
+{
+"id": "contracts-v1-test-99-nda-3-long",
+"label": 1,
+"mark": "Entailment",
+"p": 0.8975,
+"seconds": 6.37
+},
+{
+"id": "contracts-v1-test-361-nda-8-short",
+"label": 1,
+"mark": "Entailment",
+"p": 0.9596,
+"seconds": 2.14
+},
+{
+"id": "contracts-v1-test-361-nda-8-long",
+"label": 1,
+"mark": "Entailment",
+"p": 0.821,
+"seconds": 5.95
+},
+{
+"id": "contracts-v1-test-83-nda-10-short",
+"label": 1,
+"mark": "Entailment",
+"p": 0.1518,
+"seconds": 2.38
+},
+{
+"id": "contracts-v1-test-83-nda-10-long",
+"label": 1,
+"mark": "Entailment",
+"p": 0.1428,
+"seconds": 5.88
+},
+{
+"id": "contracts-v1-test-65-nda-15-short",
+"label": 1,
+"mark": "Entailment",
+"p": 0.976,
+"seconds": 1.93
+},
+{
+"id": "contracts-v1-test-65-nda-15-long",
+"label": 1,
+"mark": "Entailment",
+"p": 0.9727,
+"seconds": 6.46
+},
+{
+"id": "contracts-v1-test-42-nda-1-short",
+"label": 0,
+"mark": "Contradiction",
+"p": 0.6052,
+"seconds": 2.05
+},
+{
+"id": "contracts-v1-test-42-nda-1-long",
+"label": 0,
+"mark": "Contradiction",
+"p": 0.1659,
+"seconds": 6.47
+},
+{
+"id": "contracts-v1-test-6-nda-17-short",
+"label": 1,
+"mark": "Entailment",
+"p": 0.2269,
+"seconds": 2.94
+},
+{
+"id": "contracts-v1-test-6-nda-17-long",
+"label": 1,
+"mark": "Entailment",
+"p": 0.0695,
+"seconds": 5.97
+},
+{
+"id": "contracts-v1-test-83-nda-5-short",
+"label": 0,
+"mark": "NotMentioned",
+"p": 0.1941,
+"seconds": 2.31
+},
+{
+"id": "contracts-v1-test-83-nda-5-long",
+"label": 0,
+"mark": "NotMentioned",
+"p": 0.2362,
+"seconds": 5.45
+},
+{
+"id": "contracts-v1-test-77-nda-7-short",
+"label": 1,
+"mark": "Entailment",
+"p": 0.1236,
+"seconds": 2.17
+},
+{
+"id": "contracts-v1-test-77-nda-7-long",
+"label": 1,
+"mark": "Entailment",
+"p": 0.1318,
+"seconds": 6.04
+},
+{
+"id": "contracts-v1-test-5-nda-3-short",
+"label": 0,
+"mark": "Contradiction",
+"p": 0.9062,
+"seconds": 2.37
+},
+{
+"id": "contracts-v1-test-5-nda-3-long",
+"label": 0,
+"mark": "Contradiction",
+"p": 0.9241,
+"seconds": 6.19
+},
+{
+"id": "contracts-v1-test-57-nda-10-short",
+"label": 1,
+"mark": "Entailment",
+"p": 0.4745,
+"seconds": 2.52
+},
+{
+"id": "contracts-v1-test-57-nda-10-long",
+"label": 1,
+"mark": "Entailment",
+"p": 0.1254,
+"seconds": 5.06
+},
+{
+"id": "contracts-v1-test-2-nda-11-short",
+"label": 1,
+"mark": "Entailment",
+"p": 0.7995,
+"seconds": 1.61
+},
+{
+"id": "contracts-v1-test-2-nda-11-long",
+"label": 1,
+"mark": "Entailment",
+"p": 0.5547,
+"seconds": 6.77
+},
+{
+"id": "contracts-v1-test-549-nda-13-short",
+"label": 0,
+"mark": "NotMentioned",
+"p": 0.2192,
+"seconds": 3.09
+},
+{
+"id": "contracts-v1-test-549-nda-13-long",
+"label": 0,
+"mark": "NotMentioned",
+"p": 0.18,
+"seconds": 6.6
+},
+{
+"id": "contracts-v1-test-408-nda-11-short",
+"label": 0,
+"mark": "NotMentioned",
+"p": 0.5198,
+"seconds": 2.45
+},
+{
+"id": "contracts-v1-test-408-nda-11-long",
+"label": 0,
+"mark": "NotMentioned",
+"p": 0.1996,
+"seconds": 6.4
+},
+{
+"id": "contracts-v1-test-310-nda-17-short",
+"label": 0,
+"mark": "Contradiction",
+"p": 0.0262,
+"seconds": 2.17
+},
+{
+"id": "contracts-v1-test-310-nda-17-long",
+"label": 0,
+"mark": "Contradiction",
+"p": 0.063,
+"seconds": 6.01
+},
+{
+"id": "contracts-v1-test-471-nda-12-short",
+"label": 0,
+"mark": "NotMentioned",
+"p": 0.6534,
+"seconds": 2.62
+},
+{
+"id": "contracts-v1-test-471-nda-12-long",
+"label": 0,
+"mark": "NotMentioned",
+"p": 0.7085,
+"seconds": 5.87
+},
+{
+"id": "contracts-v1-test-127-nda-19-short",
+"label": 1,
+"mark": "Entailment",
+"p": 0.9361,
+"seconds": 1.78
+},
+{
+"id": "contracts-v1-test-127-nda-19-long",
+"label": 1,
+"mark": "Entailment",
+"p": 0.8293,
+"seconds": 5.73
+},
+{
+"id": "contracts-v1-test-565-nda-4-short",
+"label": 0,
+"mark": "Contradiction",
+"p": 0.1522,
+"seconds": 2.33
+},
+{
+"id": "contracts-v1-test-565-nda-4-long",
+"label": 0,
+"mark": "Contradiction",
+"p": 0.1965,
+"seconds": 6.71
+},
+{
+"id": "contracts-v1-test-552-nda-11-short",
+"label": 0,
+"mark": "NotMentioned",
+"p": 0.6448,
+"seconds": 2.01
+},
+{
+"id": "contracts-v1-test-552-nda-11-long",
+"label": 0,
+"mark": "NotMentioned",
+"p": 0.5326,
+"seconds": 6.23
+},
+{
+"id": "contracts-v1-test-392-nda-20-short",
+"label": 1,
+"mark": "Entailment",
+"p": 0.9227,
+"seconds": 2.41
+},
+{
+"id": "contracts-v1-test-392-nda-20-long",
+"label": 1,
+"mark": "Entailment",
+"p": 0.8594,
+"seconds": 6.55
+},
+{
+"id": "contracts-v1-test-429-nda-8-short",
+"label": 0,
+"mark": "NotMentioned",
+"p": 0.4503,
+"seconds": 1.97
+},
+{
+"id": "contracts-v1-test-429-nda-8-long",
+"label": 0,
+"mark": "NotMentioned",
+"p": 0.509,
+"seconds": 6.35
+},
+{
+"id": "contracts-v1-test-301-nda-7-short",
+"label": 0,
+"mark": "Contradiction",
+"p": 0.2629,
+"seconds": 2.52
+},
+{
+"id": "contracts-v1-test-301-nda-7-long",
+"label": 0,
+"mark": "Contradiction",
+"p": 0.0813,
+"seconds": 5.26
+},
+{
+"id": "contracts-v1-test-600-nda-13-short",
+"label": 0,
+"mark": "NotMentioned",
+"p": 0.2664,
+"seconds": 2.61
+},
+{
+"id": "contracts-v1-test-600-nda-13-long",
+"label": 0,
+"mark": "NotMentioned",
+"p": 0.1146,
+"seconds": 6.18
+},
+{
+"id": "contracts-v1-test-90-nda-13-short",
+"label": 0,
+"mark": "NotMentioned",
+"p": 0.2097,
+"seconds": 1.94
+},
+{
+"id": "contracts-v1-test-90-nda-13-long",
+"label": 0,
+"mark": "NotMentioned",
+"p": 0.0756,
+"seconds": 6.19
+},
+{
+"id": "contracts-v1-test-41-nda-13-short",
+"label": 0,
+"mark": "NotMentioned",
+"p": 0.1602,
+"seconds": 2.14
+},
+{
+"id": "contracts-v1-test-41-nda-13-long",
+"label": 0,
+"mark": "NotMentioned",
+"p": 0.126,
+"seconds": 6.24
+},
+{
+"id": "contracts-v1-test-76-nda-16-short",
+"label": 0,
+"mark": "NotMentioned",
+"p": 0.2993,
+"seconds": 2.04
+},
+{
+"id": "contracts-v1-test-76-nda-16-long",
+"label": 0,
+"mark": "NotMentioned",
+"p": 0.5472,
+"seconds": 5.5
+},
+{
+"id": "contracts-v1-test-129-nda-7-short",
+"label": 1,
+"mark": "Entailment",
+"p": 0.424,
+"seconds": 2.1
+},
+{
+"id": "contracts-v1-test-129-nda-7-long",
+"label": 1,
+"mark": "Entailment",
+"p": 0.265,
+"seconds": 6.15
+},
+{
+"id": "contracts-v1-test-546-nda-18-short",
+"label": 1,
+"mark": "Entailment",
+"p": 0.8433,
+"seconds": 2.22
+},
+{
+"id": "contracts-v1-test-546-nda-18-long",
+"label": 1,
+"mark": "Entailment",
+"p": 0.7163,
+"seconds": 6.48
+},
+{
+"id": "contracts-v1-test-452-nda-8-short",
+"label": 1,
+"mark": "Entailment",
+"p": 0.9142,
+"seconds": 1.76
+},
+{
+"id": "contracts-v1-test-452-nda-8-long",
+"label": 1,
+"mark": "Entailment",
+"p": 0.8517,
+"seconds": 6.23
+},
+{
+"id": "contracts-v1-test-387-nda-13-short",
+"label": 1,
+"mark": "Entailment",
+"p": 0.2632,
+"seconds": 2.36
+},
+{
+"id": "contracts-v1-test-387-nda-13-long",
+"label": 1,
+"mark": "Entailment",
+"p": 0.0754,
+"seconds": 5.78
+},
+{
+"id": "contracts-v1-test-165-nda-1-short",
+"label": 1,
+"mark": "Entailment",
+"p": 0.4745,
+"seconds": 1.93
+},
+{
+"id": "contracts-v1-test-165-nda-1-long",
+"label": 1,
+"mark": "Entailment",
+"p": 0.7354,
+"seconds": 6.67
+},
+{
+"id": "contracts-v1-test-218-nda-17-short",
+"label": 1,
+"mark": "Entailment",
+"p": 0.3945,
+"seconds": 2.45
+},
+{
+"id": "contracts-v1-test-218-nda-17-long",
+"label": 1,
+"mark": "Entailment",
+"p": 0.102,
+"seconds": 5.78
+},
+{
+"id": "contracts-v1-test-496-nda-1-short",
+"label": 1,
+"mark": "Entailment",
+"p": 0.6834,
+"seconds": 2.77
+},
+{
+"id": "contracts-v1-test-496-nda-1-long",
+"label": 1,
+"mark": "Entailment",
+"p": 0.7353,
+"seconds": 6.88
+},
+{
+"id": "contracts-v1-test-97-nda-5-short",
+"label": 0,
+"mark": "NotMentioned",
+"p": 0.25,
+"seconds": 2.61
+},
+{
+"id": "contracts-v1-test-97-nda-5-long",
+"label": 0,
+"mark": "NotMentioned",
+"p": 0.2552,
+"seconds": 5.52
+},
+{
+"id": "contracts-v1-test-36-nda-4-short",
+"label": 1,
+"mark": "Entailment",
+"p": 0.6808,
+"seconds": 2.66
+},
+{
+"id": "contracts-v1-test-36-nda-4-long",
+"label": 1,
+"mark": "Entailment",
+"p": 0.8086,
+"seconds": 5.99
+},
+{
+"id": "contracts-v1-test-543-nda-4-short",
+"label": 0,
+"mark": "Contradiction",
+"p": 0.2193,
+"seconds": 2.4
+},
+{
+"id": "contracts-v1-test-543-nda-4-long",
+"label": 0,
+"mark": "Contradiction",
+"p": 0.346,
+"seconds": 5.31
+},
+{
+"id": "contracts-v1-test-5-nda-11-short",
+"label": 0,
+"mark": "NotMentioned",
+"p": 0.6853,
+"seconds": 2.47
+},
+{
+"id": "contracts-v1-test-5-nda-11-long",
+"label": 0,
+"mark": "NotMentioned",
+"p": 0.6402,
+"seconds": 5.57
+},
+{
+"id": "contracts-v1-test-80-nda-18-short",
+"label": 0,
+"mark": "NotMentioned",
+"p": 0.3954,
+"seconds": 2.14
+},
+{
+"id": "contracts-v1-test-80-nda-18-long",
+"label": 0,
+"mark": "NotMentioned",
+"p": 0.5947,
+"seconds": 5.82
+},
+{
+"id": "contracts-v1-test-412-nda-1-short",
+"label": 1,
+"mark": "Entailment",
+"p": 0.568,
+"seconds": 2.68
+},
+{
+"id": "contracts-v1-test-412-nda-1-long",
+"label": 1,
+"mark": "Entailment",
+"p": 0.7274,
+"seconds": 6.3
+},
+{
+"id": "contracts-v1-test-8-nda-15-short",
+"label": 0,
+"mark": "NotMentioned",
+"p": 0.4018,
+"seconds": 2.12
+},
+{
+"id": "contracts-v1-test-8-nda-15-long",
+"label": 0,
+"mark": "NotMentioned",
+"p": 0.0171,
+"seconds": 5.64
+},
+{
+"id": "contracts-v1-test-539-nda-18-short",
+"label": 1,
+"mark": "Entailment",
+"p": 0.9513,
+"seconds": 2.62
+},
+{
+"id": "contracts-v1-test-539-nda-18-long",
+"label": 1,
+"mark": "Entailment",
+"p": 0.8163,
+"seconds": 6.23
+},
+{
+"id": "contracts-v1-test-307-nda-19-short",
+"label": 1,
+"mark": "Entailment",
+"p": 0.5747,
+"seconds": 2.47
+},
+{
+"id": "contracts-v1-test-307-nda-19-long",
+"label": 1,
+"mark": "Entailment",
+"p": 0.5854,
+"seconds": 5.38
+},
+{
+"id": "contracts-v1-test-611-nda-15-short",
+"label": 0,
+"mark": "NotMentioned",
+"p": 0.0159,
+"seconds": 2.49
+},
+{
+"id": "contracts-v1-test-611-nda-15-long",
+"label": 0,
+"mark": "NotMentioned",
+"p": 0.034,
+"seconds": 6.67
+},
+{
+"id": "contracts-v1-test-540-nda-15-short",
+"label": 0,
+"mark": "NotMentioned",
+"p": 0.2961,
+"seconds": 2.28
+},
+{
+"id": "contracts-v1-test-540-nda-15-long",
+"label": 0,
+"mark": "NotMentioned",
+"p": 0.1477,
+"seconds": 5.24
+},
+{
+"id": "contracts-v1-test-62-nda-12-short",
+"label": 0,
+"mark": "NotMentioned",
+"p": 0.118,
+"seconds": 2.24
+},
+{
+"id": "contracts-v1-test-62-nda-12-long",
+"label": 0,
+"mark": "NotMentioned",
+"p": 0.1288,
+"seconds": 6.08
+},
+{
+"id": "contracts-v1-test-389-nda-7-short",
+"label": 0,
+"mark": "Contradiction",
+"p": 0.4434,
+"seconds": 2.23
+},
+{
+"id": "contracts-v1-test-389-nda-7-long",
+"label": 0,
+"mark": "Contradiction",
+"p": 0.3649,
+"seconds": 6.2
+},
+{
+"id": "contracts-v1-test-40-nda-1-short",
+"label": 0,
+"mark": "Contradiction",
+"p": 0.7324,
+"seconds": 2.16
+},
+{
+"id": "contracts-v1-test-40-nda-1-long",
+"label": 0,
+"mark": "Contradiction",
+"p": 0.8913,
+"seconds": 6.41
+},
+{
+"id": "contracts-v1-test-66-nda-3-short",
+"label": 1,
+"mark": "Entailment",
+"p": 0.8257,
+"seconds": 2.41
+},
+{
+"id": "contracts-v1-test-66-nda-3-long",
+"label": 1,
+"mark": "Entailment",
+"p": 0.8238,
+"seconds": 6.87
+},
+{
+"id": "contracts-v1-test-389-nda-10-short",
+"label": 0,
+"mark": "NotMentioned",
+"p": 0.0512,
+"seconds": 2.55
+},
+{
+"id": "contracts-v1-test-389-nda-10-long",
+"label": 0,
+"mark": "NotMentioned",
+"p": 0.079,
+"seconds": 5.97
+},
+{
+"id": "contracts-v1-test-80-nda-15-short",
+"label": 0,
+"mark": "NotMentioned",
+"p": 0.2706,
+"seconds": 2.66
+},
+{
+"id": "contracts-v1-test-80-nda-15-long",
+"label": 0,
+"mark": "NotMentioned",
+"p": 0.2044,
+"seconds": 5.61
+},
+{
+"id": "contracts-v1-test-413-nda-4-short",
+"label": 1,
+"mark": "Entailment",
+"p": 0.4363,
+"seconds": 2.67
+},
+{
+"id": "contracts-v1-test-413-nda-4-long",
+"label": 1,
+"mark": "Entailment",
+"p": 0.709,
+"seconds": 5.33
+},
+{
+"id": "contracts-v1-test-67-nda-20-short",
+"label": 0,
+"mark": "Contradiction",
+"p": 0.0364,
+"seconds": 2.38
+},
+{
+"id": "contracts-v1-test-67-nda-20-long",
+"label": 0,
+"mark": "Contradiction",
+"p": 0.0856,
+"seconds": 6.89
+},
+{
+"id": "contracts-v1-test-498-nda-10-short",
+"label": 0,
+"mark": "NotMentioned",
+"p": 0.1247,
+"seconds": 2.38
+},
+{
+"id": "contracts-v1-test-498-nda-10-long",
+"label": 0,
+"mark": "NotMentioned",
+"p": 0.1401,
+"seconds": 5.41
+},
+{
+"id": "contracts-v1-test-138-nda-11-short",
+"label": 1,
+"mark": "Entailment",
+"p": 0.9703,
+"seconds": 2.16
+},
+{
+"id": "contracts-v1-test-138-nda-11-long",
+"label": 1,
+"mark": "Entailment",
+"p": 0.8964,
+"seconds": 5.94
+},
+{
+"id": "contracts-v1-test-585-nda-7-short",
+"label": 1,
+"mark": "Entailment",
+"p": 0.393,
+"seconds": 2.44
+},
+{
+"id": "contracts-v1-test-585-nda-7-long",
+"label": 1,
+"mark": "Entailment",
+"p": 0.3722,
+"seconds": 6.13
+},
+{
+"id": "contracts-v1-test-565-nda-10-short",
+"label": 1,
+"mark": "Entailment",
+"p": 0.5411,
+"seconds": 2.56
+},
+{
+"id": "contracts-v1-test-565-nda-10-long",
+"label": 1,
+"mark": "Entailment",
+"p": 0.2331,
+"seconds": 6.3
+},
+{
+"id": "contracts-v1-test-354-nda-19-short",
+"label": 0,
+"mark": "Contradiction",
+"p": 0.2534,
+"seconds": 1.97
+},
+{
+"id": "contracts-v1-test-354-nda-19-long",
+"label": 0,
+"mark": "Contradiction",
+"p": 0.291,
+"seconds": 6.85
+},
+{
+"id": "contracts-v1-test-321-nda-11-short",
+"label": 1,
+"mark": "Entailment",
+"p": 0.694,
+"seconds": 2.35
+},
+{
+"id": "contracts-v1-test-321-nda-11-long",
+"label": 1,
+"mark": "Entailment",
+"p": 0.7359,
+"seconds": 6.17
+},
+{
+"id": "contracts-v1-test-432-nda-10-short",
+"label": 0,
+"mark": "NotMentioned",
+"p": 0.027,
+"seconds": 2.18
+},
+{
+"id": "contracts-v1-test-432-nda-10-long",
+"label": 0,
+"mark": "NotMentioned",
+"p": 0.0175,
+"seconds": 5.91
+},
+{
+"id": "contracts-v1-test-25-nda-19-short",
+"label": 1,
+"mark": "Entailment",
+"p": 0.9276,
+"seconds": 1.77
+},
+{
+"id": "contracts-v1-test-25-nda-19-long",
+"label": 1,
+"mark": "Entailment",
+"p": 0.8913,
+"seconds": 6.38
+},
+{
+"id": "contracts-v1-test-24-nda-12-short",
+"label": 1,
+"mark": "Entailment",
+"p": 0.7278,
+"seconds": 2.39
+},
+{
+"id": "contracts-v1-test-24-nda-12-long",
+"label": 1,
+"mark": "Entailment",
+"p": 0.4421,
+"seconds": 5.92
+},
+{
+"id": "contracts-v1-test-78-nda-13-short",
+"label": 1,
+"mark": "Entailment",
+"p": 0.3221,
+"seconds": 3.12
+},
+{
+"id": "contracts-v1-test-78-nda-13-long",
+"label": 1,
+"mark": "Entailment",
+"p": 0.2756,
+"seconds": 8.2
+},
+{
+"id": "contracts-v1-test-401-nda-19-short",
+"label": 0,
+"mark": "Contradiction",
+"p": 0.2234,
+"seconds": 2.71
+},
+{
+"id": "contracts-v1-test-401-nda-19-long",
+"label": 0,
+"mark": "Contradiction",
+"p": 0.1864,
+"seconds": 5.33
+},
+{
+"id": "contracts-v1-test-51-nda-13-short",
+"label": 1,
+"mark": "Entailment",
+"p": 0.6712,
+"seconds": 2.11
+},
+{
+"id": "contracts-v1-test-51-nda-13-long",
+"label": 1,
+"mark": "Entailment",
+"p": 0.237,
+"seconds": 6.07
+},
+{
+"id": "contracts-v1-test-68-nda-20-short",
+"label": 1,
+"mark": "Entailment",
+"p": 0.5166,
+"seconds": 3.04
+},
+{
+"id": "contracts-v1-test-68-nda-20-long",
+"label": 1,
+"mark": "Entailment",
+"p": 0.1281,
+"seconds": 6.46
+},
+{
+"id": "contracts-v1-test-555-nda-17-short",
+"label": 0,
+"mark": "Contradiction",
+"p": 0.0212,
+"seconds": 2.11
+},
+{
+"id": "contracts-v1-test-555-nda-17-long",
+"label": 0,
+"mark": "Contradiction",
+"p": 0.0355,
+"seconds": 6.36
+},
+{
+"id": "contracts-v1-test-67-nda-16-short",
+"label": 1,
+"mark": "Entailment",
+"p": 0.3854,
+"seconds": 2.13
+},
+{
+"id": "contracts-v1-test-67-nda-16-long",
+"label": 1,
+"mark": "Entailment",
+"p": 0.452,
+"seconds": 6.14
+},
+{
+"id": "contracts-v1-test-117-nda-16-short",
+"label": 0,
+"mark": "NotMentioned",
+"p": 0.7845,
+"seconds": 2.21
+},
+{
+"id": "contracts-v1-test-117-nda-16-long",
+"label": 0,
+"mark": "NotMentioned",
+"p": 0.8205,
+"seconds": 6.97
+},
+{
+"id": "contracts-v1-test-38-nda-8-short",
+"label": 1,
+"mark": "Entailment",
+"p": 0.8977,
+"seconds": 2.52
+},
+{
+"id": "contracts-v1-test-38-nda-8-long",
+"label": 1,
+"mark": "Entailment",
+"p": 0.8535,
+"seconds": 6.22
+},
+{
+"id": "contracts-v1-test-555-nda-19-short",
+"label": 0,
+"mark": "Contradiction",
+"p": 0.6943,
+"seconds": 2.39
+},
+{
+"id": "contracts-v1-test-555-nda-19-long",
+"label": 0,
+"mark": "Contradiction",
+"p": 0.5621,
+"seconds": 5.97
+},
+{
+"id": "contracts-v1-test-455-nda-8-short",
+"label": 0,
+"mark": "NotMentioned",
+"p": 0.3641,
+"seconds": 2.25
+},
+{
+"id": "contracts-v1-test-455-nda-8-long",
+"label": 0,
+"mark": "NotMentioned",
+"p": 0.4649,
+"seconds": 6.35
+},
+{
+"id": "contracts-v1-test-181-nda-20-short",
+"label": 0,
+"mark": "Contradiction",
+"p": 0.0228,
+"seconds": 2.58
+},
+{
+"id": "contracts-v1-test-181-nda-20-long",
+"label": 0,
+"mark": "Contradiction",
+"p": 0.0498,
+"seconds": 6.33
+},
+{
+"id": "contracts-v1-test-227-nda-18-short",
+"label": 0,
+"mark": "NotMentioned",
+"p": 0.3156,
+"seconds": 2.69
+},
+{
+"id": "contracts-v1-test-227-nda-18-long",
+"label": 0,
+"mark": "NotMentioned",
+"p": 0.4063,
+"seconds": 6.03
+},
+{
+"id": "contracts-v1-test-43-nda-8-short",
+"label": 1,
+"mark": "Entailment",
+"p": 0.5983,
+"seconds": 2.25
+},
+{
+"id": "contracts-v1-test-43-nda-8-long",
+"label": 1,
+"mark": "Entailment",
+"p": 0.4695,
+"seconds": 6.18
+},
+{
+"id": "contracts-v1-test-451-nda-5-short",
+"label": 1,
+"mark": "Entailment",
+"p": 0.961,
+"seconds": 2.09
+},
+{
+"id": "contracts-v1-test-451-nda-5-long",
+"label": 1,
+"mark": "Entailment",
+"p": 0.8886,
+"seconds": 5.89
+},
+{
+"id": "contracts-v1-test-59-nda-18-short",
+"label": 0,
+"mark": "NotMentioned",
+"p": 0.0573,
+"seconds": 1.65
+},
+{
+"id": "contracts-v1-test-59-nda-18-long",
+"label": 0,
+"mark": "NotMentioned",
+"p": 0.0758,
+"seconds": 5.72
+},
+{
+"id": "contracts-v1-test-22-nda-11-short",
+"label": 0,
+"mark": "NotMentioned",
+"p": 0.4539,
+"seconds": 2.33
+},
+{
+"id": "contracts-v1-test-22-nda-11-long",
+"label": 0,
+"mark": "NotMentioned",
+"p": 0.6066,
+"seconds": 6.14
+},
+{
+"id": "contracts-v1-test-21-nda-12-short",
+"label": 1,
+"mark": "Entailment",
+"p": 0.2635,
+"seconds": 2.33
+},
+{
+"id": "contracts-v1-test-21-nda-12-long",
+"label": 1,
+"mark": "Entailment",
+"p": 0.1513,
+"seconds": 5.36
+},
+{
+"id": "contracts-v1-test-544-nda-16-short",
+"label": 1,
+"mark": "Entailment",
+"p": 0.8857,
+"seconds": 1.98
+},
+{
+"id": "contracts-v1-test-544-nda-16-long",
+"label": 1,
+"mark": "Entailment",
+"p": 0.9025,
+"seconds": 5.39
+},
+{
+"id": "contracts-v1-test-537-nda-12-short",
+"label": 1,
+"mark": "Entailment",
+"p": 0.2955,
+"seconds": 2.63
+},
+{
+"id": "contracts-v1-test-537-nda-12-long",
+"label": 1,
+"mark": "Entailment",
+"p": 0.3004,
+"seconds": 6.27
+},
+{
+"id": "contracts-v1-test-47-nda-5-short",
+"label": 0,
+"mark": "NotMentioned",
+"p": 0.0144,
+"seconds": 2.83
+},
+{
+"id": "contracts-v1-test-47-nda-5-long",
+"label": 0,
+"mark": "NotMentioned",
+"p": 0.0278,
+"seconds": 5.72
+},
+{
+"id": "contracts-v1-test-584-nda-1-short",
+"label": 0,
+"mark": "Contradiction",
+"p": 0.2163,
+"seconds": 2.29
+},
+{
+"id": "contracts-v1-test-584-nda-1-long",
+"label": 0,
+"mark": "Contradiction",
+"p": 0.38,
+"seconds": 5.98
+},
+{
+"id": "contracts-v1-test-542-nda-19-short",
+"label": 1,
+"mark": "Entailment",
+"p": 0.6976,
+"seconds": 2.35
+},
+{
+"id": "contracts-v1-test-542-nda-19-long",
+"label": 1,
+"mark": "Entailment",
+"p": 0.7179,
+"seconds": 5.59
+},
+{
+"id": "contracts-v1-test-25-nda-8-short",
+"label": 0,
+"mark": "NotMentioned",
+"p": 0.3242,
+"seconds": 2.95
+},
+{
+"id": "contracts-v1-test-25-nda-8-long",
+"label": 0,
+"mark": "NotMentioned",
+"p": 0.4841,
+"seconds": 7.12
+},
+{
+"id": "contracts-v1-test-476-nda-12-short",
+"label": 0,
+"mark": "NotMentioned",
+"p": 0.2369,
+"seconds": 2.43
+},
+{
+"id": "contracts-v1-test-476-nda-12-long",
+"label": 0,
+"mark": "NotMentioned",
+"p": 0.1256,
+"seconds": 6.05
+},
+{
+"id": "contracts-v1-test-301-nda-10-short",
+"label": 0,
+"mark": "NotMentioned",
+"p": 0.0451,
+"seconds": 1.98
+},
+{
+"id": "contracts-v1-test-301-nda-10-long",
+"label": 0,
+"mark": "NotMentioned",
+"p": 0.0472,
+"seconds": 5.55
+},
+{
+"id": "contracts-v1-test-30-nda-7-short",
+"label": 1,
+"mark": "Entailment",
+"p": 0.9823,
+"seconds": 2.06
+},
+{
+"id": "contracts-v1-test-30-nda-7-long",
+"label": 1,
+"mark": "Entailment",
+"p": 0.8617,
+"seconds": 5.38
+},
+{
+"id": "contracts-v1-test-1-nda-3-short",
+"label": 0,
+"mark": "NotMentioned",
+"p": 0.2233,
+"seconds": 2.44
+},
+{
+"id": "contracts-v1-test-1-nda-3-long",
+"label": 0,
+"mark": "NotMentioned",
+"p": 0.1932,
+"seconds": 6.42
+},
+{
+"id": "contracts-v1-test-157-nda-20-short",
+"label": 0,
+"mark": "Contradiction",
+"p": 0.0869,
+"seconds": 2.18
+},
+{
+"id": "contracts-v1-test-157-nda-20-long",
+"label": 0,
+"mark": "Contradiction",
+"p": 0.1119,
+"seconds": 6.48
+},
+{
+"id": "contracts-v1-test-49-nda-5-short",
+"label": 1,
+"mark": "Entailment",
+"p": 0.9593,
+"seconds": 1.89
+},
+{
+"id": "contracts-v1-test-49-nda-5-long",
+"label": 1,
+"mark": "Entailment",
+"p": 0.8632,
+"seconds": 6.94
+},
+{
+"id": "contracts-v1-test-591-nda-3-short",
+"label": 1,
+"mark": "Entailment",
+"p": 0.8697,
+"seconds": 3.01
+},
+{
+"id": "contracts-v1-test-591-nda-3-long",
+"label": 1,
+"mark": "Entailment",
+"p": 0.8232,
+"seconds": 6.31
+},
+{
+"id": "contracts-v1-test-74-nda-16-short",
+"label": 1,
+"mark": "Entailment",
+"p": 0.9307,
+"seconds": 2.52
+},
+{
+"id": "contracts-v1-test-74-nda-16-long",
+"label": 1,
+"mark": "Entailment",
+"p": 0.8658,
+"seconds": 5.88
+},
+{
+"id": "contracts-v1-test-48-nda-16-short",
+"label": 0,
+"mark": "NotMentioned",
+"p": 0.4328,
+"seconds": 3.2
+},
+{
+"id": "contracts-v1-test-48-nda-16-long",
+"label": 0,
+"mark": "NotMentioned",
+"p": 0.6049,
+"seconds": 6.14
+},
+{
+"id": "contracts-v1-test-526-nda-20-short",
+"label": 0,
+"mark": "Contradiction",
+"p": 0.1198,
+"seconds": 2.09
+},
+{
+"id": "contracts-v1-test-526-nda-20-long",
+"label": 0,
+"mark": "Contradiction",
+"p": 0.2335,
+"seconds": 6.1
+}
+]
