@@ -24,7 +24,7 @@ CASES = [
     ('/sw.js', None, 'javascript', 'dg-web-'),
     ('/ran.txt', None, 'text/plain', 'ok'),
     ('/facts.html', None, 'text/html', '435 of 480'),
-    ('/facts.md', None, 'markdown', 'no independent human-reviewed benchmark'),
+    ('/facts.md', None, 'markdown', 'These cases are machine-written'),
     ('/index.md', None, 'markdown', 'Now you can.'),
     ('/', 'text/markdown', 'markdown', 'Now you can.'),
     ('/facts.html', 'text/markdown', 'markdown', '435 of 480'),
