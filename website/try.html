@@ -69,24 +69,6 @@
 
 <p>This is the same component that ships in the <a href="https://github.com/CarlFreeAiEngineer/DecisionGator">repository</a>, compiled to WebAssembly and running on YOUR CPU, inside this page. No API key. No server. No network call carries your text anywhere. Change the text or the question, then press RUN.</p>
 
-<p class="muted">The component is about 580 MB of weights and runtime, downloaded the first time you press RUN and then kept in your browser, so the next visit starts at once. After that, each decision in the browser took 4 to 6 seconds on our modest 6-core test machine and may be quicker on yours; the native library, used from your own program, takes about 0.1 to 0.3 seconds. Each visit's first run is counted, with an empty request that carries none of your text. Desktop Chromium, Firefox, and Safari are supported.</p>
-
-<details id="already">
-<summary><strong>Not ready to download 580 MB? Here is what it answered on our machine.</strong></summary>
-<p class="muted">Run with the released 0.4.1 library for Linux on 2026-12-19, nothing changed or picked afterwards. The number is how sure it is that the answer is yes. One of these is wrong, and confidently so: telling you which is part of the deal.</p>
-<table class="already">
-<tr><th>Text</th><th>Question</th><th>Yes?</th></tr>
-<tr><td>Any chance I could come in next Tuesday?</td><td>Is this person asking for an appointment?</td><td>0.995</td></tr>
-<tr><td>Thanks, see you Tuesday at 3.</td><td>Is this person asking for an appointment?</td><td>0.873 (wrong: they are confirming one, not asking)</td></tr>
-<tr><td>Please cancel my subscription, I'm moving abroad.</td><td>Is the customer asking to cancel?</td><td>0.996</td></tr>
-<tr><td>Can I pause my subscription while I'm abroad instead of cancelling?</td><td>Is the customer asking to cancel?</td><td>0.007</td></tr>
-<tr><td>Get 70% off phone cases today, click my profile!</td><td>Is this comment spam?</td><td>0.996</td></tr>
-<tr><td>The invoice total doesn't match what you quoted me.</td><td>Is the customer unhappy?</td><td>0.877</td></tr>
-<tr><td>Any chance I could get a discount if we buy 50 licenses?</td><td>Which team should handle this message? (support, billing, sales)</td><td>sales, 0.835</td></tr>
-</table>
-<p class="muted">From a program, each answer took 0.3 to 0.4 seconds on a plain CPU, after a one-time load. Your own sentences are the real test: press RUN below.</p>
-</details>
-
 <div class="bar">
   <button id="run">Run</button>
   <button id="reset" class="plain">Reset the example</button>
@@ -102,7 +84,25 @@
 
 <pre id="out" aria-live="polite"><span class="muted">Output appears here.</span></pre>
 
+<details id="already" open>
+<summary><strong>What it answers, before you download anything</strong></summary>
+<p class="muted">Answers from our own machine: the released 0.4.1 library for Linux, 2026-12-19, nothing changed or picked afterwards. The number is how sure it is that the answer is yes. One of these is wrong, and confidently so: telling you which is part of the deal.</p>
+<table class="already">
+<tr><th>Text</th><th>Question</th><th>Yes?</th></tr>
+<tr><td>Any chance I could come in next Tuesday?</td><td>Is this person asking for an appointment?</td><td>0.995</td></tr>
+<tr><td>Thanks, see you Tuesday at 3.</td><td>Is this person asking for an appointment?</td><td>0.873 (wrong: they are confirming one, not asking)</td></tr>
+<tr><td>Please cancel my subscription, I'm moving abroad.</td><td>Is the customer asking to cancel?</td><td>0.996</td></tr>
+<tr><td>Can I pause my subscription while I'm abroad instead of cancelling?</td><td>Is the customer asking to cancel?</td><td>0.007</td></tr>
+<tr><td>Get 70% off phone cases today, click my profile!</td><td>Is this comment spam?</td><td>0.996</td></tr>
+<tr><td>The invoice total doesn't match what you quoted me.</td><td>Is the customer unhappy?</td><td>0.877</td></tr>
+<tr><td>Any chance I could get a discount if we buy 50 licenses?</td><td>Which team should handle this message? (support, billing, sales)</td><td>sales, 0.835</td></tr>
+</table>
+<p class="muted">From a program, each answer took 0.3 to 0.4 seconds on a plain CPU, after a one-time load. Your own sentences are the real test: press RUN above.</p>
+</details>
+
 <h2>What you are looking at</h2>
+
+<p class="muted">The component is about 580 MB of weights and runtime, downloaded the first time you press RUN and then kept in your browser, so the next visit starts at once. After that, each decision in the browser took 4 to 6 seconds on our modest 6-core test machine and may be quicker on yours; the native library, used from your own program, takes about 0.1 to 0.3 seconds. Each visit's first run is counted, with an empty request that carries none of your text. Desktop Chromium, Firefox, and Safari are supported.</p>
 
 <p>That is the whole thing: one function, two strings, one boolean. Your code can also call <code>isYesP</code> for the probability instead of a boolean, <code>chooseP</code> and <code>choose</code> to rank several options, and pass <code>{ criteria: { yes, no } }</code> to spell out what counts; <code>print</code> writes to the box above. They are the same calls, with the same weights and the same answers, as the Python, Java, C#, C, Rust, and Node.js interfaces in the repository. See <a href="https://github.com/CarlFreeAiEngineer/DecisionGator/blob/main/EXAMPLE_USAGE.md">EXAMPLE_USAGE.md</a> for every language.</p>
 

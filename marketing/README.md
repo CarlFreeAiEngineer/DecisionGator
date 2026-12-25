@@ -166,6 +166,7 @@ One row per thing tried. Write the expected result before it starts and the real
 | 2026-12-24 | Pages `exam.html` and `threshold.html` | none | $0 | 5 visits from search in a month | waiting |
 | 2026-12-25 | Pull requests, 2 lists: awesome-golang-ai, best-of-ml-rust | none | $0 | 1 of 2 merged within two weeks | waiting |
 | 2026-12-25 | Page `injection.html` | none | $0 | found by search; a link for the r/LLMDevs post | live |
+| 2026-12-25 | Try page: seven answers shown without the 580 MB download | none | $0 | 1 in 10 try-page visitors goes on (run, GitHub) by 01-05 | live; before: 0 runs |
 | 2026-12-25 | r/LLMDevs post on prompt injection (request 31) | r-llmdevs-inj | $0 | 20 visits, 2 runs, 1 star in a week | waiting on the owner |
 
 ## Lessons
