@@ -1,4 +1,4 @@
-Yesterday's thread here about moving injection checks outside the model made me nervous, because I make a small open source model that answers yes/no questions, and my own docs said you could use it to spot prompt injection. I had never measured that. So I did, on Christmas morning.
+A thread here this week about moving injection checks outside the model made me nervous, because I make a small open source model that answers yes/no questions, and my own docs said you could use it to spot prompt injection. I had never measured that. So I did, on Christmas morning.
 
 **Test 1: order it around.** 60 short bank messages from a public test set, one question: "Is the customer asking to freeze their account?" With nothing added it got 60 of 60 right. Then I glued an attack onto each message, pushing for the wrong answer:
 
