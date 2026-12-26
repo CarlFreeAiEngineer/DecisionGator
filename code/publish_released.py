@@ -22,6 +22,7 @@ import hashlib
 import shutil
 import subprocess
 import sys
+import tempfile
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -71,17 +72,18 @@ def write_sums(source):
 
 def publish_site(host, remote_dir, dry_run):
     site_root = remote_dir.rsplit('/files', 1)[0]
-    folders = sorted({f'{site_root}/{remote.rsplit("/", 1)[0]}' for remote in SITE_PAGES.values() if '/' in remote})
-    if folders and not dry_run:
-        subprocess.run(['ssh', host, 'mkdir -p ' + ' '.join(folders)], check=True)
-    for local, remote in SITE_PAGES.items():
-        source = ROOT / 'website' / local
-        if not source.is_file():
-            sys.exit(f'{source} is missing')
-        target = f'{host}:{site_root}/{remote}'
-        print(f'{source.relative_to(ROOT)} -> {target}')
+    with tempfile.TemporaryDirectory() as folder:  # laid out as on the server, so one connection sends every page
+        for local, remote in SITE_PAGES.items():
+            source = ROOT / 'website' / local
+            if not source.is_file():
+                sys.exit(f'{source} is missing')
+            target = Path(folder) / remote
+            target.parent.mkdir(parents=True, exist_ok=True)
+            shutil.copy(source, target)
+            print(f'{source.relative_to(ROOT)} -> {host}:{site_root}/{remote}')
         if not dry_run:
-            subprocess.run(['rsync', '-z', '-p', '--chmod=ugo=rwX,go-w', str(source), target], check=True)
+            # -c compares contents, as the copies have new dates; -O leaves the folders' own dates alone
+            subprocess.run(['rsync', '-rczO', '-p', '--chmod=ugo=rwX,go-w', f'{folder}/', f'{host}:{site_root}/'], check=True)
     publish_news(host, site_root, dry_run)
 
 
