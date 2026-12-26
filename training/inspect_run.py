@@ -7,7 +7,10 @@
 2. With --public-data: the same samples and questions as code/public_benchmarks.py (reports/public-benchmarks-v4.1.md),
    scored with training/pipeline.py on the bundle (default runs/<name>/model): accuracy, balanced accuracy, and
    accepts at the 0.9 gate. Scored through pipeline.evaluate, not the release wheel, so compare against 0.4.1
-   scored the same way (--bundle runs/baseline-0.4.1 downloads it when missing).
+   scored the same way (--bundle runs/baseline-0.4.1 downloads it when missing). ag_news and trec (pick one option)
+   work too: --only ag_news. --whole scores every text of a test set instead of the 500 or 300 drawn.
+3. With --contracts: the 160 questions of data/contracts-v1-test.jsonl, each on a short and a long piece
+   (reports/longer-input.md), as code/contracts_test.py does with the library.
 """
 import argparse
 import json
@@ -34,14 +37,46 @@ def spam_items(run):
     print(f'{wrong} wrong\n', flush=True)
 
 
-def public(bundle, data, names, out):
+def contracts(bundle, out):
+    import contracts_test
+    limit, pipeline.MAX_TOKENS = pipeline.MAX_TOKENS, 512
+    output = out / 'contracts.scored.json'
+    pipeline.evaluate(SimpleNamespace(command='evaluate', bundle=str(bundle), data=[str(ROOT / 'data/contracts-v1-test.jsonl')],
+                                      extra_data=[], split='test', output=str(output)))
+    pipeline.MAX_TOKENS = limit
+    rows = [{'id': p['id'], 'label': p['label'], 'p': p['p_yes'], 'seconds': 0} for p in json.loads(output.read_text())['predictions']]
+    print(f'CONTRACTS ({bundle}); seconds not measured')
+    contracts_test.summary(rows)
+
+
+def public_choice(name, spec, rows, indexes, bundle, out):
+    first = {}  # pipeline.read_data refuses repeated inputs
+    for i in indexes:
+        first.setdefault(rows[i][0].strip().casefold(), rows[i])
+    records = out / f'{name}.records.jsonl'
+    records.write_text(''.join(json.dumps({
+        'schema_version': 1, 'id': f'{name}-{k}', 'group_id': f'{name}-{k}', 'content': text, 'question': spec['question'],
+        'criteria': None, 'task_family': name, 'rationale': 'public sample', 'provenance': {'type': 'public'},
+        'license': 'see code/public_benchmarks.py', 'review_status': 'public', 'split': 'test',
+        'label_type': 'choice', 'options': spec['options'], 'label': label}) + '\n'
+        for k, (text, label) in enumerate(first.values())), encoding='utf-8')
+    output = out / f'{name}.scored.json'
+    pipeline.evaluate(SimpleNamespace(command='evaluate', bundle=str(bundle), data=[str(records)], extra_data=[],
+                                      split='test', output=str(output)))
+    result = json.loads(output.read_text())
+    print(f'PUBLIC {name} ({bundle}): n={len(first)} right option={result["choice_accuracy"]:.1%}', flush=True)
+
+
+def public(bundle, data, names, out, whole=False):
     import public_benchmarks as pb
     for name in names:
         spec = pb.DATASETS[name]
-        assert spec['kind'] == 'yes_no', name
         pb.download(name, data)
         rows = pb.load(name, data)
-        indexes = pb.sample(name, rows)
+        indexes = range(len(rows)) if whole else pb.sample(name, rows)
+        if spec['kind'] == 'choice':
+            public_choice(name, spec, rows, indexes, bundle, out)
+            continue
         texts = sorted({rows[i][0] for i in indexes})  # pipeline.read_data refuses repeated inputs
         # ASCII-escaped JSON: pipeline.read_data splits on every Unicode line break, so raw U+2028 would cut a line
         records = out / f'{name}.records.jsonl'
@@ -76,17 +111,24 @@ def main():
     ap.add_argument('--bundle', type=Path, help='default: <run>/model')
     ap.add_argument('--public-data', type=Path, help='download folder outside the repository')
     ap.add_argument('--only', action='append', default=[])
+    ap.add_argument('--whole', action='store_true', help='every text of each test set')
+    ap.add_argument('--contracts', action='store_true')
     args = ap.parse_args()
+    bundle = args.bundle or args.run / 'model'
+    if args.bundle and not (bundle / 'manifest.json').is_file():
+        from training.retrain import fetch_baseline  # downloads released 0.4.1 (about 600 MB)
+        fetch_baseline(bundle)
     if not args.bundle:
         spam_items(args.run)
     if args.public_data:
-        bundle = args.bundle or args.run / 'model'
-        if args.bundle and not (bundle / 'manifest.json').is_file():
-            from training.retrain import fetch_baseline  # downloads released 0.4.1 (about 600 MB)
-            fetch_baseline(bundle)
-        out = args.run / ('public-' + bundle.name)
+        out = args.run / ('whole-' if args.whole else 'public-')
+        out = out.with_name(out.name + bundle.name)
         out.mkdir(parents=True, exist_ok=True)
-        public(bundle, args.public_data, args.only or ['sms_spam', 'rotten_tomatoes', 'tweet_eval_offensive'], out)
+        public(bundle, args.public_data, args.only or ['sms_spam', 'rotten_tomatoes', 'tweet_eval_offensive'], out, args.whole)
+    if args.contracts:
+        out = args.run / ('contracts-' + bundle.name)
+        out.mkdir(parents=True, exist_ok=True)
+        contracts(bundle, out)
 
 
 if __name__ == '__main__':
