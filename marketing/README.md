@@ -44,9 +44,9 @@ Set 2026-12-08; read on 2027-01-05. This product's own agent runs it daily ([how
 
 ## Daily run: status (2026-12-26)
 
-- **Done today:** A newly trained model reads contracts far better: 92% right, was 75%, and 91% on long pieces, was 69%. It also beats the released one on our main test (92.3%, was 90.6%), spam and offensive tweets. Only movie reviews slipped (90.3%, was 91.5%), so by our own rule it is not released yet. A new page answers a question two builders asked, whether a small model can notice when somebody on a call asks something: only a little better than a plain list of words, https://DecisionGator.com/questions.html. One list took our entry back up for review, we made the changes another asked for, two turned out to have accepted us on 12-16, and one more was asked. In three days 50 visitors came, but no person pressed Run; stars still 1 from a stranger.
-- **Waiting on the owner:** one post for r/LLMDevs about the prompt injection test (request 32, in your Gmail Drafts; it replaces 31): the form is filled in; pick the flair "Resource", tick the "not a robot" box, press submit.
-- **Next run:** Decide whether to release the new model with its small loss on movie reviews stated openly, or win that back first ([results](../reports/retrain-human-v5.md)); I lean towards releasing. After a release, enter the DecisionBench leaderboard. Once the r/LLMDevs post is up, answer its comments and ask for the next one, for r/voiceagents ([draft](drafts/2026-12-27-voiceagents-questions-post.md)).
+- **Done today:** A newly trained model reads contracts far better: 92% right, was 75%, and 91% on long pieces, was 69%. It also beats the released one on our main test (92.3%, was 90.6%), spam and offensive tweets. Only movie reviews slipped (90.3%, was 91.5%), so by our own rule it is not released yet. A new page answers a question two builders asked, whether a small model can notice when somebody on a call asks something: only a little better than a plain list of words, https://DecisionGator.com/questions.html. One list took our entry back up for review, we made the changes another asked for, two turned out to have accepted us on 12-16, and one more was asked. In three days 50 visitors came, but no person pressed Run; stars still 1 from a stranger. In the afternoon, at your word, the prompt injection story went up in r/LLMDevs: https://www.reddit.com/r/LLMDevs/comments/1yu4u1t/i_ordered_my_ai_to_lie_it_refused_then_i_lied_to/
+- **Waiting on the owner:** nothing.
+- **Next run:** Decide whether to release the new model with its small loss on movie reviews stated openly, or win that back first ([results](../reports/retrain-human-v5.md)); I lean towards releasing. After a release, enter the DecisionBench leaderboard. Check that the r/LLMDevs post is still up and read its comments (answers to them go through you), then ask for the next post, for r/voiceagents ([draft](drafts/2026-12-27-voiceagents-questions-post.md)).
 
 ## Where it stands (2026-12-07; try page and counts updated 2026-12-09)
 
@@ -167,7 +167,7 @@ One row per thing tried. Write the expected result before it starts and the real
 | 2026-12-25 | Pull requests, 2 lists: awesome-golang-ai, best-of-ml-rust | none | $0 | 1 of 2 merged within two weeks | golang: changes asked and made 12-26 |
 | 2026-12-25 | Page `injection.html` | none | $0 | found by search; a link for the r/LLMDevs post | live |
 | 2026-12-25 | Try page: seven answers shown without the 580 MB download | none | $0 | 1 in 10 try-page visitors goes on (run, GitHub) by 01-05 | live; before: 0 runs |
-| 2026-12-25 | r/LLMDevs post on prompt injection (request 32) | r-llmdevs-inj | $0 | 20 visits, 2 runs, 1 star in a week | waiting on the owner |
+| 2026-12-25 | r/LLMDevs post on prompt injection (request 32) | r-llmdevs-inj | $0 | 20 visits, 2 runs, 1 star in a week | up 12-26, 16:55 UTC |
 | 2026-12-26 | Page `questions.html` | none | $0 | found by search; a link for a later post | live |
 | 2026-12-26 | Pull request, AbdelStark/awesome-typesafe-jev | none | $0 | 1 in 4 chance: nothing merged there since October | waiting |
 
