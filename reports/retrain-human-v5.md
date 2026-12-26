@@ -318,4 +318,4 @@ New test, item by item: 16 gained, 8 lost (p = 0.15). Log loss 0.4.1 / v15: New 
 
 **Next, a decision:** either release it and say openly that movie reviews lost about a point (everything else held or gained, contracts by 17 to 22 points), or win reviews back first. More review records did not help in human-v12. Not tried: a third seed in the average, which only takes time.
 
-Kept on the agent's machine, `runs/human-v15-avg/`: the compressed model, its answers and SAFETENSORS.
+Kept on the agent's machine, `runs/human-v15-avg/`: the compressed model, its answers, and the unshrunk weights that DecisionBench needs (`v15-avg.safetensors`).
