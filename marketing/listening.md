@@ -1,6 +1,6 @@
 # Listening: people who say they have the problem
 
-Where people say, in their own words, that a language model will not give their program a clean answer (invalid or hollow JSON, a yes/no that needs begging). Newest first. Standing order: `MarkMan/specs/agent.md` step 5. What a search teaches about places goes in `MarkMan/specs/places.md`.
+Where people say, in their own words, that a language model will not give their program a clean answer (invalid or hollow JSON, a yes/no that needs begging). Newest first. Standing order: `FrontDesk/specs/agent.md` step 5. What a search teaches about places goes in `MarkMan/specs/places.md`.
 
 ## Search words and places
 

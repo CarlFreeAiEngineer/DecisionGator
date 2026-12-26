@@ -31,7 +31,7 @@ How to market a product is in `MarkMan/specs/method.md`; the rules every campaig
 
 ## The experiment now
 
-Set 2026-12-08; read on 2027-01-05. This product's own agent runs it daily ([how](../../MarkMan/specs/agent.md)). Written before it began, so a miss cannot be reread as a hit.
+Set 2026-12-08; read on 2027-01-05. This product's own agent runs it daily ([how](../../FrontDesk/specs/agent.md)). Written before it began, so a miss cannot be reread as a hit.
 
 - **Guess:** Nobody knows it exists.
 - **Action:** Fix the try page (it sends 572 MB to every visitor), then one Show HN post.
