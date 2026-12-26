@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Somebody on the call asked a question. Do you wake the big AI?</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🐊</text></svg>">
+<meta name="description" content="A small offline model, a word list and a question mark try to notice questions in real meeting speech, so a large AI wakes only when needed. Measured on 300 human-labeled lines, with every answer.">
+<link rel="canonical" href="https://DecisionGator.com/questions.html">
+<link rel="alternate" type="text/markdown" href="https://DecisionGator.com/questions.md">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="DecisionGator">
+<meta property="og:url" content="https://DecisionGator.com/questions.html">
+<meta property="og:title" content="Somebody on the call asked a question. Do you wake the big AI?">
+<meta property="og:description" content="A small offline model, a word list and a question mark try to notice questions in real meeting speech, so a large AI wakes only when needed. Measured on 300 human-labeled lines, with every answer.">
+<meta property="og:image" content="https://DecisionGator.com/begging.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "TechArticle",
+ "headline": "Somebody on the call asked a question. Do you wake the big AI?",
+ "description": "A small offline model, a word list and a question mark try to notice questions in real meeting speech, so a large AI wakes only when needed. Measured on 300 human-labeled lines, with every answer.",
+ "url": "https://DecisionGator.com/questions.html",
+ "datePublished": "2026-12-26",
+ "author": {
+  "@type": "Person",
+  "name": "Carl Free",
+  "url": "https://ordinarydata.com/resume/",
+  "sameAs": [
+   "https://github.com/CarlFreeAiEngineer"
+  ]
+ },
+ "about": {
+  "@type": "SoftwareApplication",
+  "name": "DecisionGator",
+  "url": "https://DecisionGator.com/"
+ }
+}
+</script>
+<style>
+  :root {
+    --bg: #fbfaf7; --ink: #1c1b18; --muted: #5d5a52; --accent: #b3361c;
+    --code-bg: #f1eee6; --rule: #e2ddd0; --yes: #1f7a3a;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #16150f; --ink: #ece8dd; --muted: #a8a294; --accent: #ff7a52; --code-bg: #23211a; --rule: #35322a; --yes: #6fd48a; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 18px/1.55 Georgia, "Times New Roman", serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 48px 20px 80px; }
+  h1 { font-size: 3.2rem; line-height: 1.05; margin: 0 0 .2em; letter-spacing: -.02em; }
+  h1 small { display: block; font-size: 1.15rem; font-weight: normal; color: var(--muted); margin-top: .4em; letter-spacing: 0; }
+  h2 { font-size: 1.7rem; margin: 2.2em 0 .5em; line-height: 1.15; }
+  h2.shout { font-size: 2.6rem; color: var(--accent); margin-top: .4em; }
+  p { margin: 0 0 1em; }
+  .muted { color: var(--muted); }
+  pre { background: var(--code-bg); border-radius: 8px; padding: 16px 18px; overflow-x: auto; font: 15px/1.45 ui-monospace, Menlo, Consolas, monospace; margin: 0 0 1.2em; }
+  code { font: 0.92em ui-monospace, Menlo, Consolas, monospace; background: var(--code-bg); padding: .1em .35em; border-radius: 4px; }
+  pre code { background: none; padding: 0; }
+  .c { color: var(--muted); }
+  .k { color: var(--accent); }
+  .y { color: var(--yes); font-weight: bold; }
+  hr { border: 0; border-top: 1px solid var(--rule); margin: 2.5em 0; }
+  a { color: var(--accent); }
+  footer { margin-top: 4em; color: var(--muted); font-size: .9rem; }
+  table { border-collapse: collapse; width: 100%; font-size: .9rem; margin: 0 0 1.2em; }
+  th, td { text-align: left; vertical-align: top; padding: 8px 10px; border-bottom: 1px solid var(--rule); }
+  th { font-size: .8rem; text-transform: uppercase; letter-spacing: .04em; color: var(--muted); }
+  .tablewrap { overflow-x: auto; margin: 0 -20px; padding: 0 20px; }
+  @media (max-width: 520px) { h1 { font-size: 2.3rem; } h2.shout { font-size: 2rem; } body { font-size: 17px; } }
+</style>
+</head>
+<body>
+<main>
+<h1>Somebody on the call asked a question. Do you wake the big AI?</h1>
+<p><em>A small offline model, a word list and a question mark try to notice questions in real meetings. The cheapest one won. Carl Free, 2026-12-26.</em></p>
+<p>You are building a helper that listens to a call. The customer says "the number of seats is what", and your helper should jump up with the answer. The rest of the hour, people say "yeah", "so I was thinking", and "it's the same as last year", and your helper should sit still.</p>
+<p>You could send every line to a large model and ask "was that a question?". Then you pay for an hour of "yeah". So builders put something small in front, to decide when the big one wakes. One wrote on Reddit that a <a href="https://www.reddit.com/r/ollama/comments/1yjgrza/">4-billion-parameter model "feels big for a yes/no but nothing smaller has held up so far"</a>. Another said on <a href="https://news.ycombinator.com/item?id=51053314">Hacker News</a> on Christmas Day that they send their transcript in small chunks to Jev, a paid service, "asking it if there is a question in this string".</p>
+<p>We make a small model that answers yes/no questions on your own processor. This is its home ground. So we tested it on people who were not performing for us.</p>
+<h2>The test</h2>
+<p>Researchers once recorded their own weekly meetings, typed out every line, and had people mark which ones were questions. We took 150 questions and 150 statements, each at least four words long, and removed the punctuation, the way a live transcript often arrives.</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Who is listening</th>
+<th style="text-align: right;">Questions caught, of 150</th>
+<th style="text-align: right;">False alarms, of 150</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A word list: starts with "what", "is", "can" and so on, or ends in "right"</td>
+<td style="text-align: right;">99</td>
+<td style="text-align: right;">11</td>
+</tr>
+<tr>
+<td>DecisionGator, "Is the speaker asking a question?", when at least 90% sure</td>
+<td style="text-align: right;">112</td>
+<td style="text-align: right;">9</td>
+</tr>
+<tr>
+<td>DecisionGator, the same, when at least 50% sure</td>
+<td style="text-align: right;">128</td>
+<td style="text-align: right;">38</td>
+</tr>
+<tr>
+<td>DecisionGator, "Is the speaker asking something that needs an answer?", at least 90% sure</td>
+<td style="text-align: right;">95</td>
+<td style="text-align: right;">3</td>
+</tr>
+<tr>
+<td><strong>The question mark a person had typed</strong></td>
+<td style="text-align: right;"><strong>150</strong></td>
+<td style="text-align: right;"><strong>1</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p>Yes. We brought a 435-million-parameter neural network, and it lost to a dot with a hook on it.</p>
+<h2>Why the dot wins</h2>
+<p>Read this line: "well we can put uh this". Is it a question? In the meeting it was. The person typing it could hear the voice, and put a "?" at the end. Take the mark away and nothing is left on the page to find. The model gave it an 8% chance.</p>
+<p>So the first advice costs nothing: <strong>if your speech-to-text writes punctuation, keep it, and look for the question mark before you ask any model anything.</strong> Do not strip it to "clean" the text. The question mark is the one trace of the voice that reaches your program. (Ours were typed by people. We have not measured how well a speech-to-text program places them, and you should check yours.)</p>
+<h2>When there is no question mark</h2>
+<p>Then the small model earns its place, by a little. It caught lines the word list cannot see:</p>
+<ul>
+<li>"the number of cepstral coefficients is what"</li>
+<li>"any idea what the curve looks like"</li>
+<li>"you want to talk about recognition"</li>
+</ul>
+<p>And it was fooled by lines like "okay what did he say", which the people marking the meetings did not count as a question.</p>
+<p>In those meetings about 86 of every 1,000 such lines were questions (leaving out the few rhetorical ones). Here is what that means for your bill, per 1,000 lines:</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Who is listening</th>
+<th style="text-align: right;">Times the big AI wakes</th>
+<th style="text-align: right;">Of those, a real question</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Nobody: send everything</td>
+<td style="text-align: right;">1,000</td>
+<td style="text-align: right;">86</td>
+</tr>
+<tr>
+<td>The word list</td>
+<td style="text-align: right;">124</td>
+<td style="text-align: right;">57</td>
+</tr>
+<tr>
+<td>DecisionGator, "asking a question", 90% sure</td>
+<td style="text-align: right;">119</td>
+<td style="text-align: right;">64</td>
+</tr>
+<tr>
+<td>DecisionGator, "needs an answer", 90% sure</td>
+<td style="text-align: right;">73</td>
+<td style="text-align: right;">54</td>
+</tr>
+</tbody>
+</table></div>
+<p>If a needless wake-up is what hurts, ask whether it <em>needs an answer</em>, and insist on 90%.</p>
+<pre><code class="language-python">from decisiongator import is_yes
+
+def should_wake(line):
+    if &quot;?&quot; in line:
+        return True
+    return is_yes(line, &quot;Is the speaker asking something that needs an answer?&quot;, threshold=0.90)
+</code></pre>
+<p>One line takes about a third of a second on a 6-core server processor, and the call never leaves the machine.</p>
+<h2>What it cannot do</h2>
+<ul>
+<li><strong>Rhetorical questions.</strong> "How do I come at this question?" wants no answer, and the model woke up anyway: it let 38 of 45 through at 90%, and 27 of 45 when asked about needing an answer. Nothing we tried was good at this.</li>
+<li><strong>Short ones.</strong> We left out lines under four words, such as "why?".</li>
+<li><strong>Your calls.</strong> These were researchers in a meeting room, not customers on a phone. Take 100 lines of your own, mark them by hand, and <a href="https://DecisionGator.com/threshold.html">pick your own cutoff</a>.</li>
+<li><strong>It can learn, though.</strong> This is the score with no training on speech at all. DecisionGator comes with <a href="https://github.com/CarlFreeAiEngineer/DecisionGator/blob/main/WRONG-ANSWER.md">what you need to train it</a> on your own lines.</li>
+</ul>
+<h2>Try one</h2>
+<p><a href="https://DecisionGator.com/try.html">Open the try page</a>, type something you said on your last call without the punctuation, and see if it notices. It runs on your own computer and nothing you type leaves the page.</p>
+<p>I make DecisionGator, which is free and open. <a href="https://github.com/CarlFreeAiEngineer/DecisionGator/blob/main/reports/meeting-questions.md">Every answer and the script are public</a>. The meetings are the ICSI Meeting Recorder Dialog Act corpus (Shriberg and others, 2004), CC BY 4.0.</p>
+<footer>
+  <p><a href="/">DecisionGator home</a> &middot; <a href="/facts.html">Facts</a> &middot; <a href="/smaller.html">How it got smaller</a> &middot; <a href="/news/">News</a> &middot; <a href="/questions.md">This page as Markdown</a> &middot; <a href="/privacy.html">Privacy</a></p>
+</footer>
+</main>
+</body>
+</html>

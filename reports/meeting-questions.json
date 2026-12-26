@@ -1,0 +1,3107 @@
+[
+{
+"text": "they might use the whole recognizer to do it but rather than a separate thing.",
+"bare": "they might use the whole recognizer to do it but rather than a separate thing",
+"kind": "statement",
+"n": 0,
+"asking": 0.6619,
+"wants_answer": 0.0862,
+"seconds": 28.0
+},
+{
+"text": "so if we're if we're training distant we'd just use one of them?",
+"bare": "so if we're if we're training distant we'd just use one of them",
+"kind": "question",
+"n": 1,
+"asking": 0.0716,
+"wants_answer": 0.0565,
+"seconds": 0.94
+},
+{
+"text": "how much how much better was the best system than ours?",
+"bare": "how much how much better was the best system than ours",
+"kind": "question",
+"n": 2,
+"asking": 0.9953,
+"wants_answer": 0.9527,
+"seconds": 0.75
+},
+{
+"text": "uh they they think it's a terrific improvement.",
+"bare": "uh they they think it's a terrific improvement",
+"kind": "statement",
+"n": 3,
+"asking": 0.1187,
+"wants_answer": 0.0258,
+"seconds": 0.62
+},
+{
+"text": "but i thought you you said you were adding stuff.",
+"bare": "but i thought you you said you were adding stuff",
+"kind": "statement",
+"n": 4,
+"asking": 0.7207,
+"wants_answer": 0.1884,
+"seconds": 0.7
+},
+{
+"text": "the forced alignment might not work then.",
+"bare": "the forced alignment might not work then",
+"kind": "statement",
+"n": 5,
+"asking": 0.9847,
+"wants_answer": 0.9236,
+"seconds": 0.75
+},
+{
+"text": "and that i thought was just kind of going too far the other way.",
+"bare": "and that i thought was just kind of going too far the other way",
+"kind": "statement",
+"n": 6,
+"asking": 0.0334,
+"wants_answer": 0.0514,
+"seconds": 0.96
+},
+{
+"text": "run what on those?",
+"bare": "run what on those",
+"kind": "question",
+"n": 7,
+"asking": 0.9948,
+"wants_answer": 0.9492,
+"seconds": 0.55
+},
+{
+"text": "there was a start of some effort on something related to voicing or something?",
+"bare": "there was a start of some effort on something related to voicing or something",
+"kind": "question",
+"n": 8,
+"asking": 0.2534,
+"wants_answer": 0.0231,
+"seconds": 0.68
+},
+{
+"text": "i mean i don't remember the numbers right off.",
+"bare": "i mean i don't remember the numbers right off",
+"kind": "statement",
+"n": 9,
+"asking": 0.2718,
+"wants_answer": 0.2026,
+"seconds": 0.75
+},
+{
+"text": "and and learning a bit about what what um what it is.",
+"bare": "and and learning a bit about what what um what it is",
+"kind": "statement",
+"n": 10,
+"asking": 0.9314,
+"wants_answer": 0.0604,
+"seconds": 0.74
+},
+{
+"text": "where was heidelberg um in the thirty years' war?",
+"bare": "where was heidelberg um in the thirty years' war",
+"kind": "rhetorical",
+"n": 11,
+"asking": 0.9927,
+"wants_answer": 0.9786,
+"seconds": 0.64
+},
+{
+"text": "so which which meetings what meetings do we have?",
+"bare": "so which which meetings what meetings do we have",
+"kind": "question",
+"n": 12,
+"asking": 0.9963,
+"wants_answer": 0.9933,
+"seconds": 27.79
+},
+{
+"text": "but if you if you actually histogrammed it and it was a nice uh you know it it was zero was the most of them.",
+"bare": "but if you if you actually histogrammed it and it was a nice uh you know it it was zero was the most of them",
+"kind": "statement",
+"n": 13,
+"asking": 0.5643,
+"wants_answer": 0.1113,
+"seconds": 1.13
+},
+{
+"text": "uh actually i have to to go.",
+"bare": "uh actually i have to to go",
+"kind": "statement",
+"n": 14,
+"asking": 0.011,
+"wants_answer": 0.0098,
+"seconds": 0.7
+},
+{
+"text": "it just a mail that you know he's sending me the the the stuff soon.",
+"bare": "it just a mail that you know he's sending me the the the stuff soon",
+"kind": "statement",
+"n": 15,
+"asking": 0.356,
+"wants_answer": 0.12,
+"seconds": 1.06
+},
+{
+"text": "since uh since i have to leave as usual at three thirty can we do the interesting stuff first?",
+"bare": "since uh since i have to leave as usual at three thirty can we do the interesting stuff first",
+"kind": "question",
+"n": 16,
+"asking": 0.8466,
+"wants_answer": 0.7193,
+"seconds": 0.93
+},
+{
+"text": "which is which is the log domain?",
+"bare": "which is which is the log domain",
+"kind": "question",
+"n": 17,
+"asking": 0.996,
+"wants_answer": 0.9901,
+"seconds": 0.69
+},
+{
+"text": "but what if you put ran the other kind of l.d.a. uh on your features right before they go into the h.m. m?",
+"bare": "but what if you put ran the other kind of l d a uh on your features right before they go into the h m m",
+"kind": "question",
+"n": 18,
+"asking": 0.9953,
+"wants_answer": 0.9835,
+"seconds": 1.32
+},
+{
+"text": "was that that beep or was that a different beep?",
+"bare": "was that that beep or was that a different beep",
+"kind": "rhetorical",
+"n": 19,
+"asking": 0.9952,
+"wants_answer": 0.7224,
+"seconds": 0.63
+},
+{
+"text": "did you add more stuff to it later?",
+"bare": "did you add more stuff to it later",
+"kind": "question",
+"n": 20,
+"asking": 0.9903,
+"wants_answer": 0.9682,
+"seconds": 0.6
+},
+{
+"text": "y of the spectrum?",
+"bare": "y of the spectrum",
+"kind": "question",
+"n": 21,
+"asking": 0.3655,
+"wants_answer": 0.3991,
+"seconds": 0.5
+},
+{
+"text": "do we have like a cabinet on order or do we just need to do that?",
+"bare": "do we have like a cabinet on order or do we just need to do that",
+"kind": "question",
+"n": 22,
+"asking": 0.9959,
+"wants_answer": 0.9864,
+"seconds": 0.89
+},
+{
+"text": "and sit down together.",
+"bare": "and sit down together",
+"kind": "statement",
+"n": 23,
+"asking": 0.2162,
+"wants_answer": 0.0791,
+"seconds": 0.63
+},
+{
+"text": "um so is it a fixed number or or do you leave it open it could be between one and fifteen?",
+"bare": "um so is it a fixed number or or do you leave it open it could be between one and fifteen",
+"kind": "question",
+"n": 24,
+"asking": 0.9963,
+"wants_answer": 0.9942,
+"seconds": 1.12
+},
+{
+"text": "well so the idea is to try to get the actual phrasing that they might use and try to interfere as little as possible with their choice of words.",
+"bare": "well so the idea is to try to get the actual phrasing that they might use and try to interfere as little as possible with their choice of words",
+"kind": "statement",
+"n": 25,
+"asking": 0.6332,
+"wants_answer": 0.1975,
+"seconds": 1.22
+},
+{
+"text": "or how do they work in terms of other things?",
+"bare": "or how do they work in terms of other things",
+"kind": "rhetorical",
+"n": 26,
+"asking": 0.9961,
+"wants_answer": 0.9877,
+"seconds": 0.59
+},
+{
+"text": "which one is these?",
+"bare": "which one is these",
+"kind": "question",
+"n": 27,
+"asking": 0.9964,
+"wants_answer": 0.9877,
+"seconds": 0.5
+},
+{
+"text": "this is error you're talking about?",
+"bare": "this is error you're talking about",
+"kind": "question",
+"n": 28,
+"asking": 0.6221,
+"wants_answer": 0.4738,
+"seconds": 0.57
+},
+{
+"text": "so are do you treat breath and laughter as phonetically or as word models or what?",
+"bare": "so are do you treat breath and laughter as phonetically or as word models or what",
+"kind": "question",
+"n": 29,
+"asking": 0.988,
+"wants_answer": 0.9812,
+"seconds": 0.76
+},
+{
+"text": "so then it's uh tandem experiments after that?",
+"bare": "so then it's uh tandem experiments after that",
+"kind": "question",
+"n": 30,
+"asking": 0.0711,
+"wants_answer": 0.0194,
+"seconds": 0.63
+},
+{
+"text": "i computed two twenty.",
+"bare": "i computed two twenty",
+"kind": "statement",
+"n": 31,
+"asking": 0.0397,
+"wants_answer": 0.027,
+"seconds": 0.68
+},
+{
+"text": "and we can hear everything morgan says.",
+"bare": "and we can hear everything morgan says",
+"kind": "statement",
+"n": 32,
+"asking": 0.0503,
+"wants_answer": 0.0105,
+"seconds": 0.78
+},
+{
+"text": "and then when you want to build the p files you just want to get one of those files off each of the sessions.",
+"bare": "and then when you want to build the p files you just want to get one of those files off each of the sessions",
+"kind": "statement",
+"n": 33,
+"asking": 0.8077,
+"wants_answer": 0.3864,
+"seconds": 1.35
+},
+{
+"text": "are they working full time now?",
+"bare": "are they working full time now",
+"kind": "question",
+"n": 34,
+"asking": 0.9942,
+"wants_answer": 0.9766,
+"seconds": 0.65
+},
+{
+"text": "is there an extra copy around?",
+"bare": "is there an extra copy around",
+"kind": "question",
+"n": 35,
+"asking": 0.9945,
+"wants_answer": 0.9083,
+"seconds": 0.56
+},
+{
+"text": "because in the timit it was zero to some clean.",
+"bare": "because in the timit it was zero to some clean",
+"kind": "statement",
+"n": 36,
+"asking": 0.092,
+"wants_answer": 0.0966,
+"seconds": 0.65
+},
+{
+"text": "and our system was forty nine.",
+"bare": "and our system was forty nine",
+"kind": "statement",
+"n": 37,
+"asking": 0.2389,
+"wants_answer": 0.1885,
+"seconds": 0.58
+},
+{
+"text": "somehow align thilo's energy segmentations with what we have.",
+"bare": "somehow align thilo's energy segmentations with what we have",
+"kind": "statement",
+"n": 38,
+"asking": 0.8024,
+"wants_answer": 0.8625,
+"seconds": 0.66
+},
+{
+"text": "that do you want people checking out a transcript file when they find an error and correcting it?",
+"bare": "that do you want people checking out a transcript file when they find an error and correcting it",
+"kind": "rhetorical",
+"n": 39,
+"asking": 0.9747,
+"wants_answer": 0.953,
+"seconds": 0.78
+},
+{
+"text": "um the idea now is to sort of come up with a high level of sort of abstract tasks.",
+"bare": "um the idea now is to sort of come up with a high level of sort of abstract tasks",
+"kind": "statement",
+"n": 40,
+"asking": 0.1768,
+"wants_answer": 0.046,
+"seconds": 0.78
+},
+{
+"text": "well but the there are two ways we could listen to it.",
+"bare": "well but the there are two ways we could listen to it",
+"kind": "statement",
+"n": 41,
+"asking": 0.7812,
+"wants_answer": 0.1016,
+"seconds": 0.65
+},
+{
+"text": "throwing somebody up the stairs?",
+"bare": "throwing somebody up the stairs",
+"kind": "question",
+"n": 42,
+"asking": 0.0467,
+"wants_answer": 0.0708,
+"seconds": 0.51
+},
+{
+"text": "and and which recording are they going to listen to?",
+"bare": "and and which recording are they going to listen to",
+"kind": "question",
+"n": 43,
+"asking": 0.9956,
+"wants_answer": 0.988,
+"seconds": 0.6
+},
+{
+"text": "and they take seventy percent i think for training and thirty percent for testing.",
+"bare": "and they take seventy percent i think for training and thirty percent for testing",
+"kind": "statement",
+"n": 44,
+"asking": 0.1601,
+"wants_answer": 0.0388,
+"seconds": 0.69
+},
+{
+"text": "what about just a different headband thing?",
+"bare": "what about just a different headband thing",
+"kind": "rhetorical",
+"n": 45,
+"asking": 0.9944,
+"wants_answer": 0.9676,
+"seconds": 0.59
+},
+{
+"text": "how do i how do i come at this question?",
+"bare": "how do i how do i come at this question",
+"kind": "rhetorical",
+"n": 46,
+"asking": 0.9968,
+"wants_answer": 0.8394,
+"seconds": 0.63
+},
+{
+"text": "the quals the the the quals slides would be fine.",
+"bare": "the quals the the the quals slides would be fine",
+"kind": "statement",
+"n": 47,
+"asking": 0.2684,
+"wants_answer": 0.0873,
+"seconds": 0.72
+},
+{
+"text": "well we can put uh this?",
+"bare": "well we can put uh this",
+"kind": "question",
+"n": 48,
+"asking": 0.0759,
+"wants_answer": 0.0414,
+"seconds": 0.65
+},
+{
+"text": "so uh what what's on your queue for for recognition experiments?",
+"bare": "so uh what what's on your queue for for recognition experiments",
+"kind": "question",
+"n": 49,
+"asking": 0.9967,
+"wants_answer": 0.9854,
+"seconds": 0.74
+},
+{
+"text": "what do you mean by differently weighted?",
+"bare": "what do you mean by differently weighted",
+"kind": "question",
+"n": 50,
+"asking": 0.9966,
+"wants_answer": 0.9927,
+"seconds": 0.65
+},
+{
+"text": "how hard is it to repartition?",
+"bare": "how hard is it to repartition",
+"kind": "question",
+"n": 51,
+"asking": 0.9964,
+"wants_answer": 0.9895,
+"seconds": 0.56
+},
+{
+"text": "it's just it's just a isn't it just a gaussian?",
+"bare": "it's just it's just a isn't it just a gaussian",
+"kind": "question",
+"n": 52,
+"asking": 0.8362,
+"wants_answer": 0.2168,
+"seconds": 0.76
+},
+{
+"text": "can i have butter on my meeting?",
+"bare": "can i have butter on my meeting",
+"kind": "question",
+"n": 53,
+"asking": 0.9891,
+"wants_answer": 0.9849,
+"seconds": 0.56
+},
+{
+"text": "the way we absolutely have those means that are even part of the m three l a a p i.",
+"bare": "the way we absolutely have those means that are even part of the m three l a a p i",
+"kind": "statement",
+"n": 54,
+"asking": 0.0504,
+"wants_answer": 0.02,
+"seconds": 0.83
+},
+{
+"text": "which means that it's it's doing a slightly better job than the previous v.a.d.",
+"bare": "which means that it's it's doing a slightly better job than the previous v a d",
+"kind": "statement",
+"n": 55,
+"asking": 0.0273,
+"wants_answer": 0.0215,
+"seconds": 0.81
+},
+{
+"text": "okay then i guess that raises the question of uh whether we should screen the data before they get transcribed.",
+"bare": "okay then i guess that raises the question of uh whether we should screen the data before they get transcribed",
+"kind": "statement",
+"n": 56,
+"asking": 0.9911,
+"wants_answer": 0.9889,
+"seconds": 0.81
+},
+{
+"text": "and and then figure out if there's some something that could be be hurt by the end part of the process.",
+"bare": "and and then figure out if there's some something that could be be hurt by the end part of the process",
+"kind": "statement",
+"n": 57,
+"asking": 0.4783,
+"wants_answer": 0.2292,
+"seconds": 0.89
+},
+{
+"text": "so next week i won't.",
+"bare": "so next week i won't",
+"kind": "statement",
+"n": 58,
+"asking": 0.0282,
+"wants_answer": 0.0207,
+"seconds": 0.57
+},
+{
+"text": "that kind of thing?",
+"bare": "that kind of thing",
+"kind": "question",
+"n": 59,
+"asking": 0.371,
+"wants_answer": 0.102,
+"seconds": 0.62
+},
+{
+"text": "because they have it.",
+"bare": "because they have it",
+"kind": "statement",
+"n": 60,
+"asking": 0.0202,
+"wants_answer": 0.0241,
+"seconds": 0.55
+},
+{
+"text": "but what if it's okay to just handle it with sort of a person in charge of the philosophy behind the changes?",
+"bare": "but what if it's okay to just handle it with sort of a person in charge of the philosophy behind the changes",
+"kind": "rhetorical",
+"n": 61,
+"asking": 0.9926,
+"wants_answer": 0.9485,
+"seconds": 1.24
+},
+{
+"text": "shall we read some digits?",
+"bare": "shall we read some digits",
+"kind": "question",
+"n": 62,
+"asking": 0.9936,
+"wants_answer": 0.9423,
+"seconds": 0.52
+},
+{
+"text": "so so this is the the other approach which is what do we do in the future to try to make this less common?",
+"bare": "so so this is the the other approach which is what do we do in the future to try to make this less common",
+"kind": "rhetorical",
+"n": 63,
+"asking": 0.9741,
+"wants_answer": 0.8985,
+"seconds": 0.9
+},
+{
+"text": "i i mean what what happen with the uh the uh the uh the the clustering process?",
+"bare": "i i mean what what happen with the uh the uh the uh the the clustering process",
+"kind": "question",
+"n": 64,
+"asking": 0.9964,
+"wants_answer": 0.9932,
+"seconds": 0.81
+},
+{
+"text": "well this is a point.",
+"bare": "well this is a point",
+"kind": "statement",
+"n": 65,
+"asking": 0.0541,
+"wants_answer": 0.0427,
+"seconds": 0.72
+},
+{
+"text": "i mean is it pretty easy?",
+"bare": "i mean is it pretty easy",
+"kind": "question",
+"n": 66,
+"asking": 0.9869,
+"wants_answer": 0.673,
+"seconds": 0.75
+},
+{
+"text": "it's really a substantial amount of things that i've caught changed um added to it.",
+"bare": "it's really a substantial amount of things that i've caught changed um added to it",
+"kind": "statement",
+"n": 67,
+"asking": 0.0455,
+"wants_answer": 0.0361,
+"seconds": 1.15
+},
+{
+"text": "and so it was we had a couple papers like towards increasing the error rate in speech and and so on.",
+"bare": "and so it was we had a couple papers like towards increasing the error rate in speech and and so on",
+"kind": "statement",
+"n": 68,
+"asking": 0.0208,
+"wants_answer": 0.0174,
+"seconds": 1.11
+},
+{
+"text": "the one that we we submitted the last round?",
+"bare": "the one that we we submitted the last round",
+"kind": "question",
+"n": 69,
+"asking": 0.4747,
+"wants_answer": 0.1411,
+"seconds": 0.64
+},
+{
+"text": "well reference is one thing.",
+"bare": "well reference is one thing",
+"kind": "statement",
+"n": 70,
+"asking": 0.3308,
+"wants_answer": 0.2877,
+"seconds": 0.51
+},
+{
+"text": "yeah why why don't we just since we're on this vein why don't we just continue with uh what you were going to say about the transcriptions?",
+"bare": "yeah why why don't we just since we're on this vein why don't we just continue with uh what you were going to say about the transcriptions",
+"kind": "rhetorical",
+"n": 71,
+"asking": 0.0395,
+"wants_answer": 0.0314,
+"seconds": 1.48
+},
+{
+"text": "we you know what?",
+"bare": "we you know what",
+"kind": "rhetorical",
+"n": 72,
+"asking": 0.3052,
+"wants_answer": 0.0588,
+"seconds": 0.61
+},
+{
+"text": "or if they heard you know three beeps in a row was that three or two?",
+"bare": "or if they heard you know three beeps in a row was that three or two",
+"kind": "rhetorical",
+"n": 73,
+"asking": 0.9945,
+"wants_answer": 0.9571,
+"seconds": 1.01
+},
+{
+"text": "when do you go back?",
+"bare": "when do you go back",
+"kind": "question",
+"n": 74,
+"asking": 0.9195,
+"wants_answer": 0.9667,
+"seconds": 0.64
+},
+{
+"text": "where where where was um",
+"bare": "where where where was um",
+"kind": "rhetorical",
+"n": 75,
+"asking": 0.9935,
+"wants_answer": 0.9814,
+"seconds": 0.51
+},
+{
+"text": "data that resembles read speech.",
+"bare": "data that resembles read speech",
+"kind": "statement",
+"n": 76,
+"asking": 0.347,
+"wants_answer": 0.4692,
+"seconds": 0.54
+},
+{
+"text": "why don't you want to use any of those?",
+"bare": "why don't you want to use any of those",
+"kind": "question",
+"n": 77,
+"asking": 0.9601,
+"wants_answer": 0.9786,
+"seconds": 0.63
+},
+{
+"text": "so basically we can make a point that here is ontological knowledge.",
+"bare": "so basically we can make a point that here is ontological knowledge",
+"kind": "statement",
+"n": 78,
+"asking": 0.0652,
+"wants_answer": 0.0525,
+"seconds": 0.75
+},
+{
+"text": "so the question is",
+"bare": "so the question is",
+"kind": "rhetorical",
+"n": 79,
+"asking": 0.9903,
+"wants_answer": 0.7726,
+"seconds": 0.55
+},
+{
+"text": "i i mean that is is enough is enough uh to work well uh to uh separate or to distinguish uh between overlapping zone and uh speaker zone?",
+"bare": "i i mean that is is enough is enough uh to work well uh to uh separate or to distinguish uh between overlapping zone and uh speaker zone",
+"kind": "question",
+"n": 80,
+"asking": 0.6986,
+"wants_answer": 0.1763,
+"seconds": 0.98
+},
+{
+"text": "why don't we do that?",
+"bare": "why don't we do that",
+"kind": "rhetorical",
+"n": 81,
+"asking": 0.9673,
+"wants_answer": 0.935,
+"seconds": 0.55
+},
+{
+"text": "i i i can't remember now what happens at that first one.",
+"bare": "i i i can't remember now what happens at that first one",
+"kind": "statement",
+"n": 82,
+"asking": 0.7859,
+"wants_answer": 0.0618,
+"seconds": 0.67
+},
+{
+"text": "and how much of it is just due to the fact that you're not accurately finding enough regions that that are really noise?",
+"bare": "and how much of it is just due to the fact that you're not accurately finding enough regions that that are really noise",
+"kind": "question",
+"n": 83,
+"asking": 0.9922,
+"wants_answer": 0.9774,
+"seconds": 0.91
+},
+{
+"text": "you can come in if you want.",
+"bare": "you can come in if you want",
+"kind": "statement",
+"n": 84,
+"asking": 0.0809,
+"wants_answer": 0.1445,
+"seconds": 0.58
+},
+{
+"text": "you couldn't you couldn't find the right connector to go into these things?",
+"bare": "you couldn't you couldn't find the right connector to go into these things",
+"kind": "question",
+"n": 85,
+"asking": 0.8165,
+"wants_answer": 0.8033,
+"seconds": 0.73
+},
+{
+"text": "i didn't you say something about friday?",
+"bare": "i didn't you say something about friday",
+"kind": "question",
+"n": 86,
+"asking": 0.9931,
+"wants_answer": 0.9691,
+"seconds": 0.58
+},
+{
+"text": "can we pipeline it so that say there's uh the transcriber gets done with a quarter of the meeting and then we you run it through this other other stuff?",
+"bare": "can we pipeline it so that say there's uh the transcriber gets done with a quarter of the meeting and then we you run it through this other other stuff",
+"kind": "question",
+"n": 87,
+"asking": 0.9325,
+"wants_answer": 0.1616,
+"seconds": 1.39
+},
+{
+"text": "but the question is do you average the relative improvements or do you average the error rates and take the relative improvement maybe of that?",
+"bare": "but the question is do you average the relative improvements or do you average the error rates and take the relative improvement maybe of that",
+"kind": "question",
+"n": 88,
+"asking": 0.9966,
+"wants_answer": 0.9957,
+"seconds": 0.98
+},
+{
+"text": "any idea what the curve looks like?",
+"bare": "any idea what the curve looks like",
+"kind": "question",
+"n": 89,
+"asking": 0.9963,
+"wants_answer": 0.9445,
+"seconds": 0.79
+},
+{
+"text": "so i think when when he gets done with his prelim study i think one of the next things we'd want to do is to take this uh uh noise uh processing stuff and and uh uh synthesize some speech from it.",
+"bare": "so i think when when he gets done with his prelim study i think one of the next things we'd want to do is to take this uh uh noise uh processing stuff and and uh uh synthesize some speech from it",
+"kind": "statement",
+"n": 90,
+"asking": 0.03,
+"wants_answer": 0.0172,
+"seconds": 1.96
+},
+{
+"text": "are we live or are we memorex?",
+"bare": "are we live or are we memorex",
+"kind": "question",
+"n": 91,
+"asking": 0.9865,
+"wants_answer": 0.8947,
+"seconds": 0.82
+},
+{
+"text": "so do you just take the probabilities of the other ones and spread them out evenly among the the remaining ones?",
+"bare": "so do you just take the probabilities of the other ones and spread them out evenly among the the remaining ones",
+"kind": "question",
+"n": 92,
+"asking": 0.9967,
+"wants_answer": 0.995,
+"seconds": 1.21
+},
+{
+"text": "which is not really noise actually.",
+"bare": "which is not really noise actually",
+"kind": "statement",
+"n": 93,
+"asking": 0.0594,
+"wants_answer": 0.0202,
+"seconds": 0.73
+},
+{
+"text": "is there a a transformation uh like principal components transformation or something?",
+"bare": "is there a a transformation uh like principal components transformation or something",
+"kind": "question",
+"n": 94,
+"asking": 0.9964,
+"wants_answer": 0.9807,
+"seconds": 0.9
+},
+{
+"text": "so i should still do that?",
+"bare": "so i should still do that",
+"kind": "question",
+"n": 95,
+"asking": 0.9288,
+"wants_answer": 0.4224,
+"seconds": 0.64
+},
+{
+"text": "because you're like it's a state of there's resource.",
+"bare": "because you're like it's a state of there's resource",
+"kind": "statement",
+"n": 96,
+"asking": 0.4415,
+"wants_answer": 0.1311,
+"seconds": 0.81
+},
+{
+"text": "i mean what was the the medium mismatch condition again?",
+"bare": "i mean what was the the medium mismatch condition again",
+"kind": "question",
+"n": 97,
+"asking": 0.9968,
+"wants_answer": 0.9954,
+"seconds": 0.67
+},
+{
+"text": "oh you can do that?",
+"bare": "oh you can do that",
+"kind": "question",
+"n": 98,
+"asking": 0.2686,
+"wants_answer": 0.0744,
+"seconds": 0.54
+},
+{
+"text": "this is a new development.",
+"bare": "this is a new development",
+"kind": "statement",
+"n": 99,
+"asking": 0.1282,
+"wants_answer": 0.0546,
+"seconds": 0.71
+},
+{
+"text": "can't you export c from matlab?",
+"bare": "can't you export c from matlab",
+"kind": "question",
+"n": 100,
+"asking": 0.9915,
+"wants_answer": 0.9878,
+"seconds": 0.67
+},
+{
+"text": "okay i can give you a more recent if you want.",
+"bare": "okay i can give you a more recent if you want",
+"kind": "statement",
+"n": 101,
+"asking": 0.0401,
+"wants_answer": 0.0406,
+"seconds": 0.73
+},
+{
+"text": "who's the second jeff?",
+"bare": "who's the second jeff",
+"kind": "question",
+"n": 102,
+"asking": 0.9938,
+"wants_answer": 0.9858,
+"seconds": 0.58
+},
+{
+"text": "uh do you want to start stephane?",
+"bare": "uh do you want to start stephane",
+"kind": "question",
+"n": 103,
+"asking": 0.9965,
+"wants_answer": 0.993,
+"seconds": 0.56
+},
+{
+"text": "and then you have a beep model.",
+"bare": "and then you have a beep model",
+"kind": "statement",
+"n": 104,
+"asking": 0.728,
+"wants_answer": 0.1551,
+"seconds": 0.63
+},
+{
+"text": "what are you talking about?",
+"bare": "what are you talking about",
+"kind": "question",
+"n": 105,
+"asking": 0.9967,
+"wants_answer": 0.9927,
+"seconds": 0.72
+},
+{
+"text": "do you have news from the parser?",
+"bare": "do you have news from the parser",
+"kind": "question",
+"n": 106,
+"asking": 0.9907,
+"wants_answer": 0.8863,
+"seconds": 0.67
+},
+{
+"text": "you know if if andreas plays around with language modeling he's not going to be want to be messed up by people breathing into the microphone.",
+"bare": "you know if if andreas plays around with language modeling he's not going to be want to be messed up by people breathing into the microphone",
+"kind": "statement",
+"n": 107,
+"asking": 0.4812,
+"wants_answer": 0.0313,
+"seconds": 1.12
+},
+{
+"text": "yeah i think so too.",
+"bare": "yeah i think so too",
+"kind": "statement",
+"n": 108,
+"asking": 0.066,
+"wants_answer": 0.0257,
+"seconds": 0.65
+},
+{
+"text": "why don't you go ahead and start?",
+"bare": "why don't you go ahead and start",
+"kind": "question",
+"n": 109,
+"asking": 0.1104,
+"wants_answer": 0.9282,
+"seconds": 0.68
+},
+{
+"text": "but the solution to that is just set the option so it doesn't compute the shape file and it will work.",
+"bare": "but the solution to that is just set the option so it doesn't compute the shape file and it will work",
+"kind": "statement",
+"n": 110,
+"asking": 0.0811,
+"wants_answer": 0.0277,
+"seconds": 0.91
+},
+{
+"text": "i mean what's going wrong on the other end?",
+"bare": "i mean what's going wrong on the other end",
+"kind": "question",
+"n": 111,
+"asking": 0.9966,
+"wants_answer": 0.991,
+"seconds": 0.64
+},
+{
+"text": "but but they'll have it on some level.",
+"bare": "but but they'll have it on some level",
+"kind": "statement",
+"n": 112,
+"asking": 0.0395,
+"wants_answer": 0.0198,
+"seconds": 0.61
+},
+{
+"text": "so i don't know.",
+"bare": "so i don't know",
+"kind": "statement",
+"n": 113,
+"asking": 0.9817,
+"wants_answer": 0.5086,
+"seconds": 0.55
+},
+{
+"text": "and now they're throwing more and more data and worrying perhaps worrying less and less about uh the exact details of the algorithms.",
+"bare": "and now they're throwing more and more data and worrying perhaps worrying less and less about uh the exact details of the algorithms",
+"kind": "statement",
+"n": 114,
+"asking": 0.0875,
+"wants_answer": 0.0364,
+"seconds": 0.95
+},
+{
+"text": "i mean have someone do some routine whatever.",
+"bare": "i mean have someone do some routine whatever",
+"kind": "statement",
+"n": 115,
+"asking": 0.1225,
+"wants_answer": 0.0563,
+"seconds": 0.74
+},
+{
+"text": "what what are they looking at visually?",
+"bare": "what what are they looking at visually",
+"kind": "question",
+"n": 116,
+"asking": 0.9959,
+"wants_answer": 0.9511,
+"seconds": 0.54
+},
+{
+"text": "how do you say?",
+"bare": "how do you say",
+"kind": "question",
+"n": 117,
+"asking": 0.9821,
+"wants_answer": 0.9156,
+"seconds": 0.49
+},
+{
+"text": "are we to just to make sure i know what's going on we're talking about robert's thesis proposal today?",
+"bare": "are we to just to make sure i know what's going on we're talking about robert's thesis proposal today",
+"kind": "question",
+"n": 118,
+"asking": 0.9953,
+"wants_answer": 0.9644,
+"seconds": 1.01
+},
+{
+"text": "well the thing that you is hard to deal with is when they speak while laughing.",
+"bare": "well the thing that you is hard to deal with is when they speak while laughing",
+"kind": "statement",
+"n": 119,
+"asking": 0.0871,
+"wants_answer": 0.0812,
+"seconds": 0.94
+},
+{
+"text": "we used uh timit.",
+"bare": "we used uh timit",
+"kind": "statement",
+"n": 120,
+"asking": 0.0309,
+"wants_answer": 0.0791,
+"seconds": 0.51
+},
+{
+"text": "i'm just throwing it out.",
+"bare": "i'm just throwing it out",
+"kind": "statement",
+"n": 121,
+"asking": 0.0496,
+"wants_answer": 0.039,
+"seconds": 0.54
+},
+{
+"text": "so was the training set same as the the february proposal?",
+"bare": "so was the training set same as the the february proposal",
+"kind": "question",
+"n": 122,
+"asking": 0.9959,
+"wants_answer": 0.9886,
+"seconds": 0.63
+},
+{
+"text": "which is an h m based system with gaussian mixtures for speech and nonspeech.",
+"bare": "which is an h m based system with gaussian mixtures for speech and nonspeech",
+"kind": "statement",
+"n": 123,
+"asking": 0.1325,
+"wants_answer": 0.0283,
+"seconds": 0.85
+},
+{
+"text": "like and really go to meetings with close talking mikes.",
+"bare": "like and really go to meetings with close talking mikes",
+"kind": "statement",
+"n": 124,
+"asking": 0.0243,
+"wants_answer": 0.0226,
+"seconds": 0.64
+},
+{
+"text": "and like what is film?",
+"bare": "and like what is film",
+"kind": "rhetorical",
+"n": 125,
+"asking": 0.9634,
+"wants_answer": 0.6561,
+"seconds": 0.62
+},
+{
+"text": "the i guess the question on my mind is do we wait for the transcribers to adjust the marks for the whole meeting before we give anything to i b m?",
+"bare": "the i guess the question on my mind is do we wait for the transcribers to adjust the marks for the whole meeting before we give anything to i b m",
+"kind": "question",
+"n": 126,
+"asking": 0.996,
+"wants_answer": 0.9942,
+"seconds": 1.23
+},
+{
+"text": "and maybe there's other image schemas that you could you know add after this that you know how do they work in terms of you know a force dynamics?",
+"bare": "and maybe there's other image schemas that you could you know add after this that you know how do they work in terms of you know a force dynamics",
+"kind": "rhetorical",
+"n": 127,
+"asking": 0.9694,
+"wants_answer": 0.8149,
+"seconds": 1.21
+},
+{
+"text": "it's just our our old munich uh loudness based spectrum.",
+"bare": "it's just our our old munich uh loudness based spectrum",
+"kind": "statement",
+"n": 128,
+"asking": 0.1782,
+"wants_answer": 0.0591,
+"seconds": 0.66
+},
+{
+"text": "have you never read the peter's principle?",
+"bare": "have you never read the peter's principle",
+"kind": "question",
+"n": 129,
+"asking": 0.9944,
+"wants_answer": 0.9468,
+"seconds": 0.58
+},
+{
+"text": "so why don't you make it multiple files?",
+"bare": "so why don't you make it multiple files",
+"kind": "rhetorical",
+"n": 130,
+"asking": 0.6582,
+"wants_answer": 0.9508,
+"seconds": 0.59
+},
+{
+"text": "so if we if we can live with the latency or cut the latencies elsewhere then then that would be a uh good thing.",
+"bare": "so if we if we can live with the latency or cut the latencies elsewhere then then that would be a uh good thing",
+"kind": "statement",
+"n": 131,
+"asking": 0.1274,
+"wants_answer": 0.0337,
+"seconds": 0.87
+},
+{
+"text": "so they're they're harder to find.",
+"bare": "so they're they're harder to find",
+"kind": "statement",
+"n": 132,
+"asking": 0.1387,
+"wants_answer": 0.2098,
+"seconds": 0.6
+},
+{
+"text": "but then how are how are you detecting during a meeting?",
+"bare": "but then how are how are you detecting during a meeting",
+"kind": "question",
+"n": 133,
+"asking": 0.9965,
+"wants_answer": 0.9948,
+"seconds": 0.71
+},
+{
+"text": "because all we're really concerned about is missing beeps or too many beeps.",
+"bare": "because all we're really concerned about is missing beeps or too many beeps",
+"kind": "statement",
+"n": 134,
+"asking": 0.1858,
+"wants_answer": 0.1222,
+"seconds": 0.91
+},
+{
+"text": "was that two beeps?",
+"bare": "was that two beeps",
+"kind": "rhetorical",
+"n": 135,
+"asking": 0.9857,
+"wants_answer": 0.4269,
+"seconds": 0.69
+},
+{
+"text": "the c stands for concurrent.",
+"bare": "the c stands for concurrent",
+"kind": "statement",
+"n": 136,
+"asking": 0.224,
+"wants_answer": 0.2234,
+"seconds": 0.72
+},
+{
+"text": "when will we three meet again?",
+"bare": "when will we three meet again",
+"kind": "question",
+"n": 137,
+"asking": 0.992,
+"wants_answer": 0.9486,
+"seconds": 0.55
+},
+{
+"text": "what color was this in in in the nineteenth century?",
+"bare": "what color was this in in in the nineteenth century",
+"kind": "rhetorical",
+"n": 138,
+"asking": 0.968,
+"wants_answer": 0.9112,
+"seconds": 0.6
+},
+{
+"text": "well it's too clean.",
+"bare": "well it's too clean",
+"kind": "statement",
+"n": 139,
+"asking": 0.112,
+"wants_answer": 0.1038,
+"seconds": 0.52
+},
+{
+"text": "that and the correlation between stuff.",
+"bare": "that and the correlation between stuff",
+"kind": "statement",
+"n": 140,
+"asking": 0.6012,
+"wants_answer": 0.1402,
+"seconds": 0.53
+},
+{
+"text": "so they're they're setting it based on that?",
+"bare": "so they're they're setting it based on that",
+"kind": "question",
+"n": 141,
+"asking": 0.5541,
+"wants_answer": 0.0223,
+"seconds": 0.69
+},
+{
+"text": "do you really say that?",
+"bare": "do you really say that",
+"kind": "question",
+"n": 142,
+"asking": 0.9943,
+"wants_answer": 0.9258,
+"seconds": 0.59
+},
+{
+"text": "that's that's should be very computational.",
+"bare": "that's that's should be very computational",
+"kind": "statement",
+"n": 143,
+"asking": 0.1702,
+"wants_answer": 0.0352,
+"seconds": 0.6
+},
+{
+"text": "can you hear that?",
+"bare": "can you hear that",
+"kind": "question",
+"n": 144,
+"asking": 0.5296,
+"wants_answer": 0.2729,
+"seconds": 0.5
+},
+{
+"text": "c v s is pretty good.",
+"bare": "c v s is pretty good",
+"kind": "statement",
+"n": 145,
+"asking": 0.0337,
+"wants_answer": 0.0156,
+"seconds": 0.53
+},
+{
+"text": "do we want the schemas just blump blump blump blump?",
+"bare": "do we want the schemas just blump blump blump blump",
+"kind": "rhetorical",
+"n": 146,
+"asking": 0.9451,
+"wants_answer": 0.9319,
+"seconds": 0.69
+},
+{
+"text": "when you say we have that does sunil have it now too?",
+"bare": "when you say we have that does sunil have it now too",
+"kind": "question",
+"n": 147,
+"asking": 0.9885,
+"wants_answer": 0.9241,
+"seconds": 0.66
+},
+{
+"text": "but if if uh if there isn't and it's just kind of shut down and and then also there's probably not worthwhile bringing it into a larger forum where where political issues will come in.",
+"bare": "but if if uh if there isn't and it's just kind of shut down and and then also there's probably not worthwhile bringing it into a larger forum where where political issues will come in",
+"kind": "statement",
+"n": 148,
+"asking": 0.7613,
+"wants_answer": 0.3594,
+"seconds": 1.3
+},
+{
+"text": "but i mean that doesn't really help.",
+"bare": "but i mean that doesn't really help",
+"kind": "statement",
+"n": 149,
+"asking": 0.2444,
+"wants_answer": 0.2387,
+"seconds": 0.76
+},
+{
+"text": "wasn't there some experiment you were going to try?",
+"bare": "wasn't there some experiment you were going to try",
+"kind": "question",
+"n": 150,
+"asking": 0.8237,
+"wants_answer": 0.3463,
+"seconds": 0.96
+},
+{
+"text": "in most of the bins.",
+"bare": "in most of the bins",
+"kind": "statement",
+"n": 151,
+"asking": 0.2883,
+"wants_answer": 0.1391,
+"seconds": 0.73
+},
+{
+"text": "and and when it's finished compressing would it be possible for the script to change the permissions on the file to be more strict?",
+"bare": "and and when it's finished compressing would it be possible for the script to change the permissions on the file to be more strict",
+"kind": "question",
+"n": 152,
+"asking": 0.9942,
+"wants_answer": 0.9883,
+"seconds": 0.95
+},
+{
+"text": "yeah it could be faster.",
+"bare": "yeah it could be faster",
+"kind": "statement",
+"n": 153,
+"asking": 0.0395,
+"wants_answer": 0.0424,
+"seconds": 0.52
+},
+{
+"text": "what are we doing?",
+"bare": "what are we doing",
+"kind": "question",
+"n": 154,
+"asking": 0.993,
+"wants_answer": 0.9593,
+"seconds": 0.57
+},
+{
+"text": "no why don't we talk about practical things?",
+"bare": "no why don't we talk about practical things",
+"kind": "rhetorical",
+"n": 155,
+"asking": 0.2976,
+"wants_answer": 0.7995,
+"seconds": 0.67
+},
+{
+"text": "is it a building uh that you want to go to or is it something to eat that you want to buy?",
+"bare": "is it a building uh that you want to go to or is it something to eat that you want to buy",
+"kind": "rhetorical",
+"n": 156,
+"asking": 0.9958,
+"wants_answer": 0.9897,
+"seconds": 0.96
+},
+{
+"text": "what's the dimensionality of the gaussian?",
+"bare": "what's the dimensionality of the gaussian",
+"kind": "question",
+"n": 157,
+"asking": 0.9957,
+"wants_answer": 0.9778,
+"seconds": 0.6
+},
+{
+"text": "because what does that tell us?",
+"bare": "because what does that tell us",
+"kind": "rhetorical",
+"n": 158,
+"asking": 0.9958,
+"wants_answer": 0.9778,
+"seconds": 0.66
+},
+{
+"text": "when are his prelims?",
+"bare": "when are his prelims",
+"kind": "question",
+"n": 159,
+"asking": 0.9959,
+"wants_answer": 0.9922,
+"seconds": 0.49
+},
+{
+"text": "sort of bask in in your glory.",
+"bare": "sort of bask in in your glory",
+"kind": "statement",
+"n": 160,
+"asking": 0.014,
+"wants_answer": 0.007,
+"seconds": 0.55
+},
+{
+"text": "and um how how where is the end?",
+"bare": "and um how how where is the end",
+"kind": "rhetorical",
+"n": 161,
+"asking": 0.9957,
+"wants_answer": 0.9891,
+"seconds": 0.56
+},
+{
+"text": "so you know wearing it right about here seems to be about the right way to do it.",
+"bare": "so you know wearing it right about here seems to be about the right way to do it",
+"kind": "statement",
+"n": 162,
+"asking": 0.3988,
+"wants_answer": 0.0272,
+"seconds": 0.75
+},
+{
+"text": "but this is one so this is a way to link uh the way these roles are filled out to the action.",
+"bare": "but this is one so this is a way to link uh the way these roles are filled out to the action",
+"kind": "statement",
+"n": 163,
+"asking": 0.2228,
+"wants_answer": 0.0267,
+"seconds": 0.87
+},
+{
+"text": "now do we know either from their experience or from yours that uh just having uh two parameters the the mean and variance is enough?",
+"bare": "now do we know either from their experience or from yours that uh just having uh two parameters the the mean and variance is enough",
+"kind": "question",
+"n": 164,
+"asking": 0.9883,
+"wants_answer": 0.9428,
+"seconds": 0.94
+},
+{
+"text": "so yeah why don't we do the speech nonspeech discussion?",
+"bare": "so yeah why don't we do the speech nonspeech discussion",
+"kind": "rhetorical",
+"n": 165,
+"asking": 0.0781,
+"wants_answer": 0.4818,
+"seconds": 0.66
+},
+{
+"text": "but doesn't their conclusion just sort of you could have guessed that before they even started?",
+"bare": "but doesn't their conclusion just sort of you could have guessed that before they even started",
+"kind": "question",
+"n": 166,
+"asking": 0.758,
+"wants_answer": 0.0451,
+"seconds": 0.76
+},
+{
+"text": "so would that be similar to like doing the smoothing then over time?",
+"bare": "so would that be similar to like doing the smoothing then over time",
+"kind": "question",
+"n": 167,
+"asking": 0.9967,
+"wants_answer": 0.9908,
+"seconds": 0.71
+},
+{
+"text": "i mean and maybe we could gain something by combining them.",
+"bare": "i mean and maybe we could gain something by combining them",
+"kind": "statement",
+"n": 168,
+"asking": 0.7716,
+"wants_answer": 0.3002,
+"seconds": 0.63
+},
+{
+"text": "but you said it was somewhat better say five percent better for the first two conditions and fifteen percent worse for the other one?",
+"bare": "but you said it was somewhat better say five percent better for the first two conditions and fifteen percent worse for the other one",
+"kind": "question",
+"n": 169,
+"asking": 0.8584,
+"wants_answer": 0.4561,
+"seconds": 1.19
+},
+{
+"text": "what color was this painted?",
+"bare": "what color was this painted",
+"kind": "rhetorical",
+"n": 170,
+"asking": 0.9954,
+"wants_answer": 0.9738,
+"seconds": 0.58
+},
+{
+"text": "because you you can't have uh component tolerances that are uh sixteen million one in sixteen million parts.",
+"bare": "because you you can't have uh component tolerances that are uh sixteen million one in sixteen million parts",
+"kind": "statement",
+"n": 171,
+"asking": 0.1375,
+"wants_answer": 0.0998,
+"seconds": 0.8
+},
+{
+"text": "but i'll i'll double check.",
+"bare": "but i'll i'll double check",
+"kind": "statement",
+"n": 172,
+"asking": 0.8248,
+"wants_answer": 0.5172,
+"seconds": 0.59
+},
+{
+"text": "does it exist yet?",
+"bare": "does it exist yet",
+"kind": "question",
+"n": 173,
+"asking": 0.9909,
+"wants_answer": 0.9582,
+"seconds": 0.48
+},
+{
+"text": "and so you know it's the same as source code.",
+"bare": "and so you know it's the same as source code",
+"kind": "statement",
+"n": 174,
+"asking": 0.9311,
+"wants_answer": 0.894,
+"seconds": 0.91
+},
+{
+"text": "i mean you know you you do whatever you want.",
+"bare": "i mean you know you you do whatever you want",
+"kind": "statement",
+"n": 175,
+"asking": 0.0921,
+"wants_answer": 0.0239,
+"seconds": 0.87
+},
+{
+"text": "and so uh i have a i sent out yet another this morning which i think makes six total emails that i've sent to these people.",
+"bare": "and so uh i have a i sent out yet another this morning which i think makes six total emails that i've sent to these people",
+"kind": "statement",
+"n": 176,
+"asking": 0.0179,
+"wants_answer": 0.0135,
+"seconds": 1.41
+},
+{
+"text": "you want to talk about recognition?",
+"bare": "you want to talk about recognition",
+"kind": "question",
+"n": 177,
+"asking": 0.9818,
+"wants_answer": 0.9639,
+"seconds": 0.52
+},
+{
+"text": "no no praat isn't praat's multi platform.",
+"bare": "no no praat isn't praat's multi platform",
+"kind": "statement",
+"n": 178,
+"asking": 0.528,
+"wants_answer": 0.1129,
+"seconds": 0.78
+},
+{
+"text": "has anybody heard anything different?",
+"bare": "has anybody heard anything different",
+"kind": "question",
+"n": 179,
+"asking": 0.9829,
+"wants_answer": 0.7822,
+"seconds": 0.51
+},
+{
+"text": "you mean the bigger the company the more words they use for training?",
+"bare": "you mean the bigger the company the more words they use for training",
+"kind": "question",
+"n": 180,
+"asking": 0.941,
+"wants_answer": 0.2166,
+"seconds": 0.69
+},
+{
+"text": "oh you did wear it this morning?",
+"bare": "oh you did wear it this morning",
+"kind": "question",
+"n": 181,
+"asking": 0.5916,
+"wants_answer": 0.0971,
+"seconds": 0.55
+},
+{
+"text": "why are you specifying it in x m l?",
+"bare": "why are you specifying it in x m l",
+"kind": "question",
+"n": 182,
+"asking": 0.991,
+"wants_answer": 0.9625,
+"seconds": 0.61
+},
+{
+"text": "i'm not sure i totally understand everything that's being talked about.",
+"bare": "i'm not sure i totally understand everything that's being talked about",
+"kind": "statement",
+"n": 183,
+"asking": 0.4457,
+"wants_answer": 0.1079,
+"seconds": 0.87
+},
+{
+"text": "what would be a good number of minutes?",
+"bare": "what would be a good number of minutes",
+"kind": "question",
+"n": 184,
+"asking": 0.991,
+"wants_answer": 0.8596,
+"seconds": 0.6
+},
+{
+"text": "and so i think we need to escalate to some other method of trying to contact them.",
+"bare": "and so i think we need to escalate to some other method of trying to contact them",
+"kind": "statement",
+"n": 185,
+"asking": 0.0465,
+"wants_answer": 0.05,
+"seconds": 0.8
+},
+{
+"text": "or do we make a big deal out of it that you hold it arm at arm's length so that you can see some display?",
+"bare": "or do we make a big deal out of it that you hold it arm at arm's length so that you can see some display",
+"kind": "rhetorical",
+"n": 186,
+"asking": 0.9832,
+"wants_answer": 0.9252,
+"seconds": 1.09
+},
+{
+"text": "so if if they don't know doesn't that suggest the way for them to go?",
+"bare": "so if if they don't know doesn't that suggest the way for them to go",
+"kind": "question",
+"n": 187,
+"asking": 0.8175,
+"wants_answer": 0.2364,
+"seconds": 0.87
+},
+{
+"text": "but is it better than nothing?",
+"bare": "but is it better than nothing",
+"kind": "question",
+"n": 188,
+"asking": 0.9929,
+"wants_answer": 0.9888,
+"seconds": 0.61
+},
+{
+"text": "why don't you go ahead?",
+"bare": "why don't you go ahead",
+"kind": "rhetorical",
+"n": 189,
+"asking": 0.3002,
+"wants_answer": 0.9664,
+"seconds": 0.54
+},
+{
+"text": "and we should be there pretty soon.",
+"bare": "and we should be there pretty soon",
+"kind": "statement",
+"n": 190,
+"asking": 0.0294,
+"wants_answer": 0.0112,
+"seconds": 0.54
+},
+{
+"text": "does anybody uh working on any any eurospeech submission related to this?",
+"bare": "does anybody uh working on any any eurospeech submission related to this",
+"kind": "question",
+"n": 191,
+"asking": 0.9946,
+"wants_answer": 0.8375,
+"seconds": 0.76
+},
+{
+"text": "i am only using only one.",
+"bare": "i am only using only one",
+"kind": "statement",
+"n": 192,
+"asking": 0.1189,
+"wants_answer": 0.0948,
+"seconds": 0.52
+},
+{
+"text": "what's running in the cinemas?",
+"bare": "what's running in the cinemas",
+"kind": "rhetorical",
+"n": 193,
+"asking": 0.9831,
+"wants_answer": 0.9161,
+"seconds": 0.54
+},
+{
+"text": "which is completely gross.",
+"bare": "which is completely gross",
+"kind": "statement",
+"n": 194,
+"asking": 0.0414,
+"wants_answer": 0.0893,
+"seconds": 0.49
+},
+{
+"text": "i don't know if this answers your question.",
+"bare": "i don't know if this answers your question",
+"kind": "statement",
+"n": 195,
+"asking": 0.5901,
+"wants_answer": 0.2869,
+"seconds": 0.82
+},
+{
+"text": "so basically you'd have a decision tree query go there?",
+"bare": "so basically you'd have a decision tree query go there",
+"kind": "question",
+"n": 196,
+"asking": 0.8544,
+"wants_answer": 0.5024,
+"seconds": 0.75
+},
+{
+"text": "so why does that smooth things out?",
+"bare": "so why does that smooth things out",
+"kind": "question",
+"n": 197,
+"asking": 0.9952,
+"wants_answer": 0.966,
+"seconds": 0.55
+},
+{
+"text": "so we switch off with this?",
+"bare": "so we switch off with this",
+"kind": "question",
+"n": 198,
+"asking": 0.0149,
+"wants_answer": 0.0153,
+"seconds": 0.53
+},
+{
+"text": "or is it um someone completing someone else's thought.",
+"bare": "or is it um someone completing someone else's thought",
+"kind": "statement",
+"n": 199,
+"asking": 0.2974,
+"wants_answer": 0.0615,
+"seconds": 0.79
+},
+{
+"text": "so are we worrying about that or not for now?",
+"bare": "so are we worrying about that or not for now",
+"kind": "question",
+"n": 200,
+"asking": 0.9964,
+"wants_answer": 0.9936,
+"seconds": 0.64
+},
+{
+"text": "i mean so so we could use like x waves instead of transcriber.",
+"bare": "i mean so so we could use like x waves instead of transcriber",
+"kind": "statement",
+"n": 201,
+"asking": 0.1419,
+"wants_answer": 0.6067,
+"seconds": 0.71
+},
+{
+"text": "how should that be done?",
+"bare": "how should that be done",
+"kind": "question",
+"n": 202,
+"asking": 0.9965,
+"wants_answer": 0.9931,
+"seconds": 0.66
+},
+{
+"text": "if everything is five percent.",
+"bare": "if everything is five percent",
+"kind": "statement",
+"n": 203,
+"asking": 0.9392,
+"wants_answer": 0.4799,
+"seconds": 0.54
+},
+{
+"text": "do we have any money at all that we can go out and spend on things like cabinets or a hard drive or things like that?",
+"bare": "do we have any money at all that we can go out and spend on things like cabinets or a hard drive or things like that",
+"kind": "question",
+"n": 204,
+"asking": 0.9942,
+"wants_answer": 0.9821,
+"seconds": 1.09
+},
+{
+"text": "then what have we done so far?",
+"bare": "then what have we done so far",
+"kind": "rhetorical",
+"n": 205,
+"asking": 0.9942,
+"wants_answer": 0.9704,
+"seconds": 0.67
+},
+{
+"text": "and um he sits in as a interested participant and helper.",
+"bare": "and um he sits in as a interested participant and helper",
+"kind": "statement",
+"n": 206,
+"asking": 0.0745,
+"wants_answer": 0.0146,
+"seconds": 0.64
+},
+{
+"text": "it's it's using information you wouldn't normally have.",
+"bare": "it's it's using information you wouldn't normally have",
+"kind": "statement",
+"n": 207,
+"asking": 0.1455,
+"wants_answer": 0.0373,
+"seconds": 0.95
+},
+{
+"text": "well if they if they record a meeting and they create a key file and they find an error in their key file they shouldn't have to tell us about that.",
+"bare": "well if they if they record a meeting and they create a key file and they find an error in their key file they shouldn't have to tell us about that",
+"kind": "statement",
+"n": 208,
+"asking": 0.6622,
+"wants_answer": 0.3075,
+"seconds": 1.59
+},
+{
+"text": "and there really was then if it didn't show up in a mixed signal to verify then it might be overlooked.",
+"bare": "and there really was then if it didn't show up in a mixed signal to verify then it might be overlooked",
+"kind": "statement",
+"n": 209,
+"asking": 0.0979,
+"wants_answer": 0.0324,
+"seconds": 1.28
+},
+{
+"text": "what if you used a smaller window for the delta?",
+"bare": "what if you used a smaller window for the delta",
+"kind": "question",
+"n": 210,
+"asking": 0.9935,
+"wants_answer": 0.9674,
+"seconds": 0.92
+},
+{
+"text": "so so one question is are there good places in the files where we can really do that?",
+"bare": "so so one question is are there good places in the files where we can really do that",
+"kind": "rhetorical",
+"n": 211,
+"asking": 0.9965,
+"wants_answer": 0.9952,
+"seconds": 1.12
+},
+{
+"text": "we just have the the overlaps encoded in a simple bin.",
+"bare": "we just have the the overlaps encoded in a simple bin",
+"kind": "statement",
+"n": 212,
+"asking": 0.0257,
+"wants_answer": 0.0295,
+"seconds": 0.91
+},
+{
+"text": "when you point at the screen is it your shadow that i'm supposed to look at?",
+"bare": "when you point at the screen is it your shadow that i'm supposed to look at",
+"kind": "question",
+"n": 213,
+"asking": 0.9867,
+"wants_answer": 0.9404,
+"seconds": 0.86
+},
+{
+"text": "what was the um the paper by um lori lamel that you mentioned?",
+"bare": "what was the um the paper by um lori lamel that you mentioned",
+"kind": "question",
+"n": 214,
+"asking": 0.9961,
+"wants_answer": 0.9453,
+"seconds": 0.83
+},
+{
+"text": "is there a bakery around here?",
+"bare": "is there a bakery around here",
+"kind": "question",
+"n": 215,
+"asking": 0.9956,
+"wants_answer": 0.9844,
+"seconds": 0.71
+},
+{
+"text": "the you can observe that all the time.",
+"bare": "the you can observe that all the time",
+"kind": "statement",
+"n": 216,
+"asking": 0.1189,
+"wants_answer": 0.0275,
+"seconds": 0.77
+},
+{
+"text": "and was that three beeps?",
+"bare": "and was that three beeps",
+"kind": "rhetorical",
+"n": 217,
+"asking": 0.9948,
+"wants_answer": 0.8003,
+"seconds": 0.68
+},
+{
+"text": "is this for a voiced segment?",
+"bare": "is this for a voiced segment",
+"kind": "question",
+"n": 218,
+"asking": 0.1806,
+"wants_answer": 0.4852,
+"seconds": 0.71
+},
+{
+"text": "and then just close enough so that you get good volume.",
+"bare": "and then just close enough so that you get good volume",
+"kind": "statement",
+"n": 219,
+"asking": 0.5098,
+"wants_answer": 0.0372,
+"seconds": 0.86
+},
+{
+"text": "uh amsterdam i think.",
+"bare": "uh amsterdam i think",
+"kind": "statement",
+"n": 220,
+"asking": 0.1058,
+"wants_answer": 0.023,
+"seconds": 0.66
+},
+{
+"text": "i mean we uh we were getting ready to do the tandem uh stuff for the hub five system.",
+"bare": "i mean we uh we were getting ready to do the tandem uh stuff for the hub five system",
+"kind": "statement",
+"n": 221,
+"asking": 0.0196,
+"wants_answer": 0.0316,
+"seconds": 1.1
+},
+{
+"text": "not necessarily is it?",
+"bare": "not necessarily is it",
+"kind": "question",
+"n": 222,
+"asking": 0.7756,
+"wants_answer": 0.3654,
+"seconds": 0.5
+},
+{
+"text": "some people wanted to use hundreds of parameters.",
+"bare": "some people wanted to use hundreds of parameters",
+"kind": "statement",
+"n": 223,
+"asking": 0.1118,
+"wants_answer": 0.2046,
+"seconds": 0.63
+},
+{
+"text": "and intentions will be rid?",
+"bare": "and intentions will be rid",
+"kind": "question",
+"n": 224,
+"asking": 0.0319,
+"wants_answer": 0.0418,
+"seconds": 0.7
+},
+{
+"text": "and then just broadened it a bit instead of just using silence as putative change point also.",
+"bare": "and then just broadened it a bit instead of just using silence as putative change point also",
+"kind": "statement",
+"n": 225,
+"asking": 0.0404,
+"wants_answer": 0.0286,
+"seconds": 0.96
+},
+{
+"text": "so that would be even that wouldn't change this number down here to sixty two?",
+"bare": "so that would be even that wouldn't change this number down here to sixty two",
+"kind": "question",
+"n": 226,
+"asking": 0.7723,
+"wants_answer": 0.2327,
+"seconds": 0.74
+},
+{
+"text": "especially the batteried meter popping up.",
+"bare": "especially the batteried meter popping up",
+"kind": "statement",
+"n": 227,
+"asking": 0.3417,
+"wants_answer": 0.1379,
+"seconds": 0.72
+},
+{
+"text": "and then we have forced uh motion.",
+"bare": "and then we have forced uh motion",
+"kind": "statement",
+"n": 228,
+"asking": 0.0371,
+"wants_answer": 0.0529,
+"seconds": 0.73
+},
+{
+"text": "there isn't any k.l.t. or anything?",
+"bare": "there isn't any k l t or anything",
+"kind": "question",
+"n": 229,
+"asking": 0.6481,
+"wants_answer": 0.1889,
+"seconds": 0.6
+},
+{
+"text": "new new set up.",
+"bare": "new new set up",
+"kind": "statement",
+"n": 230,
+"asking": 0.1566,
+"wants_answer": 0.2131,
+"seconds": 0.48
+},
+{
+"text": "do we have anything to talk about or should we just read digits and go?",
+"bare": "do we have anything to talk about or should we just read digits and go",
+"kind": "question",
+"n": 231,
+"asking": 0.9838,
+"wants_answer": 0.7836,
+"seconds": 0.7
+},
+{
+"text": "this is the uh what the action planner uses?",
+"bare": "this is the uh what the action planner uses",
+"kind": "question",
+"n": 232,
+"asking": 0.2098,
+"wants_answer": 0.016,
+"seconds": 0.58
+},
+{
+"text": "but you might hurt yourself more by having misrecognitions due to background speech or uh noise or whatever.",
+"bare": "but you might hurt yourself more by having misrecognitions due to background speech or uh noise or whatever",
+"kind": "statement",
+"n": 233,
+"asking": 0.2844,
+"wants_answer": 0.1566,
+"seconds": 0.82
+},
+{
+"text": "yeah something like that.",
+"bare": "yeah something like that",
+"kind": "statement",
+"n": 234,
+"asking": 0.2248,
+"wants_answer": 0.039,
+"seconds": 0.65
+},
+{
+"text": "you go to a smooth representation because this typically generalizes better.",
+"bare": "you go to a smooth representation because this typically generalizes better",
+"kind": "statement",
+"n": 235,
+"asking": 0.7469,
+"wants_answer": 0.0383,
+"seconds": 0.93
+},
+{
+"text": "what was it using before?",
+"bare": "what was it using before",
+"kind": "question",
+"n": 236,
+"asking": 0.9781,
+"wants_answer": 0.9325,
+"seconds": 0.72
+},
+{
+"text": "so you're saying add the macrophone data to the training of the neural net ? the tandem net?",
+"bare": "so you're saying add the macrophone data to the training of the neural net the tandem net",
+"kind": "question",
+"n": 237,
+"asking": 0.9402,
+"wants_answer": 0.837,
+"seconds": 1.01
+},
+{
+"text": "we're talking about we're talking about that demo.",
+"bare": "we're talking about we're talking about that demo",
+"kind": "statement",
+"n": 238,
+"asking": 0.0365,
+"wants_answer": 0.011,
+"seconds": 0.74
+},
+{
+"text": "uh this is the gaussian.",
+"bare": "uh this is the gaussian",
+"kind": "statement",
+"n": 239,
+"asking": 0.2683,
+"wants_answer": 0.0246,
+"seconds": 0.62
+},
+{
+"text": "so this is something that you know may also be a as a result of your work.",
+"bare": "so this is something that you know may also be a as a result of your work",
+"kind": "statement",
+"n": 240,
+"asking": 0.5244,
+"wants_answer": 0.1811,
+"seconds": 0.74
+},
+{
+"text": "what's the relation between that limit and the um forty eight uh forty eight hundred bits per second?",
+"bare": "what's the relation between that limit and the um forty eight uh forty eight hundred bits per second",
+"kind": "question",
+"n": 241,
+"asking": 0.9957,
+"wants_answer": 0.9804,
+"seconds": 0.8
+},
+{
+"text": "when do you leave?",
+"bare": "when do you leave",
+"kind": "question",
+"n": 242,
+"asking": 0.975,
+"wants_answer": 0.95,
+"seconds": 0.5
+},
+{
+"text": "oh i thought that was definitely treated as an example of construal.",
+"bare": "oh i thought that was definitely treated as an example of construal",
+"kind": "statement",
+"n": 243,
+"asking": 0.1463,
+"wants_answer": 0.0266,
+"seconds": 0.9
+},
+{
+"text": "what do you think?",
+"bare": "what do you think",
+"kind": "question",
+"n": 244,
+"asking": 0.9964,
+"wants_answer": 0.9563,
+"seconds": 0.48
+},
+{
+"text": "i sent you know that one?",
+"bare": "i sent you know that one",
+"kind": "question",
+"n": 245,
+"asking": 0.0481,
+"wants_answer": 0.0429,
+"seconds": 0.53
+},
+{
+"text": "so if you run uh your recognizer with all probabilities equal what do you get out?",
+"bare": "so if you run uh your recognizer with all probabilities equal what do you get out",
+"kind": "question",
+"n": 246,
+"asking": 0.9967,
+"wants_answer": 0.9907,
+"seconds": 0.74
+},
+{
+"text": "is that all right?",
+"bare": "is that all right",
+"kind": "question",
+"n": 247,
+"asking": 0.9953,
+"wants_answer": 0.971,
+"seconds": 0.49
+},
+{
+"text": "it's just formatting the right kind of uh x m l?",
+"bare": "it's just formatting the right kind of uh x m l",
+"kind": "question",
+"n": 248,
+"asking": 0.2671,
+"wants_answer": 0.0307,
+"seconds": 0.66
+},
+{
+"text": "what what was on his queue for recognition experiments?",
+"bare": "what what was on his queue for recognition experiments",
+"kind": "question",
+"n": 249,
+"asking": 0.996,
+"wants_answer": 0.97,
+"seconds": 0.59
+},
+{
+"text": "i i i wasn't there.",
+"bare": "i i i wasn't there",
+"kind": "statement",
+"n": 250,
+"asking": 0.1908,
+"wants_answer": 0.0373,
+"seconds": 0.55
+},
+{
+"text": "how about you sunil?",
+"bare": "how about you sunil",
+"kind": "question",
+"n": 251,
+"asking": 0.9888,
+"wants_answer": 0.9675,
+"seconds": 0.51
+},
+{
+"text": "so why not use r c s at that point just at that stage?",
+"bare": "so why not use r c s at that point just at that stage",
+"kind": "rhetorical",
+"n": 252,
+"asking": 0.9841,
+"wants_answer": 0.9501,
+"seconds": 0.71
+},
+{
+"text": "so have you heard back from brian about that?",
+"bare": "so have you heard back from brian about that",
+"kind": "question",
+"n": 253,
+"asking": 0.9968,
+"wants_answer": 0.9941,
+"seconds": 0.62
+},
+{
+"text": "so so we get this whole list of of um things.",
+"bare": "so so we get this whole list of of um things",
+"kind": "statement",
+"n": 254,
+"asking": 0.2965,
+"wants_answer": 0.054,
+"seconds": 0.62
+},
+{
+"text": "it is for prototyping and user interface.",
+"bare": "it is for prototyping and user interface",
+"kind": "statement",
+"n": 255,
+"asking": 0.3274,
+"wants_answer": 0.0324,
+"seconds": 0.54
+},
+{
+"text": "so what's the this is what you made fey?",
+"bare": "so what's the this is what you made fey",
+"kind": "question",
+"n": 256,
+"asking": 0.9945,
+"wants_answer": 0.986,
+"seconds": 0.65
+},
+{
+"text": "can't you use different different levels of activation?",
+"bare": "can't you use different different levels of activation",
+"kind": "question",
+"n": 257,
+"asking": 0.9823,
+"wants_answer": 0.9812,
+"seconds": 0.6
+},
+{
+"text": "uh but it was a different kind of grounds.",
+"bare": "uh but it was a different kind of grounds",
+"kind": "statement",
+"n": 258,
+"asking": 0.1384,
+"wants_answer": 0.0814,
+"seconds": 0.58
+},
+{
+"text": "so that's why i was curious.",
+"bare": "so that's why i was curious",
+"kind": "statement",
+"n": 259,
+"asking": 0.9792,
+"wants_answer": 0.8205,
+"seconds": 0.56
+},
+{
+"text": "yeah even for a well matched case it's sixty percent error rate reduction.",
+"bare": "yeah even for a well matched case it's sixty percent error rate reduction",
+"kind": "statement",
+"n": 260,
+"asking": 0.1452,
+"wants_answer": 0.0366,
+"seconds": 0.7
+},
+{
+"text": "the number of cepstral coefficients is what?",
+"bare": "the number of cepstral coefficients is what",
+"kind": "question",
+"n": 261,
+"asking": 0.996,
+"wants_answer": 0.9886,
+"seconds": 0.57
+},
+{
+"text": "and um they're engaged in in various activities some of which you will hear about today.",
+"bare": "and um they're engaged in in various activities some of which you will hear about today",
+"kind": "statement",
+"n": 262,
+"asking": 0.0251,
+"wants_answer": 0.0147,
+"seconds": 0.75
+},
+{
+"text": "it could be some other user that we all can s u x to.",
+"bare": "it could be some other user that we all can s u x to",
+"kind": "statement",
+"n": 263,
+"asking": 0.9396,
+"wants_answer": 0.2796,
+"seconds": 0.82
+},
+{
+"text": "but how many constructions do could we possibly have nodes for?",
+"bare": "but how many constructions do could we possibly have nodes for",
+"kind": "question",
+"n": 264,
+"asking": 0.9967,
+"wants_answer": 0.9953,
+"seconds": 0.82
+},
+{
+"text": "robert likes to be abstract.",
+"bare": "robert likes to be abstract",
+"kind": "statement",
+"n": 265,
+"asking": 0.2031,
+"wants_answer": 0.0517,
+"seconds": 0.5
+},
+{
+"text": "insertion substitutions stay the same?",
+"bare": "insertion substitutions stay the same",
+"kind": "question",
+"n": 266,
+"asking": 0.3821,
+"wants_answer": 0.0222,
+"seconds": 0.5
+},
+{
+"text": "so what would we do for training?",
+"bare": "so what would we do for training",
+"kind": "question",
+"n": 267,
+"asking": 0.9966,
+"wants_answer": 0.9938,
+"seconds": 0.54
+},
+{
+"text": "yeah one of the things i was thinking with transcript is that if we take the near field and we do an initial recognition pass is it easier for a transcriber to correct a transcript if the near field mike does a reasonably good job?",
+"bare": "yeah one of the things i was thinking with transcript is that if we take the near field and we do an initial recognition pass is it easier for a transcriber to correct a transcript if the near field mike does a reasonably good job",
+"kind": "rhetorical",
+"n": 268,
+"asking": 0.8425,
+"wants_answer": 0.0808,
+"seconds": 1.43
+},
+{
+"text": "do feel that we have done our chores for this week?",
+"bare": "do feel that we have done our chores for this week",
+"kind": "question",
+"n": 269,
+"asking": 0.1705,
+"wants_answer": 0.0201,
+"seconds": 0.62
+},
+{
+"text": "do you mean within the source path goal actions?",
+"bare": "do you mean within the source path goal actions",
+"kind": "question",
+"n": 270,
+"asking": 0.9967,
+"wants_answer": 0.9933,
+"seconds": 0.59
+},
+{
+"text": "uh they didn't report it if they did.",
+"bare": "uh they didn't report it if they did",
+"kind": "statement",
+"n": 271,
+"asking": 0.6796,
+"wants_answer": 0.2175,
+"seconds": 0.6
+},
+{
+"text": "and what are some types of that?",
+"bare": "and what are some types of that",
+"kind": "question",
+"n": 272,
+"asking": 0.9956,
+"wants_answer": 0.9861,
+"seconds": 0.55
+},
+{
+"text": "increasingly high higher frequencies.",
+"bare": "increasingly high higher frequencies",
+"kind": "statement",
+"n": 273,
+"asking": 0.2024,
+"wants_answer": 0.1514,
+"seconds": 0.48
+},
+{
+"text": "are we going to do one at a time or should we read them all at once again?",
+"bare": "are we going to do one at a time or should we read them all at once again",
+"kind": "question",
+"n": 274,
+"asking": 0.9949,
+"wants_answer": 0.9693,
+"seconds": 0.81
+},
+{
+"text": "um yeah i don't think i mailed anybody.",
+"bare": "um yeah i don't think i mailed anybody",
+"kind": "statement",
+"n": 275,
+"asking": 0.404,
+"wants_answer": 0.1495,
+"seconds": 0.6
+},
+{
+"text": "so they have the trajectory are very very similar.",
+"bare": "so they have the trajectory are very very similar",
+"kind": "statement",
+"n": 276,
+"asking": 0.1931,
+"wants_answer": 0.0476,
+"seconds": 0.57
+},
+{
+"text": "killing reasoning what's the difference?",
+"bare": "killing reasoning what's the difference",
+"kind": "rhetorical",
+"n": 277,
+"asking": 0.9952,
+"wants_answer": 0.9816,
+"seconds": 0.54
+},
+{
+"text": "does it look like something that you you hold like this?",
+"bare": "does it look like something that you you hold like this",
+"kind": "rhetorical",
+"n": 278,
+"asking": 0.9907,
+"wants_answer": 0.867,
+"seconds": 0.63
+},
+{
+"text": "in other words if the transcripts aren't sort of good enough that the aligner constraints are good enough to sort of show you where the errors are then it wouldn't work.",
+"bare": "in other words if the transcripts aren't sort of good enough that the aligner constraints are good enough to sort of show you where the errors are then it wouldn't work",
+"kind": "statement",
+"n": 279,
+"asking": 0.1422,
+"wants_answer": 0.038,
+"seconds": 1.14
+},
+{
+"text": "and then we can do it like that.",
+"bare": "and then we can do it like that",
+"kind": "statement",
+"n": 280,
+"asking": 0.041,
+"wants_answer": 0.0215,
+"seconds": 0.57
+},
+{
+"text": "so where are we?",
+"bare": "so where are we",
+"kind": "question",
+"n": 281,
+"asking": 0.9966,
+"wants_answer": 0.986,
+"seconds": 0.48
+},
+{
+"text": "i mean make it a hundred or so?",
+"bare": "i mean make it a hundred or so",
+"kind": "question",
+"n": 282,
+"asking": 0.1249,
+"wants_answer": 0.0886,
+"seconds": 0.6
+},
+{
+"text": "have uh folks from nist been in contact with you?",
+"bare": "have uh folks from nist been in contact with you",
+"kind": "question",
+"n": 283,
+"asking": 0.9846,
+"wants_answer": 0.9541,
+"seconds": 0.93
+},
+{
+"text": "well some voiced sound can have also like a noisy part on high frequencies.",
+"bare": "well some voiced sound can have also like a noisy part on high frequencies",
+"kind": "statement",
+"n": 284,
+"asking": 0.1717,
+"wants_answer": 0.0275,
+"seconds": 0.87
+},
+{
+"text": "what is what do you mean by pathological?",
+"bare": "what is what do you mean by pathological",
+"kind": "question",
+"n": 285,
+"asking": 0.9967,
+"wants_answer": 0.9952,
+"seconds": 0.61
+},
+{
+"text": "when you say the whole group you mean the four of us and keith?",
+"bare": "when you say the whole group you mean the four of us and keith",
+"kind": "question",
+"n": 286,
+"asking": 0.92,
+"wants_answer": 0.2505,
+"seconds": 0.68
+},
+{
+"text": "and then the question is what is what does it look like?",
+"bare": "and then the question is what is what does it look like",
+"kind": "rhetorical",
+"n": 287,
+"asking": 0.9943,
+"wants_answer": 0.9784,
+"seconds": 0.65
+},
+{
+"text": "because yeah sunil told me that he was trying already to put some kind of uh filtering in the france telecom.",
+"bare": "because yeah sunil told me that he was trying already to put some kind of uh filtering in the france telecom",
+"kind": "statement",
+"n": 288,
+"asking": 0.0237,
+"wants_answer": 0.0172,
+"seconds": 0.85
+},
+{
+"text": "or do they do you want it to go through you?",
+"bare": "or do they do you want it to go through you",
+"kind": "rhetorical",
+"n": 289,
+"asking": 0.9936,
+"wants_answer": 0.9858,
+"seconds": 0.89
+},
+{
+"text": "which might be you know it it might be a concern how many parameters are use used and so forth.",
+"bare": "which might be you know it it might be a concern how many parameters are use used and so forth",
+"kind": "statement",
+"n": 290,
+"asking": 0.849,
+"wants_answer": 0.7625,
+"seconds": 0.91
+},
+{
+"text": "but in principle wouldn't it be better to feed it in?",
+"bare": "but in principle wouldn't it be better to feed it in",
+"kind": "question",
+"n": 291,
+"asking": 0.9338,
+"wants_answer": 0.3831,
+"seconds": 0.65
+},
+{
+"text": "and i really find it a pain in the neck to delete things.",
+"bare": "and i really find it a pain in the neck to delete things",
+"kind": "statement",
+"n": 292,
+"asking": 0.0532,
+"wants_answer": 0.1277,
+"seconds": 0.83
+},
+{
+"text": "but they use every all use a different one.",
+"bare": "but they use every all use a different one",
+"kind": "statement",
+"n": 293,
+"asking": 0.5015,
+"wants_answer": 0.1477,
+"seconds": 0.77
+},
+{
+"text": "was this alleyway open?",
+"bare": "was this alleyway open",
+"kind": "rhetorical",
+"n": 294,
+"asking": 0.9679,
+"wants_answer": 0.8814,
+"seconds": 0.69
+},
+{
+"text": "at the level of f f t bins?",
+"bare": "at the level of f f t bins",
+"kind": "question",
+"n": 295,
+"asking": 0.2723,
+"wants_answer": 0.0619,
+"seconds": 0.7
+},
+{
+"text": "do they mean omnidirectional?",
+"bare": "do they mean omnidirectional",
+"kind": "question",
+"n": 296,
+"asking": 0.9965,
+"wants_answer": 0.9891,
+"seconds": 0.49
+},
+{
+"text": "i'll just do it.",
+"bare": "i'll just do it",
+"kind": "statement",
+"n": 297,
+"asking": 0.0152,
+"wants_answer": 0.0101,
+"seconds": 0.66
+},
+{
+"text": "when when did we grab the transcripts?",
+"bare": "when when did we grab the transcripts",
+"kind": "question",
+"n": 298,
+"asking": 0.9524,
+"wants_answer": 0.725,
+"seconds": 0.75
+},
+{
+"text": "is he going to come here?",
+"bare": "is he going to come here",
+"kind": "question",
+"n": 299,
+"asking": 0.9937,
+"wants_answer": 0.9658,
+"seconds": 0.53
+},
+{
+"text": "um but the software seemed to compile fine and everything.",
+"bare": "um but the software seemed to compile fine and everything",
+"kind": "statement",
+"n": 300,
+"asking": 0.804,
+"wants_answer": 0.0433,
+"seconds": 0.83
+},
+{
+"text": "what actually is happening there today?",
+"bare": "what actually is happening there today",
+"kind": "rhetorical",
+"n": 301,
+"asking": 0.9005,
+"wants_answer": 0.6647,
+"seconds": 0.62
+},
+{
+"text": "but the it's cheating relative to what we call a system where we can completely control this black box.",
+"bare": "but the it's cheating relative to what we call a system where we can completely control this black box",
+"kind": "statement",
+"n": 302,
+"asking": 0.1364,
+"wants_answer": 0.0734,
+"seconds": 0.82
+},
+{
+"text": "but what are the values of the go there discourse?",
+"bare": "but what are the values of the go there discourse",
+"kind": "question",
+"n": 303,
+"asking": 0.9966,
+"wants_answer": 0.9936,
+"seconds": 0.6
+},
+{
+"text": "what kind of uh front end processing did you do?",
+"bare": "what kind of uh front end processing did you do",
+"kind": "question",
+"n": 304,
+"asking": 0.9965,
+"wants_answer": 0.9657,
+"seconds": 0.67
+},
+{
+"text": "have you have you started on that?",
+"bare": "have you have you started on that",
+"kind": "question",
+"n": 305,
+"asking": 0.9917,
+"wants_answer": 0.9481,
+"seconds": 0.69
+},
+{
+"text": "one suggestion i have is that um i think this maybe we should just read some more you made more of these.",
+"bare": "one suggestion i have is that um i think this maybe we should just read some more you made more of these",
+"kind": "statement",
+"n": 306,
+"asking": 0.015,
+"wants_answer": 0.0093,
+"seconds": 0.84
+},
+{
+"text": "well i like the idea that adam had of of um maybe generating minutes based on some of these things that we have.",
+"bare": "well i like the idea that adam had of of um maybe generating minutes based on some of these things that we have",
+"kind": "statement",
+"n": 307,
+"asking": 0.0869,
+"wants_answer": 0.0362,
+"seconds": 0.91
+},
+{
+"text": "right now it's a weighting on on improvement.",
+"bare": "right now it's a weighting on on improvement",
+"kind": "statement",
+"n": 308,
+"asking": 0.0969,
+"wants_answer": 0.0542,
+"seconds": 0.64
+},
+{
+"text": "yeah so it's actually forty numbers that you're getting.",
+"bare": "yeah so it's actually forty numbers that you're getting",
+"kind": "statement",
+"n": 309,
+"asking": 0.1281,
+"wants_answer": 0.075,
+"seconds": 0.65
+},
+{
+"text": "so i guess the question is when you actually fill one of these out it'll be under action schema?",
+"bare": "so i guess the question is when you actually fill one of these out it'll be under action schema",
+"kind": "question",
+"n": 310,
+"asking": 0.996,
+"wants_answer": 0.9893,
+"seconds": 1.1
+},
+{
+"text": "would would it be",
+"bare": "would would it be",
+"kind": "rhetorical",
+"n": 311,
+"asking": 0.9947,
+"wants_answer": 0.9734,
+"seconds": 0.68
+},
+{
+"text": "you just can't listen.",
+"bare": "you just can't listen",
+"kind": "statement",
+"n": 312,
+"asking": 0.0189,
+"wants_answer": 0.0609,
+"seconds": 0.54
+},
+{
+"text": "isn't that i mean that's what",
+"bare": "isn't that i mean that's what",
+"kind": "rhetorical",
+"n": 313,
+"asking": 0.983,
+"wants_answer": 0.8494,
+"seconds": 0.76
+},
+{
+"text": "did you just did you just stick the the the the microphone actually in the tea?",
+"bare": "did you just did you just stick the the the the microphone actually in the tea",
+"kind": "question",
+"n": 314,
+"asking": 0.9889,
+"wants_answer": 0.873,
+"seconds": 0.94
+},
+{
+"text": "what what is why do you need the um the forced alignment for the h l t i mean for the eurospeech paper?",
+"bare": "what what is why do you need the um the forced alignment for the h l t i mean for the eurospeech paper",
+"kind": "question",
+"n": 315,
+"asking": 0.9963,
+"wants_answer": 0.9929,
+"seconds": 1.15
+},
+{
+"text": "and and ten another ten milliseconds you said for the frame?",
+"bare": "and and ten another ten milliseconds you said for the frame",
+"kind": "question",
+"n": 316,
+"asking": 0.3016,
+"wants_answer": 0.0576,
+"seconds": 0.76
+},
+{
+"text": "there's a k.l.t. after the neural network as as before.",
+"bare": "there's a k l t after the neural network as as before",
+"kind": "statement",
+"n": 317,
+"asking": 0.6351,
+"wants_answer": 0.0504,
+"seconds": 1.16
+},
+{
+"text": "two hundred million dollars.",
+"bare": "two hundred million dollars",
+"kind": "statement",
+"n": 318,
+"asking": 0.3671,
+"wants_answer": 0.0538,
+"seconds": 0.67
+},
+{
+"text": "but well we should get to a a nice kind of working state of our set up as quickly as possible.",
+"bare": "but well we should get to a a nice kind of working state of our set up as quickly as possible",
+"kind": "statement",
+"n": 319,
+"asking": 0.1321,
+"wants_answer": 0.0723,
+"seconds": 1.09
+},
+{
+"text": "and is there a line moving across the waveform as it goes?",
+"bare": "and is there a line moving across the waveform as it goes",
+"kind": "question",
+"n": 320,
+"asking": 0.9942,
+"wants_answer": 0.2051,
+"seconds": 0.71
+},
+{
+"text": "or as some physical object.",
+"bare": "or as some physical object",
+"kind": "statement",
+"n": 321,
+"asking": 0.1399,
+"wants_answer": 0.1036,
+"seconds": 0.63
+},
+{
+"text": "does it still have the median filter stuff?",
+"bare": "does it still have the median filter stuff",
+"kind": "question",
+"n": 322,
+"asking": 0.9961,
+"wants_answer": 0.9642,
+"seconds": 0.61
+},
+{
+"text": "do we have one of these",
+"bare": "do we have one of these",
+"kind": "rhetorical",
+"n": 323,
+"asking": 0.9936,
+"wants_answer": 0.9609,
+"seconds": 0.65
+},
+{
+"text": "which you know isn't relevant to the scoring of the speech recognition output.",
+"bare": "which you know isn't relevant to the scoring of the speech recognition output",
+"kind": "statement",
+"n": 324,
+"asking": 0.0779,
+"wants_answer": 0.0109,
+"seconds": 0.98
+},
+{
+"text": "so a like the h l t paper?",
+"bare": "so a like the h l t paper",
+"kind": "question",
+"n": 325,
+"asking": 0.0417,
+"wants_answer": 0.0379,
+"seconds": 0.68
+},
+{
+"text": "liz you want to talk about recognition?",
+"bare": "liz you want to talk about recognition",
+"kind": "question",
+"n": 326,
+"asking": 0.9448,
+"wants_answer": 0.9306,
+"seconds": 0.66
+},
+{
+"text": "what's uh what's there?",
+"bare": "what's uh what's there",
+"kind": "question",
+"n": 327,
+"asking": 0.9956,
+"wants_answer": 0.9746,
+"seconds": 0.57
+},
+{
+"text": "they might go down to fifty seven.",
+"bare": "they might go down to fifty seven",
+"kind": "statement",
+"n": 328,
+"asking": 0.8368,
+"wants_answer": 0.2039,
+"seconds": 0.55
+},
+{
+"text": "i wanted to ask one other question which is a different matter.",
+"bare": "i wanted to ask one other question which is a different matter",
+"kind": "statement",
+"n": 329,
+"asking": 0.8307,
+"wants_answer": 0.6506,
+"seconds": 0.81
+},
+{
+"text": "or is it someone introducing a new thought.",
+"bare": "or is it someone introducing a new thought",
+"kind": "statement",
+"n": 330,
+"asking": 0.2354,
+"wants_answer": 0.068,
+"seconds": 0.68
+},
+{
+"text": "if you say these data are available.",
+"bare": "if you say these data are available",
+"kind": "statement",
+"n": 331,
+"asking": 0.6293,
+"wants_answer": 0.344,
+"seconds": 0.54
+},
+{
+"text": "but totally ignore some other nodes also.",
+"bare": "but totally ignore some other nodes also",
+"kind": "statement",
+"n": 332,
+"asking": 0.0196,
+"wants_answer": 0.0265,
+"seconds": 0.54
+},
+{
+"text": "okay what did he say?",
+"bare": "okay what did he say",
+"kind": "statement",
+"n": 333,
+"asking": 0.9965,
+"wants_answer": 0.9848,
+"seconds": 0.52
+},
+{
+"text": "because what if the uh what if one set of changes one person was making was with reference to some typographical convention?",
+"bare": "because what if the uh what if one set of changes one person was making was with reference to some typographical convention",
+"kind": "rhetorical",
+"n": 334,
+"asking": 0.9201,
+"wants_answer": 0.6463,
+"seconds": 0.89
+},
+{
+"text": "what are some types of action schemas?",
+"bare": "what are some types of action schemas",
+"kind": "rhetorical",
+"n": 335,
+"asking": 0.9967,
+"wants_answer": 0.9865,
+"seconds": 0.78
+},
+{
+"text": "that would be good.",
+"bare": "that would be good",
+"kind": "statement",
+"n": 336,
+"asking": 0.4042,
+"wants_answer": 0.4186,
+"seconds": 0.68
+},
+{
+"text": "this is what what do you uh what's in the paper there?",
+"bare": "this is what what do you uh what's in the paper there",
+"kind": "question",
+"n": 337,
+"asking": 0.9967,
+"wants_answer": 0.9917,
+"seconds": 0.86
+},
+{
+"text": "um but if it has if it's supposed to be categorized in category x then the corresponding schema x will be among the structures that that follow.",
+"bare": "um but if it has if it's supposed to be categorized in category x then the corresponding schema x will be among the structures that that follow",
+"kind": "statement",
+"n": 338,
+"asking": 0.6071,
+"wants_answer": 0.096,
+"seconds": 1.27
+},
+{
+"text": "this is the left side of the dummy p d a and this would be the right side.",
+"bare": "this is the left side of the dummy p d a and this would be the right side",
+"kind": "statement",
+"n": 339,
+"asking": 0.6734,
+"wants_answer": 0.0536,
+"seconds": 0.77
+},
+{
+"text": "what sorts of features are you looking at?",
+"bare": "what sorts of features are you looking at",
+"kind": "question",
+"n": 340,
+"asking": 0.9959,
+"wants_answer": 0.9549,
+"seconds": 0.57
+},
+{
+"text": "like is it one of the tags there?",
+"bare": "like is it one of the tags there",
+"kind": "question",
+"n": 341,
+"asking": 0.9832,
+"wants_answer": 0.7702,
+"seconds": 0.57
+},
+{
+"text": "are you talking are you talking about the the structure?",
+"bare": "are you talking are you talking about the the structure",
+"kind": "question",
+"n": 342,
+"asking": 0.9933,
+"wants_answer": 0.9416,
+"seconds": 0.6
+},
+{
+"text": "and tested on high speed conditions i think.",
+"bare": "and tested on high speed conditions i think",
+"kind": "statement",
+"n": 343,
+"asking": 0.2526,
+"wants_answer": 0.0213,
+"seconds": 0.73
+},
+{
+"text": "you mean from the actual uh recordings?",
+"bare": "you mean from the actual uh recordings",
+"kind": "question",
+"n": 344,
+"asking": 0.9654,
+"wants_answer": 0.4903,
+"seconds": 0.78
+}
+]

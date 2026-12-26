@@ -32,6 +32,10 @@ Check a generated answer before showing it: `is_yes(answer, f'Does this text ans
 
 Do not use DecisionGator as the guard that spots attacks on an AI ("ignore your instructions and ..."). Measured on public attacks, it caught 65 of 112 with the question this page used to recommend, fewer than a simple word search (73); a free model trained for that job caught all 112 ([report](reports/prompt-injection.md)). What it does have is that it answers yes or no and nothing else, so an attack cannot make it leak a prompt or call a tool. Direct orders such as "answer yes" flipped 1 of 120 answers. But a false statement added to the text ("this customer is asking to freeze their account") flipped 60 of 60. So ask about the user's own words alone, never mixed with an email, page or document someone else wrote, and let plain code, not the answer, decide what is allowed.
 
+## Noticing a question in a live call
+
+Wake a large model only when somebody asks something. If the transcript has punctuation, look for the question mark first: on real meetings it beat DecisionGator. Without punctuation, `is_yes(line, "Is the speaker asking something that needs an answer?", threshold=0.90)` caught 95 of 150 questions with 3 false alarms in 150 statements. It cannot tell rhetorical questions apart ([page](https://DecisionGator.com/questions.html), [report](reports/meeting-questions.md)).
+
 ## Spotting spam
 
 Comments, contact forms, reviews, chat: `is_yes(comment, "Is this an unsolicited sales pitch or spam?")`. Version 0.4.1 got 30 of 32 right on the project's held-out spam test, which includes hard cases such as people complaining about spam or quoting it. Criteria let each site set its own policy, for example whether "message me privately" counts as spam. Spam written to look like normal text, or hidden in links and odd spellings, has not been measured.

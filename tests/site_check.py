@@ -43,6 +43,8 @@ CASES = [
     ('/threshold.md', None, 'markdown', '20.5%'),
     ('/injection.html', None, 'text/html', '60 of 60'),
     ('/injection.md', None, 'markdown', '60 of 60'),
+    ('/questions.html', None, 'text/html', 'a dot with a hook on it'),
+    ('/questions.md', None, 'markdown', 'a dot with a hook on it'),
     ('/llms.txt', None, 'text/plain', 'threshold.html'),
     ('/llms.txt', None, 'text/plain', 'tickets.html'),
     ('/privacy.html', None, 'text/html', 'deleted after 12 months'),
@@ -54,7 +56,7 @@ CASES = [
 ]
 
 
-PAGES = {'/', '/try.html', '/facts.html', '/smaller.html', '/languages.html', '/tickets.html', '/exam.html', '/threshold.html', '/injection.html', '/privacy.html'}
+PAGES = {'/', '/try.html', '/facts.html', '/smaller.html', '/languages.html', '/tickets.html', '/exam.html', '/threshold.html', '/injection.html', '/questions.html', '/privacy.html'}
 
 
 def fetch(path, accept=None):
@@ -71,7 +73,7 @@ def main():
             problems = [p for p, bad in [(f'status {status}', status != 200), (f'type {got_type}', ctype not in got_type), (f'missing "{phrase}"', phrase not in body)] if bad]
             if ctype == 'text/html' and not re.search(r'<link rel="icon" href="[^"]*</svg>">\s*<meta name="description" content="[^"]+">', body) and path in PAGES:
                 problems.append('icon or description tag broken')
-            if path in ('/', '/facts.html', '/smaller.html', '/languages.html', '/tickets.html', '/exam.html', '/threshold.html', '/injection.html', '/privacy.html') and not accept:
+            if path in ('/', '/facts.html', '/smaller.html', '/languages.html', '/tickets.html', '/exam.html', '/threshold.html', '/injection.html', '/questions.html', '/privacy.html') and not accept:
                 for block in re.findall(r'<script type="application/ld\+json">(.*?)</script>', body, re.S) or ['']:
                     try:
                         json.loads(block)

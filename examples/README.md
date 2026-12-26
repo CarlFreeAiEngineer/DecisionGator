@@ -75,4 +75,4 @@ These examples point at this checkout's `released/` folder. In your own project,
 
 ## Experimental: the evidence check
 
-`evidence_check.py` runs the separate evidence-check model: which sentences of a reply does the text it was written from not support? `uv run examples/evidence_check.py --demo` downloads the model (about 600 MB) on first run. It catches only about half of real inventions so far; see [its notes](../released/evidence-check-0.1/README.md).
+`evidence_check.py` runs the separate evidence-check model: which sentences of a reply does the text it was written from not support? `uv run examples/evidence_check.py --demo` downloads the model (about 600 MB) on first run. It catches about 7 in 10 clear inventions so far; see [its notes](../released/evidence-check-0.2/README.md).
