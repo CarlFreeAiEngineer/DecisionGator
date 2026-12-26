@@ -143,14 +143,14 @@ One row per thing tried. Write the expected result before it starts and the real
 
 | Date | What | Code | Cost | Expected | Result |
 | ---- | ---- | ---- | ---- | -------- | ------ |
-| 2026-12-10 | Pull requests to 4 lists of Jev-like models | none | $0 | 2 of 4 merged; a few GitHub visits from them | 1 merged 2026-12-11 (AnotiaWang); hellogumbo out of scope; 2 waiting |
+| 2026-12-10 | Pull requests to 4 lists of Jev-like models | none | $0 | 2 of 4 merged; a few GitHub visits from them | **Hit** on merges: AnotiaWang 12-11, v-modal by 12-26; hellogumbo out of scope |
 | 2026-12-11 | Write-up page `smaller.html` (872 MB to 578 MB) | none yet | $0 | found by search and AI readers; a link for later posts | waiting |
 | 2026-12-12 | Page `languages.html` for Java, C#, Go, Node.js | none yet | $0 | found by search; a link for posts to those forums | waiting |
 | 2026-12-12 | Email to Console.dev for its beta list (owner sends) | console | $0 | a 1 in 4 chance of a listing | sent 2026-12-12, no answer yet |
 | 2026-12-13 | Pull requests to 3 lists (local AI, C, .NET) | none | $0 | 1 of 3 merged within two weeks | waiting |
 | 2026-12-14 | Reddit r/SideProject post, u/DecisionGator | r-sideproject | $0 | 2 to 5 runs, 1 star | removed by Reddit's filter |
-| 2026-12-14 | Pull request, SeraphimSerapis/awesome-local-ai | none | $0 | merged within two weeks | closed 12-24 for our silence; fixed 12-25, asked to reopen |
-| 2026-12-16 | Pull requests, 2 on-device AI lists (jeho-lee, yh-yao) | none | $0 | 1 of 2 merged within two weeks | waiting |
+| 2026-12-14 | Pull request, SeraphimSerapis/awesome-local-ai | none | $0 | merged within two weeks | closed 12-24 for our silence; fixed and reopened 12-25 |
+| 2026-12-16 | Pull requests, 2 on-device AI lists (jeho-lee, yh-yao) | none | $0 | 1 of 2 merged within two weeks | **Hit**: yh-yao merged by 12-26; jeho-lee waiting |
 | 2026-12-20 | One-line `pip install <url>` on README, home and facts pages | none | $0 | first `download` steps from people, not scripts | waiting |
 | 2026-12-20 | GitHub Release v0.4.1 with the 3 Python wheels | gh-release | $0 | a Releases box; 3+ wheel downloads in two weeks | waiting |
 | 2026-12-21 | Link posts, r/coolgithubprojects and r/OpenSourceAI (owner) | none | $0 | stays up; 2 to 5 runs, 1 to 3 stars | both up; score 0 and 1, no star by 12-22 |
@@ -164,13 +164,16 @@ One row per thing tried. Write the expected result before it starts and the real
 | 2026-12-24 | Our training data as a Hugging Face dataset | hf-data | $0 | 20 downloads, 2 visits in two weeks | waiting |
 | 2026-12-24 | Ask JevBench to score us on its sealed questions | none | $0 | a row on its board by 2027-01-15 | queued by its maintainer the same day |
 | 2026-12-24 | Pages `exam.html` and `threshold.html` | none | $0 | 5 visits from search in a month | waiting |
-| 2026-12-25 | Pull requests, 2 lists: awesome-golang-ai, best-of-ml-rust | none | $0 | 1 of 2 merged within two weeks | waiting |
+| 2026-12-25 | Pull requests, 2 lists: awesome-golang-ai, best-of-ml-rust | none | $0 | 1 of 2 merged within two weeks | golang: changes asked and made 12-26 |
 | 2026-12-25 | Page `injection.html` | none | $0 | found by search; a link for the r/LLMDevs post | live |
 | 2026-12-25 | Try page: seven answers shown without the 580 MB download | none | $0 | 1 in 10 try-page visitors goes on (run, GitHub) by 01-05 | live; before: 0 runs |
-| 2026-12-25 | r/LLMDevs post on prompt injection (request 31) | r-llmdevs-inj | $0 | 20 visits, 2 runs, 1 star in a week | waiting on the owner |
+| 2026-12-25 | r/LLMDevs post on prompt injection (request 32) | r-llmdevs-inj | $0 | 20 visits, 2 runs, 1 star in a week | waiting on the owner |
+| 2026-12-26 | Page `questions.html` | none | $0 | found by search; a link for a later post | live |
+| 2026-12-26 | Pull request, AbdelStark/awesome-typesafe-jev | none | $0 | 1 in 4 chance: nothing merged there since October | waiting |
 
 ## Lessons
 
+- **2026-12-26: a question mark beats our model at finding questions, and without one we are only a little better than a word list.** On 150 real questions and 150 statements from meetings, punctuation removed: 112 caught with 9 false alarms at 0.9, against 99 and 11 for the word list; at the default 0.5, 38 false alarms ([report](../reports/meeting-questions.md)). The corpus (CC BY 4.0, over 100,000 labeled lines, rhetorical questions marked) could also train the weakness away.
 - **2026-12-25: measure our own advice before giving it.** `USE-CASES.md` recommended DecisionGator for spotting prompt injection. Measured with two questions, it caught 65 and 79 of 112 simple attacks and 21 and 9 of 60 varied ones; a plain word list caught 73 and 9, and a model trained for the job 112 and 22. The advice is withdrawn, and the measurement made a more interesting page than the claim did ([report](../reports/prompt-injection.md)).
 - **2026-12-25: read the review on each pull request, not just its state and comments.** SeraphimSerapis asked for four changes on 2026-12-14 in a review; our daily check read only state and issue comments, so it was missed for 11 days and closed. `uv run ../MarkMan/tools/prs.py DecisionGator` now reads all of it. It also showed that keon/awesome-nlp never heard that we had measured what they asked for; told them 12-25.
 

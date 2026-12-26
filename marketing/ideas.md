@@ -13,6 +13,13 @@ Since Jev launched (September 2026), programmers keep public lists of Jev-like m
 
 - **imaurer/awesome-llm-json** (2,169 stars, the list about getting JSON out of LLMs, exactly our people): checked 2026-12-15 and skipped for now; its last 3 pull requests (2026-04 and 2026-05) were closed unmerged and nothing was merged since 2025-02. Try only if it wakes up. (seen)
 
+## Leaderboards of decision models (found 2026-12-26)
+
+- **DecisionBench** (Hanno-Labs, https://github.com/Hanno-Labs/decision-bench): takes results by pull request, has a "classifier" type that fits us, and wants an adapter for our model first. 23,900 rows; needs a rented GPU and a check of how many fit our token limit. The best next one. (seen)
+- **Jev Decision Index** (https://huggingface.co/spaces/multimodalart/jev-decision-index, 1,026 likes; named in r/LocalLLaMA as the place to look): needs a complete public run of about 110,000 requests, many far longer than we can read, and an unanswered one counts as wrong. We would be near the bottom; not before the model reads longer texts. (seen)
+- **Typed Decision Leaderboard** (https://huggingface.co/spaces/mayafree/typed-decision-leaderboard, 43 likes): checks whether an LLM's answer can be trusted, which is not our job. (seen)
+- Lists checked and skipped: yibie/awesome-jev (2,704 stars; must use Jev), logicrw/awesome-jev-projects (filled by its own robot, Jev projects only), glincker/awesome-selfhosted-ai (needs 100 stars), vaaaaanquish/Awesome-Rust-MachineLearning (asleep since 2022). (seen)
+
 ## Hacker News
 
 - **Show HN.** Never posted (HN search, seen 2026-12-06). Jev stories draw large crowds: "Introducing System One Models and Jev" 1,989 points, "Jev in 25 Lines of Python" 692, "Ollaya: Ollama for open-source, Jev-style decision models" 618 (https://hn.algolia.com/?q=jev, seen). But Show HN posts of local Jev-like models mostly got 1 to 6 points; the best were Flide at 127 (https://news.ycombinator.com/item?id=50421155) and Jevstiller at 67 (https://news.ycombinator.com/item?id=49891769) (seen). Both led with one sharp, measurable claim. Ours: a library file from seven languages, no Python, no network. (found)
