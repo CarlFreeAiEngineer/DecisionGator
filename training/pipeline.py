@@ -293,6 +293,8 @@ def train(args):
             torch.nn.utils.clip_grad_norm_(model.parameters(), 1.)
             optimizer.step()
             loss_sum += loss.item()*len(batch_rows)
+            if offset // args.batch_size % 100 == 0:  # a pass can take half an hour; say how far it is
+                print(f'pass {epoch+1} of {args.epochs}: {offset} of {len(order)} rows, {time.monotonic()-start_time:.0f} s', flush=True)
             if device == 'mps' and (offset // args.batch_size) % 5 == 0:
                 torch.mps.empty_cache()  # variable sequence lengths otherwise grow the MPS cache until it fails
         validation_probabilities = predict(model, tokenizer, validation, device)
@@ -302,7 +304,9 @@ def train(args):
             crows, cprobs = zip(*choice_items)
             extra = choice_metrics(list(crows), list(cprobs))
             score['choice_accuracy'], score['choice_count'] = extra['choice_accuracy'], extra['choice_count']
-        train_score = metrics(train_rows, predict(model, tokenizer, train_rows, device))
+        # Only a sign of over-fitting, so about 1,000 rows are enough; asking all of them again costs minutes a pass.
+        train_sample = train_rows[::max(1, len(train_rows) // 1000)]
+        train_score = metrics(train_sample, predict(model, tokenizer, train_sample, device))
         # Later passes grow over-confident, which the temperature fitted after training corrects. Correct it here too
         # before comparing passes, or the first pass wins every time (reports/retrain-human-v5.md, human-v10-1).
         temperature = fit_temperature(calibration, predict(model, tokenizer, calibration, device)) if calibration else 1.
