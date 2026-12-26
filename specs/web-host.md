@@ -48,4 +48,4 @@ The server's rules are not deployed from this repository, so they are kept here:
 
 No `browse`: a release folder shows no listing (`files/index.html` covers `/files/` itself).
 
-Visit counting ([marketing.md](marketing.md)) also needs a `log decisiongator` block (`hostnames decisiongator.com`, file `/var/log/caddy/decisiongator.log`, mode 0640, 10 MiB, keep 1, 48h, like contabix's `log f4`) and `decisiongator.com` added to the exceptions of `@not_logged`.
+Visit counting ([marketing.md](marketing.md)) also needs a `log decisiongator` block (`hostnames decisiongator.com`, file `/var/log/caddy/decisiongator.log`, mode 0640, 10 MiB, `roll_at 00:00`, keep 1, 48h, as in MarkMan's [measurement.md](../../MarkMan/specs/measurement.md), "A static site") and `decisiongator.com` added to the exceptions of `@not_logged`.

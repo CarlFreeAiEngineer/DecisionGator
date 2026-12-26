@@ -15,7 +15,7 @@ DecisionGator.com is static files with no form and no database, so nothing reach
 
 ## Errors
 
-The site has no service of its own; its errors are Caddy's. On contabix (`ssh ace@ordinarydata.com`) the access log is `/var/log/caddy/decisiongator.log` (JSON lines, kept about 48 hours). List what failed, leaving out the usual probes:
+The site has no service of its own; its errors are Caddy's. On contabix (`ssh ace@ordinarydata.com`) the access log is `/var/log/caddy/decisiongator.log` (JSON lines; a new file starts at 00:00 UTC and one older file, `decisiongator-<date>-time.log`, is kept, so together they reach back one to two days). List what failed, leaving out the usual probes:
 
 `ssh ace@ordinarydata.com 'sudo cat /var/log/caddy/decisiongator.log | jq -r "select(.status>=400) | \"\(.status) \(.request.uri)\"" | grep -viE "wp-|xmlrpc|\.php|\.env|\.git|actuator|config|admin" | sort | uniq -c | sort -rn'`
 
@@ -26,4 +26,5 @@ The news job: `ssh ace@ordinarydata.com 'sudo journalctl -t decisiongator-news -
 ## Wishes
 
 ## Done
+- 2026-12-26: the privacy page says the server log is deleted within two days, but it reached back to 2026-12-17: Caddy drops old lines only when a new file starts, and this one only did so at 10 MiB. Added `roll_at 00:00` to its log block. The lines from before are gone after 00:00 UTC on 2026-12-28; next run, check that `sudo ls -l /var/log/caddy/ | grep decisiongator` shows no more than two files, both from the last two days. No open issues or pull requests; the 404s were scanners and MarkMan's own checker; news job healthy.
 - 2026-12-19: no care page yet; wrote this one. No open issues or pull requests. Site errors since 2026-12-17 were all scanners; news job healthy. Nothing to fix.
