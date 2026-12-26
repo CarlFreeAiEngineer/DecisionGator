@@ -143,14 +143,14 @@ One row per thing tried. Write the expected result before it starts and the real
 
 | Date | What | Code | Cost | Expected | Result |
 | ---- | ---- | ---- | ---- | -------- | ------ |
-| 2026-12-10 | Pull requests to 4 lists of Jev-like models | none | $0 | 2 of 4 merged; a few GitHub visits from them | **Hit** on merges: AnotiaWang 12-11, v-modal by 12-26; hellogumbo out of scope |
+| 2026-12-10 | Pull requests to 4 lists of Jev-like models | none | $0 | 2 of 4 merged; a few GitHub visits from them | **Hit** on merges: AnotiaWang 12-11, v-modal 12-16; hellogumbo out of scope |
 | 2026-12-11 | Write-up page `smaller.html` (872 MB to 578 MB) | none yet | $0 | found by search and AI readers; a link for later posts | waiting |
 | 2026-12-12 | Page `languages.html` for Java, C#, Go, Node.js | none yet | $0 | found by search; a link for posts to those forums | waiting |
 | 2026-12-12 | Email to Console.dev for its beta list (owner sends) | console | $0 | a 1 in 4 chance of a listing | sent 2026-12-12, no answer yet |
 | 2026-12-13 | Pull requests to 3 lists (local AI, C, .NET) | none | $0 | 1 of 3 merged within two weeks | waiting |
 | 2026-12-14 | Reddit r/SideProject post, u/DecisionGator | r-sideproject | $0 | 2 to 5 runs, 1 star | removed by Reddit's filter |
 | 2026-12-14 | Pull request, SeraphimSerapis/awesome-local-ai | none | $0 | merged within two weeks | closed 12-24 for our silence; fixed and reopened 12-25 |
-| 2026-12-16 | Pull requests, 2 on-device AI lists (jeho-lee, yh-yao) | none | $0 | 1 of 2 merged within two weeks | **Hit**: yh-yao merged by 12-26; jeho-lee waiting |
+| 2026-12-16 | Pull requests, 2 on-device AI lists (jeho-lee, yh-yao) | none | $0 | 1 of 2 merged within two weeks | **Hit**: yh-yao merged 12-16; jeho-lee waiting |
 | 2026-12-20 | One-line `pip install <url>` on README, home and facts pages | none | $0 | first `download` steps from people, not scripts | waiting |
 | 2026-12-20 | GitHub Release v0.4.1 with the 3 Python wheels | gh-release | $0 | a Releases box; 3+ wheel downloads in two weeks | waiting |
 | 2026-12-21 | Link posts, r/coolgithubprojects and r/OpenSourceAI (owner) | none | $0 | stays up; 2 to 5 runs, 1 to 3 stars | both up; score 0 and 1, no star by 12-22 |
