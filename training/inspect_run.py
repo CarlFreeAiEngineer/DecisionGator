@@ -11,6 +11,7 @@
    work too: --only ag_news. --whole scores every text of a test set instead of the 500 or 300 drawn.
 3. With --contracts: the 160 questions of data/contracts-v1-test.jsonl, each on a short and a long piece
    (reports/longer-input.md), as code/contracts_test.py does with the library.
+4. With --meetings FOLDER: the 345 lines of code/meeting_questions.py, downloaded into FOLDER (reports/meeting-questions.md).
 """
 import argparse
 import json
@@ -47,6 +48,25 @@ def contracts(bundle, out):
     rows = [{'id': p['id'], 'label': p['label'], 'p': p['p_yes'], 'seconds': 0} for p in json.loads(output.read_text())['predictions']]
     print(f'CONTRACTS ({bundle}); seconds not measured')
     contracts_test.summary(rows)
+
+
+def meetings(bundle, data, out):
+    import meeting_questions as mq
+    rows = mq.sample(data)
+    records = out / 'meetings.records.jsonl'
+    records.write_text(''.join(json.dumps({
+        'schema_version': 1, 'id': f'{r["n"]}-{name}', 'group_id': str(r['n']), 'content': r['bare'], 'question': question,
+        'criteria': None, 'task_family': 'meeting', 'rationale': 'public sample', 'provenance': {'type': 'public'},
+        'license': 'CC-BY-4.0', 'review_status': 'public', 'split': 'test', 'label_type': 'binary',
+        'label': int(r['kind'] == 'question')}) + '\n' for r in rows for name, question in mq.ASKS.items()), encoding='utf-8')
+    output = out / 'meetings.scored.json'
+    pipeline.evaluate(SimpleNamespace(command='evaluate', bundle=str(bundle), data=[str(records)], extra_data=[],
+                                      split='test', output=str(output)))
+    for p in json.loads(output.read_text())['predictions']:
+        n, name = p['id'].split('-', 1)
+        rows[int(n)][name] = p['p_yes']
+    print(f'MEETINGS ({bundle})')
+    mq.summary(rows)
 
 
 def public_choice(name, spec, rows, indexes, bundle, out):
@@ -113,6 +133,7 @@ def main():
     ap.add_argument('--only', action='append', default=[])
     ap.add_argument('--whole', action='store_true', help='every text of each test set')
     ap.add_argument('--contracts', action='store_true')
+    ap.add_argument('--meetings', type=Path, metavar='FOLDER')
     args = ap.parse_args()
     bundle = args.bundle or args.run / 'model'
     if args.bundle and not (bundle / 'manifest.json').is_file():
@@ -129,6 +150,10 @@ def main():
         out = args.run / ('contracts-' + bundle.name)
         out.mkdir(parents=True, exist_ok=True)
         contracts(bundle, out)
+    if args.meetings:
+        out = args.run / ('meetings-' + bundle.name)
+        out.mkdir(parents=True, exist_ok=True)
+        meetings(bundle, args.meetings, out)
 
 
 if __name__ == '__main__':
