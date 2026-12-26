@@ -279,4 +279,43 @@ At equal coverage (as many surest yeses as 0.4.1 accepts at 0.9), wrong ones 0.4
 
 **The best model so far, and it still misses the bar, by movie reviews alone.** It holds all six of our own tests, where only seed 43 did before. On reviews it is better than either seed (89.4% and 89.0%) and now within luck of 0.4.1, but the rule was written as "not worse", and it is 1.4 points lower. Not released. The same rule is met on confident answers: fewer wrong yeses on reviews than 0.4.1.
 
-**Next:** the same recipe plus the contract questions (`--max-tokens 512 --add data/contracts-v1-train.jsonl --gradient-checkpointing`), two seeds and their average, scored on everything here and on the [160 contract questions](longer-input.md). If reviews are still the only miss, score all 1,066 Rotten Tomatoes test texts instead of 500 before deciding. AG News and TREC, which the bar also names, were not scored. Not kept: the model (a browser download of 587 MB did not start). Colab session deleted.
+**Next:** the same recipe plus the contract questions (`--max-tokens 512 --add data/contracts-v1-train.jsonl --gradient-checkpointing`), two seeds and their average, scored on everything here and on the [160 contract questions](longer-input.md). If reviews are still the only miss, score all 1,066 Rotten Tomatoes test texts instead of 500 before deciding. AG News and TREC, which the bar also names, were not scored. The model was kept after all: the browser download, thought not to have started, arrived later (`runs/human-v14-avg/` on the agent's machine). Colab session deleted.
+
+## human-v15 (contract questions, 512 tokens; two seeds and their average), 2026-12-26
+
+Tests whether contract questions and room for longer texts help without costing anything elsewhere. Same data as human-v14 plus `--add data/contracts-v1-train.jsonl` ([contracts-v1](../data/contracts-v1.md), 1,264 training rows), `--max-tokens 512 --gradient-checkpointing`, commit `3c5ce16`, seeds 42 and 43 side by side on one Colab A100 (22 of 40 GB used). A pass took 33 minutes, so both were stopped after pass 2 of the 3 planned; the kept passes are 1 (seed 42, corrected validation loss 0.182, then 0.210) and 2 (seed 43, 0.206, then 0.198). Only the average was scored.
+
+| Held-out test | 0.4.1 | v14 average | v15 average | Yeses at 0.9, wrong: 0.4.1 / v15 |
+| --- | ---: | ---: | ---: | --- |
+| New test (480) | 90.6% | 90.2% | 92.3% | 2 of 161 / 1 of 164 |
+| Fresh test (80) | 92.5% | 95.0% | 93.8% | 0 of 30 / 0 of 30 |
+| Original test (52) | 94.2% | 98.1% | 94.2% | 0 of 17 / 0 of 16 |
+| Choice test (20) | 90.0% | 100.0% | 100.0% | |
+| Spam test (32) | 93.8% | 96.9% | 96.9% | 0 of 15 / 0 of 10 |
+| Email test (40) | 85.0% | 85.0% | 87.5% | 0 of 15 / 0 of 13 |
+
+New test, item by item: 16 gained, 8 lost (p = 0.15). Log loss 0.4.1 / v15: New 0.213 / 0.206, Email 0.344 / 0.253, but slightly worse on three small tests: Fresh 0.170 / 0.185, Original 0.164 / 0.179, Spam 0.142 / 0.162.
+
+| Public sample | 0.4.1 | v15 | Gained / lost | p | Yeses at 0.9, wrong: 0.4.1 / v15 |
+| --- | ---: | ---: | --- | ---: | --- |
+| SMS Spam (500) | 95.8% | 98.8% | 16 / 1 | < 0.001 | 5 of 77 / 0 of 69 |
+| TweetEval offensive (500) | 79.4% | 82.0% | 27 / 14 | 0.06 | 9 of 44 / 11 of 56 |
+| Rotten Tomatoes (500) | 91.2% | 89.8% | 11 / 18 | 0.27 | 5 of 204 / 3 of 210 |
+| Rotten Tomatoes, all 1,066 | 91.5% | 90.3% | 18 / 30 | 0.11 | 18 of 431 / 17 of 437 |
+| AG News, 4 options (300) | 92.0% | 92.0% | | | |
+| TREC, 6 options (300) | 68.3% | 67.0% | | | |
+
+0.4.1's numbers are the released library's answers of [2026-12-17](public-benchmarks-v4.1.md), except the 1,066 reviews, scored today the same way as v15 (`inspect_run.py --whole`).
+
+| 160 contract questions | 0.4.1 | v15 | Yeses at 0.9, wrong: 0.4.1 / v15 |
+| --- | ---: | ---: | --- |
+| Short piece | 75.0% | 91.9% | 3 of 28 / 2 of 59 |
+| Long piece (432 tokens on average) | 69.4% | 91.2% | 2 of 11 / 2 of 60 |
+
+**Contracts went from a weak spot to about as good as the rest, and length no longer costs anything** (3 right only when short, 2 only when long). Read it with care: the contracts are new to the model, but the kinds of question are the ones it trained on ([longer-input.md](longer-input.md)).
+
+**It still misses the bar, again by movie reviews alone, or nearly.** On all 1,066 reviews it is 1.2 points lower. That could still be luck (p = 0.11), and its confident answers are no worse, but the rule says "not worse". TREC is 4 questions lower out of 300, too few to tell. Not released.
+
+**Next, a decision:** either release it and say openly that movie reviews lost about a point (everything else held or gained, contracts by 17 to 22 points), or win reviews back first. More review records did not help in human-v12. Not tried: a third seed in the average, which only takes time.
+
+Kept on the agent's machine, `runs/human-v15-avg/`: the compressed model, its answers and SAFETENSORS.

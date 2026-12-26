@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "ready": {
   "use": true,
   "counted": true,
@@ -75,6 +75,11 @@
       "date": "2026-12-25",
       "what": "e-tornike/best-of-ml-rust",
       "link": "https://github.com/e-tornike/best-of-ml-rust/pull/156"
+     },
+     {
+      "date": "2026-12-26",
+      "what": "AbdelStark/awesome-typesafe-jev",
+      "link": "https://github.com/AbdelStark/awesome-typesafe-jev/pull/244"
      }
     ]
    },
@@ -129,6 +134,11 @@
       "what": "Prompt injection: as a detector and as a target, measured",
       "link": "https://DecisionGator.com/injection.html",
       "code": "r-llmdevs-inj"
+     },
+     {
+      "date": "2026-12-26",
+      "what": "Noticing questions in a live call, measured on real meetings",
+      "link": "https://DecisionGator.com/questions.html"
      }
     ]
    }
@@ -147,8 +157,8 @@
  ],
  "money": null,
  "last_move": {
-  "date": "2026-12-25",
-  "what": "Page on prompt injection, and two more public lists asked"
+  "date": "2026-12-26",
+  "what": "Page on noticing questions in live calls, one more list asked"
  },
  "experiment": {
   "id": "2026-12-08",

@@ -1,0 +1,1602 @@
+[
+{
+"id": "contracts-v1-test-540-nda-4-short",
+"label": 0,
+"p_yes": 0.0167
+},
+{
+"id": "contracts-v1-test-540-nda-4-long",
+"label": 0,
+"p_yes": 0.0221
+},
+{
+"id": "contracts-v1-test-606-nda-4-short",
+"label": 0,
+"p_yes": 0.0298
+},
+{
+"id": "contracts-v1-test-606-nda-4-long",
+"label": 0,
+"p_yes": 0.0216
+},
+{
+"id": "contracts-v1-test-543-nda-4-short",
+"label": 0,
+"p_yes": 0.0367
+},
+{
+"id": "contracts-v1-test-543-nda-4-long",
+"label": 0,
+"p_yes": 0.1764
+},
+{
+"id": "contracts-v1-test-565-nda-4-short",
+"label": 0,
+"p_yes": 0.0313
+},
+{
+"id": "contracts-v1-test-565-nda-4-long",
+"label": 0,
+"p_yes": 0.0224
+},
+{
+"id": "contracts-v1-test-444-nda-4-short",
+"label": 0,
+"p_yes": 0.0233
+},
+{
+"id": "contracts-v1-test-444-nda-4-long",
+"label": 0,
+"p_yes": 0.0257
+},
+{
+"id": "contracts-v1-test-542-nda-4-short",
+"label": 1,
+"p_yes": 0.897
+},
+{
+"id": "contracts-v1-test-542-nda-4-long",
+"label": 1,
+"p_yes": 0.9215
+},
+{
+"id": "contracts-v1-test-48-nda-4-short",
+"label": 1,
+"p_yes": 0.0498
+},
+{
+"id": "contracts-v1-test-48-nda-4-long",
+"label": 1,
+"p_yes": 0.07
+},
+{
+"id": "contracts-v1-test-413-nda-4-short",
+"label": 1,
+"p_yes": 0.0252
+},
+{
+"id": "contracts-v1-test-413-nda-4-long",
+"label": 1,
+"p_yes": 0.0196
+},
+{
+"id": "contracts-v1-test-558-nda-4-short",
+"label": 1,
+"p_yes": 0.8157
+},
+{
+"id": "contracts-v1-test-558-nda-4-long",
+"label": 1,
+"p_yes": 0.5328
+},
+{
+"id": "contracts-v1-test-36-nda-4-short",
+"label": 1,
+"p_yes": 0.9284
+},
+{
+"id": "contracts-v1-test-36-nda-4-long",
+"label": 1,
+"p_yes": 0.9443
+},
+{
+"id": "contracts-v1-test-90-nda-13-short",
+"label": 0,
+"p_yes": 0.0222
+},
+{
+"id": "contracts-v1-test-90-nda-13-long",
+"label": 0,
+"p_yes": 0.0246
+},
+{
+"id": "contracts-v1-test-62-nda-13-short",
+"label": 0,
+"p_yes": 0.0165
+},
+{
+"id": "contracts-v1-test-62-nda-13-long",
+"label": 0,
+"p_yes": 0.0419
+},
+{
+"id": "contracts-v1-test-41-nda-13-short",
+"label": 0,
+"p_yes": 0.0188
+},
+{
+"id": "contracts-v1-test-41-nda-13-long",
+"label": 0,
+"p_yes": 0.0214
+},
+{
+"id": "contracts-v1-test-549-nda-13-short",
+"label": 0,
+"p_yes": 0.0214
+},
+{
+"id": "contracts-v1-test-549-nda-13-long",
+"label": 0,
+"p_yes": 0.0272
+},
+{
+"id": "contracts-v1-test-600-nda-13-short",
+"label": 0,
+"p_yes": 0.0156
+},
+{
+"id": "contracts-v1-test-600-nda-13-long",
+"label": 0,
+"p_yes": 0.0164
+},
+{
+"id": "contracts-v1-test-465-nda-13-short",
+"label": 1,
+"p_yes": 0.9392
+},
+{
+"id": "contracts-v1-test-465-nda-13-long",
+"label": 1,
+"p_yes": 0.9506
+},
+{
+"id": "contracts-v1-test-387-nda-13-short",
+"label": 1,
+"p_yes": 0.9514
+},
+{
+"id": "contracts-v1-test-387-nda-13-long",
+"label": 1,
+"p_yes": 0.9499
+},
+{
+"id": "contracts-v1-test-57-nda-13-short",
+"label": 1,
+"p_yes": 0.94
+},
+{
+"id": "contracts-v1-test-57-nda-13-long",
+"label": 1,
+"p_yes": 0.933
+},
+{
+"id": "contracts-v1-test-78-nda-13-short",
+"label": 1,
+"p_yes": 0.9199
+},
+{
+"id": "contracts-v1-test-78-nda-13-long",
+"label": 1,
+"p_yes": 0.9426
+},
+{
+"id": "contracts-v1-test-51-nda-13-short",
+"label": 1,
+"p_yes": 0.9597
+},
+{
+"id": "contracts-v1-test-51-nda-13-long",
+"label": 1,
+"p_yes": 0.944
+},
+{
+"id": "contracts-v1-test-52-nda-5-short",
+"label": 0,
+"p_yes": 0.0259
+},
+{
+"id": "contracts-v1-test-52-nda-5-long",
+"label": 0,
+"p_yes": 0.0486
+},
+{
+"id": "contracts-v1-test-18-nda-5-short",
+"label": 0,
+"p_yes": 0.1806
+},
+{
+"id": "contracts-v1-test-18-nda-5-long",
+"label": 0,
+"p_yes": 0.0514
+},
+{
+"id": "contracts-v1-test-47-nda-5-short",
+"label": 0,
+"p_yes": 0.0252
+},
+{
+"id": "contracts-v1-test-47-nda-5-long",
+"label": 0,
+"p_yes": 0.0204
+},
+{
+"id": "contracts-v1-test-83-nda-5-short",
+"label": 0,
+"p_yes": 0.0316
+},
+{
+"id": "contracts-v1-test-83-nda-5-long",
+"label": 0,
+"p_yes": 0.0714
+},
+{
+"id": "contracts-v1-test-97-nda-5-short",
+"label": 0,
+"p_yes": 0.0535
+},
+{
+"id": "contracts-v1-test-97-nda-5-long",
+"label": 0,
+"p_yes": 0.038
+},
+{
+"id": "contracts-v1-test-523-nda-5-short",
+"label": 1,
+"p_yes": 0.9518
+},
+{
+"id": "contracts-v1-test-523-nda-5-long",
+"label": 1,
+"p_yes": 0.9488
+},
+{
+"id": "contracts-v1-test-451-nda-5-short",
+"label": 1,
+"p_yes": 0.9668
+},
+{
+"id": "contracts-v1-test-451-nda-5-long",
+"label": 1,
+"p_yes": 0.9606
+},
+{
+"id": "contracts-v1-test-31-nda-5-short",
+"label": 1,
+"p_yes": 0.3235
+},
+{
+"id": "contracts-v1-test-31-nda-5-long",
+"label": 1,
+"p_yes": 0.9417
+},
+{
+"id": "contracts-v1-test-49-nda-5-short",
+"label": 1,
+"p_yes": 0.9586
+},
+{
+"id": "contracts-v1-test-49-nda-5-long",
+"label": 1,
+"p_yes": 0.9486
+},
+{
+"id": "contracts-v1-test-85-nda-5-short",
+"label": 1,
+"p_yes": 0.8931
+},
+{
+"id": "contracts-v1-test-85-nda-5-long",
+"label": 1,
+"p_yes": 0.9433
+},
+{
+"id": "contracts-v1-test-5-nda-11-short",
+"label": 0,
+"p_yes": 0.036
+},
+{
+"id": "contracts-v1-test-5-nda-11-long",
+"label": 0,
+"p_yes": 0.0364
+},
+{
+"id": "contracts-v1-test-552-nda-11-short",
+"label": 0,
+"p_yes": 0.0617
+},
+{
+"id": "contracts-v1-test-552-nda-11-long",
+"label": 0,
+"p_yes": 0.053
+},
+{
+"id": "contracts-v1-test-408-nda-11-short",
+"label": 0,
+"p_yes": 0.0522
+},
+{
+"id": "contracts-v1-test-408-nda-11-long",
+"label": 0,
+"p_yes": 0.0325
+},
+{
+"id": "contracts-v1-test-22-nda-11-short",
+"label": 0,
+"p_yes": 0.0398
+},
+{
+"id": "contracts-v1-test-22-nda-11-long",
+"label": 0,
+"p_yes": 0.0891
+},
+{
+"id": "contracts-v1-test-46-nda-11-short",
+"label": 0,
+"p_yes": 0.0428
+},
+{
+"id": "contracts-v1-test-46-nda-11-long",
+"label": 0,
+"p_yes": 0.0379
+},
+{
+"id": "contracts-v1-test-401-nda-11-short",
+"label": 1,
+"p_yes": 0.9434
+},
+{
+"id": "contracts-v1-test-401-nda-11-long",
+"label": 1,
+"p_yes": 0.9383
+},
+{
+"id": "contracts-v1-test-2-nda-11-short",
+"label": 1,
+"p_yes": 0.9602
+},
+{
+"id": "contracts-v1-test-2-nda-11-long",
+"label": 1,
+"p_yes": 0.9513
+},
+{
+"id": "contracts-v1-test-321-nda-11-short",
+"label": 1,
+"p_yes": 0.9434
+},
+{
+"id": "contracts-v1-test-321-nda-11-long",
+"label": 1,
+"p_yes": 0.93
+},
+{
+"id": "contracts-v1-test-138-nda-11-short",
+"label": 1,
+"p_yes": 0.9475
+},
+{
+"id": "contracts-v1-test-138-nda-11-long",
+"label": 1,
+"p_yes": 0.9317
+},
+{
+"id": "contracts-v1-test-55-nda-11-short",
+"label": 1,
+"p_yes": 0.9583
+},
+{
+"id": "contracts-v1-test-55-nda-11-long",
+"label": 1,
+"p_yes": 0.9526
+},
+{
+"id": "contracts-v1-test-74-nda-17-short",
+"label": 0,
+"p_yes": 0.0442
+},
+{
+"id": "contracts-v1-test-74-nda-17-long",
+"label": 0,
+"p_yes": 0.0371
+},
+{
+"id": "contracts-v1-test-310-nda-17-short",
+"label": 0,
+"p_yes": 0.1281
+},
+{
+"id": "contracts-v1-test-310-nda-17-long",
+"label": 0,
+"p_yes": 0.1651
+},
+{
+"id": "contracts-v1-test-296-nda-17-short",
+"label": 0,
+"p_yes": 0.0845
+},
+{
+"id": "contracts-v1-test-296-nda-17-long",
+"label": 0,
+"p_yes": 0.0528
+},
+{
+"id": "contracts-v1-test-26-nda-17-short",
+"label": 0,
+"p_yes": 0.0265
+},
+{
+"id": "contracts-v1-test-26-nda-17-long",
+"label": 0,
+"p_yes": 0.0407
+},
+{
+"id": "contracts-v1-test-555-nda-17-short",
+"label": 0,
+"p_yes": 0.0417
+},
+{
+"id": "contracts-v1-test-555-nda-17-long",
+"label": 0,
+"p_yes": 0.0948
+},
+{
+"id": "contracts-v1-test-53-nda-17-short",
+"label": 1,
+"p_yes": 0.9556
+},
+{
+"id": "contracts-v1-test-53-nda-17-long",
+"label": 1,
+"p_yes": 0.9514
+},
+{
+"id": "contracts-v1-test-6-nda-17-short",
+"label": 1,
+"p_yes": 0.9335
+},
+{
+"id": "contracts-v1-test-6-nda-17-long",
+"label": 1,
+"p_yes": 0.9277
+},
+{
+"id": "contracts-v1-test-433-nda-17-short",
+"label": 1,
+"p_yes": 0.8973
+},
+{
+"id": "contracts-v1-test-433-nda-17-long",
+"label": 1,
+"p_yes": 0.8874
+},
+{
+"id": "contracts-v1-test-76-nda-17-short",
+"label": 1,
+"p_yes": 0.7506
+},
+{
+"id": "contracts-v1-test-76-nda-17-long",
+"label": 1,
+"p_yes": 0.7758
+},
+{
+"id": "contracts-v1-test-218-nda-17-short",
+"label": 1,
+"p_yes": 0.935
+},
+{
+"id": "contracts-v1-test-218-nda-17-long",
+"label": 1,
+"p_yes": 0.9251
+},
+{
+"id": "contracts-v1-test-584-nda-1-short",
+"label": 0,
+"p_yes": 0.0215
+},
+{
+"id": "contracts-v1-test-584-nda-1-long",
+"label": 0,
+"p_yes": 0.0252
+},
+{
+"id": "contracts-v1-test-225-nda-1-short",
+"label": 0,
+"p_yes": 0.8478
+},
+{
+"id": "contracts-v1-test-225-nda-1-long",
+"label": 0,
+"p_yes": 0.8731
+},
+{
+"id": "contracts-v1-test-400-nda-1-short",
+"label": 0,
+"p_yes": 0.0238
+},
+{
+"id": "contracts-v1-test-400-nda-1-long",
+"label": 0,
+"p_yes": 0.027
+},
+{
+"id": "contracts-v1-test-42-nda-1-short",
+"label": 0,
+"p_yes": 0.0913
+},
+{
+"id": "contracts-v1-test-42-nda-1-long",
+"label": 0,
+"p_yes": 0.0574
+},
+{
+"id": "contracts-v1-test-40-nda-1-short",
+"label": 0,
+"p_yes": 0.057
+},
+{
+"id": "contracts-v1-test-40-nda-1-long",
+"label": 0,
+"p_yes": 0.1045
+},
+{
+"id": "contracts-v1-test-496-nda-1-short",
+"label": 1,
+"p_yes": 0.037
+},
+{
+"id": "contracts-v1-test-496-nda-1-long",
+"label": 1,
+"p_yes": 0.0273
+},
+{
+"id": "contracts-v1-test-165-nda-1-short",
+"label": 1,
+"p_yes": 0.0493
+},
+{
+"id": "contracts-v1-test-165-nda-1-long",
+"label": 1,
+"p_yes": 0.0466
+},
+{
+"id": "contracts-v1-test-412-nda-1-short",
+"label": 1,
+"p_yes": 0.1152
+},
+{
+"id": "contracts-v1-test-412-nda-1-long",
+"label": 1,
+"p_yes": 0.0515
+},
+{
+"id": "contracts-v1-test-493-nda-1-short",
+"label": 1,
+"p_yes": 0.831
+},
+{
+"id": "contracts-v1-test-493-nda-1-long",
+"label": 1,
+"p_yes": 0.8563
+},
+{
+"id": "contracts-v1-test-212-nda-1-short",
+"label": 1,
+"p_yes": 0.9577
+},
+{
+"id": "contracts-v1-test-212-nda-1-long",
+"label": 1,
+"p_yes": 0.9518
+},
+{
+"id": "contracts-v1-test-59-nda-18-short",
+"label": 0,
+"p_yes": 0.0356
+},
+{
+"id": "contracts-v1-test-59-nda-18-long",
+"label": 0,
+"p_yes": 0.0276
+},
+{
+"id": "contracts-v1-test-357-nda-18-short",
+"label": 0,
+"p_yes": 0.0171
+},
+{
+"id": "contracts-v1-test-357-nda-18-long",
+"label": 0,
+"p_yes": 0.0234
+},
+{
+"id": "contracts-v1-test-227-nda-18-short",
+"label": 0,
+"p_yes": 0.0183
+},
+{
+"id": "contracts-v1-test-227-nda-18-long",
+"label": 0,
+"p_yes": 0.0213
+},
+{
+"id": "contracts-v1-test-80-nda-18-short",
+"label": 0,
+"p_yes": 0.0306
+},
+{
+"id": "contracts-v1-test-80-nda-18-long",
+"label": 0,
+"p_yes": 0.0257
+},
+{
+"id": "contracts-v1-test-60-nda-18-short",
+"label": 0,
+"p_yes": 0.0184
+},
+{
+"id": "contracts-v1-test-60-nda-18-long",
+"label": 0,
+"p_yes": 0.0173
+},
+{
+"id": "contracts-v1-test-432-nda-18-short",
+"label": 1,
+"p_yes": 0.9477
+},
+{
+"id": "contracts-v1-test-432-nda-18-long",
+"label": 1,
+"p_yes": 0.9467
+},
+{
+"id": "contracts-v1-test-564-nda-18-short",
+"label": 1,
+"p_yes": 0.9528
+},
+{
+"id": "contracts-v1-test-564-nda-18-long",
+"label": 1,
+"p_yes": 0.9534
+},
+{
+"id": "contracts-v1-test-596-nda-18-short",
+"label": 1,
+"p_yes": 0.9449
+},
+{
+"id": "contracts-v1-test-596-nda-18-long",
+"label": 1,
+"p_yes": 0.9448
+},
+{
+"id": "contracts-v1-test-546-nda-18-short",
+"label": 1,
+"p_yes": 0.958
+},
+{
+"id": "contracts-v1-test-546-nda-18-long",
+"label": 1,
+"p_yes": 0.9542
+},
+{
+"id": "contracts-v1-test-539-nda-18-short",
+"label": 1,
+"p_yes": 0.9564
+},
+{
+"id": "contracts-v1-test-539-nda-18-long",
+"label": 1,
+"p_yes": 0.9499
+},
+{
+"id": "contracts-v1-test-67-nda-20-short",
+"label": 0,
+"p_yes": 0.0185
+},
+{
+"id": "contracts-v1-test-67-nda-20-long",
+"label": 0,
+"p_yes": 0.023
+},
+{
+"id": "contracts-v1-test-181-nda-20-short",
+"label": 0,
+"p_yes": 0.017
+},
+{
+"id": "contracts-v1-test-181-nda-20-long",
+"label": 0,
+"p_yes": 0.0289
+},
+{
+"id": "contracts-v1-test-307-nda-20-short",
+"label": 0,
+"p_yes": 0.0252
+},
+{
+"id": "contracts-v1-test-307-nda-20-long",
+"label": 0,
+"p_yes": 0.0294
+},
+{
+"id": "contracts-v1-test-526-nda-20-short",
+"label": 0,
+"p_yes": 0.0193
+},
+{
+"id": "contracts-v1-test-526-nda-20-long",
+"label": 0,
+"p_yes": 0.0346
+},
+{
+"id": "contracts-v1-test-157-nda-20-short",
+"label": 0,
+"p_yes": 0.0286
+},
+{
+"id": "contracts-v1-test-157-nda-20-long",
+"label": 0,
+"p_yes": 0.0312
+},
+{
+"id": "contracts-v1-test-392-nda-20-short",
+"label": 1,
+"p_yes": 0.958
+},
+{
+"id": "contracts-v1-test-392-nda-20-long",
+"label": 1,
+"p_yes": 0.9599
+},
+{
+"id": "contracts-v1-test-611-nda-20-short",
+"label": 1,
+"p_yes": 0.9624
+},
+{
+"id": "contracts-v1-test-611-nda-20-long",
+"label": 1,
+"p_yes": 0.9637
+},
+{
+"id": "contracts-v1-test-23-nda-20-short",
+"label": 1,
+"p_yes": 0.037
+},
+{
+"id": "contracts-v1-test-23-nda-20-long",
+"label": 1,
+"p_yes": 0.0455
+},
+{
+"id": "contracts-v1-test-58-nda-20-short",
+"label": 1,
+"p_yes": 0.9553
+},
+{
+"id": "contracts-v1-test-58-nda-20-long",
+"label": 1,
+"p_yes": 0.959
+},
+{
+"id": "contracts-v1-test-68-nda-20-short",
+"label": 1,
+"p_yes": 0.9124
+},
+{
+"id": "contracts-v1-test-68-nda-20-long",
+"label": 1,
+"p_yes": 0.7148
+},
+{
+"id": "contracts-v1-test-395-nda-8-short",
+"label": 0,
+"p_yes": 0.078
+},
+{
+"id": "contracts-v1-test-395-nda-8-long",
+"label": 0,
+"p_yes": 0.2461
+},
+{
+"id": "contracts-v1-test-429-nda-8-short",
+"label": 0,
+"p_yes": 0.0267
+},
+{
+"id": "contracts-v1-test-429-nda-8-long",
+"label": 0,
+"p_yes": 0.0349
+},
+{
+"id": "contracts-v1-test-25-nda-8-short",
+"label": 0,
+"p_yes": 0.0729
+},
+{
+"id": "contracts-v1-test-25-nda-8-long",
+"label": 0,
+"p_yes": 0.1443
+},
+{
+"id": "contracts-v1-test-4-nda-8-short",
+"label": 0,
+"p_yes": 0.0316
+},
+{
+"id": "contracts-v1-test-4-nda-8-long",
+"label": 0,
+"p_yes": 0.0901
+},
+{
+"id": "contracts-v1-test-455-nda-8-short",
+"label": 0,
+"p_yes": 0.0502
+},
+{
+"id": "contracts-v1-test-455-nda-8-long",
+"label": 0,
+"p_yes": 0.0593
+},
+{
+"id": "contracts-v1-test-38-nda-8-short",
+"label": 1,
+"p_yes": 0.9458
+},
+{
+"id": "contracts-v1-test-38-nda-8-long",
+"label": 1,
+"p_yes": 0.9279
+},
+{
+"id": "contracts-v1-test-452-nda-8-short",
+"label": 1,
+"p_yes": 0.9532
+},
+{
+"id": "contracts-v1-test-452-nda-8-long",
+"label": 1,
+"p_yes": 0.9527
+},
+{
+"id": "contracts-v1-test-361-nda-8-short",
+"label": 1,
+"p_yes": 0.9608
+},
+{
+"id": "contracts-v1-test-361-nda-8-long",
+"label": 1,
+"p_yes": 0.956
+},
+{
+"id": "contracts-v1-test-127-nda-8-short",
+"label": 1,
+"p_yes": 0.965
+},
+{
+"id": "contracts-v1-test-127-nda-8-long",
+"label": 1,
+"p_yes": 0.9626
+},
+{
+"id": "contracts-v1-test-43-nda-8-short",
+"label": 1,
+"p_yes": 0.9125
+},
+{
+"id": "contracts-v1-test-43-nda-8-long",
+"label": 1,
+"p_yes": 0.8328
+},
+{
+"id": "contracts-v1-test-301-nda-7-short",
+"label": 0,
+"p_yes": 0.0609
+},
+{
+"id": "contracts-v1-test-301-nda-7-long",
+"label": 0,
+"p_yes": 0.0375
+},
+{
+"id": "contracts-v1-test-389-nda-7-short",
+"label": 0,
+"p_yes": 0.7973
+},
+{
+"id": "contracts-v1-test-389-nda-7-long",
+"label": 0,
+"p_yes": 0.8469
+},
+{
+"id": "contracts-v1-test-228-nda-7-short",
+"label": 0,
+"p_yes": 0.1273
+},
+{
+"id": "contracts-v1-test-228-nda-7-long",
+"label": 0,
+"p_yes": 0.0347
+},
+{
+"id": "contracts-v1-test-429-nda-7-short",
+"label": 0,
+"p_yes": 0.0592
+},
+{
+"id": "contracts-v1-test-429-nda-7-long",
+"label": 0,
+"p_yes": 0.0701
+},
+{
+"id": "contracts-v1-test-68-nda-7-short",
+"label": 0,
+"p_yes": 0.0488
+},
+{
+"id": "contracts-v1-test-68-nda-7-long",
+"label": 0,
+"p_yes": 0.8466
+},
+{
+"id": "contracts-v1-test-117-nda-7-short",
+"label": 1,
+"p_yes": 0.949
+},
+{
+"id": "contracts-v1-test-117-nda-7-long",
+"label": 1,
+"p_yes": 0.9499
+},
+{
+"id": "contracts-v1-test-77-nda-7-short",
+"label": 1,
+"p_yes": 0.9265
+},
+{
+"id": "contracts-v1-test-77-nda-7-long",
+"label": 1,
+"p_yes": 0.9417
+},
+{
+"id": "contracts-v1-test-129-nda-7-short",
+"label": 1,
+"p_yes": 0.0441
+},
+{
+"id": "contracts-v1-test-129-nda-7-long",
+"label": 1,
+"p_yes": 0.8454
+},
+{
+"id": "contracts-v1-test-585-nda-7-short",
+"label": 1,
+"p_yes": 0.8415
+},
+{
+"id": "contracts-v1-test-585-nda-7-long",
+"label": 1,
+"p_yes": 0.8995
+},
+{
+"id": "contracts-v1-test-30-nda-7-short",
+"label": 1,
+"p_yes": 0.9556
+},
+{
+"id": "contracts-v1-test-30-nda-7-long",
+"label": 1,
+"p_yes": 0.9451
+},
+{
+"id": "contracts-v1-test-55-nda-3-short",
+"label": 0,
+"p_yes": 0.0251
+},
+{
+"id": "contracts-v1-test-55-nda-3-long",
+"label": 0,
+"p_yes": 0.0582
+},
+{
+"id": "contracts-v1-test-413-nda-3-short",
+"label": 0,
+"p_yes": 0.0315
+},
+{
+"id": "contracts-v1-test-413-nda-3-long",
+"label": 0,
+"p_yes": 0.0341
+},
+{
+"id": "contracts-v1-test-5-nda-3-short",
+"label": 0,
+"p_yes": 0.9631
+},
+{
+"id": "contracts-v1-test-5-nda-3-long",
+"label": 0,
+"p_yes": 0.9592
+},
+{
+"id": "contracts-v1-test-1-nda-3-short",
+"label": 0,
+"p_yes": 0.0427
+},
+{
+"id": "contracts-v1-test-1-nda-3-long",
+"label": 0,
+"p_yes": 0.0676
+},
+{
+"id": "contracts-v1-test-84-nda-3-short",
+"label": 0,
+"p_yes": 0.1166
+},
+{
+"id": "contracts-v1-test-84-nda-3-long",
+"label": 0,
+"p_yes": 0.1094
+},
+{
+"id": "contracts-v1-test-66-nda-3-short",
+"label": 1,
+"p_yes": 0.9559
+},
+{
+"id": "contracts-v1-test-66-nda-3-long",
+"label": 1,
+"p_yes": 0.9611
+},
+{
+"id": "contracts-v1-test-213-nda-3-short",
+"label": 1,
+"p_yes": 0.9624
+},
+{
+"id": "contracts-v1-test-213-nda-3-long",
+"label": 1,
+"p_yes": 0.9631
+},
+{
+"id": "contracts-v1-test-497-nda-3-short",
+"label": 1,
+"p_yes": 0.9613
+},
+{
+"id": "contracts-v1-test-497-nda-3-long",
+"label": 1,
+"p_yes": 0.9574
+},
+{
+"id": "contracts-v1-test-591-nda-3-short",
+"label": 1,
+"p_yes": 0.9517
+},
+{
+"id": "contracts-v1-test-591-nda-3-long",
+"label": 1,
+"p_yes": 0.9609
+},
+{
+"id": "contracts-v1-test-99-nda-3-short",
+"label": 1,
+"p_yes": 0.9669
+},
+{
+"id": "contracts-v1-test-99-nda-3-long",
+"label": 1,
+"p_yes": 0.9684
+},
+{
+"id": "contracts-v1-test-336-nda-15-short",
+"label": 0,
+"p_yes": 0.0223
+},
+{
+"id": "contracts-v1-test-336-nda-15-long",
+"label": 0,
+"p_yes": 0.0222
+},
+{
+"id": "contracts-v1-test-8-nda-15-short",
+"label": 0,
+"p_yes": 0.0165
+},
+{
+"id": "contracts-v1-test-8-nda-15-long",
+"label": 0,
+"p_yes": 0.0195
+},
+{
+"id": "contracts-v1-test-611-nda-15-short",
+"label": 0,
+"p_yes": 0.0138
+},
+{
+"id": "contracts-v1-test-611-nda-15-long",
+"label": 0,
+"p_yes": 0.0163
+},
+{
+"id": "contracts-v1-test-80-nda-15-short",
+"label": 0,
+"p_yes": 0.0218
+},
+{
+"id": "contracts-v1-test-80-nda-15-long",
+"label": 0,
+"p_yes": 0.0395
+},
+{
+"id": "contracts-v1-test-540-nda-15-short",
+"label": 0,
+"p_yes": 0.082
+},
+{
+"id": "contracts-v1-test-540-nda-15-long",
+"label": 0,
+"p_yes": 0.0313
+},
+{
+"id": "contracts-v1-test-544-nda-15-short",
+"label": 1,
+"p_yes": 0.9542
+},
+{
+"id": "contracts-v1-test-544-nda-15-long",
+"label": 1,
+"p_yes": 0.9337
+},
+{
+"id": "contracts-v1-test-289-nda-15-short",
+"label": 1,
+"p_yes": 0.8452
+},
+{
+"id": "contracts-v1-test-289-nda-15-long",
+"label": 1,
+"p_yes": 0.5159
+},
+{
+"id": "contracts-v1-test-190-nda-15-short",
+"label": 1,
+"p_yes": 0.8275
+},
+{
+"id": "contracts-v1-test-190-nda-15-long",
+"label": 1,
+"p_yes": 0.9171
+},
+{
+"id": "contracts-v1-test-11-nda-15-short",
+"label": 1,
+"p_yes": 0.948
+},
+{
+"id": "contracts-v1-test-11-nda-15-long",
+"label": 1,
+"p_yes": 0.949
+},
+{
+"id": "contracts-v1-test-65-nda-15-short",
+"label": 1,
+"p_yes": 0.9635
+},
+{
+"id": "contracts-v1-test-65-nda-15-long",
+"label": 1,
+"p_yes": 0.9644
+},
+{
+"id": "contracts-v1-test-471-nda-12-short",
+"label": 0,
+"p_yes": 0.0552
+},
+{
+"id": "contracts-v1-test-471-nda-12-long",
+"label": 0,
+"p_yes": 0.0666
+},
+{
+"id": "contracts-v1-test-50-nda-12-short",
+"label": 0,
+"p_yes": 0.0218
+},
+{
+"id": "contracts-v1-test-50-nda-12-long",
+"label": 0,
+"p_yes": 0.0237
+},
+{
+"id": "contracts-v1-test-476-nda-12-short",
+"label": 0,
+"p_yes": 0.0137
+},
+{
+"id": "contracts-v1-test-476-nda-12-long",
+"label": 0,
+"p_yes": 0.0223
+},
+{
+"id": "contracts-v1-test-62-nda-12-short",
+"label": 0,
+"p_yes": 0.0168
+},
+{
+"id": "contracts-v1-test-62-nda-12-long",
+"label": 0,
+"p_yes": 0.0176
+},
+{
+"id": "contracts-v1-test-181-nda-12-short",
+"label": 0,
+"p_yes": 0.0136
+},
+{
+"id": "contracts-v1-test-181-nda-12-long",
+"label": 0,
+"p_yes": 0.0153
+},
+{
+"id": "contracts-v1-test-354-nda-12-short",
+"label": 1,
+"p_yes": 0.9082
+},
+{
+"id": "contracts-v1-test-354-nda-12-long",
+"label": 1,
+"p_yes": 0.8828
+},
+{
+"id": "contracts-v1-test-21-nda-12-short",
+"label": 1,
+"p_yes": 0.9237
+},
+{
+"id": "contracts-v1-test-21-nda-12-long",
+"label": 1,
+"p_yes": 0.9339
+},
+{
+"id": "contracts-v1-test-24-nda-12-short",
+"label": 1,
+"p_yes": 0.9431
+},
+{
+"id": "contracts-v1-test-24-nda-12-long",
+"label": 1,
+"p_yes": 0.9487
+},
+{
+"id": "contracts-v1-test-521-nda-12-short",
+"label": 1,
+"p_yes": 0.7573
+},
+{
+"id": "contracts-v1-test-521-nda-12-long",
+"label": 1,
+"p_yes": 0.2517
+},
+{
+"id": "contracts-v1-test-537-nda-12-short",
+"label": 1,
+"p_yes": 0.9616
+},
+{
+"id": "contracts-v1-test-537-nda-12-long",
+"label": 1,
+"p_yes": 0.9455
+},
+{
+"id": "contracts-v1-test-498-nda-10-short",
+"label": 0,
+"p_yes": 0.0693
+},
+{
+"id": "contracts-v1-test-498-nda-10-long",
+"label": 0,
+"p_yes": 0.0536
+},
+{
+"id": "contracts-v1-test-596-nda-10-short",
+"label": 0,
+"p_yes": 0.0306
+},
+{
+"id": "contracts-v1-test-596-nda-10-long",
+"label": 0,
+"p_yes": 0.0322
+},
+{
+"id": "contracts-v1-test-432-nda-10-short",
+"label": 0,
+"p_yes": 0.0413
+},
+{
+"id": "contracts-v1-test-432-nda-10-long",
+"label": 0,
+"p_yes": 0.0297
+},
+{
+"id": "contracts-v1-test-389-nda-10-short",
+"label": 0,
+"p_yes": 0.0274
+},
+{
+"id": "contracts-v1-test-389-nda-10-long",
+"label": 0,
+"p_yes": 0.0509
+},
+{
+"id": "contracts-v1-test-301-nda-10-short",
+"label": 0,
+"p_yes": 0.0479
+},
+{
+"id": "contracts-v1-test-301-nda-10-long",
+"label": 0,
+"p_yes": 0.0379
+},
+{
+"id": "contracts-v1-test-565-nda-10-short",
+"label": 1,
+"p_yes": 0.9492
+},
+{
+"id": "contracts-v1-test-565-nda-10-long",
+"label": 1,
+"p_yes": 0.9407
+},
+{
+"id": "contracts-v1-test-83-nda-10-short",
+"label": 1,
+"p_yes": 0.2473
+},
+{
+"id": "contracts-v1-test-83-nda-10-long",
+"label": 1,
+"p_yes": 0.4818
+},
+{
+"id": "contracts-v1-test-57-nda-10-short",
+"label": 1,
+"p_yes": 0.8577
+},
+{
+"id": "contracts-v1-test-57-nda-10-long",
+"label": 1,
+"p_yes": 0.9192
+},
+{
+"id": "contracts-v1-test-212-nda-10-short",
+"label": 1,
+"p_yes": 0.8793
+},
+{
+"id": "contracts-v1-test-212-nda-10-long",
+"label": 1,
+"p_yes": 0.8635
+},
+{
+"id": "contracts-v1-test-433-nda-10-short",
+"label": 1,
+"p_yes": 0.9447
+},
+{
+"id": "contracts-v1-test-433-nda-10-long",
+"label": 1,
+"p_yes": 0.9355
+},
+{
+"id": "contracts-v1-test-452-nda-16-short",
+"label": 0,
+"p_yes": 0.9589
+},
+{
+"id": "contracts-v1-test-452-nda-16-long",
+"label": 0,
+"p_yes": 0.9366
+},
+{
+"id": "contracts-v1-test-585-nda-16-short",
+"label": 0,
+"p_yes": 0.2383
+},
+{
+"id": "contracts-v1-test-585-nda-16-long",
+"label": 0,
+"p_yes": 0.1143
+},
+{
+"id": "contracts-v1-test-117-nda-16-short",
+"label": 0,
+"p_yes": 0.21
+},
+{
+"id": "contracts-v1-test-117-nda-16-long",
+"label": 0,
+"p_yes": 0.047
+},
+{
+"id": "contracts-v1-test-76-nda-16-short",
+"label": 0,
+"p_yes": 0.0574
+},
+{
+"id": "contracts-v1-test-76-nda-16-long",
+"label": 0,
+"p_yes": 0.0939
+},
+{
+"id": "contracts-v1-test-48-nda-16-short",
+"label": 0,
+"p_yes": 0.2886
+},
+{
+"id": "contracts-v1-test-48-nda-16-long",
+"label": 0,
+"p_yes": 0.7279
+},
+{
+"id": "contracts-v1-test-544-nda-16-short",
+"label": 1,
+"p_yes": 0.9337
+},
+{
+"id": "contracts-v1-test-544-nda-16-long",
+"label": 1,
+"p_yes": 0.9503
+},
+{
+"id": "contracts-v1-test-74-nda-16-short",
+"label": 1,
+"p_yes": 0.9448
+},
+{
+"id": "contracts-v1-test-74-nda-16-long",
+"label": 1,
+"p_yes": 0.9454
+},
+{
+"id": "contracts-v1-test-67-nda-16-short",
+"label": 1,
+"p_yes": 0.8746
+},
+{
+"id": "contracts-v1-test-67-nda-16-long",
+"label": 1,
+"p_yes": 0.8836
+},
+{
+"id": "contracts-v1-test-6-nda-16-short",
+"label": 1,
+"p_yes": 0.95
+},
+{
+"id": "contracts-v1-test-6-nda-16-long",
+"label": 1,
+"p_yes": 0.9555
+},
+{
+"id": "contracts-v1-test-78-nda-16-short",
+"label": 1,
+"p_yes": 0.9159
+},
+{
+"id": "contracts-v1-test-78-nda-16-long",
+"label": 1,
+"p_yes": 0.8929
+},
+{
+"id": "contracts-v1-test-354-nda-19-short",
+"label": 0,
+"p_yes": 0.025
+},
+{
+"id": "contracts-v1-test-354-nda-19-long",
+"label": 0,
+"p_yes": 0.0302
+},
+{
+"id": "contracts-v1-test-555-nda-19-short",
+"label": 0,
+"p_yes": 0.1502
+},
+{
+"id": "contracts-v1-test-555-nda-19-long",
+"label": 0,
+"p_yes": 0.1338
+},
+{
+"id": "contracts-v1-test-401-nda-19-short",
+"label": 0,
+"p_yes": 0.0554
+},
+{
+"id": "contracts-v1-test-401-nda-19-long",
+"label": 0,
+"p_yes": 0.0548
+},
+{
+"id": "contracts-v1-test-190-nda-19-short",
+"label": 0,
+"p_yes": 0.0783
+},
+{
+"id": "contracts-v1-test-190-nda-19-long",
+"label": 0,
+"p_yes": 0.0689
+},
+{
+"id": "contracts-v1-test-408-nda-19-short",
+"label": 0,
+"p_yes": 0.322
+},
+{
+"id": "contracts-v1-test-408-nda-19-long",
+"label": 0,
+"p_yes": 0.1185
+},
+{
+"id": "contracts-v1-test-451-nda-19-short",
+"label": 1,
+"p_yes": 0.953
+},
+{
+"id": "contracts-v1-test-451-nda-19-long",
+"label": 1,
+"p_yes": 0.9618
+},
+{
+"id": "contracts-v1-test-307-nda-19-short",
+"label": 1,
+"p_yes": 0.7953
+},
+{
+"id": "contracts-v1-test-307-nda-19-long",
+"label": 1,
+"p_yes": 0.7386
+},
+{
+"id": "contracts-v1-test-25-nda-19-short",
+"label": 1,
+"p_yes": 0.9595
+},
+{
+"id": "contracts-v1-test-25-nda-19-long",
+"label": 1,
+"p_yes": 0.9599
+},
+{
+"id": "contracts-v1-test-127-nda-19-short",
+"label": 1,
+"p_yes": 0.9676
+},
+{
+"id": "contracts-v1-test-127-nda-19-long",
+"label": 1,
+"p_yes": 0.9639
+},
+{
+"id": "contracts-v1-test-542-nda-19-short",
+"label": 1,
+"p_yes": 0.934
+},
+{
+"id": "contracts-v1-test-542-nda-19-long",
+"label": 1,
+"p_yes": 0.9463
+}
+]

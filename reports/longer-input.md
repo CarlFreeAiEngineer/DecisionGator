@@ -27,4 +27,13 @@ The tests above mixed length with difficulty. This one does not: 160 questions a
 
 **Length costs a little; contracts cost more.** 16 questions were right only on the short piece and 7 only on the long one, a difference that could still be luck (p = 0.09). On the long piece the model is above all less sure: 11 confident yeses instead of 28. But even on short pieces it is right only 3 times in 4, against 90.6% on our own test, so legal wording is a weak spot by itself. Do not use 0.4.1 to read contracts unsupervised.
 
-**Next:** train with the matching training set (`training/retrain.py --max-tokens 512 --add data/contracts-v1-train.jsonl`) and ask the same 160 questions again.
+## After training on contracts and longer texts (2026-12-26)
+
+The same 160 questions, asked of human-v15 ([recipe and all its scores](retrain-human-v5.md), [every answer](longer-input-contracts-v15.json)), which is not released:
+
+| Piece | 0.4.1 right | human-v15 right | Yes at 0.9 or more | Wrong among those |
+| --- | ---: | ---: | ---: | ---: |
+| Short | 120 of 160 (75.0%) | 147 of 160 (91.9%) | 59 | 2 |
+| Long | 111 of 160 (69.4%) | 146 of 160 (91.2%) | 60 | 2 |
+
+**1,264 contract examples and a 512-token limit in training fix both problems at once:** contracts are now as good as our other tests, and a long piece is as good as a short one. The test contracts were not trained on, but the kinds of question were (the same sixteen, about confidentiality agreements), so expect less on other questions about other contracts. Whether other long texts gained as much was not tested.
