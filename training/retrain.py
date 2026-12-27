@@ -189,6 +189,10 @@ def average_checkpoints(runs, output):
     mean = {k: (sum(s[k].double() for s in states) / len(states)).to(v.dtype).contiguous() if v.is_floating_point() else v
             for k, v in states[0].items()}
     save_file(mean, output / 'model.safetensors', metadata={'format': 'pt'})
+    # Without config.json pipeline.export names its own default base (MiniLM) in the manifest, as human-v15's had.
+    files = [run / 'checkpoint/config.json' for run in runs]  # a run kept as checkpoint/best alone has none
+    configs = [json.loads(f.read_text()) if f.is_file() else {'base': BASE, 'revision': REVISION} for f in files]
+    (output.parent / 'config.json').write_text(json.dumps({**configs[0], 'averaged_seeds': [c.get('seed') for c in configs]}, indent=2) + '\n')
     print(f'Averaged {len(states)} runs: {", ".join(str(r) for r in runs)}', flush=True)
 
 

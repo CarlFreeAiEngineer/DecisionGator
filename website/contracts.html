@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Our model misread one contract question in four. So we sent it to law school for an hour and a half.</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🐊</text></svg>">
+<meta name="description" content="1,264 examples and an hour and a half on a rented GPU took a small offline yes/no model from 75% to 92% on questions about real contracts. What it took, what it did not fix, and the preview model.">
+<link rel="canonical" href="https://DecisionGator.com/contracts.html">
+<link rel="alternate" type="text/markdown" href="https://DecisionGator.com/contracts.md">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="DecisionGator">
+<meta property="og:url" content="https://DecisionGator.com/contracts.html">
+<meta property="og:title" content="Our model misread one contract question in four. So we sent it to law school for an hour and a half.">
+<meta property="og:description" content="1,264 examples and an hour and a half on a rented GPU took a small offline yes/no model from 75% to 92% on questions about real contracts. What it took, what it did not fix, and the preview model.">
+<meta property="og:image" content="https://DecisionGator.com/begging.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "TechArticle",
+ "headline": "Our model misread one contract question in four. So we sent it to law school for an hour and a half.",
+ "description": "1,264 examples and an hour and a half on a rented GPU took a small offline yes/no model from 75% to 92% on questions about real contracts. What it took, what it did not fix, and the preview model.",
+ "url": "https://DecisionGator.com/contracts.html",
+ "datePublished": "2026-12-27",
+ "author": {
+  "@type": "Person",
+  "name": "Carl Free",
+  "url": "https://ordinarydata.com/resume/",
+  "sameAs": [
+   "https://github.com/CarlFreeAiEngineer"
+  ]
+ },
+ "about": {
+  "@type": "SoftwareApplication",
+  "name": "DecisionGator",
+  "url": "https://DecisionGator.com/"
+ }
+}
+</script>
+<style>
+  :root {
+    --bg: #fbfaf7; --ink: #1c1b18; --muted: #5d5a52; --accent: #b3361c;
+    --code-bg: #f1eee6; --rule: #e2ddd0; --yes: #1f7a3a;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #16150f; --ink: #ece8dd; --muted: #a8a294; --accent: #ff7a52; --code-bg: #23211a; --rule: #35322a; --yes: #6fd48a; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 18px/1.55 Georgia, "Times New Roman", serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 48px 20px 80px; }
+  h1 { font-size: 3.2rem; line-height: 1.05; margin: 0 0 .2em; letter-spacing: -.02em; }
+  h1 small { display: block; font-size: 1.15rem; font-weight: normal; color: var(--muted); margin-top: .4em; letter-spacing: 0; }
+  h2 { font-size: 1.7rem; margin: 2.2em 0 .5em; line-height: 1.15; }
+  h2.shout { font-size: 2.6rem; color: var(--accent); margin-top: .4em; }
+  p { margin: 0 0 1em; }
+  .muted { color: var(--muted); }
+  pre { background: var(--code-bg); border-radius: 8px; padding: 16px 18px; overflow-x: auto; font: 15px/1.45 ui-monospace, Menlo, Consolas, monospace; margin: 0 0 1.2em; }
+  code { font: 0.92em ui-monospace, Menlo, Consolas, monospace; background: var(--code-bg); padding: .1em .35em; border-radius: 4px; }
+  pre code { background: none; padding: 0; }
+  .c { color: var(--muted); }
+  .k { color: var(--accent); }
+  .y { color: var(--yes); font-weight: bold; }
+  hr { border: 0; border-top: 1px solid var(--rule); margin: 2.5em 0; }
+  a { color: var(--accent); }
+  footer { margin-top: 4em; color: var(--muted); font-size: .9rem; }
+  table { border-collapse: collapse; width: 100%; font-size: .9rem; margin: 0 0 1.2em; }
+  th, td { text-align: left; vertical-align: top; padding: 8px 10px; border-bottom: 1px solid var(--rule); }
+  th { font-size: .8rem; text-transform: uppercase; letter-spacing: .04em; color: var(--muted); }
+  .tablewrap { overflow-x: auto; margin: 0 -20px; padding: 0 20px; }
+  @media (max-width: 520px) { h1 { font-size: 2.3rem; } h2.shout { font-size: 2rem; } body { font-size: 17px; } }
+</style>
+</head>
+<body>
+<main>
+<h1>Our model misread one contract question in four. So we sent it to law school for an hour and a half.</h1>
+<p><em>What it takes to teach a small offline yes/no model one kind of document: 1,264 examples, one rented GPU, and a table of what it cost elsewhere. Carl Free, 2026-12-27.</em></p>
+<p>A confidentiality agreement says its rules do not apply to information which "has been received from someone else who owes no duty of confidence in relation to it."</p>
+<p>One question: does the text allow you to get similar information from someone else?</p>
+<p>You said yes. Our model said no, at 27% sure of a yes. It was built to read customer messages, and nobody texts a barber in that language. We asked it 160 questions about real contracts, half of them yes and half no, and it got 120 right: <strong>three in four, when a coin gets two in four</strong>. On longer passages it got 111.</p>
+<p>You would not let that near a contract. We told people not to. Then we did what our own help page says to do when it is wrong: we gave it examples and trained it again.</p>
+<h2>Before and after</h2>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>160 questions about contracts it had never seen</th>
+<th style="text-align: right;">Before</th>
+<th style="text-align: right;">After</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Short passage (about 190 tokens)</td>
+<td style="text-align: right;">75.0%</td>
+<td style="text-align: right;"><strong>91.9%</strong></td>
+</tr>
+<tr>
+<td>Long passage (about 430 tokens)</td>
+<td style="text-align: right;">69.4%</td>
+<td style="text-align: right;"><strong>91.2%</strong></td>
+</tr>
+<tr>
+<td>Answers that were at least 90% sure of a yes, short passages</td>
+<td style="text-align: right;">28, of which 3 wrong</td>
+<td style="text-align: right;">59, of which 2 wrong</td>
+</tr>
+</tbody>
+</table></div>
+<p>The question about getting it from someone else? It now says yes, at 94%.</p>
+<p>It is not only right more often. It dares to be sure twice as often, and is wrong less often when it does. That matters more than the score, because the sure answers are the ones a program can act on alone.</p>
+<h2>What it took</h2>
+<ol>
+<li><strong>1,264 examples.</strong> A passage, a plain question, yes or no. We did not write them: people had marked 607 real agreements for a public research set, <a href="https://stanfordnlp.github.io/contract-nli/">ContractNLI</a>, and we cut those into passages.</li>
+<li><strong>As many yes as no for every question.</strong> Otherwise it learns to answer from the question and stops reading.</li>
+<li><strong>Every passage twice, once short and once long,</strong> with the same proof inside. This is what taught it to read twice as much text without getting lost.</li>
+<li><strong>About an hour and a half on one rented GPU,</strong> an A100 in Google Colab. We trained two copies and averaged them, which cancels some of the luck.</li>
+</ol>
+<h2>What it did not fix</h2>
+<ul>
+<li><strong>One question got no better.</strong> "Does the text say that confidential information must be marked or identified as confidential?" was right 13 times of 20 before and 12 after. Training is not magic, and an average hides this. Look at each question.</li>
+<li><strong>It knows sixteen questions.</strong> The contracts in the test were new to it, but the kinds of question were the ones it had practiced: copies, employees, reverse engineering, what survives the end. Ask about payment terms and expect less.</li>
+<li><strong>One in twelve is still wrong.</strong> Use it to sort a pile and to find the page. Let a person read the page.</li>
+</ul>
+<h2>What it cost elsewhere</h2>
+<p>Teaching a model one thing can make it forget another, so we ran every other test again.</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Test</th>
+<th style="text-align: right;">Before</th>
+<th style="text-align: right;">After</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Our main test, 480 questions</td>
+<td style="text-align: right;">90.6%</td>
+<td style="text-align: right;">92.3%</td>
+</tr>
+<tr>
+<td>SMS spam, labeled by people</td>
+<td style="text-align: right;">95.8%</td>
+<td style="text-align: right;">98.8%</td>
+</tr>
+<tr>
+<td>Offensive tweets, labeled by people</td>
+<td style="text-align: right;">79.4%</td>
+<td style="text-align: right;">82.0%</td>
+</tr>
+<tr>
+<td>Movie reviews, labeled by people</td>
+<td style="text-align: right;">91.5%</td>
+<td style="text-align: right;">90.3%</td>
+</tr>
+</tbody>
+</table></div>
+<p>(This training also held other new examples, on spam, insults and picking from a list, so not every gain here comes from the contracts.)</p>
+<p>Movie reviews slipped by about one in a hundred. That may be luck, but we had written down beforehand that nothing may get worse, so <strong>this model is not our release. It is a preview</strong>, and you can have it.</p>
+<h2>Get the preview</h2>
+<p>It goes into the Python package you already have, in place of the model there. Keep a copy of the three old files if you want to go back.</p>
+<pre><code class="language-text">pip install huggingface_hub
+hf download freeideas/DecisionGator model.onnx tokenizer.json manifest.json --revision preview-0.5 --local-dir BUNDLE
+</code></pre>
+<p><code>BUNDLE</code> is the folder this prints:</p>
+<pre><code class="language-text">python -c &quot;import decisiongator, os; print(os.path.join(os.path.dirname(decisiongator.__file__), '_bundle'))&quot;
+</code></pre>
+<p>It reads up to 512 tokens at once, about 380 words, twice what the released one takes. We have run it on Linux only, where a short passage took 2.5 seconds and a long one 6 on a 6-core server processor.</p>
+<h2>Do it with your question</h2>
+<p>Contracts were our example. Yours may be returns, symptoms, defects or complaints about the parking. The score you get on day one is where it starts, not where it ends. <a href="https://github.com/CarlFreeAiEngineer/DecisionGator/blob/main/WRONG-ANSWER.md">How to add examples and retrain</a> needs one text file and one notebook, and the model that comes out is yours, on your own machine.</p>
+<p>Before you train anything, find out whether you need to: <a href="https://DecisionGator.com/try.html">open the try page</a>, paste a text of your own and ask your question. Nothing you type leaves the page.</p>
+<p>I make DecisionGator, which is free and open. An AI agent ran the training and helped write this. <a href="https://github.com/CarlFreeAiEngineer/DecisionGator/blob/main/reports/longer-input-contracts.json">Every answer before</a>, <a href="https://github.com/CarlFreeAiEngineer/DecisionGator/blob/main/reports/longer-input-contracts-v15.json">every answer after</a> and <a href="https://github.com/CarlFreeAiEngineer/DecisionGator/blob/main/data/contracts-v1.md">the training examples</a> are public. ContractNLI is by Yuta Koreeda and Christopher D. Manning (2021), CC BY 4.0, cut and reworded here.</p>
+<footer>
+  <p><a href="/">DecisionGator home</a> &middot; <a href="/facts.html">Facts</a> &middot; <a href="/smaller.html">How it got smaller</a> &middot; <a href="/news/">News</a> &middot; <a href="/contracts.md">This page as Markdown</a> &middot; <a href="/privacy.html">Privacy</a></p>
+</footer>
+</main>
+</body>
+</html>

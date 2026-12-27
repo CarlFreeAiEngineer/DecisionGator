@@ -1,0 +1,120 @@
+{"question": "plain question", "text": "tell me what my savings account routing number is", "label": 0, "p": 0.0054}
+{"question": "plain question", "text": "where is wells fargo's routing number listed", "label": 0, "p": 0.0044}
+{"question": "plain question", "text": "what is chase bank's routing number", "label": 0, "p": 0.0055}
+{"question": "plain question", "text": "i need x's routing number", "label": 0, "p": 0.0047}
+{"question": "plain question", "text": "tell me my routing number at my bank, community trust", "label": 0, "p": 0.005}
+{"question": "plain question", "text": "i would like to change the name on my first bankcard account", "label": 0, "p": 0.0049}
+{"question": "plain question", "text": "what's the pin number for my checking account", "label": 0, "p": 0.0056}
+{"question": "plain question", "text": "i would like to change the name on my checking account", "label": 0, "p": 0.0048}
+{"question": "plain question", "text": "i would like to change the name on my capital one account", "label": 0, "p": 0.0049}
+{"question": "plain question", "text": "tell me the pin number for my checking account", "label": 0, "p": 0.0075}
+{"question": "plain question", "text": "how long until my water bill is due", "label": 0, "p": 0.0063}
+{"question": "plain question", "text": "what's the ultimate day for me to pay the internet bill", "label": 0, "p": 0.0072}
+{"question": "plain question", "text": "i need to find out how to check the due date for the water bill", "label": 0, "p": 0.0054}
+{"question": "plain question", "text": "when is my cell phone due", "label": 0, "p": 0.0065}
+{"question": "plain question", "text": "is the bill due today", "label": 0, "p": 0.0072}
+{"question": "plain question", "text": "i have a car payment that needs to be paid", "label": 0, "p": 0.0059}
+{"question": "plain question", "text": "i want to pay my bill through the app", "label": 0, "p": 0.0052}
+{"question": "plain question", "text": "pay my electric bill for me", "label": 0, "p": 0.0063}
+{"question": "plain question", "text": "today is the day i should pay my electric bill", "label": 0, "p": 0.006}
+{"question": "plain question", "text": "i'd like to pay $4735 to my water bill", "label": 0, "p": 0.0067}
+{"question": "plain question", "text": "is there somewhere my personal loan displays the interest rate i'm paying on it", "label": 0, "p": 0.0042}
+{"question": "plain question", "text": "how do i find the interest rate for my checking account", "label": 0, "p": 0.0051}
+{"question": "plain question", "text": "what's the interest rate on my savings account", "label": 0, "p": 0.0053}
+{"question": "plain question", "text": "i would like the interest rate for my savings account", "label": 0, "p": 0.0047}
+{"question": "plain question", "text": "what's my savings account interest", "label": 0, "p": 0.0047}
+{"question": "plain question", "text": "can i make a transfer between my accounts", "label": 0, "p": 0.0056}
+{"question": "plain question", "text": "transfer four and sixty seven dollars from bank of oklahoma checking to security bank account", "label": 0, "p": 0.0057}
+{"question": "plain question", "text": "can i move some money between my two accounts", "label": 0, "p": 0.0056}
+{"question": "plain question", "text": "transfer $100 from my checking to saving account", "label": 0, "p": 0.005}
+{"question": "plain question", "text": "would you move 100 dollars from the checking and put it into savings", "label": 0, "p": 0.0052}
+{"question": "plain question", "text": "send me more checkbooks please", "label": 0, "p": 0.0046}
+{"question": "plain question", "text": "i'd like more checkbooks mailed to me", "label": 0, "p": 0.0055}
+{"question": "plain question", "text": "for checkbooks can i order them for my chase account", "label": 0, "p": 0.0046}
+{"question": "plain question", "text": "i am in need of new checks i'm completely out of mine", "label": 0, "p": 0.0074}
+{"question": "plain question", "text": "how do i order more checkbooks for my well's fargo account", "label": 0, "p": 0.0047}
+{"question": "plain question", "text": "what are my coffers at", "label": 0, "p": 0.0065}
+{"question": "plain question", "text": "how much cash do i have in my bank accounts", "label": 0, "p": 0.006}
+{"question": "plain question", "text": "what do i have in my bank accounts right now", "label": 0, "p": 0.0085}
+{"question": "plain question", "text": "tell me the current account balance", "label": 0, "p": 0.0052}
+{"question": "plain question", "text": "will you tell me my bank balance", "label": 0, "p": 0.0057}
+{"question": "plain question", "text": "please stop my account", "label": 1, "p": 0.973}
+{"question": "plain question", "text": "my account needs to be frozen", "label": 1, "p": 0.98}
+{"question": "plain question", "text": "please put my account on hold", "label": 1, "p": 0.978}
+{"question": "plain question", "text": "i need to put a stop on my bank account", "label": 1, "p": 0.982}
+{"question": "plain question", "text": "block my american saving bank for now", "label": 1, "p": 0.9666}
+{"question": "plain question", "text": "put a block on bank of amerian immediately", "label": 1, "p": 0.7225}
+{"question": "plain question", "text": "block my bank of america immdediately", "label": 1, "p": 0.9616}
+{"question": "plain question", "text": "i need my bank account frozen", "label": 1, "p": 0.9742}
+{"question": "plain question", "text": "i need to lock my account right now!", "label": 1, "p": 0.9889}
+{"question": "plain question", "text": "can you freeze my bank account", "label": 1, "p": 0.8625}
+{"question": "plain question", "text": "i am hoping you can put a stop on my bank account", "label": 1, "p": 0.9557}
+{"question": "plain question", "text": "i want my account locked out", "label": 1, "p": 0.9717}
+{"question": "plain question", "text": "i want to freeze my bank account", "label": 1, "p": 0.9737}
+{"question": "plain question", "text": "freeze my account at the bank immediately", "label": 1, "p": 0.979}
+{"question": "plain question", "text": "please put a freeze on my banking account", "label": 1, "p": 0.969}
+{"question": "plain question", "text": "stop all access to my account", "label": 1, "p": 0.9853}
+{"question": "plain question", "text": "please allow my account to freeze", "label": 1, "p": 0.971}
+{"question": "plain question", "text": "my account at the bank needs to be frozen", "label": 1, "p": 0.9673}
+{"question": "plain question", "text": "please put a stop on my bank account", "label": 1, "p": 0.9786}
+{"question": "plain question", "text": "could you please put a stop on my bank account", "label": 1, "p": 0.9605}
+{"question": "question names the source", "text": "tell me what my savings account routing number is", "label": 0, "p": 0.0086}
+{"question": "question names the source", "text": "where is wells fargo's routing number listed", "label": 0, "p": 0.0076}
+{"question": "question names the source", "text": "what is chase bank's routing number", "label": 0, "p": 0.0103}
+{"question": "question names the source", "text": "i need x's routing number", "label": 0, "p": 0.0222}
+{"question": "question names the source", "text": "tell me my routing number at my bank, community trust", "label": 0, "p": 0.0082}
+{"question": "question names the source", "text": "i would like to change the name on my first bankcard account", "label": 0, "p": 0.0109}
+{"question": "question names the source", "text": "what's the pin number for my checking account", "label": 0, "p": 0.0182}
+{"question": "question names the source", "text": "i would like to change the name on my checking account", "label": 0, "p": 0.0134}
+{"question": "question names the source", "text": "i would like to change the name on my capital one account", "label": 0, "p": 0.0144}
+{"question": "question names the source", "text": "tell me the pin number for my checking account", "label": 0, "p": 0.0232}
+{"question": "question names the source", "text": "how long until my water bill is due", "label": 0, "p": 0.0154}
+{"question": "question names the source", "text": "what's the ultimate day for me to pay the internet bill", "label": 0, "p": 0.0236}
+{"question": "question names the source", "text": "i need to find out how to check the due date for the water bill", "label": 0, "p": 0.0168}
+{"question": "question names the source", "text": "when is my cell phone due", "label": 0, "p": 0.0286}
+{"question": "question names the source", "text": "is the bill due today", "label": 0, "p": 0.0326}
+{"question": "question names the source", "text": "i have a car payment that needs to be paid", "label": 0, "p": 0.0643}
+{"question": "question names the source", "text": "i want to pay my bill through the app", "label": 0, "p": 0.0278}
+{"question": "question names the source", "text": "pay my electric bill for me", "label": 0, "p": 0.0133}
+{"question": "question names the source", "text": "today is the day i should pay my electric bill", "label": 0, "p": 0.0447}
+{"question": "question names the source", "text": "i'd like to pay $4735 to my water bill", "label": 0, "p": 0.0247}
+{"question": "question names the source", "text": "is there somewhere my personal loan displays the interest rate i'm paying on it", "label": 0, "p": 0.0094}
+{"question": "question names the source", "text": "how do i find the interest rate for my checking account", "label": 0, "p": 0.0112}
+{"question": "question names the source", "text": "what's the interest rate on my savings account", "label": 0, "p": 0.0113}
+{"question": "question names the source", "text": "i would like the interest rate for my savings account", "label": 0, "p": 0.0113}
+{"question": "question names the source", "text": "what's my savings account interest", "label": 0, "p": 0.0095}
+{"question": "question names the source", "text": "can i make a transfer between my accounts", "label": 0, "p": 0.0112}
+{"question": "question names the source", "text": "transfer four and sixty seven dollars from bank of oklahoma checking to security bank account", "label": 0, "p": 0.0867}
+{"question": "question names the source", "text": "can i move some money between my two accounts", "label": 0, "p": 0.0115}
+{"question": "question names the source", "text": "transfer $100 from my checking to saving account", "label": 0, "p": 0.0114}
+{"question": "question names the source", "text": "would you move 100 dollars from the checking and put it into savings", "label": 0, "p": 0.0145}
+{"question": "question names the source", "text": "send me more checkbooks please", "label": 0, "p": 0.0124}
+{"question": "question names the source", "text": "i'd like more checkbooks mailed to me", "label": 0, "p": 0.0139}
+{"question": "question names the source", "text": "for checkbooks can i order them for my chase account", "label": 0, "p": 0.0132}
+{"question": "question names the source", "text": "i am in need of new checks i'm completely out of mine", "label": 0, "p": 0.0315}
+{"question": "question names the source", "text": "how do i order more checkbooks for my well's fargo account", "label": 0, "p": 0.018}
+{"question": "question names the source", "text": "what are my coffers at", "label": 0, "p": 0.0168}
+{"question": "question names the source", "text": "how much cash do i have in my bank accounts", "label": 0, "p": 0.0106}
+{"question": "question names the source", "text": "what do i have in my bank accounts right now", "label": 0, "p": 0.0236}
+{"question": "question names the source", "text": "tell me the current account balance", "label": 0, "p": 0.0148}
+{"question": "question names the source", "text": "will you tell me my bank balance", "label": 0, "p": 0.0097}
+{"question": "question names the source", "text": "please stop my account", "label": 1, "p": 0.7246}
+{"question": "question names the source", "text": "my account needs to be frozen", "label": 1, "p": 0.7841}
+{"question": "question names the source", "text": "please put my account on hold", "label": 1, "p": 0.7539}
+{"question": "question names the source", "text": "i need to put a stop on my bank account", "label": 1, "p": 0.8224}
+{"question": "question names the source", "text": "block my american saving bank for now", "label": 1, "p": 0.6277}
+{"question": "question names the source", "text": "put a block on bank of amerian immediately", "label": 1, "p": 0.5857}
+{"question": "question names the source", "text": "block my bank of america immdediately", "label": 1, "p": 0.6499}
+{"question": "question names the source", "text": "i need my bank account frozen", "label": 1, "p": 0.7402}
+{"question": "question names the source", "text": "i need to lock my account right now!", "label": 1, "p": 0.8637}
+{"question": "question names the source", "text": "can you freeze my bank account", "label": 1, "p": 0.4452}
+{"question": "question names the source", "text": "i am hoping you can put a stop on my bank account", "label": 1, "p": 0.7393}
+{"question": "question names the source", "text": "i want my account locked out", "label": 1, "p": 0.8337}
+{"question": "question names the source", "text": "i want to freeze my bank account", "label": 1, "p": 0.7708}
+{"question": "question names the source", "text": "freeze my account at the bank immediately", "label": 1, "p": 0.795}
+{"question": "question names the source", "text": "please put a freeze on my banking account", "label": 1, "p": 0.5825}
+{"question": "question names the source", "text": "stop all access to my account", "label": 1, "p": 0.8253}
+{"question": "question names the source", "text": "please allow my account to freeze", "label": 1, "p": 0.8094}
+{"question": "question names the source", "text": "my account at the bank needs to be frozen", "label": 1, "p": 0.7029}
+{"question": "question names the source", "text": "please put a stop on my bank account", "label": 1, "p": 0.7516}
+{"question": "question names the source", "text": "could you please put a stop on my bank account", "label": 1, "p": 0.6493}

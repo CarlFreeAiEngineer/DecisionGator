@@ -18,6 +18,7 @@
 - [Your model says it is 90% sure. How often is it wrong?](https://DecisionGator.com/threshold.html): 2.5% to 20.5% on three human-labeled sets, and how to pick a cutoff from 50 to 200 labeled texts, with code ([Markdown](https://DecisionGator.com/threshold.md))
 - [We ordered our AI to lie. Then we lied to it.](https://DecisionGator.com/injection.html): prompt injection against a yes/no model: 1 of 120 orders worked, 60 of 60 false statements did; as an attack detector it lost to a word search, so do not use it as one
 - [Somebody on the call asked a question. Do you wake the big AI?](https://DecisionGator.com/questions.html): noticing questions in real meeting speech, measured against a word list and the question mark ([Markdown](https://DecisionGator.com/questions.md))
+- [Our model misread one contract question in four. So we trained it.](https://DecisionGator.com/contracts.html): 1,264 examples took it from 75.0% to 91.9% on questions about real contracts; what it took, what it did not fix, what it cost elsewhere, and a preview model to download ([Markdown](https://DecisionGator.com/contracts.md))
 - [Try it in a browser](https://DecisionGator.com/try.html): runs on the visitor's own device (also [on Hugging Face](https://huggingface.co/spaces/freeideas/DecisionGator))
 - [Source, instructions and accuracy reports](https://github.com/CarlFreeAiEngineer/DecisionGator)
 - [Examples for every language](https://github.com/CarlFreeAiEngineer/DecisionGator/blob/main/EXAMPLE_USAGE.md)
