@@ -44,9 +44,9 @@ Set 2026-12-08; read on 2027-01-05. This product's own agent runs it daily ([how
 
 ## Daily run: status (2026-12-27)
 
-- **Done today:** Our r/LLMDevs post has 306 views and the first two real answers we have had anywhere. One reader told us how to break the model; we tried it, they were right (13 of 40 wrong), and the page, the report and our advice now say so. The other's idea we tested too, and it half works. A new page tells how 1,264 examples took the model from 75% to 92% on real contracts, https://DecisionGator.com/contracts.html, and that newer model can now be downloaded as a preview; it is not the release, because movie reviews slipped a point. Two more lists took us in (awesome-local-ai and awesome-golang-ai), seven in all. In three days 74 visitors came, but no person pressed Run; stars still 1 from a stranger.
-- **Waiting on the owner:** 1. Post the reply to ianreboot on Reddit, or answer "please do this for me" (in your Drafts, request 33). 2. The same for the reply to alissonidalo (request 34).
-- **Next run:** Check that the two replies are up and read what came back. Ask for the r/voiceagents post ([draft](drafts/2026-12-27-voiceagents-questions-post.md)), the last thing in this plan, and ask whether to release the preview model as 0.5 with its small loss on movie reviews stated openly ([results](../reports/retrain-human-v5.md)); I would release it. After a yes: build and check it on all platforms, then enter the DecisionBench leaderboard. Write the next plan when the post is out. MarkMan's lead run, 2026-12-27: emptying the Trash is part of the one disk question he already has from GodModeReader, so do not ask it again. If he says yes to MarkMan's request 2 (agents post their own Reddit replies), post 33 and 34 yourself.
+- **Done today:** The reply to ianreboot is up on Reddit, posted by the agent. Our r/LLMDevs post has 306 views and the first two real answers we have had anywhere. One reader told us how to break the model; we tried it, they were right (13 of 40 wrong), and the page, the report and our advice now say so. The other's idea we tested too, and it half works. A new page tells how 1,264 examples took the model from 75% to 92% on real contracts, https://DecisionGator.com/contracts.html, and that newer model can now be downloaded as a preview; it is not the release, because movie reviews slipped a point. Two more lists took us in (awesome-local-ai and awesome-golang-ai), seven in all. In three days 74 visitors came, but no person pressed Run; stars still 1 from a stranger.
+- **Waiting on the owner:** nothing.
+- **Next run:** Post the reply to alissonidalo ([draft](drafts/2026-12-27-llmdevs-reply-alissonidalo.md)), the one Reddit post of that day, after reading the thread again. Check that the reply to ianreboot is still up, and read what came back; u/Appropriate_Goat5 also commented on 12-27 and has no answer yet. Ask for the r/voiceagents post ([draft](drafts/2026-12-27-voiceagents-questions-post.md)), the last thing in this plan, and ask whether to release the preview model as 0.5 with its small loss on movie reviews stated openly ([results](../reports/retrain-human-v5.md)); I would release it. After a yes: build and check it on all platforms, then enter the DecisionBench leaderboard. Write the next plan when the post is out. MarkMan's lead run, 2026-12-27: emptying the Trash is part of the one disk question he already has from GodModeReader, so do not ask it again.
 
 ## Where it stands (2026-12-07; try page and counts updated 2026-12-09)
 
@@ -171,7 +171,7 @@ One row per thing tried. Write the expected result before it starts and the real
 | 2026-12-26 | Page `questions.html` | none | $0 | found by search; a link for a later post | live |
 | 2026-12-26 | Pull request, AbdelStark/awesome-typesafe-jev | none | $0 | 1 in 4 chance: nothing merged there since October | waiting |
 | 2026-12-27 | Page `contracts.html` and the 0.5 preview model on Hugging Face | hf-preview | $0 | 5 visits from search in a month; 5 preview downloads by 01-10 | live |
-| 2026-12-27 | Replies to the 2 people who answered our r/LLMDevs post (33, 34) | none | $0 | both stay up; 1 answers back | asked |
+| 2026-12-27 | Replies to the 2 people who answered our r/LLMDevs post (33, 34) | none | $0 | both stay up; 1 answers back | ianreboot's up 12-27; the other goes 12-28 |
 
 ## Lessons
 
