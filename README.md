@@ -200,6 +200,8 @@ A wrong answer from a closed API is a dead end: you file a ticket and hope. A wr
 2. **Retrain.** Open [the retraining notebook](https://colab.research.google.com/github/CarlFreeAiEngineer/DecisionGator/blob/main/colab/retrain.ipynb) on a paid Google Colab A100 or L4 and run all cells, or run `uv run training/retrain.py` on your own machine with a large NVIDIA GPU. About half an hour later you download a new model, with a table showing every test score next to the released model's.
 3. **Share it.** Send your new lines in a pull request and the next release gets better for everyone.
 
+**We did it ourselves:** on questions about real contracts it was right 3 times in 4; 1,264 examples and an hour and a half later, 9 times in 10. [What it took, what it did not fix, and the preview model](https://DecisionGator.com/contracts.html).
+
 **Open weights. Open training data. Open recipes.**
 
 You need no GPU and no machine-learning expertise to contribute an example; only retraining needs the GPU. You can also retrain privately without sharing your data. A correction is useful evidence, not a guaranteed fix: the test scores show whether it helped without breaking anything else.

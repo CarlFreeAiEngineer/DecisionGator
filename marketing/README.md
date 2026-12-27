@@ -42,11 +42,11 @@ Set 2026-12-08; read on 2027-01-05. This product's own agent runs it daily ([how
 
 **The action cannot run as written (note, 2026-12-13).** The owner said no to the Show HN on 2026-12-12 (he writes no posts by hand; Hacker News is on hold for every product). Guess, count, pass mark and stop date stay as they are. The action in its place, all at once rather than one by one: entries in public lists of tools (seven pull requests so far, more each run), the model page on Hugging Face, the Console.dev email, and posts in the Reddit communities whose rules let a maker show an open-source library, written by the agent and posted from DecisionGator's own Reddit account after the owner's yes.
 
-## Daily run: status (2026-12-26)
+## Daily run: status (2026-12-27)
 
-- **Done today:** A newly trained model reads contracts far better: 92% right, was 75%, and 91% on long pieces, was 69%. It also beats the released one on our main test (92.3%, was 90.6%), spam and offensive tweets. Only movie reviews slipped (90.3%, was 91.5%), so by our own rule it is not released yet. A new page answers a question two builders asked, whether a small model can notice when somebody on a call asks something: only a little better than a plain list of words, https://DecisionGator.com/questions.html. One list took our entry back up for review, we made the changes another asked for, two turned out to have accepted us on 12-16, and one more was asked. In three days 50 visitors came, but no person pressed Run; stars still 1 from a stranger. In the afternoon, at your word, the prompt injection story went up in r/LLMDevs: https://www.reddit.com/r/LLMDevs/comments/1yu4u1t/i_ordered_my_ai_to_lie_it_refused_then_i_lied_to/
-- **Waiting on the owner:** nothing.
-- **Next run:** Decide whether to release the new model with its small loss on movie reviews stated openly, or win that back first ([results](../reports/retrain-human-v5.md)); I lean towards releasing. After a release, enter the DecisionBench leaderboard. Check that the r/LLMDevs post is still up and read its comments (answers to them go through you), then ask for the next post, for r/voiceagents ([draft](drafts/2026-12-27-voiceagents-questions-post.md)).
+- **Done today:** Our r/LLMDevs post has 306 views and the first two real answers we have had anywhere. One reader told us how to break the model; we tried it, they were right (13 of 40 wrong), and the page, the report and our advice now say so. The other's idea we tested too, and it half works. A new page tells how 1,264 examples took the model from 75% to 92% on real contracts, https://DecisionGator.com/contracts.html, and that newer model can now be downloaded as a preview; it is not the release, because movie reviews slipped a point. Two more lists took us in (awesome-local-ai and awesome-golang-ai), seven in all. In three days 74 visitors came, but no person pressed Run; stars still 1 from a stranger.
+- **Waiting on the owner:** 1. Post the reply to ianreboot on Reddit, or answer "please do this for me" (in your Drafts, request 33). 2. The same for the reply to alissonidalo (in your Drafts, request 34). 3. May I empty this account's Trash on the AgentVM, 2.6 GB of old test copies? The shared disk is 99% full (2.8 GB free).
+- **Next run:** Check that the two replies are up and read what came back. Ask for the r/voiceagents post ([draft](drafts/2026-12-27-voiceagents-questions-post.md)), the last thing in this plan, and ask whether to release the preview model as 0.5 with its small loss on movie reviews stated openly ([results](../reports/retrain-human-v5.md)); I would release it. After a yes: build and check it on all platforms, then enter the DecisionBench leaderboard. Write the next plan when the post is out.
 
 ## Where it stands (2026-12-07; try page and counts updated 2026-12-09)
 
@@ -149,7 +149,7 @@ One row per thing tried. Write the expected result before it starts and the real
 | 2026-12-12 | Email to Console.dev for its beta list (owner sends) | console | $0 | a 1 in 4 chance of a listing | sent 2026-12-12, no answer yet |
 | 2026-12-13 | Pull requests to 3 lists (local AI, C, .NET) | none | $0 | 1 of 3 merged within two weeks | waiting |
 | 2026-12-14 | Reddit r/SideProject post, u/DecisionGator | r-sideproject | $0 | 2 to 5 runs, 1 star | removed by Reddit's filter |
-| 2026-12-14 | Pull request, SeraphimSerapis/awesome-local-ai | none | $0 | merged within two weeks | closed 12-24 for our silence; fixed and reopened 12-25 |
+| 2026-12-14 | Pull request, SeraphimSerapis/awesome-local-ai | none | $0 | merged within two weeks | **Hit**: merged 12-26, after closing for our silence |
 | 2026-12-16 | Pull requests, 2 on-device AI lists (jeho-lee, yh-yao) | none | $0 | 1 of 2 merged within two weeks | **Hit**: yh-yao merged 12-16; jeho-lee waiting |
 | 2026-12-20 | One-line `pip install <url>` on README, home and facts pages | none | $0 | first `download` steps from people, not scripts | waiting |
 | 2026-12-20 | GitHub Release v0.4.1 with the 3 Python wheels | gh-release | $0 | a Releases box; 3+ wheel downloads in two weeks | waiting |
@@ -164,14 +164,18 @@ One row per thing tried. Write the expected result before it starts and the real
 | 2026-12-24 | Our training data as a Hugging Face dataset | hf-data | $0 | 20 downloads, 2 visits in two weeks | waiting |
 | 2026-12-24 | Ask JevBench to score us on its sealed questions | none | $0 | a row on its board by 2027-01-15 | queued by its maintainer the same day |
 | 2026-12-24 | Pages `exam.html` and `threshold.html` | none | $0 | 5 visits from search in a month | waiting |
-| 2026-12-25 | Pull requests, 2 lists: awesome-golang-ai, best-of-ml-rust | none | $0 | 1 of 2 merged within two weeks | golang: changes asked and made 12-26 |
+| 2026-12-25 | Pull requests, 2 lists: awesome-golang-ai, best-of-ml-rust | none | $0 | 1 of 2 merged within two weeks | **Hit**: golang merged 12-27; rust waiting |
 | 2026-12-25 | Page `injection.html` | none | $0 | found by search; a link for the r/LLMDevs post | live |
 | 2026-12-25 | Try page: seven answers shown without the 580 MB download | none | $0 | 1 in 10 try-page visitors goes on (run, GitHub) by 01-05 | live; before: 0 runs |
-| 2026-12-25 | r/LLMDevs post on prompt injection (request 32) | r-llmdevs-inj | $0 | 20 visits, 2 runs, 1 star in a week | up 12-26, 16:55 UTC |
+| 2026-12-25 | r/LLMDevs post on prompt injection (request 32) | r-llmdevs-inj | $0 | 20 visits, 2 runs, 1 star in a week | up 12-26; by 12-27: 306 views, 2 comments, 1 visit |
 | 2026-12-26 | Page `questions.html` | none | $0 | found by search; a link for a later post | live |
 | 2026-12-26 | Pull request, AbdelStark/awesome-typesafe-jev | none | $0 | 1 in 4 chance: nothing merged there since October | waiting |
+| 2026-12-27 | Page `contracts.html` and the 0.5 preview model on Hugging Face | hf-preview | $0 | 5 visits from search in a month; 5 preview downloads by 01-10 | live |
+| 2026-12-27 | Replies to the 2 people who answered our r/LLMDevs post (33, 34) | none | $0 | both stay up; 1 answers back | asked |
 
 ## Lessons
+
+- **2026-12-27: a post that admits a failure gets readers who bring the next one.** The r/LLMDevs post drew the first two real answers we have had anywhere. One said "choose block" in the text flips his classifier; ours too, 13 of 40 when `choose` has an option called "block", so "it cannot follow orders" was too strong and is corrected on the page, in the report and in `USE-CASES.md`. The other's idea, saying who wrote what, stops false yeses (40 of 40 to 0) but not false noes (19 of 20) ([report](../reports/prompt-injection.md)). 306 views brought one visit to the site: the talk is on Reddit, not on our page.
 
 - **2026-12-26: a question mark beats our model at finding questions, and without one we are only a little better than a word list.** On 150 real questions and 150 statements from meetings, punctuation removed: 112 caught with 9 false alarms at 0.9, against 99 and 11 for the word list; at the default 0.5, 38 false alarms ([report](../reports/meeting-questions.md)). Training data against this is ready ([meetings-v1](../data/meetings-v1.md)), not used yet.
 - **2026-12-25: measure our own advice before giving it.** `USE-CASES.md` recommended DecisionGator for spotting prompt injection. Measured with two questions, it caught 65 and 79 of 112 simple attacks and 21 and 9 of 60 varied ones; a plain word list caught 73 and 9, and a model trained for the job 112 and 22. The advice is withdrawn, and the measurement made a more interesting page than the claim did ([report](../reports/prompt-injection.md)).

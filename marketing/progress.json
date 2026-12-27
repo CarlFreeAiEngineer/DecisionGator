@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "ready": {
   "use": true,
   "counted": true,
@@ -68,7 +68,7 @@
      },
      {
       "date": "2026-12-25",
-      "what": "promacanthus/awesome-golang-ai",
+      "what": "promacanthus/awesome-golang-ai, accepted",
       "link": "https://github.com/promacanthus/awesome-golang-ai/pull/22"
      },
      {
@@ -80,6 +80,12 @@
       "date": "2026-12-26",
       "what": "AbdelStark/awesome-typesafe-jev",
       "link": "https://github.com/AbdelStark/awesome-typesafe-jev/pull/244"
+     },
+     {
+      "date": "2026-12-27",
+      "what": "The 0.5 preview model on Hugging Face",
+      "link": "https://huggingface.co/freeideas/DecisionGator/tree/preview-0.5",
+      "code": "hf-preview"
      }
     ]
    },
@@ -110,7 +116,12 @@
       "date": "2026-12-26",
       "what": "r/LLMDevs: I ordered my AI to lie, it refused, then I lied to it and it believed me",
       "link": "https://www.reddit.com/r/LLMDevs/comments/1yu4u1t/",
-      "code": "r-llmdevs-inj"
+      "code": "r-llmdevs-inj",
+      "got": {
+       "views": 306,
+       "comments": 2,
+       "score": 1
+      }
      }
     ]
    },
@@ -145,6 +156,11 @@
       "date": "2026-12-26",
       "what": "Noticing questions in a live call, measured on real meetings",
       "link": "https://DecisionGator.com/questions.html"
+     },
+     {
+      "date": "2026-12-27",
+      "what": "Teaching it to read contracts: 75% to 92%, and what it cost",
+      "link": "https://DecisionGator.com/contracts.html"
      }
     ]
    }
@@ -163,8 +179,8 @@
  ],
  "money": null,
  "last_move": {
-  "date": "2026-12-26",
-  "what": "Page on noticing questions in live calls, one more list asked"
+  "date": "2026-12-27",
+  "what": "Two people answered our r/LLMDevs post, and a second list in two days took us in"
  },
  "experiment": {
   "id": "2026-12-08",
