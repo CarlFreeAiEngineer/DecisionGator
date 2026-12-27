@@ -30,6 +30,9 @@ def main():
     parser.add_argument('--learning-rate', type=float, default=1e-5)
     parser.add_argument('--device', choices=['cuda', 'mps', 'cpu'], default='cuda')
     args = parser.parse_args()
+    if args.device == 'cuda':
+        from training.gpu import use_gpu_torch
+        use_gpu_torch()
 
     run = ROOT / 'runs' / args.name
     extra = [str(f) for f in TRAINING_DATA]

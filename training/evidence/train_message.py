@@ -498,7 +498,11 @@ def main():
     parser.add_argument('--teacher-weight', type=float, default=2.0)
     parser.add_argument('--teacher-temperature', type=float, default=1.0)
     parser.add_argument('--stats', action='store_true', help='only count messages and sentences per message')
-    train(parser.parse_args())
+    args = parser.parse_args()
+    if args.device in (None, 'cuda'):
+        from training.gpu import use_gpu_torch
+        use_gpu_torch()
+    train(args)
 
 
 if __name__ == '__main__':

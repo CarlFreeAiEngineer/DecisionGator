@@ -14,6 +14,7 @@ import math
 import os
 from pathlib import Path
 import random
+import sys
 import tempfile
 import time
 
@@ -548,7 +549,12 @@ def main():
     parser.add_argument('--model-id', default='evidence-check-0.1')
     parser.add_argument('--smoke', action='store_true', help='tiny CPU run (40 records, 256 tokens, one step) incl. export')
     parser.add_argument('--truncation-only', action='store_true', help='only count truncated examples at --max-tokens')
-    train(parser.parse_args())
+    args = parser.parse_args()
+    if args.device in (None, 'cuda'):
+        sys.path.insert(0, str(ROOT))
+        from training.gpu import use_gpu_torch
+        use_gpu_torch()
+    train(args)
 
 
 if __name__ == '__main__':

@@ -30,7 +30,7 @@ from types import SimpleNamespace
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
-from training import pipeline  # noqa: E402
+from training import gpu, pipeline  # noqa: E402
 
 CORRECTIONS = ROOT / 'data/corrections.jsonl'
 RELEASE_URL = 'https://DecisionGator.com/files/0.4.1/linux-x64/'
@@ -223,6 +223,8 @@ def main():
                         help='do not train: average the kept weights of these finished runs (same data and base, other seeds), '
                         'then compress, calibrate and score that; give the same data arguments as those runs')
     args = parser.parse_args()
+    if not args.check_only and args.device in (None, 'cuda'):
+        gpu.use_gpu_torch()
     pipeline.MAX_TOKENS = args.max_tokens
 
     run = ROOT / 'runs' / args.name

@@ -513,6 +513,9 @@ def main():
     comp = sub.add_parser('compress'); comp.add_argument('--bundle',required=True); comp.add_argument('--output',required=True); comp.add_argument('--model-id',required=True)
     for command in (valid,tr,ev,cal): command.add_argument('--data',action='append',help='Use these JSONL files instead of the default seed files')
     args = parser.parse_args()
+    if args.command == 'train' and args.device in (None, 'cuda'):
+        from training.gpu import use_gpu_torch
+        use_gpu_torch()
     if args.command=='validate':
         from collections import Counter
         rows = read_data(data_paths(args))

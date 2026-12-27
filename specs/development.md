@@ -59,3 +59,7 @@ The Node-API addon and JavaScript/TypeScript interfaces live in `javascript/`. F
 Browser sources live in `web/`. From the project root, run `npm ci --prefix web`, `node web/build.mjs`, and `node web/tests/tokens.mjs`. This produces the self-contained browser component and demo in `released/web/`, using the same weights through ONNX Runtime Web. Use Node 22 or 24 for browser test tooling. Install test browsers with `node web/node_modules/playwright/cli.js install chromium firefox webkit`, then run `node web/tests/browser.mjs chromium firefox webkit`. Tests use temporary browser profiles, compare native outputs, and verify cached offline execution.
 
 Build the browser release before packaging Node if the combined package should include `decisiongator/web`. Browser hosting must preserve worker and asset paths or supply the documented overrides. Read [JavaScript architecture and verification](javascript-and-webassembly.md) and [browser deployment instructions](../web/README.md).
+
+## PyTorch on Linux
+
+`uv run` installs the processor-only PyTorch on Linux (group `training`), which is 5 GB smaller. On a machine with an NVIDIA card the training commands restart themselves with the ordinary one (group `training-gpu`, `training/gpu.py`), so the commands stay the same everywhere. For other work on the card: `uv run --no-default-groups --group training-gpu ...`. `uv run tests/gpu_torch_check.py` checks when the switch happens.

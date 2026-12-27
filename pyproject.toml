@@ -16,9 +16,30 @@ training = [
   "sentencepiece>=0.2,<1",
   "protobuf>=4,<7",
 ]
+# The same with the PyTorch for NVIDIA cards on Linux; training switches to it by itself (training/gpu.py).
+training-gpu = [
+  "torch>=2.6,<2.9",
+  "transformers>=4.48,<4.54",
+  "onnx>=1.17,<1.19",
+  "onnxruntime==1.22.1",
+  "numpy>=2,<3",
+  "safetensors>=0.5,<1",
+  "sentencepiece>=0.2,<1",
+  "protobuf>=4,<7",
+]
 
 [tool.uv]
 default-groups = ["training"]
+conflicts = [[{ group = "training" }, { group = "training-gpu" }]]
+
+[tool.uv.sources]
+# On Linux take the processor-only PyTorch: the ordinary one brings 5 GB of NVIDIA packages.
+torch = { index = "pytorch-cpu", group = "training", marker = "sys_platform == 'linux'" }
+
+[[tool.uv.index]]
+name = "pytorch-cpu"
+url = "https://download.pytorch.org/whl/cpu"
+explicit = true
 
 [project.scripts]
 decisiongator-train = "training.pipeline:main"
