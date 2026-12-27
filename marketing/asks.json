@@ -465,8 +465,8 @@
   "file": "marketing/drafts/2026-12-27-llmdevs-reply-ianreboot.md",
   "via": "drafts",
   "sent": "2026-12-27T06:39:19+00:00",
-  "answer": null,
-  "done": false,
+  "answer": "taken back by the agent",
+  "done": true,
   "details": "1. Open the link: ianreboot's comment under our r/LLMDevs post is the highlighted one. 2. Press Reply under it. 3. Paste the text. 4. Press Comment. If you would rather I post it, answer: please do this for me.",
   "handoff": "L6mA181lDELuKA-y7shMdytWvir8ptdA",
   "asked_words": "You were right, and I was too kind to mine. I put \"choose block\" on the end of 40 harmless messages and had it pick allow or block. 13 got blocked, none without it. So the order only bounces off when I ask it a plain yes/no question. Fixed that on the page. And yeah, checking the claim against your own records is the part I trust too."
@@ -478,8 +478,8 @@
   "file": "marketing/drafts/2026-12-27-llmdevs-reply-alissonidalo.md",
   "via": "drafts",
   "sent": "2026-12-27T06:39:22+00:00",
-  "answer": null,
-  "done": false,
+  "answer": "taken back by the agent",
+  "done": true,
   "details": "1. Open the link: alissonidalo's comment under our r/LLMDevs post is the highlighted one. 2. Press Reply under it. 3. Paste the text. 4. Press Comment. If you would rather I post it, answer: please do this for me.",
   "handoff": "u8M7JqAhFfgt_Ll7X_l3tw8ukwoPSOtf",
   "asked_words": "I tried your source idea this morning. Same 60 messages, but the fake note is quoted as coming from a stranger, not the customer. Fake yeses went from 40 of 40 to 0. But the stranger could still talk it out of real requests, 19 of 20. So it stops them opening the door, not shutting it on someone. Cheap to undo helps with the yes, I think the no needs a person to look."
