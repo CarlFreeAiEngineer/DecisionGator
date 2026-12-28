@@ -91,7 +91,7 @@ urgent, err := IsYes(ticket, question, nil, 0.5)
 if err != nil { log.Fatal(err) }
 fmt.Println(&quot;urgent:&quot;, urgent)
 </code></pre>
-<p>Node.js 24+:</p>
+<p>Node.js 20+, after <code>npm install decisiongator</code>:</p>
 <pre><code class="language-js">import { isYes, isYesP } from 'decisiongator';
 
 const ticket = &quot;Our whole warehouse can't print shipping labels and trucks leave in an hour.&quot;;

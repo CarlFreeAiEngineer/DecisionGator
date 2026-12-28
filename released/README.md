@@ -33,4 +33,4 @@ The binaries in this directory are not committed to Git; only the `.md` and `.js
 
 The experimental evidence check, a separate model, is published as `evidence-check-0.1`; see [its notes](evidence-check-0.1/README.md). `examples/evidence_check.py` downloads it on first run.
 
-No artifacts have been published to PyPI, Maven Central, or npm. Local installation and packaging are implemented independently of that future publishing decision.
+The Node.js package is on npm since 2026-12-28, without the model, which it fetches once ([how](../specs/npm.md)). Nothing is on PyPI or Maven Central. Local installation and packaging are implemented independently of that future publishing decision.

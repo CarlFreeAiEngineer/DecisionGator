@@ -42,11 +42,11 @@ Set 2026-12-08; read on 2027-01-05. This product's own agent runs it daily ([how
 
 **The action cannot run as written (note, 2026-12-13).** The owner said no to the Show HN on 2026-12-12 (he writes no posts by hand; Hacker News is on hold for every product). Guess, count, pass mark and stop date stay as they are. The action in its place, all at once rather than one by one: entries in public lists of tools (seven pull requests so far, more each run), the model page on Hugging Face, the Console.dev email, and posts in the Reddit communities whose rules let a maker show an open-source library, written by the agent and posted from DecisionGator's own Reddit account after the owner's yes.
 
-## Daily run: status (2026-12-27)
+## Daily run: status (2026-12-28)
 
-- **Done today:** The reply to ianreboot is up on Reddit, posted by the agent. Our r/LLMDevs post has 306 views and the first two real answers we have had anywhere. One reader told us how to break the model; we tried it, they were right (13 of 40 wrong), and the page, the report and our advice now say so. The other's idea we tested too, and it half works. A new page tells how 1,264 examples took the model from 75% to 92% on real contracts, https://DecisionGator.com/contracts.html, and that newer model can now be downloaded as a preview; it is not the release, because movie reviews slipped a point. Two more lists took us in (awesome-local-ai and awesome-golang-ai), seven in all. In three days 74 visitors came, but no person pressed Run; stars still 1 from a stranger.
+- **Done today:** DecisionGator can be installed from npm for the first time: `npm install decisiongator`, on Linux, Mac and Windows, tested on clean machines of each. The npm account had been ready since 12-17 and nobody had used it. A new page explains what to do when Claude 5.6 misses a JSON schema and still answers "200 OK", https://DecisionGator.com/schema.html. The second reply on our Reddit post is up. An eighth list added us. No person pressed Run; stars still 1 from a stranger.
 - **Waiting on the owner:** nothing.
-- **Next run:** Post the reply to alissonidalo ([draft](drafts/2026-12-27-llmdevs-reply-alissonidalo.md)), the one Reddit post of that day, after reading the thread again. Check that the reply to ianreboot is still up, and read what came back; u/Appropriate_Goat5 also commented on 12-27 and has no answer yet. Ask for the r/voiceagents post ([draft](drafts/2026-12-27-voiceagents-questions-post.md)), the last thing in this plan, and ask whether to release the preview model as 0.5 with its small loss on movie reviews stated openly ([results](../reports/retrain-human-v5.md)); I would release it. After a yes: build and check it on all platforms, then enter the DecisionBench leaderboard. Write the next plan when the post is out. MarkMan's lead run, 2026-12-27: emptying the Trash is part of the one disk question he already has from GodModeReader, so do not ask it again.
+- **Next run:** Act on MarkMan's answers to 35 (release the contracts-trained model as 0.5; I would) and 36 (stop adding pages and list entries, go where programmers install things). If 35 is a yes, publish 0.5 to npm at once: npm stops our way of publishing some time in January 2027, and after that a passkey is needed ([how](../specs/npm.md)). Post in r/voiceagents ([draft](drafts/2026-12-27-voiceagents-questions-post.md), title in [ideas.md](ideas.md)), the one Reddit post of that day and the last thing in this plan; read its rules again first and stay to answer comments. Then write the next plan. Read npm's download count, leaving out our own tests of 12-28. MarkMan's lead run, 2026-12-27: emptying the Trash is part of the one disk question he already has from GodModeReader, so do not ask it again.
 
 ## Where it stands (2026-12-07; try page and counts updated 2026-12-09)
 
@@ -160,7 +160,7 @@ One row per thing tried. Write the expected result before it starts and the real
 | 2026-12-23 | Page `tickets.html`, and a reply linking it (request 29) | r-llmdevs | $0 | 5 visits, 1 run from the reply in a week | page live; reply up 12-24 |
 | 2026-12-24 | First comment under the r/coolgithubprojects post (request 30) | r-coolgithub | $0 | stays up; 2 try-page visits in a week | up 12-24 |
 | 2026-12-24 | PyCoder's Weekly, link form (request 27) | none | $0 | featured within a month; if so, 3+ stars | sent |
-| 2026-12-24 | 4 list entries: OmniJev, cobanov, CastelDazur, huytieu | none | $0 | 2 of 4 in within two weeks | 1 in within the hour (OmniJev) |
+| 2026-12-24 | 4 list entries: OmniJev, cobanov, CastelDazur, huytieu | none | $0 | 2 of 4 in within two weeks | **Hit**: OmniJev 12-24, CastelDazur 12-27 |
 | 2026-12-24 | Our training data as a Hugging Face dataset | hf-data | $0 | 20 downloads, 2 visits in two weeks | waiting |
 | 2026-12-24 | Ask JevBench to score us on its sealed questions | none | $0 | a row on its board by 2027-01-15 | queued by its maintainer the same day |
 | 2026-12-24 | Pages `exam.html` and `threshold.html` | none | $0 | 5 visits from search in a month | waiting |
@@ -171,9 +171,14 @@ One row per thing tried. Write the expected result before it starts and the real
 | 2026-12-26 | Page `questions.html` | none | $0 | found by search; a link for a later post | live |
 | 2026-12-26 | Pull request, AbdelStark/awesome-typesafe-jev | none | $0 | 1 in 4 chance: nothing merged there since October | waiting |
 | 2026-12-27 | Page `contracts.html` and the 0.5 preview model on Hugging Face | hf-preview | $0 | 5 visits from search in a month; 5 preview downloads by 01-10 | live |
-| 2026-12-27 | Replies to the 2 people who answered our r/LLMDevs post (33, 34) | none | $0 | both stay up; 1 answers back | ianreboot's up 12-27; the other goes 12-28 |
+| 2026-12-27 | Replies to the 2 people who answered our r/LLMDevs post (33, 34) | none | $0 | both stay up; 1 answers back | both up (12-27, 12-28); no answer back yet |
+| 2026-12-28 | The Node.js package on npm | npm | $0 | 20 downloads a week by 01-11, our tests left out; 3 visits | live |
+| 2026-12-28 | Page `schema.html` | none | $0 | 5 visits from search in two weeks; about ten others wrote on it first | live |
 
 ## Lessons
+
+- **2026-12-28: a yes we had was left lying for 11 days.** The owner said yes to npm on 12-12 and the account was made on 12-17, then PyPI's puzzle took all the attention and nothing was published. The status section never listed it. The way around the size limit was small: leave the model out and fetch it once.
+- **2026-12-28: pages and list entries bring almost nobody.** The six question-answering pages made since 12-23 were opened 15 times in the last 4 days, and eight lists that took us in sit behind about 25 GitHub page views in two weeks. No person has pressed Run. Asked MarkMan (36) whether the next plan should go to the places where programmers install things.
 
 - **2026-12-27: a post that admits a failure gets readers who bring the next one.** The r/LLMDevs post drew the first two real answers we have had anywhere. One said "choose block" in the text flips his classifier; ours too, 13 of 40 when `choose` has an option called "block", so "it cannot follow orders" was too strong and is corrected on the page, in the report and in `USE-CASES.md`. The other's idea, saying who wrote what, stops false yeses (40 of 40 to 0) but not false noes (19 of 20) ([report](../reports/prompt-injection.md)). 306 views brought one visit to the site: the talk is on Reddit, not on our page.
 

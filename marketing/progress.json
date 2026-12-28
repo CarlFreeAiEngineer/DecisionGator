@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "ready": {
   "use": true,
   "counted": true,
@@ -42,7 +42,7 @@
      },
      {
       "date": "2026-12-24",
-      "what": "CastelDazur/awesome-local-ai",
+      "what": "CastelDazur/awesome-local-ai, accepted",
       "link": "https://github.com/CastelDazur/awesome-local-ai/pull/69"
      },
      {
@@ -86,6 +86,12 @@
       "what": "The 0.5 preview model on Hugging Face",
       "link": "https://huggingface.co/freeideas/DecisionGator/tree/preview-0.5",
       "code": "hf-preview"
+     },
+     {
+      "date": "2026-12-28",
+      "what": "The Node.js package on npm",
+      "link": "https://www.npmjs.com/package/decisiongator",
+      "code": "npm"
      }
     ]
    },
@@ -119,7 +125,7 @@
       "code": "r-llmdevs-inj",
       "got": {
        "views": 306,
-       "comments": 2,
+       "comments": 3,
        "score": 1
       }
      }
@@ -161,6 +167,11 @@
       "date": "2026-12-27",
       "what": "Teaching it to read contracts: 75% to 92%, and what it cost",
       "link": "https://DecisionGator.com/contracts.html"
+     },
+     {
+      "date": "2026-12-28",
+      "what": "Claude 5.6 can miss your JSON schema and still answer 200 OK",
+      "link": "https://DecisionGator.com/schema.html"
      }
     ]
    }
@@ -180,7 +191,7 @@
  "money": null,
  "last_move": {
   "date": "2026-12-27",
-  "what": "Two people answered our r/LLMDevs post, and a second list in two days took us in"
+  "what": "An eighth list, CastelDazur's, added us and said the open data and the measured error rate helped"
  },
  "experiment": {
   "id": "2026-12-08",

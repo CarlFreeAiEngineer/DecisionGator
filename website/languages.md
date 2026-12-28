@@ -42,7 +42,7 @@ if err != nil { log.Fatal(err) }
 fmt.Println("urgent:", urgent)
 ```
 
-Node.js 24+:
+Node.js 20+, after `npm install decisiongator`:
 
 ```js
 import { isYes, isYesP } from 'decisiongator';

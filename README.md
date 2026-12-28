@@ -43,7 +43,7 @@ team = teams[choose(
 )]   # "sales"
 ```
 
-**Install it in one line** (Python, about 500 MB): `pip install https://DecisionGator.com/files/0.4.1/python/decisiongator-0.4.1-py3-none-linux_x86_64.whl` on Linux x64; end it in `macosx_14_0_arm64.whl` on an Apple silicon Mac or `win_amd64.whl` on Windows x64. Other languages: [below](#languages-and-platforms).
+**Install it in one line** (Python, about 500 MB): `pip install https://DecisionGator.com/files/0.4.1/python/decisiongator-0.4.1-py3-none-linux_x86_64.whl` on Linux x64; end it in `macosx_14_0_arm64.whl` on an Apple silicon Mac or `win_amd64.whl` on Windows x64. **For Node.js: `npm install decisiongator`** (40 MB; the first call fetches the 578 MB model once). Other languages: [below](#languages-and-platforms).
 
 **Don't take our word for it: [try it in your browser](https://DecisionGator.com/try.html).** Change the text or the question, press Run, and it answers on your own CPU. Nothing you type leaves the page.
 
@@ -151,7 +151,7 @@ cd DecisionGator
 uv run code/fetch_released.py --only python --only macos-arm64   # or linux-x64, windows-x64, java, node, web; omit --only for everything
 ```
 
-To try it first, [examples/](examples/README.md) has a small program for every language that runs with one command after the download (`--for java`, `--for node`, and so on fetch only what that example needs). To use it in your project, install a [Python wheel](released/python/README.md), add the [Java JARs](java/README.md), install a [Node.js package](javascript/README.md), reference the [C# project](csharp/README.md), link the [C library](code/README.md), or call it from [Rust](examples/rust/) or [Go](examples/go/). The prebuilt bundles are too large for GitHub, so fetch them into `released/` with `uv run code/fetch_released.py` (they come from [DecisionGator.com](https://DecisionGator.com/), checksum-verified). Registry publication comes later. For custom bundles and explicit resource management, see [the interface specification](specs/component-api.md).
+To try it first, [examples/](examples/README.md) has a small program for every language that runs with one command after the download (`--for java`, `--for node`, and so on fetch only what that example needs). To use it in your project, install a [Python wheel](released/python/README.md), add the [Java JARs](java/README.md), run `npm install decisiongator` for [Node.js](javascript/README.md), reference the [C# project](csharp/README.md), link the [C library](code/README.md), or call it from [Rust](examples/rust/) or [Go](examples/go/). The prebuilt bundles are too large for GitHub, so fetch them into `released/` with `uv run code/fetch_released.py` (they come from [DecisionGator.com](https://DecisionGator.com/), checksum-verified). Node.js is [on npm](https://www.npmjs.com/package/decisiongator); the other registries come later. For custom bundles and explicit resource management, see [the interface specification](specs/component-api.md).
 
 ## How it compares
 

@@ -8,6 +8,11 @@ on:
       package:
         description: What to give npm install (a name with version, or a .tgz address)
         default: decisiongator
+  workflow_call:
+    inputs:
+      package:
+        type: string
+        required: true
 permissions:
   contents: read
 jobs:

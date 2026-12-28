@@ -109,7 +109,7 @@ Ordering information
 pip install https://DecisionGator.com/files/0.4.1/python/decisiongator-0.4.1-py3-none-macosx_14_0_arm64.whl
 ```
 
-One command, for Python on an Apple silicon Mac (about 500 MB; `uv add` takes the same address). Linux x64: end it in `linux_x86_64.whl`. Windows x64: `win_amd64.whl`. For Java, Node, C#, C, Rust, Go or the browser: [see the README](https://github.com/CarlFreeAiEngineer/DecisionGator#readme). Every fact on one page: [Facts](https://DecisionGator.com/facts.html).
+One command, for Python on an Apple silicon Mac (about 500 MB; `uv add` takes the same address). Linux x64: end it in `linux_x86_64.whl`. Windows x64: `win_amd64.whl`. Node.js: `npm install decisiongator`. For Java, C#, C, Rust, Go or the browser: [see the README](https://github.com/CarlFreeAiEngineer/DecisionGator#readme). Every fact on one page: [Facts](https://DecisionGator.com/facts.html).
 
 [Run it live on your machine](https://DecisionGator.com/try.html) [Star it on GitHub](https://github.com/CarlFreeAiEngineer/DecisionGator)
 
