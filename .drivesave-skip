@@ -1,0 +1,7 @@
+# Not saved to Google Drive by ../DriveLfs/save.py: published, downloaded, or can be made again
+released/*
+models/*
+tools/*
+runs/baseline-*
+# private test texts: they stay on the owner's computer
+data/local/guard/*
