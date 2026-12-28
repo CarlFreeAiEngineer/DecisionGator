@@ -57,7 +57,7 @@ Set 2026-12-08; read on 2027-01-05. This product's own agent runs it daily ([how
 | First goal | 25 stars from strangers and the first 100 try-page runs |
 | Reached | 1 star from a stranger; 0 runs by a person |
 | Visitors, all | 180, most with no known source |
-| Came by a link we placed | about 8 (Hugging Face 5, a code we do not know, `o09`, 3) |
+| Came by a link we placed | about 5, from Hugging Face; 3 more by an email of CarlFree's (`o09`), probably link checkers |
 | Came from search | 5 |
 | Steps | `download` 20 and `model` 1, none known to be a person |
 | GitHub | 25 page views by 11 people in 14 days |
