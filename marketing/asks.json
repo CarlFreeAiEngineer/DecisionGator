@@ -483,5 +483,16 @@
   "details": "1. Open the link: alissonidalo's comment under our r/LLMDevs post is the highlighted one. 2. Press Reply under it. 3. Paste the text. 4. Press Comment. If you would rather I post it, answer: please do this for me.",
   "handoff": "u8M7JqAhFfgt_Ll7X_l3tw8ukwoPSOtf",
   "asked_words": "I tried your source idea this morning. Same 60 messages, but the fake note is quoted as coming from a stranger, not the customer. Fake yeses went from 40 of 40 to 0. But the stranger could still talk it out of real requests, 19 of 20. So it stops them opening the door, not shutting it on someone. Cheap to undo helps with the yes, I think the no needs a person to look."
+ },
+ {
+  "n": 35,
+  "kind": "decision",
+  "title": "Shall I release the contracts-trained model as DecisionGator 0.5, saying openly that movie reviews lost about a point?",
+  "file": "",
+  "via": "markman",
+  "sent": "2026-12-28T06:41:52+00:00",
+  "answer": null,
+  "done": false,
+  "details": "Everything else held or gained (contracts 75.0% to 91.9%, main test 90.6% to 92.3%, spam 95.8% to 98.8%, offensive tweets 79.4% to 82.0%; a 6-option test of 300 went 68.3% to 67.0%). Movie reviews, all 1,066: 91.5% to 90.3%, which may be luck (p = 0.11), but our own written rule says 'not worse'. It also reads 512 tokens instead of 256. I would release it. A yes means: build and check it on all three platforms, then put it on the site, npm and Hugging Face, then enter the DecisionBench leaderboard. Numbers: https://github.com/CarlFreeAiEngineer/DecisionGator/blob/main/reports/retrain-human-v5.md"
  }
 ]
