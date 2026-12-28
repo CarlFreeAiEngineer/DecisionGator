@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Claude 5.6 can miss your JSON schema and still answer &quot;200 OK&quot;. What to check</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🐊</text></svg>">
+<meta name="description" content="Claude 5.6 can return 200 OK with no usable JSON (schema_enforcement_failed). What it looks like on each platform, tested Python to catch it, and when to skip JSON.">
+<link rel="canonical" href="https://DecisionGator.com/schema.html">
+<link rel="alternate" type="text/markdown" href="https://DecisionGator.com/schema.md">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="DecisionGator">
+<meta property="og:url" content="https://DecisionGator.com/schema.html">
+<meta property="og:title" content="Claude 5.6 can miss your JSON schema and still answer &quot;200 OK&quot;. What to check">
+<meta property="og:description" content="Claude 5.6 can return 200 OK with no usable JSON (schema_enforcement_failed). What it looks like on each platform, tested Python to catch it, and when to skip JSON.">
+<meta property="og:image" content="https://DecisionGator.com/begging.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "TechArticle",
+ "headline": "Claude 5.6 can miss your JSON schema and still answer \"200 OK\". What to check",
+ "description": "Claude 5.6 can return 200 OK with no usable JSON (schema_enforcement_failed). What it looks like on each platform, tested Python to catch it, and when to skip JSON.",
+ "url": "https://DecisionGator.com/schema.html",
+ "datePublished": "2026-12-28",
+ "author": {
+  "@type": "Person",
+  "name": "Carl Free",
+  "url": "https://ordinarydata.com/resume/",
+  "sameAs": [
+   "https://github.com/CarlFreeAiEngineer"
+  ]
+ },
+ "about": {
+  "@type": "SoftwareApplication",
+  "name": "DecisionGator",
+  "url": "https://DecisionGator.com/"
+ }
+}
+</script>
+<style>
+  :root {
+    --bg: #fbfaf7; --ink: #1c1b18; --muted: #5d5a52; --accent: #b3361c;
+    --code-bg: #f1eee6; --rule: #e2ddd0; --yes: #1f7a3a;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #16150f; --ink: #ece8dd; --muted: #a8a294; --accent: #ff7a52; --code-bg: #23211a; --rule: #35322a; --yes: #6fd48a; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 18px/1.55 Georgia, "Times New Roman", serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 48px 20px 80px; }
+  h1 { font-size: 3.2rem; line-height: 1.05; margin: 0 0 .2em; letter-spacing: -.02em; }
+  h1 small { display: block; font-size: 1.15rem; font-weight: normal; color: var(--muted); margin-top: .4em; letter-spacing: 0; }
+  h2 { font-size: 1.7rem; margin: 2.2em 0 .5em; line-height: 1.15; }
+  h2.shout { font-size: 2.6rem; color: var(--accent); margin-top: .4em; }
+  p { margin: 0 0 1em; }
+  .muted { color: var(--muted); }
+  pre { background: var(--code-bg); border-radius: 8px; padding: 16px 18px; overflow-x: auto; font: 15px/1.45 ui-monospace, Menlo, Consolas, monospace; margin: 0 0 1.2em; }
+  code { font: 0.92em ui-monospace, Menlo, Consolas, monospace; background: var(--code-bg); padding: .1em .35em; border-radius: 4px; }
+  pre code { background: none; padding: 0; }
+  .c { color: var(--muted); }
+  .k { color: var(--accent); }
+  .y { color: var(--yes); font-weight: bold; }
+  hr { border: 0; border-top: 1px solid var(--rule); margin: 2.5em 0; }
+  a { color: var(--accent); }
+  footer { margin-top: 4em; color: var(--muted); font-size: .9rem; }
+  table { border-collapse: collapse; width: 100%; font-size: .9rem; margin: 0 0 1.2em; }
+  th, td { text-align: left; vertical-align: top; padding: 8px 10px; border-bottom: 1px solid var(--rule); }
+  th { font-size: .8rem; text-transform: uppercase; letter-spacing: .04em; color: var(--muted); }
+  .tablewrap { overflow-x: auto; margin: 0 -20px; padding: 0 20px; }
+  @media (max-width: 520px) { h1 { font-size: 2.3rem; } h2.shout { font-size: 2rem; } body { font-size: 17px; } }
+</style>
+</head>
+<body>
+<main>
+<h1>Claude 5.6 can miss your JSON schema and still answer "200 OK". What to check</h1>
+<p><em>You asked for true or false. You got a success code, a bill, and an empty reply. Carl Free, 2026-12-28.</em></p>
+<p>It is a small job: read a customer's message, say whether they are cancelling. You did it properly. No begging for JSON in the prompt; you sent a schema, <code>{"cancel": boolean}</code>, and the API promised to stick to it.</p>
+<p>Then you move to Claude Opus 5.6 or Sonnet 5.6. One night a reply comes back with status 200 and nothing in it. In a batch it is even filed under <code>succeeded</code>. Your code reads "no cancel flag" as "not cancelling", and the customer is charged for another month.</p>
+<p>Nothing crashed. That is the problem.</p>
+<h2>What changed</h2>
+<p>Anthropic's own page says it plainly: "In rare cases, a response might not match your schema. On models later than Claude 5.5, this stop reason can tell you when." The stop reason is <code>schema_enforcement_failed</code> (<a href="https://platform.claude.com/docs/en/build-with-claude/structured-outputs/troubleshooting">their troubleshooting page</a>, read 2026-12-28). It does not say how rare. You pay for the reply either way, and their libraries do not try again for you.</p>
+<p>The same failure looks different depending on where you stand:</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Where you call it</th>
+<th>What you see</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Claude API</td>
+<td>200, <code>stop_reason</code> is <code>schema_enforcement_failed</code>, text empty or cut short</td>
+</tr>
+<tr>
+<td>A batch</td>
+<td>Result type <code>succeeded</code>, the same stop reason inside the message</td>
+</tr>
+<tr>
+<td><code>messages.parse()</code> in Python</td>
+<td>A validation error if the JSON was cut short, or <code>parsed_output</code> is <code>None</code></td>
+</tr>
+<tr>
+<td>OpenAI-compatible endpoint</td>
+<td><code>finish_reason</code> is <code>length</code>, as if you had run out of tokens</td>
+</tr>
+<tr>
+<td>Amazon Bedrock</td>
+<td>A 400 error</td>
+</tr>
+</tbody>
+</table></div>
+<h2>The check, for one reply or a whole batch</h2>
+<p>One rule: no answer is not a "no". Keep three outcomes apart: yes, no, and nobody knows.</p>
+<pre><code class="language-python">import json
+
+def read_flag(message, key):
+    &quot;&quot;&quot;True or False from a structured reply, or None when there is no usable answer.&quot;&quot;&quot;
+    if message.stop_reason != &quot;end_turn&quot;:
+        return None                      # schema_enforcement_failed, max_tokens, refusal ...
+    texts = [b.text for b in message.content if b.type == &quot;text&quot;]
+    try:
+        value = json.loads(texts[-1])[key]
+    except (IndexError, KeyError, TypeError, ValueError):
+        return None
+    return value if isinstance(value, bool) else None
+
+def read_batch(results, key):
+    &quot;&quot;&quot;Each batch row's flag by custom_id. 'succeeded' alone proves nothing.&quot;&quot;&quot;
+    return {r.custom_id: read_flag(r.result.message, key) if r.result.type == &quot;succeeded&quot; else None
+            for r in results}
+</code></pre>
+<p>Then, for every <code>None</code>:</p>
+<ol>
+<li><strong>Throw the reply away and send it again, once.</strong> Leave it out of the conversation history, and run none of its tool calls.</li>
+<li><strong>If it fails twice, look at the prompt.</strong> Anthropic's advice is to check that prompt and schema ask for the same keys and values.</li>
+<li><strong>If it still fails, give it to a person,</strong> and count it. That count, per schema and per model version, is the only "how rare" that matters to you.</li>
+</ol>
+<p>You can test this today: their page has a schema that can never be matched, made to set off this stop reason.</p>
+<p>We ran the code above on made-up replies built with Anthropic's Python library: a good one, an empty one, one cut in half, one with the wrong type, and a batch holding all of them. We have not seen the failure in live traffic and cannot tell you how often it happens.</p>
+<h2>Or do not ask for JSON at all</h2>
+<p>If you are pulling ten fields out of an invoice, you need the big model and the check above. Stop reading here.</p>
+<p>But look at what you asked for in the cancelling example. One bit. It went out as an essay prompt, came back wrapped in a schema, and the wrapping is the part that broke.</p>
+<p>A function that returns a boolean has no wrapping:</p>
+<pre><code class="language-python">from decisiongator import is_yes
+
+cancel = is_yes(message, &quot;Is the customer asking to cancel?&quot;)
+</code></pre>
+<p>That is DecisionGator, a small model inside an ordinary library file. It runs on your own processor, with no key and no bill, and I make it, so here is the other side of the scale:</p>
+<ul>
+<li><strong>It is wrong more often than a big model is likely to be.</strong> On our own 480 test questions it got 435 right (90.6%). On real tweets, asked whether they were offensive, 79.4%.</li>
+<li><strong>It reads about 180 words at a time.</strong> Longer text gets you an error, not a guess.</li>
+<li><strong>It is about 600 MB.</strong></li>
+</ul>
+<p>It was wrong 45 times in 480. It never once answered with nothing. Whether that is a good trade depends on your question, so try yours first.</p>
+<p><a href="https://DecisionGator.com/try.html">Run it in your browser</a> on one of your own messages. Nothing you type leaves the page. It is free and open (Apache-2.0).</p>
+<footer>
+  <p><a href="/">DecisionGator home</a> &middot; <a href="/facts.html">Facts</a> &middot; <a href="/smaller.html">How it got smaller</a> &middot; <a href="/news/">News</a> &middot; <a href="/schema.md">This page as Markdown</a> &middot; <a href="/privacy.html">Privacy</a></p>
+</footer>
+</main>
+</body>
+</html>
