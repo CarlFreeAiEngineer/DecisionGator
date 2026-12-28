@@ -24,9 +24,10 @@ function validateChoices(choices) {
   if (!Array.isArray(choices) || choices.length < 2) throw new DecisionGatorError('DG_INVALID_ARGUMENT', 'options must be an array of at least two nonempty strings');
   choices.forEach((choice, i) => text(choice, `options[${i}]`));
 }
-function ensureAddon() {
+async function ensureAddon() {
   if (!addon) {
-    const dir = path.join(__dirname, 'native', `${process.platform}-${process.arch}`);
+    // The npm edition leaves the model out; model.cjs fetches it once.
+    const dir = await require('./model.cjs').ready();
     const candidate = require(path.join(dir, 'decisiongator.node'));
     candidate.initialize(path.join(dir, process.platform === 'win32' ? 'decisiongator.dll' : process.platform === 'darwin' ? 'libdecisiongator.dylib' : 'libdecisiongator.so'));
     addon = candidate;
@@ -51,7 +52,7 @@ async function isYesP(content, question, options = {}) {
   validate(content, question, options);
   // Copy mutable caller options before queuing.
   const yes = options.criteria?.yes ?? null, no = options.criteria?.no ?? null;
-  return queue(() => ensureAddon().evaluate(content, question, yes, no));
+  return queue(async () => (await ensureAddon()).evaluate(content, question, yes, no));
 }
 async function isYes(content, question, options = {}) {
   const threshold = options?.threshold ?? 0.5;
@@ -63,7 +64,7 @@ async function chooseP(content, question, options, opts = {}) {
   // Copy mutable caller options before queuing.
   const choices = Array.from(options);
   const yes = opts.criteria?.yes ?? null, no = opts.criteria?.no ?? null;
-  return queue(() => ensureAddon().chooseP(content, question, choices, yes, no));
+  return queue(async () => (await ensureAddon()).chooseP(content, question, choices, yes, no));
 }
 async function choose(content, question, options, opts = {}) {
   const threshold = opts?.threshold ?? 0;

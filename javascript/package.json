@@ -5,6 +5,9 @@
   "license": "Apache-2.0",
   "main": "index.cjs",
   "types": "index.d.ts",
+  "bin": {
+    "decisiongator": "cli.cjs"
+  },
   "exports": {
     ".": {
       "types": "./index.d.ts",
@@ -20,6 +23,8 @@
     "index.cjs",
     "index.mjs",
     "index.d.ts",
+    "model.cjs",
+    "cli.cjs",
     "native",
     "README.md",
     "LICENSE",

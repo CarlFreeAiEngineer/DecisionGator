@@ -1,0 +1,40 @@
+# Installs the npm package on clean machines and asks it questions. Started by hand:
+#   gh workflow run npm-package.yml -f package=decisiongator@0.4.1      (or the address of a packed .tgz)
+# Each machine downloads the 578 MB model once, so do not run it on every push.
+name: npm package
+on:
+  workflow_dispatch:
+    inputs:
+      package:
+        description: What to give npm install (a name with version, or a .tgz address)
+        default: decisiongator
+permissions:
+  contents: read
+jobs:
+  ask:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { os: ubuntu-latest, node: 24 }
+          - { os: macos-latest, node: 24 }
+          - { os: windows-latest, node: 24 }
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: javascript/test
+      - uses: actions/setup-node@v4
+        with:
+          node-version: ${{ matrix.node }}
+      - name: Install it in an empty folder and ask
+        shell: bash
+        env:
+          PACKAGE: ${{ inputs.package }}
+        run: |
+          mkdir try && cp javascript/test/npm-package.mjs try/ && cd try
+          echo '{"type":"module"}' > package.json
+          npm install "$PACKAGE"
+          node npm-package.mjs
+          npx decisiongator "Any chance I could come in next Tuesday?" "Is this person asking for an appointment?"
