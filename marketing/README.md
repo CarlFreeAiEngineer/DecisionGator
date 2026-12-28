@@ -48,25 +48,27 @@ Set 2026-12-08; read on 2027-01-05. This product's own agent runs it daily ([how
 - **Waiting on the owner:** nothing.
 - **Next run:** Act on MarkMan's answers to 35 (release the contracts-trained model as 0.5; I would) and 36 (stop adding pages and list entries, go where programmers install things). If 35 is a yes, publish 0.5 to npm at once: npm stops our way of publishing some time in January 2027, and after that a passkey is needed ([how](../specs/npm.md)). Post in r/voiceagents ([draft](drafts/2026-12-27-voiceagents-questions-post.md), title in [ideas.md](ideas.md)), the one Reddit post of that day and the last thing in this plan; read its rules again first and stay to answer comments. Then write the next plan. Read npm's download count, leaving out our own tests of 12-28. MarkMan's lead run, 2026-12-27: emptying the Trash is part of the one disk question he already has from GodModeReader, so do not ask it again.
 
-## Where it stands (2026-12-07; try page and counts updated 2026-12-09)
+## Where it stands (2026-12-28)
 
-### Scorecard (30 days to 2026-12-07, MarkMan's review)
+### Scorecard (30 days to 2026-12-28, MarkMan's lead run)
 
 | Measure | Number |
 |---|---|
 | First goal | 25 stars from strangers and the first 100 try-page runs |
-| Reached | 1 or 2 stranger stars; 3 try-page views |
-| Visitors, all | 74 (counted since 2026-12-06 from the server's log) |
-| Visitors who did more than land | 1 |
-| Came by a link we placed | 0 |
-| GitHub | 4 stars, 0 page views in 14 days |
-| Sent or posted | 0 |
-| Answers | none |
+| Reached | 1 star from a stranger; 0 runs by a person |
+| Visitors, all | 180, most with no known source |
+| Came by a link we placed | about 8 (Hugging Face 5, a code we do not know, `o09`, 3) |
+| Came from search | 5 |
+| Steps | `download` 20 and `model` 1, none known to be a person |
+| GitHub | 25 page views by 11 people in 14 days |
+| Sent or posted | 15 entries in lists and model sites (8 accepted), 7 pages, 3 Reddit posts |
+| Answers | 5 comments on one Reddit post; one person on LinkedIn, through CarlFree, who said he would try it |
+| Money | nothing is for sale |
 | Waiting on the owner | nothing |
 
-**Reading:** Not yet marketed, and of the 74 visitors only one did anything a person does. Nobody knows it exists.
+**Reading:** The plan was done, and more than done, and it brought nobody who pressed Run. The experiment read on 2027-01-05 will miss. The only person who said he would try it came through the owner's own LinkedIn.
 
-**Decision:** Fix the try page first (it sends 572 MB to every visitor), then one Show HN that also serves the job search. Until the try page is fixed, a post that works would cost more than it earns.
+**Decision:** Stop pages and list entries. What is left is small: release 0.5, NuGet, DecisionBench (requests 35 and 36). It earns nothing itself; its worth is as proof of skill in the owner's job search, so a public score and an easy install count for more than visitors do.
 
 ### Detail
 
