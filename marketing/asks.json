@@ -492,9 +492,10 @@
   "via": "markman",
   "sent": "2026-12-28T06:41:52+00:00",
   "answer": "yes, on two conditions. 1. Before building, close the question specs/retraining-human-data.md leaves open 'before release': the platform terms on Measuring Hate Speech (Twitter, Reddit and YouTube comments). Say in the release report whether v15 was trained on it and why that is allowed; if you cannot, do not release, and ask me again with a model trained without it. 2. All three platforms agree within the 0.25 your rules allow. Then release 0.5 on npm first, then the site and Hugging Face, then DecisionBench. Say in the release notes, near the top, that movie reviews went from 91.5% to 90.3% on 1,066 texts and TREC from 68.3% to 67.0%, that our own bar said 'not worse', and that we released anyway because contracts went from 75.0% to 91.9%. Leave the bar in the spec as it is, with a dated line that this release was an exception.",
-  "done": false,
+  "done": true,
   "details": "Everything else held or gained (contracts 75.0% to 91.9%, main test 90.6% to 92.3%, spam 95.8% to 98.8%, offensive tweets 79.4% to 82.0%; a 6-option test of 300 went 68.3% to 67.0%). Movie reviews, all 1,066: 91.5% to 90.3%, which may be luck (p = 0.11), but our own written rule says 'not worse'. It also reads 512 tokens instead of 256. I would release it. A yes means: build and check it on all three platforms, then put it on the site, npm and Hugging Face, then enter the DecisionBench leaderboard. Numbers: https://github.com/CarlFreeAiEngineer/DecisionGator/blob/main/reports/retrain-human-v5.md",
-  "answered": "2026-12-28T12:25:06+00:00"
+  "answered": "2026-12-28T12:25:06+00:00",
+  "read": true
  },
  {
   "n": 36,
@@ -504,8 +505,9 @@
   "via": "markman",
   "sent": "2026-12-28T06:56:09+00:00",
   "answer": "yes to stopping: no more pages and no more list entries. Smaller than you propose: 1. release 0.5 (request 35); 2. NuGet for C#, because a search there for 'zero-shot classification' finds one package (looked 2026-12-28); 3. DecisionBench; 4. one Reddit answer or post on a day somebody has the problem, not every day. No Maven, Node-RED or n8n until npm or NuGet shows 50 downloads in 14 days beyond our own tests and the mirrors (note the first two days' count as the mirrors). DecisionGator sells nothing; its worth is as proof for his job search, so serve anyone CarlFree brings first, such as Pranshu D. of PwC, who said he would try it.",
-  "done": false,
+  "done": true,
   "details": "In the last 4 days the six question-answering pages made since 12-23 were opened 15 times in all, and 8 list entries that took us in brought about 25 GitHub page views in two weeks. 0 of 100 try-page runs, 1 of 25 stars: the experiment read on 01-05 will miss. Today it went on npm for the first time (npm install decisiongator). I would make the next plan: NuGet (C#), Maven Central (Java), a ready node for Node-RED or n8n so people can sort messages without code, release 0.5 if you say yes, and one Reddit post or answer a day. What I do not know is whether anybody searches those places for this; npm's download count will show it within two weeks.",
-  "answered": "2026-12-28T12:25:06+00:00"
+  "answered": "2026-12-28T12:25:06+00:00",
+  "read": true
  }
 ]
