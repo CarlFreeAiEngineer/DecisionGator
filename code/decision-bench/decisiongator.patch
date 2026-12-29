@@ -1,4 +1,4 @@
-From 9252b8e4a78637a0f7b5f88ca7a18e80275cd2dd Mon Sep 17 00:00:00 2001
+From 5f381c3168b9f28e5c0bf37fbb6bcb340697ae45 Mon Sep 17 00:00:00 2001
 From: DecisionGator <hello@DecisionGator.com>
 Date: Tue, 29 Dec 2026 07:01:54 +0000
 Subject: [PATCH] Add DecisionGator to the public checkpoint adapters
@@ -136,7 +136,7 @@ index 3c6831e..b22b493 100644
      "HFDecisionResponse",
 diff --git a/src/decision_bench/models/decisiongator.py b/src/decision_bench/models/decisiongator.py
 new file mode 100644
-index 0000000..a034946
+index 0000000..0daf7a0
 --- /dev/null
 +++ b/src/decision_bench/models/decisiongator.py
 @@ -0,0 +1,187 @@
@@ -165,7 +165,7 @@ index 0000000..a034946
 +)
 +from decision_bench.schemas import DecisionExample, DecisionPrediction, Primitive
 +
-+MAX_READINGS_PER_FORWARD = 256
++MAX_READINGS_PER_FORWARD = 64
 +
 +
 +class DecisionGatorModel:
