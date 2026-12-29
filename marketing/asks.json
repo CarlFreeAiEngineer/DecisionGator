@@ -529,5 +529,16 @@
   "sent": "2026-12-29T07:25:26+00:00",
   "answer": "",
   "done": true
+ },
+ {
+  "n": 38,
+  "kind": "decision",
+  "title": "Shall I release human-v16 as DecisionGator 0.5, and take down the preview and the comments it no longer needs?",
+  "file": "",
+  "via": "markman",
+  "sent": "2026-12-29T07:57:13+00:00",
+  "answer": null,
+  "done": false,
+  "details": "Your 2 conditions are met: trained without Measuring Hate Speech (its base model did see tweets, as 0.4.1's did; the notes will say so), and all 3 platforms agree (0.11 at most).\nAgainst 0.4.1: contracts 75% to 91%, spam 95.8% to 98.6%, movie reviews 91.4% to 91.2% (chance).\nWorse, and against our own rule: more often wrong when 90% sure: offensive tweets 25 of 105 (was 9 of 44), main test 5 of 188 (was 2 of 161). I would release and say so at the top.\nAlso: (a) delete the preview-0.5 branch, (b) take the comments' text out of data/human-v5 to v7? Old commits keep it. I would do both.\nhttps://github.com/CarlFreeAiEngineer/DecisionGator/blob/main/reports/retrain-human-v5.md"
  }
 ]
