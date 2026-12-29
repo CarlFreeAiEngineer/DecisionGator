@@ -21,6 +21,18 @@ On Colab, beside nothing else:
 
 `--smoke` asks 35 rows of every kind. Loading the questions takes about three and a half minutes before the first answer. Look at `OUT/raw.jsonl`, then run it again without `--smoke`.
 
+The whole set should take about 45 minutes on an A100, going by the sample below.
+
+## What to expect: about 54%
+
+On 2026-12-29 human-v16 (the candidate for 0.5) answered 2,064 questions drawn at random: **54.0% right** (the full score should fall between 52% and 56%); guessing would get 24.5%. On the published results of that day (57 entries, 23% to 85%) this is the middle, near place 32. It is well above the one other entry built on the same kind of base model (`open-jev-deberta-v3-large`, 38%) and the GLiNER models (25% to 34%), and well below the leader, which is also small (`bosun-v3.1-1.7b`, 85%).
+
+- By kind: yes/no 71.5% (583), choosing 49.2% (1,334), points on a scale 27.9% (147).
+- Strong: threats 97% (103), workflow decisions 79% (202), picking a tool 75% (191), bounded values 65% (176).
+- Weak: relevance scores 28% (192), how toxic 28% (101), patent sections 38% (172), facts joined from several texts 8% (24).
+
+No setting was tuned on these questions.
+
 ## Sending it
 
 1. A pull request with the adapter to `Hanno-Labs/decision-bench`.
