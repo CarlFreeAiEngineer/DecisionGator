@@ -53,8 +53,18 @@ public static class Bundle
         : OperatingSystem.IsMacOS() ? new[] { "libdecisiongator_standalone.dylib", "libdecisiongator.dylib" }
         : new[] { "libdecisiongator_standalone.so", "libdecisiongator.so" };
 
-    private static string? Find() =>
-        Candidates().SelectMany(folder => Names.Select(name => Path.GetFullPath(Path.Combine(folder, name)))).FirstOrDefault(File.Exists);
+    // The ordinary library counts only with its manifest beside it: Windows ignores capitals in file names, so
+    // this very assembly, DecisionGator.dll, in the application's folder also answers to decisiongator.dll.
+    private static string? Find()
+    {
+        foreach (string folder in Candidates().Select(Path.GetFullPath))
+        {
+            string standalone = Path.Combine(folder, Names[0]), library = Path.Combine(folder, Names[1]);
+            if (File.Exists(standalone)) return standalone;
+            if (File.Exists(library) && File.Exists(Path.Combine(folder, "manifest.json"))) return library;
+        }
+        return null;
+    }
 
     private static IEnumerable<string> Candidates()
     {
