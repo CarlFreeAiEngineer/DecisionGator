@@ -232,4 +232,4 @@ FLAG unsupported 0.84  supported 0.05  not_claim 0.11  I remember you said she l
 
 ## Author
 
-Made by Carl Free ([@CarlFreeAiEngineer](https://github.com/CarlFreeAiEngineer)), who trains small, specialized language models. Questions, ideas, or want to work together? carl@freeideas.com · [résumé and other work](https://ordinarydata.com/resume/)
+Made by Carl Free ([@CarlFreeAiEngineer](https://github.com/CarlFreeAiEngineer)), who trains small, specialized language models. Questions, ideas, or want to work together? Carl@DecisionGator.com · [résumé and other work](https://ordinarydata.com/resume/)

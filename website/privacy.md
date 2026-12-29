@@ -12,7 +12,7 @@ This is what DecisionGator.com knows about you when you visit, and what we do wi
 
 **How long.** Your IP address is deleted after 12 months. The country, region and city stay, with no IP address and no way to tie them to you.
 
-**Your rights.** You can ask us what we hold about you, ask us to delete it, or object to our using it. Write to carl@freeideas.com and tell us your IP address (we cannot find you otherwise). We will answer within one month.
+**Your rights.** You can ask us what we hold about you, ask us to delete it, or object to our using it. Write to Carl@DecisionGator.com and tell us your IP address (we cannot find you otherwise). We will answer within one month.
 
 **Complaints.** If you are not happy with our answer, you can complain to the Data Protection Commission in Ireland (dataprotection.ie), or to the authority in your own country.
 

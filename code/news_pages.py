@@ -51,7 +51,7 @@ CLOSE_LINK = "See what DecisionGator does"
 BACK = "All news"
 MAKER = ('<p>Made by Carl Free (<a href="https://github.com/CarlFreeAiEngineer">@CarlFreeAiEngineer</a>), who trains '
          'small, specialized language models. DecisionGator is a project of <a href="https://ordinarydata.com/">'
-         'Ordinary Data</a>. Questions? <a href="mailto:carl@freeideas.com">carl@freeideas.com</a></p>')
+         'Ordinary Data</a>. Questions? <a href="mailto:Carl@DecisionGator.com">Carl@DecisionGator.com</a></p>')
 AUTHOR = {"@type": "Person", "name": "Carl Free", "url": "https://ordinarydata.com/resume/",
           "sameAs": ["https://github.com/CarlFreeAiEngineer"]}
 PUBLISHER = {"@type": "Organization", "name": "Ordinary Data", "url": "https://ordinarydata.com/"}

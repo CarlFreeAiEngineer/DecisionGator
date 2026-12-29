@@ -128,5 +128,5 @@ Details: https://github.com/CarlFreeAiEngineer/DecisionGator/blob/main/WRONG-ANS
 ## Maker and contact
 
 - Made by Carl Free (GitHub: https://github.com/CarlFreeAiEngineer), who trains small, specialized language models. DecisionGator is a project of Ordinary Data.
-- Contact: carl@freeideas.com
+- Contact: Carl@DecisionGator.com
 - Source code, training data and reports: https://github.com/CarlFreeAiEngineer/DecisionGator

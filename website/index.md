@@ -115,7 +115,7 @@ One command, for Python on an Apple silicon Mac (about 500 MB; `uv add` takes th
 
 The maker
 
-Made by Carl Free, who trains small, specialized language models. Shrinking this model from 872 MB to 578 MB without losing its accuracy was the fun part. Hiring an AI engineer? [See my work](https://freeideas.com/resume/). [GitHub](https://github.com/CarlFreeAiEngineer) · [carl@freeideas.com](mailto:carl@freeideas.com)
+Made by Carl Free, who trains small, specialized language models. Shrinking this model from 872 MB to 578 MB without losing its accuracy was the fun part. Hiring an AI engineer? [See my work](https://freeideas.com/resume/). [GitHub](https://github.com/CarlFreeAiEngineer) · [Carl@DecisionGator.com](mailto:Carl@DecisionGator.com)
 
 DecisionGator is a project of [Ordinary Data](https://ordinarydata.com/). The name means what it says: a gate that your software's decisions pass through, one boolean at a time.
 
