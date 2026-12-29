@@ -12,16 +12,51 @@ public readonly record struct Choice(int Index, double P);
 public sealed class DecisionGatorException : Exception
 {
     public int StatusCode { get; }
-    internal DecisionGatorException(int status, string message) : base(message) { StatusCode = status; }
+    internal DecisionGatorException(int status, string message, Exception? cause = null) : base(message, cause) { StatusCode = status; }
 }
 
-/// <summary>Where the native bundle (library, model, tokenizer, manifest) lives.</summary>
+/// <summary>Where the native bundle (library, model, tokenizer, manifest) lives. With the NuGet package there is nothing to set.</summary>
 public static class Bundle
 {
     /// <summary>Set before the first call to choose the bundle directory explicitly.</summary>
     public static string? Directory { get; set; }
 
-    internal static IEnumerable<string> Candidates()
+    /// <summary>
+    /// Fetches the model now instead of on the first question (578 MB, once per computer), for example while an
+    /// installer or a Docker build has a network. Does nothing when it is already there.
+    /// </summary>
+    /// <param name="say">Receives a line of progress now and then; the default writes to standard error.</param>
+    /// <param name="cancel">Stops the download.</param>
+    public static async Task PrepareAsync(Action<string>? say = null, CancellationToken cancel = default)
+    {
+        if (Find() is null && Model.Packaged() is { } packaged)
+            await Model.ReadyAsync(packaged, say ?? Console.Error.WriteLine, cancel).ConfigureAwait(false);
+    }
+
+    /// <summary>The native library's full path, fetching the model first if the NuGet package is used and it is missing.</summary>
+    internal static string Library()
+    {
+        if (Find() is { } found) return found;
+        if (Model.Packaged() is { } packaged)
+        {
+            string folder = Task.Run(() => Model.ReadyAsync(packaged, Console.Error.WriteLine, CancellationToken.None)).GetAwaiter().GetResult();
+            return Path.Combine(folder, Names[1]);
+        }
+        throw new DllNotFoundException(
+            $"{Names[1]} not found. Set DECISIONGATOR_BUNDLE or Bundle.Directory to the bundle folder, " +
+            "or copy the bundle into a 'decisiongator' folder next to the application. " +
+            "The NuGet package has builds for Windows x64, Linux x64 and Apple silicon Macs only.");
+    }
+
+    // The one-file build (code/standalone) has the model inside and a different name; it is looked for first.
+    private static string[] Names => OperatingSystem.IsWindows() ? new[] { "decisiongator_standalone.dll", "decisiongator.dll" }
+        : OperatingSystem.IsMacOS() ? new[] { "libdecisiongator_standalone.dylib", "libdecisiongator.dylib" }
+        : new[] { "libdecisiongator_standalone.so", "libdecisiongator.so" };
+
+    private static string? Find() =>
+        Candidates().SelectMany(folder => Names.Select(name => Path.GetFullPath(Path.Combine(folder, name)))).FirstOrDefault(File.Exists);
+
+    private static IEnumerable<string> Candidates()
     {
         if (Directory is not null) yield return Directory;
         var env = Environment.GetEnvironmentVariable("DECISIONGATOR_BUNDLE");
@@ -41,6 +76,7 @@ public static unsafe class Decisions
     /// <summary>Probability that the answer is yes, from 0 to 1.</summary>
     public static double IsYesP(string content, string question, Criteria? criteria = null)
     {
+        Native.Load();
         var c = Utf8(content); var q = Utf8(question);
         var (cy, cn) = CriteriaBytes(criteria);
         fixed (byte* pc = c, pq = q, py = cy, pn = cn)
@@ -56,6 +92,7 @@ public static unsafe class Decisions
     public static bool IsYes(string content, string question, Criteria? criteria = null, double threshold = 0.5)
     {
         CheckThreshold(threshold);
+        Native.Load();
         var c = Utf8(content); var q = Utf8(question);
         var (cy, cn) = CriteriaBytes(criteria);
         fixed (byte* pc = c, pq = q, py = cy, pn = cn)
@@ -71,6 +108,7 @@ public static unsafe class Decisions
     public static IReadOnlyList<Choice> ChooseP(string content, string question, IReadOnlyList<string> options, Criteria? criteria = null)
     {
         if (options.Count < 2) throw new ArgumentException("at least two options are required", nameof(options));
+        Native.Load();
         var c = Utf8(content); var q = Utf8(question);
         var (cy, cn) = CriteriaBytes(criteria);
         var optionBytes = options.Select(Utf8).ToArray();

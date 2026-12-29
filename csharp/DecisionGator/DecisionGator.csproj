@@ -6,8 +6,27 @@
     <ImplicitUsings>enable</ImplicitUsings>
     <RootNamespace>DecisionGator</RootNamespace>
     <AssemblyName>DecisionGator</AssemblyName>
-    <Version>0.3.0</Version>
-    <PackageLicenseExpression>Apache-2.0</PackageLicenseExpression>
-    <Description>Offline yes/no and multiple-choice decisions about text, as an ordinary library call.</Description>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <NoWarn>$(NoWarn);CS1591</NoWarn>
   </PropertyGroup>
+  <!-- The NuGet package. How it is made: specs/nuget.md -->
+  <PropertyGroup>
+    <PackageId>DecisionGator</PackageId>
+    <Version>0.4.1</Version>
+    <Authors>Carl Free</Authors>
+    <Description>Ask a yes/no question about text and get a bool, or pick one of several options (zero-shot text classification). A small offline model in a native library: no API key, no server, no JSON to parse.</Description>
+    <PackageTags>zero-shot-classification text-classification classification intent nlp yes-no decision offline local-ai on-device onnx llm structured-output</PackageTags>
+    <PackageLicenseExpression>Apache-2.0</PackageLicenseExpression>
+    <PackageProjectUrl>https://DecisionGator.com/?s=nuget</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/CarlFreeAiEngineer/DecisionGator.git</RepositoryUrl>
+    <RepositoryType>git</RepositoryType>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+  </PropertyGroup>
+  <!-- NativeFiles is the folder with native/ and notices/, one folder per platform in each -->
+  <ItemGroup Condition="'$(NativeFiles)' != ''">
+    <None Include="../nuget-README.md" Pack="true" PackagePath="README.md" />
+    <None Include="DecisionGator.targets" Pack="true" PackagePath="build/;buildTransitive/" />
+    <None Include="$(NativeFiles)/native/**" Exclude="$(NativeFiles)/native/**/*.node" Pack="true" PackagePath="native/" />
+    <None Include="$(NativeFiles)/notices/**" Pack="true" PackagePath="notices/" />
+  </ItemGroup>
 </Project>

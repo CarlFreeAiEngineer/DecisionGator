@@ -1,0 +1,59 @@
+# Builds the NuGet package and asks it questions on clean machines. Started by hand:
+#   gh workflow run nuget-package.yml
+# Each machine downloads the 578 MB model once, so do not run it on every push. Publishing: specs/nuget.md
+name: nuget package
+on:
+  workflow_dispatch:
+  workflow_call:
+permissions:
+  contents: read
+jobs:
+  pack:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: csharp
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: 10.0.x
+      # The native files are the released ones, taken unchanged from the npm package on the web host.
+      - run: |
+          version=$(sed -n 's:.*<Version>\(.*\)</Version>.*:\1:p' csharp/DecisionGator/DecisionGator.csproj)
+          curl -fsS "https://DecisionGator.com/files/$version/node/decisiongator-$version-npm.tgz" | tar xz
+          dotnet pack csharp/DecisionGator -c Release -o out -p:NativeFiles="$PWD/package"
+          ls -l out && unzip -l out/*.nupkg | grep -v notices/
+      - uses: actions/upload-artifact@v4
+        with:
+          name: nupkg
+          path: out/*.nupkg
+          compression-level: 0
+  ask:
+    needs: pack
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, macos-latest, windows-latest]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: csharp/PackageTest
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: 10.0.x
+      - uses: actions/download-artifact@v4
+        with:
+          name: nupkg
+          path: feed
+      - name: Install it in an empty folder and ask
+        shell: bash
+        run: |
+          mkdir try && cp csharp/PackageTest/* try/ && cd try
+          version=$(ls ../feed | sed -n 's/^DecisionGator\.\(.*\)\.nupkg$/\1/p')
+          dotnet build -c Release -p:DecisionGatorVersion="$version" -p:RestoreSources="$PWD/../feed" -p:RestorePackagesPath="$PWD/../packages"
+          DECISIONGATOR_NO_DOWNLOAD=1 dotnet bin/Release/net10.0/PackageTest.dll --no-model
+          dotnet bin/Release/net10.0/PackageTest.dll
+          DECISIONGATOR_NO_DOWNLOAD=1 dotnet bin/Release/net10.0/PackageTest.dll

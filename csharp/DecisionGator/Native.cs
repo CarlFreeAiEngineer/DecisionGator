@@ -26,34 +26,23 @@ internal static unsafe class Native
     [DllImport(Library, EntryPoint = "dg_last_error")]
     internal static extern int LastError(byte* buffer, nuint capacity, out nuint required);
 
+    private static readonly object Gate = new();
+    private static IntPtr handle;
+
     static Native()
     {
-        NativeLibrary.SetDllImportResolver(typeof(Native).Assembly, Resolve);
+        NativeLibrary.SetDllImportResolver(typeof(Native).Assembly, (name, _, _) => name == Library ? handle : IntPtr.Zero);
     }
 
-    // Load the library by absolute path from the bundle directory so it can find
-    // its model files beside itself (the header asks for this on Unix).
-    private static IntPtr Resolve(string name, System.Reflection.Assembly assembly, DllImportSearchPath? path)
+    // Load the library by absolute path from the bundle directory so it can find its model files beside itself
+    // (the header asks for this on Unix). Called before every native call; a failure is tried again next time.
+    internal static void Load()
     {
-        if (name != Library) return IntPtr.Zero;
-        string file = OperatingSystem.IsWindows() ? "decisiongator.dll"
-                    : OperatingSystem.IsMacOS() ? "libdecisiongator.dylib"
-                    : "libdecisiongator.so";
-        // The one-file build (code/standalone) has the model inside and a different name.
-        string standalone = OperatingSystem.IsWindows() ? "decisiongator_standalone.dll"
-                          : OperatingSystem.IsMacOS() ? "libdecisiongator_standalone.dylib"
-                          : "libdecisiongator_standalone.so";
-        foreach (string directory in Bundle.Candidates())
+        if (Volatile.Read(ref handle) != IntPtr.Zero) return;
+        lock (Gate)
         {
-            foreach (string candidate in new[] { standalone, file })
-            {
-                string full = Path.Combine(directory, candidate);
-                if (File.Exists(full)) return NativeLibrary.Load(full);
-            }
+            if (handle == IntPtr.Zero) Volatile.Write(ref handle, NativeLibrary.Load(Bundle.Library()));
         }
-        throw new DllNotFoundException(
-            $"{file} not found. Set DECISIONGATOR_BUNDLE or Bundle.Directory to the bundle folder, " +
-            "or copy the bundle into a 'decisiongator' folder next to the application.");
     }
 
     internal static string LastErrorMessage()
