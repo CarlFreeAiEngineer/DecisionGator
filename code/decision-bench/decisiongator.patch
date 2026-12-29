@@ -1,4 +1,4 @@
-From aac3ccf3083f88b59456a75a95c948c249bc3fa8 Mon Sep 17 00:00:00 2001
+From ccbafe7e10270fc1c53dfcebf84778d33f09040f Mon Sep 17 00:00:00 2001
 From: DecisionGator <hello@DecisionGator.com>
 Date: Tue, 29 Dec 2026 07:01:54 +0000
 Subject: [PATCH] Add DecisionGator to the public checkpoint adapters
@@ -8,9 +8,9 @@ Subject: [PATCH] Add DecisionGator to the public checkpoint adapters
  src/decision_bench/cli.py                  |  11 +-
  src/decision_bench/evaluate.py             |  21 ++-
  src/decision_bench/models/__init__.py      |   2 +
- src/decision_bench/models/decisiongator.py | 207 +++++++++++++++++++++
+ src/decision_bench/models/decisiongator.py | 208 +++++++++++++++++++++
  tests/test_decisiongator_model.py          | 151 +++++++++++++++
- 6 files changed, 391 insertions(+), 2 deletions(-)
+ 6 files changed, 392 insertions(+), 2 deletions(-)
  create mode 100644 src/decision_bench/models/decisiongator.py
  create mode 100644 tests/test_decisiongator_model.py
 
@@ -136,10 +136,10 @@ index 3c6831e..b22b493 100644
      "HFDecisionResponse",
 diff --git a/src/decision_bench/models/decisiongator.py b/src/decision_bench/models/decisiongator.py
 new file mode 100644
-index 0000000..8de81c2
+index 0000000..c049388
 --- /dev/null
 +++ b/src/decision_bench/models/decisiongator.py
-@@ -0,0 +1,207 @@
+@@ -0,0 +1,208 @@
 +"""Native yes/no readout for DecisionGator, one reading of the text per candidate."""
 +
 +from __future__ import annotations
@@ -172,8 +172,9 @@ index 0000000..8de81c2
 +    """Run the released DeBERTa checkpoint as the DecisionGator library runs it.
 +
 +    The model answers one yes/no question about one text. A row answered by yes or no is that
-+    question. For the other rows the library asks it once per option ("<question>\\nAnswer: <option>")
-+    and takes a softmax over the options' yes-minus-no logits, so their order cannot matter.
++    question. For the other rows the library asks it once per option
++    ("<question>\\nAnswer: <option>") and takes a softmax over the options' yes-minus-no
++    logits, so their order cannot matter.
 +    """
 +
 +    def __init__(self, *, model_dir: Path, model_repo: str, model_revision: str) -> None:
