@@ -1,4 +1,4 @@
-From 7b96f76604d5cc7c2427e1eb2a0f90637c3e173e Mon Sep 17 00:00:00 2001
+From aac3ccf3083f88b59456a75a95c948c249bc3fa8 Mon Sep 17 00:00:00 2001
 From: DecisionGator <hello@DecisionGator.com>
 Date: Tue, 29 Dec 2026 07:01:54 +0000
 Subject: [PATCH] Add DecisionGator to the public checkpoint adapters
@@ -8,9 +8,9 @@ Subject: [PATCH] Add DecisionGator to the public checkpoint adapters
  src/decision_bench/cli.py                  |  11 +-
  src/decision_bench/evaluate.py             |  21 ++-
  src/decision_bench/models/__init__.py      |   2 +
- src/decision_bench/models/decisiongator.py | 192 +++++++++++++++++++++
- tests/test_decisiongator_model.py          | 137 +++++++++++++++
- 6 files changed, 362 insertions(+), 2 deletions(-)
+ src/decision_bench/models/decisiongator.py | 207 +++++++++++++++++++++
+ tests/test_decisiongator_model.py          | 151 +++++++++++++++
+ 6 files changed, 391 insertions(+), 2 deletions(-)
  create mode 100644 src/decision_bench/models/decisiongator.py
  create mode 100644 tests/test_decisiongator_model.py
 
@@ -136,10 +136,10 @@ index 3c6831e..b22b493 100644
      "HFDecisionResponse",
 diff --git a/src/decision_bench/models/decisiongator.py b/src/decision_bench/models/decisiongator.py
 new file mode 100644
-index 0000000..de89150
+index 0000000..8de81c2
 --- /dev/null
 +++ b/src/decision_bench/models/decisiongator.py
-@@ -0,0 +1,192 @@
+@@ -0,0 +1,207 @@
 +"""Native yes/no readout for DecisionGator, one reading of the text per candidate."""
 +
 +from __future__ import annotations
@@ -171,8 +171,8 @@ index 0000000..de89150
 +class DecisionGatorModel:
 +    """Run the released DeBERTa checkpoint as the DecisionGator library runs it.
 +
-+    The model answers one yes/no question about one text. A binary row is that question.
-+    For the other rows the library asks it once per option ("<question>\\nAnswer: <option>")
++    The model answers one yes/no question about one text. A row answered by yes or no is that
++    question. For the other rows the library asks it once per option ("<question>\\nAnswer: <option>")
 +    and takes a softmax over the options' yes-minus-no logits, so their order cannot matter.
 +    """
 +
@@ -313,11 +313,26 @@ index 0000000..de89150
 +        ]
 +        return lengths[0] + max(lengths[1:]) + self._tokenizer.num_special_tokens_to_add(pair=True)
 +
++    @staticmethod
++    def _yes_no_ids(example: DecisionExample) -> tuple[str, str] | None:
++        """The no and yes candidates, or None for a choice between named answers.
++
++        Some binary rows offer "Retain" and "Discard", say, with nothing that marks one as yes.
++        Those are asked like any other choice, so the adapter makes no guess about their meaning.
++        """
++        if example.primitive is not Primitive.BINARY_CLASSIFICATION:
++            return None
++        try:
++            return _binary_candidate_ids(example)
++        except ValueError:
++            return None
++
 +    def _build_input(self, example: DecisionExample) -> tuple[str, list[str], list[str]]:
 +        """The text, the questions asked about it, and the candidates their answers stand for."""
 +        text = _state_text(example)
-+        if example.primitive is Primitive.BINARY_CLASSIFICATION:
-+            false_id, true_id = _binary_candidate_ids(example)
++        yes_no = self._yes_no_ids(example)
++        if yes_no is not None:
++            false_id, true_id = yes_no
 +            description = {candidate.id: candidate.description for candidate in example.candidates}
 +            question = example.instruction
 +            if description[true_id] and description[false_id]:
@@ -334,10 +349,10 @@ index 0000000..de89150
 +        )
 diff --git a/tests/test_decisiongator_model.py b/tests/test_decisiongator_model.py
 new file mode 100644
-index 0000000..0fe105c
+index 0000000..0d1f0f6
 --- /dev/null
 +++ b/tests/test_decisiongator_model.py
-@@ -0,0 +1,137 @@
+@@ -0,0 +1,151 @@
 +"""The DecisionGator adapter asks one question per candidate and keeps candidate identity."""
 +
 +from __future__ import annotations
@@ -432,6 +447,20 @@ index 0000000..0fe105c
 +    assert _model()._build_input(example)[1] == [
 +        "Which team?\nYes: Wants money back.\nNo: Anything else."
 +    ]
++
++
++def test_binary_row_with_named_answers_is_asked_as_a_choice() -> None:
++    candidates = [Candidate(id="c000", label="Retain"), Candidate(id="c001", label="Discard")]
++    model = _model()
++    example = _example(candidates, Primitive.BINARY_CLASSIFICATION, "please Discard")
++    response = model.predict_batch([example])[0]
++
++    assert model._model.readings == 2
++    assert response.request["questions"] == [
++        "Which team?\nAnswer: Retain",
++        "Which team?\nAnswer: Discard",
++    ]
++    assert response.prediction.probabilities[1] > 0.9
 +
 +
 +@pytest.mark.parametrize("count", [2, 26, 255])

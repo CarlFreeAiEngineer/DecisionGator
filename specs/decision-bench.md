@@ -8,7 +8,7 @@ A result names one public, unchanging copy of the full-size weights. Our Hugging
 
 ## The adapter
 
-`code/decision-bench/decisiongator.patch` is one commit on their `89aaa85`: `git clone` theirs, then `git am` ours. It asks what our library would ask: a yes/no row is one question; any other row is one question per option ("<question>\nAnswer: <option>"), then the options are compared. A text over the token limit is shortened by their own shared rule and the row says so. Rows can have 255 options, which means 255 readings.
+`code/decision-bench/decisiongator.patch` is one commit on their `89aaa85`: `git clone` theirs, then `git am` ours. It asks what our library would ask: a yes/no row is one question; a yes/no row whose answers have other names ("Retain", "Discard") and any other row is one question per option ("<question>\nAnswer: <option>"), then the options are compared. A text over the token limit is shortened by their own shared rule and the row says so. Rows can have 255 options, which means 255 readings.
 
 Their checks: `uv run ruff check src tests`, `uv run mypy --ignore-missing-imports src/decision_bench`, `uv run pytest`. On a machine without a graphics card, `uv run --with torch --index https://download.pytorch.org/whl/cpu ...` avoids several GB of graphics software.
 
