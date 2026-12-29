@@ -83,6 +83,7 @@ Training starts from these, and they are too large for GitHub. They are on the o
 - `checkpoints/v4-large/`: 0.4.0 at full size, the starting point of 0.4.1 (its compressed form), 0.4.2 and 0.4.3. Copy it to `runs/v4-large/` to use the commands in the reports.
 - `checkpoints/evidence-new-large/`: the large evidence checker, the teacher of `evidence-check-0.2`. Its ONNX form was deleted; export it again if needed.
 - `checkpoints/human-v15-avg/`: the 0.5 preview at full size, with its scores.
+- **Not there yet: human-v16-avg** (2026-12-29). It is on the web host outside the public folder, `ace@ordinarydata.com:DecisionGatorWeights/human-v16-avg/` (`weights/` full size, `model/` compressed, `res/` scores).
 - `0.4.3/`: the guard model's checkpoint and its two unpublished wheels.
 
 Put a new checkpoint there as soon as a run is worth keeping, and delete the local copy once it reads back from another computer. The two 0.4.2 candidates (`v4.2`, `v4.2-ft`) and the first large evidence checker were deleted on 2026-12-27; their scores are in `reports/`.
