@@ -3,9 +3,8 @@
        one it is built for when a RuntimeIdentifier is set. In a folder of their own, because an application that
        also uses Microsoft.ML.OnnxRuntime has another libonnxruntime under the usual runtimes/ path. -->
   <ItemGroup>
-    <_DecisionGatorFile Include="$(MSBuildThisFileDirectory)../native/linux-x64/*" Folder="linux-x64" Condition="'$(RuntimeIdentifier)' == '' or $(RuntimeIdentifier.StartsWith('linux'))" />
-    <_DecisionGatorFile Include="$(MSBuildThisFileDirectory)../native/darwin-arm64/*" Folder="darwin-arm64" Condition="'$(RuntimeIdentifier)' == '' or $(RuntimeIdentifier.StartsWith('osx'))" />
-    <_DecisionGatorFile Include="$(MSBuildThisFileDirectory)../native/win32-x64/*" Folder="win32-x64" Condition="'$(RuntimeIdentifier)' == '' or $(RuntimeIdentifier.StartsWith('win'))" />
-    <None Include="@(_DecisionGatorFile)" Link="decisiongator/%(_DecisionGatorFile.Folder)/%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" ExcludeFromSingleFile="true" Visible="false" />
+    <None Include="$(MSBuildThisFileDirectory)../native/linux-x64/*" Link="decisiongator/linux-x64/%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" ExcludeFromSingleFile="true" Visible="false" Condition="'$(RuntimeIdentifier)' == '' or $(RuntimeIdentifier.StartsWith('linux'))" />
+    <None Include="$(MSBuildThisFileDirectory)../native/darwin-arm64/*" Link="decisiongator/darwin-arm64/%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" ExcludeFromSingleFile="true" Visible="false" Condition="'$(RuntimeIdentifier)' == '' or $(RuntimeIdentifier.StartsWith('osx'))" />
+    <None Include="$(MSBuildThisFileDirectory)../native/win32-x64/*" Link="decisiongator/win32-x64/%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" ExcludeFromSingleFile="true" Visible="false" Condition="'$(RuntimeIdentifier)' == '' or $(RuntimeIdentifier.StartsWith('win'))" />
   </ItemGroup>
 </Project>

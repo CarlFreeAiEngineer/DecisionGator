@@ -54,6 +54,7 @@ jobs:
           mkdir try && cp csharp/PackageTest/* try/ && cd try
           version=$(ls ../feed | sed -n 's/^DecisionGator\.\(.*\)\.nupkg$/\1/p')
           dotnet build -c Release -p:DecisionGatorVersion="$version" -p:RestoreSources="$PWD/../feed" -p:RestorePackagesPath="$PWD/../packages"
+          ls bin/Release/net10.0/decisiongator/*
           DECISIONGATOR_NO_DOWNLOAD=1 dotnet bin/Release/net10.0/PackageTest.dll --no-model
           dotnet bin/Release/net10.0/PackageTest.dll
           DECISIONGATOR_NO_DOWNLOAD=1 dotnet bin/Release/net10.0/PackageTest.dll
