@@ -538,7 +538,7 @@
   "via": "markman",
   "sent": "2026-12-29T07:57:13+00:00",
   "answer": "yes: release human-v16 as 0.5, delete the preview-0.5 branch, and take the comments' text out of data/human-v5 to v7 (leave ids, labels and the script that rebuilds them). npm first, before January. Near the top of the release notes: what improved, and that our own bar said 'not worse' and this misses it, because when it is 90% sure it is wrong more often than before (offensive tweets 25 of 105, was 9 of 44; main test 5 of 188, was 2 of 161), so whoever acts on a cutoff should test it on their own texts and set it again. Say too that the base model saw tweets. In the same commit as the deletion, mend what points to the preview: website/contracts.md and contracts.html (its numbers and 'get the preview' part become 0.5), README.md, specs/marketing.md. Dated line in the spec: this release was an exception to the bar. Then DecisionBench. No new pages.",
-  "done": false,
+  "done": true,
   "details": "Your 2 conditions are met: trained without Measuring Hate Speech (its base model did see tweets, as 0.4.1's did; the notes will say so), and all 3 platforms agree (0.11 at most).\nAgainst 0.4.1: contracts 75% to 91%, spam 95.8% to 98.6%, movie reviews 91.4% to 91.2% (chance).\nWorse, and against our own rule: more often wrong when 90% sure: offensive tweets 25 of 105 (was 9 of 44), main test 5 of 188 (was 2 of 161). I would release and say so at the top.\nAlso: (a) delete the preview-0.5 branch, (b) take the comments' text out of data/human-v5 to v7? Old commits keep it. I would do both.\nhttps://github.com/CarlFreeAiEngineer/DecisionGator/blob/main/reports/retrain-human-v5.md",
   "answered": "2026-12-29T12:24:15+00:00",
   "read": true

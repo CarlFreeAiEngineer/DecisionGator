@@ -1,10 +1,10 @@
 # DecisionBench: our score on the public leaderboard
 
-[DecisionBench](https://github.com/Hanno-Labs/decision-bench) asks every model the same 23,900 public questions and [ranks them](https://huggingface.co/spaces/Hanno-Labs/decision-bench-leaderboard). MarkMan's order (requests 35 and 36): after 0.5 is out and NuGet, not before. **State on 2026-12-29: the adapter is written and tested, nothing is sent.**
+[DecisionBench](https://github.com/Hanno-Labs/decision-bench) asks every model the same 23,900 public questions and [ranks them](https://huggingface.co/spaces/Hanno-Labs/decision-bench-leaderboard). MarkMan's order (requests 35 and 36): after 0.5 is out and NuGet, not before. **State on 2026-12-29: the adapter is written and tested, 0.5.0 is out with its full-size weights, nothing is sent yet.**
 
-## Why it waits for 0.5
+## The weights it names
 
-A result names one public, unchanging copy of the full-size weights. Our Hugging Face page has only the compressed model, so the release must also put up a folder with `model.safetensors`, `config.json`, the tokenizer files and the release's `manifest.json` (the adapter reads the temperature, the token limit and the template numbers from it).
+A result names one public, unchanging copy of the full-size weights. For 0.5.0 that is the folder `full/` of [our Hugging Face page](https://huggingface.co/freeideas/DecisionGator/tree/fe7c72c5fc8c766c7946cc4b2094d93353ed873c/full), commit `fe7c72c5fc8c766c7946cc4b2094d93353ed873c`: `model.safetensors`, `config.json`, the tokenizer files and the release's `manifest.json` (the adapter reads the temperature, the token limit and the template numbers from it). The adapter was tried on these weights before they were in a subfolder: check that it can be pointed at one, else download the folder first and give it as WEIGHTS.
 
 ## The adapter
 
@@ -25,7 +25,7 @@ The whole set should take about 45 minutes on an A100, going by the sample below
 
 ## What to expect: about 54%
 
-On 2026-12-29 human-v16 (the candidate for 0.5) answered 2,064 questions drawn at random: **54.0% right** (the full score should fall between 52% and 56%); guessing would get 24.5%. On the published results of that day (57 entries, 23% to 85%) this is the middle, near place 32. It is well above the one other entry built on the same kind of base model (`open-jev-deberta-v3-large`, 38%) and the GLiNER models (25% to 34%), and well below the leader, which is also small (`bosun-v3.1-1.7b`, 85%).
+On 2026-12-29 human-v16 (now 0.5.0) answered 2,064 questions drawn at random: **54.0% right** (the full score should fall between 52% and 56%); guessing would get 24.5%. On the published results of that day (57 entries, 23% to 85%) this is the middle, near place 32. It is well above the one other entry built on the same kind of base model (`open-jev-deberta-v3-large`, 38%) and the GLiNER models (25% to 34%), and well below the leader, which is also small (`bosun-v3.1-1.7b`, 85%).
 
 - By kind: yes/no 71.5% (583), choosing 49.2% (1,334), points on a scale 27.9% (147).
 - Strong: threats 97% (103), workflow decisions 79% (202), picking a tool 75% (191), bounded values 65% (176).
