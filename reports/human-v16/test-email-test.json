@@ -1,0 +1,228 @@
+{
+  "count": 40,
+  "accuracy": 0.85,
+  "balanced_accuracy": 0.85,
+  "brier": 0.09832027408973747,
+  "log_loss": 0.29191936617498954,
+  "by_family": {
+    "email_address_presence": {
+      "count": 40,
+      "accuracy": 0.85
+    }
+  },
+  "majority_accuracy": 0.5,
+  "p50_ms": 218.2272774998637,
+  "p95_ms": 338.9059897495372,
+  "predictions": [
+    {
+      "id": "email-address-test-001",
+      "label": 1,
+      "p_yes": 0.9625240263927226
+    },
+    {
+      "id": "email-address-test-002",
+      "label": 0,
+      "p_yes": 0.40270879470467796
+    },
+    {
+      "id": "email-address-test-003",
+      "label": 1,
+      "p_yes": 0.9708337017517218
+    },
+    {
+      "id": "email-address-test-004",
+      "label": 0,
+      "p_yes": 0.8327244659692197
+    },
+    {
+      "id": "email-address-test-005",
+      "label": 1,
+      "p_yes": 0.9376430193590728
+    },
+    {
+      "id": "email-address-test-006",
+      "label": 0,
+      "p_yes": 0.01498448232960046
+    },
+    {
+      "id": "email-address-test-007",
+      "label": 1,
+      "p_yes": 0.6714964422030568
+    },
+    {
+      "id": "email-address-test-008",
+      "label": 0,
+      "p_yes": 0.009652648808342358
+    },
+    {
+      "id": "email-address-test-009",
+      "label": 1,
+      "p_yes": 0.9462171281255845
+    },
+    {
+      "id": "email-address-test-010",
+      "label": 0,
+      "p_yes": 0.06630618412144222
+    },
+    {
+      "id": "email-address-test-011",
+      "label": 1,
+      "p_yes": 0.9639061158800932
+    },
+    {
+      "id": "email-address-test-012",
+      "label": 0,
+      "p_yes": 0.03183118573301912
+    },
+    {
+      "id": "email-address-test-013",
+      "label": 1,
+      "p_yes": 0.9022345634003787
+    },
+    {
+      "id": "email-address-test-014",
+      "label": 0,
+      "p_yes": 0.041481349308442377
+    },
+    {
+      "id": "email-address-test-015",
+      "label": 1,
+      "p_yes": 0.9723226753690808
+    },
+    {
+      "id": "email-address-test-016",
+      "label": 0,
+      "p_yes": 0.7011558990745033
+    },
+    {
+      "id": "email-address-test-017",
+      "label": 1,
+      "p_yes": 0.9373042347319469
+    },
+    {
+      "id": "email-address-test-018",
+      "label": 0,
+      "p_yes": 0.8034822389874599
+    },
+    {
+      "id": "email-address-test-019",
+      "label": 1,
+      "p_yes": 0.5048439084916778
+    },
+    {
+      "id": "email-address-test-020",
+      "label": 0,
+      "p_yes": 0.019032344607266476
+    },
+    {
+      "id": "email-address-test-021",
+      "label": 1,
+      "p_yes": 0.9495639012446196
+    },
+    {
+      "id": "email-address-test-022",
+      "label": 0,
+      "p_yes": 0.761917181974144
+    },
+    {
+      "id": "email-address-test-023",
+      "label": 1,
+      "p_yes": 0.9501346330820271
+    },
+    {
+      "id": "email-address-test-024",
+      "label": 0,
+      "p_yes": 0.029644784909542966
+    },
+    {
+      "id": "email-address-test-025",
+      "label": 1,
+      "p_yes": 0.9158204884576531
+    },
+    {
+      "id": "email-address-test-026",
+      "label": 0,
+      "p_yes": 0.6121324072931413
+    },
+    {
+      "id": "email-address-test-027",
+      "label": 1,
+      "p_yes": 0.9402924106731642
+    },
+    {
+      "id": "email-address-test-028",
+      "label": 0,
+      "p_yes": 0.04462791347430867
+    },
+    {
+      "id": "email-address-test-029",
+      "label": 1,
+      "p_yes": 0.9650529098611956
+    },
+    {
+      "id": "email-address-test-030",
+      "label": 0,
+      "p_yes": 0.1674674168568271
+    },
+    {
+      "id": "email-address-test-031",
+      "label": 1,
+      "p_yes": 0.9364532566860395
+    },
+    {
+      "id": "email-address-test-032",
+      "label": 0,
+      "p_yes": 0.13701105675164127
+    },
+    {
+      "id": "email-address-test-033",
+      "label": 1,
+      "p_yes": 0.8443171984319044
+    },
+    {
+      "id": "email-address-test-034",
+      "label": 0,
+      "p_yes": 0.03832004299675386
+    },
+    {
+      "id": "email-address-test-035",
+      "label": 1,
+      "p_yes": 0.7578484440651269
+    },
+    {
+      "id": "email-address-test-036",
+      "label": 0,
+      "p_yes": 0.02670845292407258
+    },
+    {
+      "id": "email-address-test-037",
+      "label": 1,
+      "p_yes": 0.338819885357688
+    },
+    {
+      "id": "email-address-test-038",
+      "label": 0,
+      "p_yes": 0.01956915254438164
+    },
+    {
+      "id": "email-address-test-039",
+      "label": 1,
+      "p_yes": 0.9232127486134348
+    },
+    {
+      "id": "email-address-test-040",
+      "label": 0,
+      "p_yes": 0.012553437602073487
+    }
+  ],
+  "split": "test",
+  "temperature": 2.0892961308540405,
+  "bundle": "/content/DecisionGator/runs/human-v16-avg/model",
+  "model_sha256": "5728973609112df93f0f0cd95a1ae996383b68f8e266da1eceb693c53ca41b4b",
+  "data_sha256": {
+    "/content/DecisionGator/data/email-address-test.jsonl": "0d853b4bc1e586d041747e81a1c66c0f0275101d978b1824434d33fe9c21e742"
+  },
+  "constant_half_brier": 0.25,
+  "constant_half_log_loss": 0.6931471805599453,
+  "note": "Synthetic unreviewed pilot; these timings are not the 1000-call release benchmark."
+}

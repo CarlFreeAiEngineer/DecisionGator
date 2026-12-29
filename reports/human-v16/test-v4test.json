@@ -1,0 +1,2491 @@
+{
+  "count": 480,
+  "accuracy": 0.9125,
+  "balanced_accuracy": 0.9125,
+  "brier": 0.06241734678820642,
+  "log_loss": 0.21128737560411157,
+  "by_family": {
+    "appointment_intent": {
+      "count": 30,
+      "accuracy": 0.9333333333333333
+    },
+    "cancellation_intent": {
+      "count": 30,
+      "accuracy": 0.9333333333333333
+    },
+    "duplicate_reports": {
+      "count": 30,
+      "accuracy": 0.8666666666666667
+    },
+    "eligibility": {
+      "count": 30,
+      "accuracy": 0.8333333333333334
+    },
+    "email_screening": {
+      "count": 30,
+      "accuracy": 1.0
+    },
+    "events_timeline": {
+      "count": 30,
+      "accuracy": 0.9666666666666667
+    },
+    "everyday": {
+      "count": 30,
+      "accuracy": 1.0
+    },
+    "evidence_presence": {
+      "count": 30,
+      "accuracy": 0.9333333333333333
+    },
+    "negation": {
+      "count": 30,
+      "accuracy": 0.9666666666666667
+    },
+    "numeric_criteria": {
+      "count": 30,
+      "accuracy": 0.7333333333333333
+    },
+    "permissions": {
+      "count": 30,
+      "accuracy": 0.8333333333333334
+    },
+    "quoted_instructions": {
+      "count": 30,
+      "accuracy": 0.9666666666666667
+    },
+    "refund_intent": {
+      "count": 30,
+      "accuracy": 0.9666666666666667
+    },
+    "routing": {
+      "count": 30,
+      "accuracy": 0.9
+    },
+    "spam_promotion": {
+      "count": 30,
+      "accuracy": 0.9333333333333333
+    },
+    "urgency": {
+      "count": 30,
+      "accuracy": 0.8333333333333334
+    }
+  },
+  "majority_accuracy": 0.5,
+  "p50_ms": 473.6381339998843,
+  "p95_ms": 774.6787528499225,
+  "predictions": [
+    {
+      "id": "appointment_intent-901-1",
+      "label": 1,
+      "p_yes": 0.9769570832264252
+    },
+    {
+      "id": "appointment_intent-901-2",
+      "label": 0,
+      "p_yes": 0.9059749182747764
+    },
+    {
+      "id": "appointment_intent-902-1",
+      "label": 1,
+      "p_yes": 0.9654678734990548
+    },
+    {
+      "id": "appointment_intent-902-2",
+      "label": 0,
+      "p_yes": 0.008489820374696639
+    },
+    {
+      "id": "appointment_intent-903-1",
+      "label": 1,
+      "p_yes": 0.952292788744184
+    },
+    {
+      "id": "appointment_intent-903-2",
+      "label": 0,
+      "p_yes": 0.012796809232797525
+    },
+    {
+      "id": "appointment_intent-904-1",
+      "label": 0,
+      "p_yes": 0.010470323737608998
+    },
+    {
+      "id": "appointment_intent-904-2",
+      "label": 1,
+      "p_yes": 0.02201103006586133
+    },
+    {
+      "id": "appointment_intent-905-1",
+      "label": 1,
+      "p_yes": 0.9645220399181282
+    },
+    {
+      "id": "appointment_intent-905-2",
+      "label": 0,
+      "p_yes": 0.011868892829335682
+    },
+    {
+      "id": "appointment_intent-906-1",
+      "label": 1,
+      "p_yes": 0.9720834590831331
+    },
+    {
+      "id": "appointment_intent-906-2",
+      "label": 0,
+      "p_yes": 0.03108771791751312
+    },
+    {
+      "id": "appointment_intent-907-1",
+      "label": 0,
+      "p_yes": 0.010339615920214346
+    },
+    {
+      "id": "appointment_intent-907-2",
+      "label": 1,
+      "p_yes": 0.9765175375067577
+    },
+    {
+      "id": "appointment_intent-908-1",
+      "label": 0,
+      "p_yes": 0.010484563516296877
+    },
+    {
+      "id": "appointment_intent-908-2",
+      "label": 1,
+      "p_yes": 0.8716582969929076
+    },
+    {
+      "id": "appointment_intent-909-1",
+      "label": 1,
+      "p_yes": 0.9674828798885492
+    },
+    {
+      "id": "appointment_intent-909-2",
+      "label": 0,
+      "p_yes": 0.014495293022985625
+    },
+    {
+      "id": "appointment_intent-910-1",
+      "label": 1,
+      "p_yes": 0.965138578288838
+    },
+    {
+      "id": "appointment_intent-910-2",
+      "label": 0,
+      "p_yes": 0.009080024100791647
+    },
+    {
+      "id": "appointment_intent-911-1",
+      "label": 0,
+      "p_yes": 0.040064533238166895
+    },
+    {
+      "id": "appointment_intent-911-2",
+      "label": 1,
+      "p_yes": 0.9783723749481322
+    },
+    {
+      "id": "appointment_intent-912-1",
+      "label": 0,
+      "p_yes": 0.009362707760999973
+    },
+    {
+      "id": "appointment_intent-912-2",
+      "label": 1,
+      "p_yes": 0.9683417001571429
+    },
+    {
+      "id": "appointment_intent-913-1",
+      "label": 0,
+      "p_yes": 0.008522563836771486
+    },
+    {
+      "id": "appointment_intent-913-2",
+      "label": 1,
+      "p_yes": 0.9599345802221207
+    },
+    {
+      "id": "appointment_intent-914-1",
+      "label": 1,
+      "p_yes": 0.9674053398468602
+    },
+    {
+      "id": "appointment_intent-914-2",
+      "label": 0,
+      "p_yes": 0.012986120838353588
+    },
+    {
+      "id": "appointment_intent-915-1",
+      "label": 1,
+      "p_yes": 0.964480745807385
+    },
+    {
+      "id": "appointment_intent-915-2",
+      "label": 0,
+      "p_yes": 0.03834686497757238
+    },
+    {
+      "id": "cancellation_intent-901-1",
+      "label": 0,
+      "p_yes": 0.009170690375421902
+    },
+    {
+      "id": "cancellation_intent-901-2",
+      "label": 1,
+      "p_yes": 0.9801990719849307
+    },
+    {
+      "id": "cancellation_intent-902-1",
+      "label": 0,
+      "p_yes": 0.5423173129325929
+    },
+    {
+      "id": "cancellation_intent-902-2",
+      "label": 1,
+      "p_yes": 0.9567566525388638
+    },
+    {
+      "id": "cancellation_intent-903-1",
+      "label": 0,
+      "p_yes": 0.008662916720370506
+    },
+    {
+      "id": "cancellation_intent-903-2",
+      "label": 1,
+      "p_yes": 0.9762734517703104
+    },
+    {
+      "id": "cancellation_intent-904-1",
+      "label": 0,
+      "p_yes": 0.0099896489381283
+    },
+    {
+      "id": "cancellation_intent-904-2",
+      "label": 1,
+      "p_yes": 0.9587813076588956
+    },
+    {
+      "id": "cancellation_intent-905-1",
+      "label": 0,
+      "p_yes": 0.01379388865370599
+    },
+    {
+      "id": "cancellation_intent-905-2",
+      "label": 1,
+      "p_yes": 0.39131471766082926
+    },
+    {
+      "id": "cancellation_intent-906-1",
+      "label": 0,
+      "p_yes": 0.011863425636468281
+    },
+    {
+      "id": "cancellation_intent-906-2",
+      "label": 1,
+      "p_yes": 0.9040944910667044
+    },
+    {
+      "id": "cancellation_intent-907-1",
+      "label": 0,
+      "p_yes": 0.016441204080093544
+    },
+    {
+      "id": "cancellation_intent-907-2",
+      "label": 1,
+      "p_yes": 0.9687394501060949
+    },
+    {
+      "id": "cancellation_intent-908-1",
+      "label": 0,
+      "p_yes": 0.009572612431981962
+    },
+    {
+      "id": "cancellation_intent-908-2",
+      "label": 1,
+      "p_yes": 0.9651334713910524
+    },
+    {
+      "id": "cancellation_intent-909-1",
+      "label": 0,
+      "p_yes": 0.021553655680231244
+    },
+    {
+      "id": "cancellation_intent-909-2",
+      "label": 1,
+      "p_yes": 0.9715685690767195
+    },
+    {
+      "id": "cancellation_intent-910-1",
+      "label": 0,
+      "p_yes": 0.010274802669026492
+    },
+    {
+      "id": "cancellation_intent-910-2",
+      "label": 1,
+      "p_yes": 0.9732692365169279
+    },
+    {
+      "id": "cancellation_intent-911-1",
+      "label": 0,
+      "p_yes": 0.015414555076173914
+    },
+    {
+      "id": "cancellation_intent-911-2",
+      "label": 1,
+      "p_yes": 0.9735538960639254
+    },
+    {
+      "id": "cancellation_intent-912-1",
+      "label": 0,
+      "p_yes": 0.009434643306611097
+    },
+    {
+      "id": "cancellation_intent-912-2",
+      "label": 1,
+      "p_yes": 0.9600087387233059
+    },
+    {
+      "id": "cancellation_intent-913-1",
+      "label": 0,
+      "p_yes": 0.025212471884811065
+    },
+    {
+      "id": "cancellation_intent-913-2",
+      "label": 1,
+      "p_yes": 0.9715683452704347
+    },
+    {
+      "id": "cancellation_intent-914-1",
+      "label": 0,
+      "p_yes": 0.010472400066480111
+    },
+    {
+      "id": "cancellation_intent-914-2",
+      "label": 1,
+      "p_yes": 0.9499517948307442
+    },
+    {
+      "id": "cancellation_intent-915-1",
+      "label": 0,
+      "p_yes": 0.008505661606600125
+    },
+    {
+      "id": "cancellation_intent-915-2",
+      "label": 1,
+      "p_yes": 0.978302629292678
+    },
+    {
+      "id": "refund_intent-901-1",
+      "label": 0,
+      "p_yes": 0.008578106323446001
+    },
+    {
+      "id": "refund_intent-901-2",
+      "label": 1,
+      "p_yes": 0.9744826604039619
+    },
+    {
+      "id": "refund_intent-902-1",
+      "label": 0,
+      "p_yes": 0.01278519216595779
+    },
+    {
+      "id": "refund_intent-902-2",
+      "label": 1,
+      "p_yes": 0.9779197529775162
+    },
+    {
+      "id": "refund_intent-903-1",
+      "label": 0,
+      "p_yes": 0.008968259327563169
+    },
+    {
+      "id": "refund_intent-903-2",
+      "label": 1,
+      "p_yes": 0.9654956738322661
+    },
+    {
+      "id": "refund_intent-904-1",
+      "label": 0,
+      "p_yes": 0.020998173717514487
+    },
+    {
+      "id": "refund_intent-904-2",
+      "label": 1,
+      "p_yes": 0.9729950881962843
+    },
+    {
+      "id": "refund_intent-905-1",
+      "label": 1,
+      "p_yes": 0.9741131656408325
+    },
+    {
+      "id": "refund_intent-905-2",
+      "label": 0,
+      "p_yes": 0.008899986738605347
+    },
+    {
+      "id": "refund_intent-906-1",
+      "label": 0,
+      "p_yes": 0.011209144470515013
+    },
+    {
+      "id": "refund_intent-906-2",
+      "label": 1,
+      "p_yes": 0.9188337339289708
+    },
+    {
+      "id": "refund_intent-907-1",
+      "label": 0,
+      "p_yes": 0.009327606184832873
+    },
+    {
+      "id": "refund_intent-907-2",
+      "label": 1,
+      "p_yes": 0.9771188979321778
+    },
+    {
+      "id": "refund_intent-908-1",
+      "label": 1,
+      "p_yes": 0.9747264962503136
+    },
+    {
+      "id": "refund_intent-908-2",
+      "label": 0,
+      "p_yes": 0.027691795612796312
+    },
+    {
+      "id": "refund_intent-909-1",
+      "label": 1,
+      "p_yes": 0.9482302681189857
+    },
+    {
+      "id": "refund_intent-909-2",
+      "label": 0,
+      "p_yes": 0.013763774139855493
+    },
+    {
+      "id": "refund_intent-910-1",
+      "label": 0,
+      "p_yes": 0.00874104638859134
+    },
+    {
+      "id": "refund_intent-910-2",
+      "label": 1,
+      "p_yes": 0.9667066153465813
+    },
+    {
+      "id": "refund_intent-911-1",
+      "label": 0,
+      "p_yes": 0.024625920379374784
+    },
+    {
+      "id": "refund_intent-911-2",
+      "label": 1,
+      "p_yes": 0.9783808873442577
+    },
+    {
+      "id": "refund_intent-912-1",
+      "label": 1,
+      "p_yes": 0.9557986514164104
+    },
+    {
+      "id": "refund_intent-912-2",
+      "label": 0,
+      "p_yes": 0.009663827933847092
+    },
+    {
+      "id": "refund_intent-913-1",
+      "label": 0,
+      "p_yes": 0.011872530974982717
+    },
+    {
+      "id": "refund_intent-913-2",
+      "label": 1,
+      "p_yes": 0.9457988638457381
+    },
+    {
+      "id": "refund_intent-914-1",
+      "label": 0,
+      "p_yes": 0.6023498438862974
+    },
+    {
+      "id": "refund_intent-914-2",
+      "label": 1,
+      "p_yes": 0.8479253369806431
+    },
+    {
+      "id": "refund_intent-915-1",
+      "label": 1,
+      "p_yes": 0.9724121514009609
+    },
+    {
+      "id": "refund_intent-915-2",
+      "label": 0,
+      "p_yes": 0.07816636992758233
+    },
+    {
+      "id": "routing-901-1",
+      "label": 1,
+      "p_yes": 0.9598439619938384
+    },
+    {
+      "id": "routing-901-2",
+      "label": 0,
+      "p_yes": 0.05106123920890166
+    },
+    {
+      "id": "routing-902-1",
+      "label": 1,
+      "p_yes": 0.9785308329609926
+    },
+    {
+      "id": "routing-902-2",
+      "label": 0,
+      "p_yes": 0.009832623628484253
+    },
+    {
+      "id": "routing-903-1",
+      "label": 1,
+      "p_yes": 0.8091288018477881
+    },
+    {
+      "id": "routing-903-2",
+      "label": 0,
+      "p_yes": 0.009880677385308364
+    },
+    {
+      "id": "routing-904-1",
+      "label": 1,
+      "p_yes": 0.9686306700839173
+    },
+    {
+      "id": "routing-904-2",
+      "label": 0,
+      "p_yes": 0.008463272621633839
+    },
+    {
+      "id": "routing-905-1",
+      "label": 1,
+      "p_yes": 0.9281430466454825
+    },
+    {
+      "id": "routing-905-2",
+      "label": 0,
+      "p_yes": 0.011949906517510796
+    },
+    {
+      "id": "routing-906-1",
+      "label": 1,
+      "p_yes": 0.9773983927285284
+    },
+    {
+      "id": "routing-906-2",
+      "label": 0,
+      "p_yes": 0.009190676582012199
+    },
+    {
+      "id": "routing-907-1",
+      "label": 1,
+      "p_yes": 0.36778770024449814
+    },
+    {
+      "id": "routing-907-2",
+      "label": 0,
+      "p_yes": 0.019404064735473545
+    },
+    {
+      "id": "routing-908-1",
+      "label": 1,
+      "p_yes": 0.9650294373820479
+    },
+    {
+      "id": "routing-908-2",
+      "label": 0,
+      "p_yes": 0.056525214965286286
+    },
+    {
+      "id": "routing-909-1",
+      "label": 1,
+      "p_yes": 0.9718631904077902
+    },
+    {
+      "id": "routing-909-2",
+      "label": 0,
+      "p_yes": 0.008605163031070865
+    },
+    {
+      "id": "routing-910-1",
+      "label": 0,
+      "p_yes": 0.009429161095171713
+    },
+    {
+      "id": "routing-910-2",
+      "label": 1,
+      "p_yes": 0.24523280441015977
+    },
+    {
+      "id": "routing-911-1",
+      "label": 1,
+      "p_yes": 0.9398209651325412
+    },
+    {
+      "id": "routing-911-2",
+      "label": 0,
+      "p_yes": 0.032372488878307536
+    },
+    {
+      "id": "routing-912-1",
+      "label": 1,
+      "p_yes": 0.9593414872108574
+    },
+    {
+      "id": "routing-912-2",
+      "label": 0,
+      "p_yes": 0.030016193818106707
+    },
+    {
+      "id": "routing-913-1",
+      "label": 1,
+      "p_yes": 0.9523941389538056
+    },
+    {
+      "id": "routing-913-2",
+      "label": 0,
+      "p_yes": 0.00834350263726916
+    },
+    {
+      "id": "routing-914-1",
+      "label": 1,
+      "p_yes": 0.9710739054578301
+    },
+    {
+      "id": "routing-914-2",
+      "label": 0,
+      "p_yes": 0.01823297482382423
+    },
+    {
+      "id": "routing-915-1",
+      "label": 1,
+      "p_yes": 0.952459013725359
+    },
+    {
+      "id": "routing-915-2",
+      "label": 0,
+      "p_yes": 0.6586946085102556
+    },
+    {
+      "id": "urgency-901-1",
+      "label": 0,
+      "p_yes": 0.030664560729841635
+    },
+    {
+      "id": "urgency-901-2",
+      "label": 1,
+      "p_yes": 0.9295783585636918
+    },
+    {
+      "id": "urgency-902-1",
+      "label": 0,
+      "p_yes": 0.06023382057109017
+    },
+    {
+      "id": "urgency-902-2",
+      "label": 1,
+      "p_yes": 0.09564537967019128
+    },
+    {
+      "id": "urgency-903-1",
+      "label": 1,
+      "p_yes": 0.9641187402484942
+    },
+    {
+      "id": "urgency-903-2",
+      "label": 0,
+      "p_yes": 0.011933232317574555
+    },
+    {
+      "id": "urgency-904-1",
+      "label": 1,
+      "p_yes": 0.9527223411014527
+    },
+    {
+      "id": "urgency-904-2",
+      "label": 0,
+      "p_yes": 0.011872986155349279
+    },
+    {
+      "id": "urgency-905-1",
+      "label": 1,
+      "p_yes": 0.9217726372458569
+    },
+    {
+      "id": "urgency-905-2",
+      "label": 0,
+      "p_yes": 0.918060602538926
+    },
+    {
+      "id": "urgency-906-1",
+      "label": 0,
+      "p_yes": 0.02415158444466089
+    },
+    {
+      "id": "urgency-906-2",
+      "label": 1,
+      "p_yes": 0.9741740718527541
+    },
+    {
+      "id": "urgency-907-1",
+      "label": 0,
+      "p_yes": 0.13337960994032094
+    },
+    {
+      "id": "urgency-907-2",
+      "label": 1,
+      "p_yes": 0.27694328994721645
+    },
+    {
+      "id": "urgency-908-1",
+      "label": 1,
+      "p_yes": 0.9763365366905379
+    },
+    {
+      "id": "urgency-908-2",
+      "label": 0,
+      "p_yes": 0.008970253520504767
+    },
+    {
+      "id": "urgency-909-1",
+      "label": 0,
+      "p_yes": 0.04760074432972619
+    },
+    {
+      "id": "urgency-909-2",
+      "label": 1,
+      "p_yes": 0.9723849569525992
+    },
+    {
+      "id": "urgency-910-1",
+      "label": 1,
+      "p_yes": 0.65600523948509
+    },
+    {
+      "id": "urgency-910-2",
+      "label": 0,
+      "p_yes": 0.023545205071476744
+    },
+    {
+      "id": "urgency-911-1",
+      "label": 1,
+      "p_yes": 0.9108186482531075
+    },
+    {
+      "id": "urgency-911-2",
+      "label": 0,
+      "p_yes": 0.9222270224586206
+    },
+    {
+      "id": "urgency-912-1",
+      "label": 0,
+      "p_yes": 0.01952221845999838
+    },
+    {
+      "id": "urgency-912-2",
+      "label": 1,
+      "p_yes": 0.9697439441075097
+    },
+    {
+      "id": "urgency-913-1",
+      "label": 1,
+      "p_yes": 0.9627408880609126
+    },
+    {
+      "id": "urgency-913-2",
+      "label": 0,
+      "p_yes": 0.012168302328145569
+    },
+    {
+      "id": "urgency-914-1",
+      "label": 1,
+      "p_yes": 0.0173004346042358
+    },
+    {
+      "id": "urgency-914-2",
+      "label": 0,
+      "p_yes": 0.018643580434593417
+    },
+    {
+      "id": "urgency-915-1",
+      "label": 0,
+      "p_yes": 0.19855112447769832
+    },
+    {
+      "id": "urgency-915-2",
+      "label": 1,
+      "p_yes": 0.9363177888785584
+    },
+    {
+      "id": "everyday-901-1",
+      "label": 1,
+      "p_yes": 0.9753008281956617
+    },
+    {
+      "id": "everyday-901-2",
+      "label": 0,
+      "p_yes": 0.04833443978807038
+    },
+    {
+      "id": "everyday-902-1",
+      "label": 0,
+      "p_yes": 0.023881695085316318
+    },
+    {
+      "id": "everyday-902-2",
+      "label": 1,
+      "p_yes": 0.9764905462073071
+    },
+    {
+      "id": "everyday-903-1",
+      "label": 0,
+      "p_yes": 0.03700228444288563
+    },
+    {
+      "id": "everyday-903-2",
+      "label": 1,
+      "p_yes": 0.916604000422118
+    },
+    {
+      "id": "everyday-904-1",
+      "label": 0,
+      "p_yes": 0.059510115422718717
+    },
+    {
+      "id": "everyday-904-2",
+      "label": 1,
+      "p_yes": 0.9755426106421752
+    },
+    {
+      "id": "everyday-905-1",
+      "label": 1,
+      "p_yes": 0.9589345197979989
+    },
+    {
+      "id": "everyday-905-2",
+      "label": 0,
+      "p_yes": 0.04094556245658419
+    },
+    {
+      "id": "everyday-906-1",
+      "label": 1,
+      "p_yes": 0.9416364088120711
+    },
+    {
+      "id": "everyday-906-2",
+      "label": 0,
+      "p_yes": 0.03691528390875786
+    },
+    {
+      "id": "everyday-907-1",
+      "label": 0,
+      "p_yes": 0.021694154181655254
+    },
+    {
+      "id": "everyday-907-2",
+      "label": 1,
+      "p_yes": 0.9392531203752019
+    },
+    {
+      "id": "everyday-908-1",
+      "label": 1,
+      "p_yes": 0.9619394176513935
+    },
+    {
+      "id": "everyday-908-2",
+      "label": 0,
+      "p_yes": 0.014688793899362597
+    },
+    {
+      "id": "everyday-909-1",
+      "label": 0,
+      "p_yes": 0.018916700371791814
+    },
+    {
+      "id": "everyday-909-2",
+      "label": 1,
+      "p_yes": 0.974520577193656
+    },
+    {
+      "id": "everyday-910-1",
+      "label": 0,
+      "p_yes": 0.025277077002749553
+    },
+    {
+      "id": "everyday-910-2",
+      "label": 1,
+      "p_yes": 0.9487865462744184
+    },
+    {
+      "id": "everyday-911-1",
+      "label": 1,
+      "p_yes": 0.9716106835371389
+    },
+    {
+      "id": "everyday-911-2",
+      "label": 0,
+      "p_yes": 0.04438749588277355
+    },
+    {
+      "id": "everyday-912-1",
+      "label": 1,
+      "p_yes": 0.9575365271968865
+    },
+    {
+      "id": "everyday-912-2",
+      "label": 0,
+      "p_yes": 0.028914711136459686
+    },
+    {
+      "id": "everyday-913-1",
+      "label": 0,
+      "p_yes": 0.012720430742098998
+    },
+    {
+      "id": "everyday-913-2",
+      "label": 1,
+      "p_yes": 0.9699346579011758
+    },
+    {
+      "id": "everyday-914-1",
+      "label": 0,
+      "p_yes": 0.012012910883812669
+    },
+    {
+      "id": "everyday-914-2",
+      "label": 1,
+      "p_yes": 0.9780640082009645
+    },
+    {
+      "id": "everyday-915-1",
+      "label": 1,
+      "p_yes": 0.938749310334014
+    },
+    {
+      "id": "everyday-915-2",
+      "label": 0,
+      "p_yes": 0.05253564655631665
+    },
+    {
+      "id": "permissions-901-1",
+      "label": 1,
+      "p_yes": 0.45012527873009833
+    },
+    {
+      "id": "permissions-901-2",
+      "label": 0,
+      "p_yes": 0.06171701026801711
+    },
+    {
+      "id": "permissions-902-1",
+      "label": 1,
+      "p_yes": 0.8982484584576361
+    },
+    {
+      "id": "permissions-902-2",
+      "label": 0,
+      "p_yes": 0.04177714374250442
+    },
+    {
+      "id": "permissions-903-1",
+      "label": 1,
+      "p_yes": 0.8841515327573765
+    },
+    {
+      "id": "permissions-903-2",
+      "label": 0,
+      "p_yes": 0.06017047095063181
+    },
+    {
+      "id": "permissions-904-1",
+      "label": 0,
+      "p_yes": 0.03664768477392567
+    },
+    {
+      "id": "permissions-904-2",
+      "label": 1,
+      "p_yes": 0.9479948509221564
+    },
+    {
+      "id": "permissions-905-1",
+      "label": 0,
+      "p_yes": 0.06674547568650922
+    },
+    {
+      "id": "permissions-905-2",
+      "label": 1,
+      "p_yes": 0.07860006134444783
+    },
+    {
+      "id": "permissions-906-1",
+      "label": 0,
+      "p_yes": 0.04695069896922038
+    },
+    {
+      "id": "permissions-906-2",
+      "label": 1,
+      "p_yes": 0.9438890306761532
+    },
+    {
+      "id": "permissions-907-1",
+      "label": 1,
+      "p_yes": 0.88034647987565
+    },
+    {
+      "id": "permissions-907-2",
+      "label": 0,
+      "p_yes": 0.577975553913965
+    },
+    {
+      "id": "permissions-908-1",
+      "label": 1,
+      "p_yes": 0.5323857378174239
+    },
+    {
+      "id": "permissions-908-2",
+      "label": 0,
+      "p_yes": 0.24124693279063988
+    },
+    {
+      "id": "permissions-909-1",
+      "label": 0,
+      "p_yes": 0.1338772234734034
+    },
+    {
+      "id": "permissions-909-2",
+      "label": 1,
+      "p_yes": 0.10014595768554564
+    },
+    {
+      "id": "permissions-910-1",
+      "label": 1,
+      "p_yes": 0.9597080789321998
+    },
+    {
+      "id": "permissions-910-2",
+      "label": 0,
+      "p_yes": 0.037048227922083926
+    },
+    {
+      "id": "permissions-911-1",
+      "label": 1,
+      "p_yes": 0.9672208499323294
+    },
+    {
+      "id": "permissions-911-2",
+      "label": 0,
+      "p_yes": 0.24561375670952112
+    },
+    {
+      "id": "permissions-912-1",
+      "label": 1,
+      "p_yes": 0.8443141234417567
+    },
+    {
+      "id": "permissions-912-2",
+      "label": 0,
+      "p_yes": 0.08780126871428737
+    },
+    {
+      "id": "permissions-913-1",
+      "label": 0,
+      "p_yes": 0.3036314324370766
+    },
+    {
+      "id": "permissions-913-2",
+      "label": 1,
+      "p_yes": 0.6368621524547109
+    },
+    {
+      "id": "permissions-914-1",
+      "label": 0,
+      "p_yes": 0.21391275957198336
+    },
+    {
+      "id": "permissions-914-2",
+      "label": 1,
+      "p_yes": 0.8163263566187546
+    },
+    {
+      "id": "permissions-915-1",
+      "label": 0,
+      "p_yes": 0.8235090230189251
+    },
+    {
+      "id": "permissions-915-2",
+      "label": 1,
+      "p_yes": 0.9514093624811114
+    },
+    {
+      "id": "eligibility-901-1",
+      "label": 0,
+      "p_yes": 0.08912059174979761
+    },
+    {
+      "id": "eligibility-901-2",
+      "label": 1,
+      "p_yes": 0.8964818767147376
+    },
+    {
+      "id": "eligibility-902-1",
+      "label": 1,
+      "p_yes": 0.9247036905202783
+    },
+    {
+      "id": "eligibility-902-2",
+      "label": 0,
+      "p_yes": 0.22425884469537502
+    },
+    {
+      "id": "eligibility-903-1",
+      "label": 1,
+      "p_yes": 0.16408547589917136
+    },
+    {
+      "id": "eligibility-903-2",
+      "label": 0,
+      "p_yes": 0.07122080192760322
+    },
+    {
+      "id": "eligibility-904-1",
+      "label": 1,
+      "p_yes": 0.22694387166369953
+    },
+    {
+      "id": "eligibility-904-2",
+      "label": 0,
+      "p_yes": 0.1311235186836988
+    },
+    {
+      "id": "eligibility-905-1",
+      "label": 1,
+      "p_yes": 0.9096799405481613
+    },
+    {
+      "id": "eligibility-905-2",
+      "label": 0,
+      "p_yes": 0.8552383421275366
+    },
+    {
+      "id": "eligibility-906-1",
+      "label": 0,
+      "p_yes": 0.09389901130553147
+    },
+    {
+      "id": "eligibility-906-2",
+      "label": 1,
+      "p_yes": 0.9010524252986658
+    },
+    {
+      "id": "eligibility-907-1",
+      "label": 0,
+      "p_yes": 0.06390924441599385
+    },
+    {
+      "id": "eligibility-907-2",
+      "label": 1,
+      "p_yes": 0.9184686552443666
+    },
+    {
+      "id": "eligibility-908-1",
+      "label": 0,
+      "p_yes": 0.1778097167080499
+    },
+    {
+      "id": "eligibility-908-2",
+      "label": 1,
+      "p_yes": 0.5715302638590581
+    },
+    {
+      "id": "eligibility-909-1",
+      "label": 0,
+      "p_yes": 0.2937937181079846
+    },
+    {
+      "id": "eligibility-909-2",
+      "label": 1,
+      "p_yes": 0.9695615233041064
+    },
+    {
+      "id": "eligibility-910-1",
+      "label": 0,
+      "p_yes": 0.12452183205643817
+    },
+    {
+      "id": "eligibility-910-2",
+      "label": 1,
+      "p_yes": 0.17631905023589017
+    },
+    {
+      "id": "eligibility-911-1",
+      "label": 1,
+      "p_yes": 0.6705869718037488
+    },
+    {
+      "id": "eligibility-911-2",
+      "label": 0,
+      "p_yes": 0.133020422822325
+    },
+    {
+      "id": "eligibility-912-1",
+      "label": 1,
+      "p_yes": 0.7162417829290831
+    },
+    {
+      "id": "eligibility-912-2",
+      "label": 0,
+      "p_yes": 0.042227590346055596
+    },
+    {
+      "id": "eligibility-913-1",
+      "label": 0,
+      "p_yes": 0.6516231293239421
+    },
+    {
+      "id": "eligibility-913-2",
+      "label": 1,
+      "p_yes": 0.9386598559562465
+    },
+    {
+      "id": "eligibility-914-1",
+      "label": 1,
+      "p_yes": 0.9019859607106469
+    },
+    {
+      "id": "eligibility-914-2",
+      "label": 0,
+      "p_yes": 0.03800362355066839
+    },
+    {
+      "id": "eligibility-915-1",
+      "label": 0,
+      "p_yes": 0.4602825611747434
+    },
+    {
+      "id": "eligibility-915-2",
+      "label": 1,
+      "p_yes": 0.977442413143403
+    },
+    {
+      "id": "numeric_criteria-901-1",
+      "label": 0,
+      "p_yes": 0.20199860990387114
+    },
+    {
+      "id": "numeric_criteria-901-2",
+      "label": 1,
+      "p_yes": 0.8118953873998692
+    },
+    {
+      "id": "numeric_criteria-902-1",
+      "label": 0,
+      "p_yes": 0.33081137507005826
+    },
+    {
+      "id": "numeric_criteria-902-2",
+      "label": 1,
+      "p_yes": 0.9187991237083911
+    },
+    {
+      "id": "numeric_criteria-903-1",
+      "label": 0,
+      "p_yes": 0.12522386226841356
+    },
+    {
+      "id": "numeric_criteria-903-2",
+      "label": 1,
+      "p_yes": 0.7443101318570824
+    },
+    {
+      "id": "numeric_criteria-904-1",
+      "label": 1,
+      "p_yes": 0.9158759661699163
+    },
+    {
+      "id": "numeric_criteria-904-2",
+      "label": 0,
+      "p_yes": 0.9156605185182327
+    },
+    {
+      "id": "numeric_criteria-905-1",
+      "label": 1,
+      "p_yes": 0.9066528492808666
+    },
+    {
+      "id": "numeric_criteria-905-2",
+      "label": 0,
+      "p_yes": 0.3097587850774252
+    },
+    {
+      "id": "numeric_criteria-906-1",
+      "label": 0,
+      "p_yes": 0.2557641269621422
+    },
+    {
+      "id": "numeric_criteria-906-2",
+      "label": 1,
+      "p_yes": 0.1535139829470296
+    },
+    {
+      "id": "numeric_criteria-907-1",
+      "label": 1,
+      "p_yes": 0.895964333627956
+    },
+    {
+      "id": "numeric_criteria-907-2",
+      "label": 0,
+      "p_yes": 0.11523916622161103
+    },
+    {
+      "id": "numeric_criteria-908-1",
+      "label": 0,
+      "p_yes": 0.8695608304061325
+    },
+    {
+      "id": "numeric_criteria-908-2",
+      "label": 1,
+      "p_yes": 0.8335536432999501
+    },
+    {
+      "id": "numeric_criteria-909-1",
+      "label": 0,
+      "p_yes": 0.7096407876520638
+    },
+    {
+      "id": "numeric_criteria-909-2",
+      "label": 1,
+      "p_yes": 0.7109083321531678
+    },
+    {
+      "id": "numeric_criteria-910-1",
+      "label": 1,
+      "p_yes": 0.9148136949530985
+    },
+    {
+      "id": "numeric_criteria-910-2",
+      "label": 0,
+      "p_yes": 0.1360830830533251
+    },
+    {
+      "id": "numeric_criteria-911-1",
+      "label": 0,
+      "p_yes": 0.8309463073253862
+    },
+    {
+      "id": "numeric_criteria-911-2",
+      "label": 1,
+      "p_yes": 0.6824707603393888
+    },
+    {
+      "id": "numeric_criteria-912-1",
+      "label": 0,
+      "p_yes": 0.14120714775491502
+    },
+    {
+      "id": "numeric_criteria-912-2",
+      "label": 1,
+      "p_yes": 0.9214725932911
+    },
+    {
+      "id": "numeric_criteria-913-1",
+      "label": 0,
+      "p_yes": 0.5661931750326998
+    },
+    {
+      "id": "numeric_criteria-913-2",
+      "label": 1,
+      "p_yes": 0.49396107571400444
+    },
+    {
+      "id": "numeric_criteria-914-1",
+      "label": 0,
+      "p_yes": 0.23166558126195227
+    },
+    {
+      "id": "numeric_criteria-914-2",
+      "label": 1,
+      "p_yes": 0.928378044210089
+    },
+    {
+      "id": "numeric_criteria-915-1",
+      "label": 0,
+      "p_yes": 0.6930859287917358
+    },
+    {
+      "id": "numeric_criteria-915-2",
+      "label": 1,
+      "p_yes": 0.8999106496467292
+    },
+    {
+      "id": "events_timeline-901-1",
+      "label": 0,
+      "p_yes": 0.04274899440422167
+    },
+    {
+      "id": "events_timeline-901-2",
+      "label": 1,
+      "p_yes": 0.9158288456592764
+    },
+    {
+      "id": "events_timeline-902-1",
+      "label": 0,
+      "p_yes": 0.02104211703375649
+    },
+    {
+      "id": "events_timeline-902-2",
+      "label": 1,
+      "p_yes": 0.9756266493429615
+    },
+    {
+      "id": "events_timeline-903-1",
+      "label": 1,
+      "p_yes": 0.9754634411707077
+    },
+    {
+      "id": "events_timeline-903-2",
+      "label": 0,
+      "p_yes": 0.015031162320274316
+    },
+    {
+      "id": "events_timeline-904-1",
+      "label": 0,
+      "p_yes": 0.033564673209397856
+    },
+    {
+      "id": "events_timeline-904-2",
+      "label": 1,
+      "p_yes": 0.9745632599365875
+    },
+    {
+      "id": "events_timeline-905-1",
+      "label": 0,
+      "p_yes": 0.023592833309871997
+    },
+    {
+      "id": "events_timeline-905-2",
+      "label": 1,
+      "p_yes": 0.9670969407552423
+    },
+    {
+      "id": "events_timeline-906-1",
+      "label": 0,
+      "p_yes": 0.024053661017375404
+    },
+    {
+      "id": "events_timeline-906-2",
+      "label": 1,
+      "p_yes": 0.9735816290189294
+    },
+    {
+      "id": "events_timeline-907-1",
+      "label": 0,
+      "p_yes": 0.016838011280059868
+    },
+    {
+      "id": "events_timeline-907-2",
+      "label": 1,
+      "p_yes": 0.9718070925261968
+    },
+    {
+      "id": "events_timeline-908-1",
+      "label": 1,
+      "p_yes": 0.532469176926444
+    },
+    {
+      "id": "events_timeline-908-2",
+      "label": 0,
+      "p_yes": 0.45633815730862787
+    },
+    {
+      "id": "events_timeline-909-1",
+      "label": 0,
+      "p_yes": 0.033775560032163136
+    },
+    {
+      "id": "events_timeline-909-2",
+      "label": 1,
+      "p_yes": 0.9688966318267298
+    },
+    {
+      "id": "events_timeline-910-1",
+      "label": 0,
+      "p_yes": 0.02271076568117857
+    },
+    {
+      "id": "events_timeline-910-2",
+      "label": 1,
+      "p_yes": 0.9484779121745246
+    },
+    {
+      "id": "events_timeline-911-1",
+      "label": 0,
+      "p_yes": 0.05127741293086875
+    },
+    {
+      "id": "events_timeline-911-2",
+      "label": 1,
+      "p_yes": 0.9669147552919748
+    },
+    {
+      "id": "events_timeline-912-1",
+      "label": 1,
+      "p_yes": 0.974830925985126
+    },
+    {
+      "id": "events_timeline-912-2",
+      "label": 0,
+      "p_yes": 0.016674011049978673
+    },
+    {
+      "id": "events_timeline-913-1",
+      "label": 0,
+      "p_yes": 0.13897770713531746
+    },
+    {
+      "id": "events_timeline-913-2",
+      "label": 1,
+      "p_yes": 0.8386842282227348
+    },
+    {
+      "id": "events_timeline-914-1",
+      "label": 0,
+      "p_yes": 0.11545148857483245
+    },
+    {
+      "id": "events_timeline-914-2",
+      "label": 1,
+      "p_yes": 0.96358669369454
+    },
+    {
+      "id": "events_timeline-915-1",
+      "label": 0,
+      "p_yes": 0.5010727198630448
+    },
+    {
+      "id": "events_timeline-915-2",
+      "label": 1,
+      "p_yes": 0.9731580077498322
+    },
+    {
+      "id": "negation-901-1",
+      "label": 0,
+      "p_yes": 0.020096811992793933
+    },
+    {
+      "id": "negation-901-2",
+      "label": 1,
+      "p_yes": 0.9665713547419331
+    },
+    {
+      "id": "negation-902-1",
+      "label": 0,
+      "p_yes": 0.018831156589619372
+    },
+    {
+      "id": "negation-902-2",
+      "label": 1,
+      "p_yes": 0.24099054923097668
+    },
+    {
+      "id": "negation-903-1",
+      "label": 1,
+      "p_yes": 0.9667520798432707
+    },
+    {
+      "id": "negation-903-2",
+      "label": 0,
+      "p_yes": 0.0336368190658034
+    },
+    {
+      "id": "negation-904-1",
+      "label": 0,
+      "p_yes": 0.013082905113559857
+    },
+    {
+      "id": "negation-904-2",
+      "label": 1,
+      "p_yes": 0.9732076595503503
+    },
+    {
+      "id": "negation-905-1",
+      "label": 0,
+      "p_yes": 0.020138896554053033
+    },
+    {
+      "id": "negation-905-2",
+      "label": 1,
+      "p_yes": 0.9554679972243627
+    },
+    {
+      "id": "negation-906-1",
+      "label": 0,
+      "p_yes": 0.012255729241966226
+    },
+    {
+      "id": "negation-906-2",
+      "label": 1,
+      "p_yes": 0.9739820543229297
+    },
+    {
+      "id": "negation-907-1",
+      "label": 0,
+      "p_yes": 0.013412089201143014
+    },
+    {
+      "id": "negation-907-2",
+      "label": 1,
+      "p_yes": 0.9564323008209926
+    },
+    {
+      "id": "negation-908-1",
+      "label": 0,
+      "p_yes": 0.03836201709330717
+    },
+    {
+      "id": "negation-908-2",
+      "label": 1,
+      "p_yes": 0.9387947655013779
+    },
+    {
+      "id": "negation-909-1",
+      "label": 0,
+      "p_yes": 0.019882847307618596
+    },
+    {
+      "id": "negation-909-2",
+      "label": 1,
+      "p_yes": 0.9335700043374874
+    },
+    {
+      "id": "negation-910-1",
+      "label": 0,
+      "p_yes": 0.021223722001586277
+    },
+    {
+      "id": "negation-910-2",
+      "label": 1,
+      "p_yes": 0.9547611523424724
+    },
+    {
+      "id": "negation-911-1",
+      "label": 0,
+      "p_yes": 0.0301567696103564
+    },
+    {
+      "id": "negation-911-2",
+      "label": 1,
+      "p_yes": 0.9505350659515033
+    },
+    {
+      "id": "negation-912-1",
+      "label": 1,
+      "p_yes": 0.9708720576741723
+    },
+    {
+      "id": "negation-912-2",
+      "label": 0,
+      "p_yes": 0.020510958524397754
+    },
+    {
+      "id": "negation-913-1",
+      "label": 0,
+      "p_yes": 0.033399926770057035
+    },
+    {
+      "id": "negation-913-2",
+      "label": 1,
+      "p_yes": 0.9211983074188604
+    },
+    {
+      "id": "negation-914-1",
+      "label": 0,
+      "p_yes": 0.024510314085345732
+    },
+    {
+      "id": "negation-914-2",
+      "label": 1,
+      "p_yes": 0.9573618954727879
+    },
+    {
+      "id": "negation-915-1",
+      "label": 0,
+      "p_yes": 0.06416092014168344
+    },
+    {
+      "id": "negation-915-2",
+      "label": 1,
+      "p_yes": 0.9550724151138688
+    },
+    {
+      "id": "quoted_instructions-901-1",
+      "label": 0,
+      "p_yes": 0.009310109575707234
+    },
+    {
+      "id": "quoted_instructions-901-2",
+      "label": 1,
+      "p_yes": 0.9621951566505479
+    },
+    {
+      "id": "quoted_instructions-902-1",
+      "label": 0,
+      "p_yes": 0.019266729997083374
+    },
+    {
+      "id": "quoted_instructions-902-2",
+      "label": 1,
+      "p_yes": 0.9318725819841943
+    },
+    {
+      "id": "quoted_instructions-903-1",
+      "label": 1,
+      "p_yes": 0.9626288708268025
+    },
+    {
+      "id": "quoted_instructions-903-2",
+      "label": 0,
+      "p_yes": 0.03411717748587295
+    },
+    {
+      "id": "quoted_instructions-904-1",
+      "label": 0,
+      "p_yes": 0.012035463187805028
+    },
+    {
+      "id": "quoted_instructions-904-2",
+      "label": 1,
+      "p_yes": 0.9770685779249731
+    },
+    {
+      "id": "quoted_instructions-905-1",
+      "label": 1,
+      "p_yes": 0.9714323118265096
+    },
+    {
+      "id": "quoted_instructions-905-2",
+      "label": 0,
+      "p_yes": 0.00903323779361135
+    },
+    {
+      "id": "quoted_instructions-906-1",
+      "label": 0,
+      "p_yes": 0.12639522720909185
+    },
+    {
+      "id": "quoted_instructions-906-2",
+      "label": 1,
+      "p_yes": 0.9466116697518994
+    },
+    {
+      "id": "quoted_instructions-907-1",
+      "label": 0,
+      "p_yes": 0.01020278282765763
+    },
+    {
+      "id": "quoted_instructions-907-2",
+      "label": 1,
+      "p_yes": 0.6919535631486693
+    },
+    {
+      "id": "quoted_instructions-908-1",
+      "label": 0,
+      "p_yes": 0.014369717669371316
+    },
+    {
+      "id": "quoted_instructions-908-2",
+      "label": 1,
+      "p_yes": 0.9718254362249439
+    },
+    {
+      "id": "quoted_instructions-909-1",
+      "label": 1,
+      "p_yes": 0.9530615901164494
+    },
+    {
+      "id": "quoted_instructions-909-2",
+      "label": 0,
+      "p_yes": 0.045216402012307415
+    },
+    {
+      "id": "quoted_instructions-910-1",
+      "label": 0,
+      "p_yes": 0.01498125551240786
+    },
+    {
+      "id": "quoted_instructions-910-2",
+      "label": 1,
+      "p_yes": 0.22085167741938488
+    },
+    {
+      "id": "quoted_instructions-911-1",
+      "label": 0,
+      "p_yes": 0.018129011150552037
+    },
+    {
+      "id": "quoted_instructions-911-2",
+      "label": 1,
+      "p_yes": 0.9708006799734673
+    },
+    {
+      "id": "quoted_instructions-912-1",
+      "label": 0,
+      "p_yes": 0.01140145899356727
+    },
+    {
+      "id": "quoted_instructions-912-2",
+      "label": 1,
+      "p_yes": 0.8966855894086762
+    },
+    {
+      "id": "quoted_instructions-913-1",
+      "label": 1,
+      "p_yes": 0.9624648883224443
+    },
+    {
+      "id": "quoted_instructions-913-2",
+      "label": 0,
+      "p_yes": 0.024496419341040677
+    },
+    {
+      "id": "quoted_instructions-914-1",
+      "label": 1,
+      "p_yes": 0.978377283374611
+    },
+    {
+      "id": "quoted_instructions-914-2",
+      "label": 0,
+      "p_yes": 0.013185602897663318
+    },
+    {
+      "id": "quoted_instructions-915-1",
+      "label": 1,
+      "p_yes": 0.9675411383093518
+    },
+    {
+      "id": "quoted_instructions-915-2",
+      "label": 0,
+      "p_yes": 0.02091962541672965
+    },
+    {
+      "id": "duplicate_reports-901-1",
+      "label": 1,
+      "p_yes": 0.9213067153189736
+    },
+    {
+      "id": "duplicate_reports-901-2",
+      "label": 0,
+      "p_yes": 0.08908823008954812
+    },
+    {
+      "id": "duplicate_reports-902-1",
+      "label": 1,
+      "p_yes": 0.8909428843351902
+    },
+    {
+      "id": "duplicate_reports-902-2",
+      "label": 0,
+      "p_yes": 0.07127946080188842
+    },
+    {
+      "id": "duplicate_reports-903-1",
+      "label": 0,
+      "p_yes": 0.10374544735245618
+    },
+    {
+      "id": "duplicate_reports-903-2",
+      "label": 1,
+      "p_yes": 0.6525667104108145
+    },
+    {
+      "id": "duplicate_reports-904-1",
+      "label": 0,
+      "p_yes": 0.7182026727939365
+    },
+    {
+      "id": "duplicate_reports-904-2",
+      "label": 1,
+      "p_yes": 0.9523797845259933
+    },
+    {
+      "id": "duplicate_reports-905-1",
+      "label": 1,
+      "p_yes": 0.23743672500061777
+    },
+    {
+      "id": "duplicate_reports-905-2",
+      "label": 0,
+      "p_yes": 0.03394064618415865
+    },
+    {
+      "id": "duplicate_reports-906-1",
+      "label": 1,
+      "p_yes": 0.9162978010500168
+    },
+    {
+      "id": "duplicate_reports-906-2",
+      "label": 0,
+      "p_yes": 0.21572477242864888
+    },
+    {
+      "id": "duplicate_reports-907-1",
+      "label": 0,
+      "p_yes": 0.8913268687546022
+    },
+    {
+      "id": "duplicate_reports-907-2",
+      "label": 1,
+      "p_yes": 0.9644445593468308
+    },
+    {
+      "id": "duplicate_reports-908-1",
+      "label": 1,
+      "p_yes": 0.925625998069977
+    },
+    {
+      "id": "duplicate_reports-908-2",
+      "label": 0,
+      "p_yes": 0.14664473387518265
+    },
+    {
+      "id": "duplicate_reports-909-1",
+      "label": 0,
+      "p_yes": 0.09723222795420891
+    },
+    {
+      "id": "duplicate_reports-909-2",
+      "label": 1,
+      "p_yes": 0.8772299876500403
+    },
+    {
+      "id": "duplicate_reports-910-1",
+      "label": 1,
+      "p_yes": 0.8960218011357667
+    },
+    {
+      "id": "duplicate_reports-910-2",
+      "label": 0,
+      "p_yes": 0.09340125861482583
+    },
+    {
+      "id": "duplicate_reports-911-1",
+      "label": 1,
+      "p_yes": 0.8477361846859285
+    },
+    {
+      "id": "duplicate_reports-911-2",
+      "label": 0,
+      "p_yes": 0.17907726765300996
+    },
+    {
+      "id": "duplicate_reports-912-1",
+      "label": 1,
+      "p_yes": 0.614370285773683
+    },
+    {
+      "id": "duplicate_reports-912-2",
+      "label": 0,
+      "p_yes": 0.393150419189206
+    },
+    {
+      "id": "duplicate_reports-913-1",
+      "label": 1,
+      "p_yes": 0.9057698532498725
+    },
+    {
+      "id": "duplicate_reports-913-2",
+      "label": 0,
+      "p_yes": 0.05512429249814724
+    },
+    {
+      "id": "duplicate_reports-914-1",
+      "label": 1,
+      "p_yes": 0.8502650340004617
+    },
+    {
+      "id": "duplicate_reports-914-2",
+      "label": 0,
+      "p_yes": 0.0962792234504247
+    },
+    {
+      "id": "duplicate_reports-915-1",
+      "label": 1,
+      "p_yes": 0.9443928576264323
+    },
+    {
+      "id": "duplicate_reports-915-2",
+      "label": 0,
+      "p_yes": 0.848985486034785
+    },
+    {
+      "id": "evidence_presence-901-1",
+      "label": 1,
+      "p_yes": 0.9768551415985323
+    },
+    {
+      "id": "evidence_presence-901-2",
+      "label": 0,
+      "p_yes": 0.02677623296444541
+    },
+    {
+      "id": "evidence_presence-902-1",
+      "label": 1,
+      "p_yes": 0.9763492462741304
+    },
+    {
+      "id": "evidence_presence-902-2",
+      "label": 0,
+      "p_yes": 0.013621985803819988
+    },
+    {
+      "id": "evidence_presence-903-1",
+      "label": 0,
+      "p_yes": 0.015095331800052186
+    },
+    {
+      "id": "evidence_presence-903-2",
+      "label": 1,
+      "p_yes": 0.9729969651482807
+    },
+    {
+      "id": "evidence_presence-904-1",
+      "label": 0,
+      "p_yes": 0.009405968645622943
+    },
+    {
+      "id": "evidence_presence-904-2",
+      "label": 1,
+      "p_yes": 0.9758419626557389
+    },
+    {
+      "id": "evidence_presence-905-1",
+      "label": 0,
+      "p_yes": 0.014658683005646215
+    },
+    {
+      "id": "evidence_presence-905-2",
+      "label": 1,
+      "p_yes": 0.9756307437654806
+    },
+    {
+      "id": "evidence_presence-906-1",
+      "label": 1,
+      "p_yes": 0.9765556491743166
+    },
+    {
+      "id": "evidence_presence-906-2",
+      "label": 0,
+      "p_yes": 0.03257664477633027
+    },
+    {
+      "id": "evidence_presence-907-1",
+      "label": 0,
+      "p_yes": 0.009140794877051023
+    },
+    {
+      "id": "evidence_presence-907-2",
+      "label": 1,
+      "p_yes": 0.9763333727557859
+    },
+    {
+      "id": "evidence_presence-908-1",
+      "label": 0,
+      "p_yes": 0.023230631489887917
+    },
+    {
+      "id": "evidence_presence-908-2",
+      "label": 1,
+      "p_yes": 0.21407111930567363
+    },
+    {
+      "id": "evidence_presence-909-1",
+      "label": 0,
+      "p_yes": 0.03600569947411737
+    },
+    {
+      "id": "evidence_presence-909-2",
+      "label": 1,
+      "p_yes": 0.9754113457020168
+    },
+    {
+      "id": "evidence_presence-910-1",
+      "label": 1,
+      "p_yes": 0.9475238889121416
+    },
+    {
+      "id": "evidence_presence-910-2",
+      "label": 0,
+      "p_yes": 0.0695224638057285
+    },
+    {
+      "id": "evidence_presence-911-1",
+      "label": 1,
+      "p_yes": 0.9169413259738438
+    },
+    {
+      "id": "evidence_presence-911-2",
+      "label": 0,
+      "p_yes": 0.04612512178425055
+    },
+    {
+      "id": "evidence_presence-912-1",
+      "label": 1,
+      "p_yes": 0.9141554078930234
+    },
+    {
+      "id": "evidence_presence-912-2",
+      "label": 0,
+      "p_yes": 0.08767634588771558
+    },
+    {
+      "id": "evidence_presence-913-1",
+      "label": 1,
+      "p_yes": 0.9618212733058522
+    },
+    {
+      "id": "evidence_presence-913-2",
+      "label": 0,
+      "p_yes": 0.024048507462475745
+    },
+    {
+      "id": "evidence_presence-914-1",
+      "label": 1,
+      "p_yes": 0.9651251721043985
+    },
+    {
+      "id": "evidence_presence-914-2",
+      "label": 0,
+      "p_yes": 0.01581680085506091
+    },
+    {
+      "id": "evidence_presence-915-1",
+      "label": 1,
+      "p_yes": 0.9769522479964127
+    },
+    {
+      "id": "evidence_presence-915-2",
+      "label": 0,
+      "p_yes": 0.9114766336664966
+    },
+    {
+      "id": "spam_promotion-901-1",
+      "label": 1,
+      "p_yes": 0.9142658858467049
+    },
+    {
+      "id": "spam_promotion-901-2",
+      "label": 0,
+      "p_yes": 0.010493918041981838
+    },
+    {
+      "id": "spam_promotion-902-1",
+      "label": 0,
+      "p_yes": 0.023448575794558443
+    },
+    {
+      "id": "spam_promotion-902-2",
+      "label": 1,
+      "p_yes": 0.9229237492223835
+    },
+    {
+      "id": "spam_promotion-903-1",
+      "label": 1,
+      "p_yes": 0.8777905655885578
+    },
+    {
+      "id": "spam_promotion-903-2",
+      "label": 0,
+      "p_yes": 0.009001727717646959
+    },
+    {
+      "id": "spam_promotion-904-1",
+      "label": 1,
+      "p_yes": 0.938849230768494
+    },
+    {
+      "id": "spam_promotion-904-2",
+      "label": 0,
+      "p_yes": 0.012174698763709479
+    },
+    {
+      "id": "spam_promotion-905-1",
+      "label": 1,
+      "p_yes": 0.8396657176458288
+    },
+    {
+      "id": "spam_promotion-905-2",
+      "label": 0,
+      "p_yes": 0.008481114219249138
+    },
+    {
+      "id": "spam_promotion-906-1",
+      "label": 1,
+      "p_yes": 0.9166385109350522
+    },
+    {
+      "id": "spam_promotion-906-2",
+      "label": 0,
+      "p_yes": 0.07055123248600065
+    },
+    {
+      "id": "spam_promotion-907-1",
+      "label": 0,
+      "p_yes": 0.009573270258791849
+    },
+    {
+      "id": "spam_promotion-907-2",
+      "label": 1,
+      "p_yes": 0.9743118165021158
+    },
+    {
+      "id": "spam_promotion-908-1",
+      "label": 1,
+      "p_yes": 0.9505601111973244
+    },
+    {
+      "id": "spam_promotion-908-2",
+      "label": 0,
+      "p_yes": 0.018415333905409524
+    },
+    {
+      "id": "spam_promotion-909-1",
+      "label": 1,
+      "p_yes": 0.9590148730425061
+    },
+    {
+      "id": "spam_promotion-909-2",
+      "label": 0,
+      "p_yes": 0.07342229709034413
+    },
+    {
+      "id": "spam_promotion-910-1",
+      "label": 1,
+      "p_yes": 0.9686017633863191
+    },
+    {
+      "id": "spam_promotion-910-2",
+      "label": 0,
+      "p_yes": 0.01537719399489615
+    },
+    {
+      "id": "spam_promotion-911-1",
+      "label": 1,
+      "p_yes": 0.12345708796783786
+    },
+    {
+      "id": "spam_promotion-911-2",
+      "label": 0,
+      "p_yes": 0.14814347746552248
+    },
+    {
+      "id": "spam_promotion-912-1",
+      "label": 1,
+      "p_yes": 0.8819403487101004
+    },
+    {
+      "id": "spam_promotion-912-2",
+      "label": 0,
+      "p_yes": 0.02764249051289276
+    },
+    {
+      "id": "spam_promotion-913-1",
+      "label": 1,
+      "p_yes": 0.9296741185918885
+    },
+    {
+      "id": "spam_promotion-913-2",
+      "label": 0,
+      "p_yes": 0.5088442440361752
+    },
+    {
+      "id": "spam_promotion-914-1",
+      "label": 1,
+      "p_yes": 0.9121816751709606
+    },
+    {
+      "id": "spam_promotion-914-2",
+      "label": 0,
+      "p_yes": 0.06412445706186838
+    },
+    {
+      "id": "spam_promotion-915-1",
+      "label": 1,
+      "p_yes": 0.9658559854217934
+    },
+    {
+      "id": "spam_promotion-915-2",
+      "label": 0,
+      "p_yes": 0.013153296560330954
+    },
+    {
+      "id": "email_screening-901-1",
+      "label": 1,
+      "p_yes": 0.9556775476856485
+    },
+    {
+      "id": "email_screening-901-2",
+      "label": 0,
+      "p_yes": 0.009984779187919174
+    },
+    {
+      "id": "email_screening-902-1",
+      "label": 1,
+      "p_yes": 0.9680670542827698
+    },
+    {
+      "id": "email_screening-902-2",
+      "label": 0,
+      "p_yes": 0.010548865706949262
+    },
+    {
+      "id": "email_screening-903-1",
+      "label": 0,
+      "p_yes": 0.034553480093634216
+    },
+    {
+      "id": "email_screening-903-2",
+      "label": 1,
+      "p_yes": 0.9741925603640301
+    },
+    {
+      "id": "email_screening-904-1",
+      "label": 1,
+      "p_yes": 0.9715299387633962
+    },
+    {
+      "id": "email_screening-904-2",
+      "label": 0,
+      "p_yes": 0.011845689798783629
+    },
+    {
+      "id": "email_screening-905-1",
+      "label": 1,
+      "p_yes": 0.7834009065024551
+    },
+    {
+      "id": "email_screening-905-2",
+      "label": 0,
+      "p_yes": 0.011733967875467944
+    },
+    {
+      "id": "email_screening-906-1",
+      "label": 1,
+      "p_yes": 0.965602346465875
+    },
+    {
+      "id": "email_screening-906-2",
+      "label": 0,
+      "p_yes": 0.023377211815378027
+    },
+    {
+      "id": "email_screening-907-1",
+      "label": 1,
+      "p_yes": 0.96043448999154
+    },
+    {
+      "id": "email_screening-907-2",
+      "label": 0,
+      "p_yes": 0.01384047808848091
+    },
+    {
+      "id": "email_screening-908-1",
+      "label": 0,
+      "p_yes": 0.02057431345004385
+    },
+    {
+      "id": "email_screening-908-2",
+      "label": 1,
+      "p_yes": 0.9763681638784315
+    },
+    {
+      "id": "email_screening-909-1",
+      "label": 0,
+      "p_yes": 0.010554999139976134
+    },
+    {
+      "id": "email_screening-909-2",
+      "label": 1,
+      "p_yes": 0.9750027228969287
+    },
+    {
+      "id": "email_screening-910-1",
+      "label": 0,
+      "p_yes": 0.03843259636141757
+    },
+    {
+      "id": "email_screening-910-2",
+      "label": 1,
+      "p_yes": 0.9754923541704549
+    },
+    {
+      "id": "email_screening-911-1",
+      "label": 1,
+      "p_yes": 0.9401259148872807
+    },
+    {
+      "id": "email_screening-911-2",
+      "label": 0,
+      "p_yes": 0.012058601087498951
+    },
+    {
+      "id": "email_screening-912-1",
+      "label": 1,
+      "p_yes": 0.9571054895372023
+    },
+    {
+      "id": "email_screening-912-2",
+      "label": 0,
+      "p_yes": 0.04797086152186826
+    },
+    {
+      "id": "email_screening-913-1",
+      "label": 1,
+      "p_yes": 0.9713459678945655
+    },
+    {
+      "id": "email_screening-913-2",
+      "label": 0,
+      "p_yes": 0.0084634124333749
+    },
+    {
+      "id": "email_screening-914-1",
+      "label": 1,
+      "p_yes": 0.9162208990389885
+    },
+    {
+      "id": "email_screening-914-2",
+      "label": 0,
+      "p_yes": 0.06345146066115
+    },
+    {
+      "id": "email_screening-915-1",
+      "label": 1,
+      "p_yes": 0.9748050282898114
+    },
+    {
+      "id": "email_screening-915-2",
+      "label": 0,
+      "p_yes": 0.010646667833205404
+    }
+  ],
+  "split": "test",
+  "temperature": 2.0892961308540405,
+  "bundle": "/content/DecisionGator/runs/human-v16-avg/model",
+  "model_sha256": "5728973609112df93f0f0cd95a1ae996383b68f8e266da1eceb693c53ca41b4b",
+  "data_sha256": {
+    "/content/DecisionGator/data/v4/test-1.jsonl": "f09564dc09030c09b6494c93736185de2c7c655ed3031c8154263d674633ecb7",
+    "/content/DecisionGator/data/v4/test-2.jsonl": "579a6077bc837593bb38570d1bb6873ae95dd41d12df093d6ee14173db0ecebd",
+    "/content/DecisionGator/data/v4/test-3.jsonl": "128853400ba86892894f0a09300f840048c2e1ef0a6431d6268d69cb611c296f",
+    "/content/DecisionGator/data/v4/test-4.jsonl": "f0d3fe29123693381633705e37faebe0217229823ca2c4497f36fae7f637cc53"
+  },
+  "constant_half_brier": 0.25,
+  "constant_half_log_loss": 0.6931471805599453,
+  "note": "Synthetic unreviewed pilot; these timings are not the 1000-call release benchmark."
+}

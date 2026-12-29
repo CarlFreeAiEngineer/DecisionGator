@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "ready": {
   "use": true,
   "counted": true,
@@ -125,7 +125,7 @@
       "code": "r-llmdevs-inj",
       "got": {
        "views": 306,
-       "comments": 3,
+       "comments": 7,
        "score": 1
       }
      }
@@ -190,8 +190,8 @@
  ],
  "money": null,
  "last_move": {
-  "date": "2026-12-27",
-  "what": "An eighth list, CastelDazur's, added us and said the open data and the measured error rate helped"
+  "date": "2026-12-29",
+  "what": "u/alissonidalo came back to our r/LLMDevs post with a question; answered"
  },
  "experiment": {
   "id": "2026-12-08",

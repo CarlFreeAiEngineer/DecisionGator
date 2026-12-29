@@ -323,3 +323,41 @@ Kept on the owner's Google Drive, `My Drive/DecisionGator/checkpoints/human-v15-
 **2026-12-27: out as a preview, not a release.** The compressed model is on the branch `preview-0.5` of [our Hugging Face page](https://huggingface.co/freeideas/DecisionGator/tree/preview-0.5) as `decisiongator-0.5.0-preview1`, put there by `code/publish_hf_preview.py` with its card, `website/hf-preview/README.md`; the rule above still stands for the release. Its manifest named MiniLM as the base model, because averaging dropped the training record; the preview's is corrected and `retrain.py --average` now carries it over. In the released 0.4.1 Linux library (`code/contracts_test.py`, stopped after 4 minutes) 49 contract answers came out as on the GPU but for one borderline case (0.68 against 0.32, over the 0.25 a release allows); median difference 0.002; 44 of 49 right. Before a release the same check must cover all platforms.
 
 **2026-12-28: not released.** MarkMan said yes to 0.5 on condition that we could say why training on Measuring Hate Speech is allowed. 540 of human-v15's human training records come from it, and we could not ([the terms](../specs/retraining-human-data.md#measuring-hate-speech-left-out-2026-12-28)). Next is human-v16: the same recipe with [human-v16.jsonl](../data/human-v16.md), which leaves that set out. Not trained yet.
+
+## human-v16 (human-v15 without Measuring Hate Speech; two seeds and their average), 2026-12-29
+
+Tests whether the set we could not clear can be left out without loss. The human-v15 recipe with [human-v16.jsonl](../data/human-v16.md), seeds 42 and 43 side by side on a Colab A100 (30 minutes a pass), both stopped after pass 2 of 3; pass 2 was the better one for both (corrected validation loss 0.193 and 0.198). Only the average was scored. 0.4.1's review and contract answers were scored again today in the same way.
+
+| Held-out test | 0.4.1 | v15 | v16 | Yeses at 0.9, wrong: 0.4.1 / v16 |
+| --- | ---: | ---: | ---: | --- |
+| New test (480) | 90.6% | 92.3% | 91.2% | 2 of 161 / 5 of 188 |
+| Fresh test (80) | 92.5% | 93.8% | 93.8% | 0 of 30 / 0 of 31 |
+| Original test (52) | 94.2% | 94.2% | 98.1% | 0 of 17 / 0 of 19 |
+| Choice test (20) | 90.0% | 100.0% | 100.0% | |
+| Spam test (32) | 93.8% | 96.9% | 96.9% | 0 of 15 / 0 of 12 |
+| Email test (40) | 85.0% | 87.5% | 85.0% | 0 of 15 / 0 of 15 |
+
+| Public sample | 0.4.1 | v15 | v16 | Gained / lost | p | Yeses at 0.9, wrong: 0.4.1 / v16 |
+| --- | ---: | ---: | ---: | --- | ---: | --- |
+| SMS Spam (500) | 95.8% | 98.8% | 98.6% | 15 / 1 | < 0.001 | 5 of 77 / 1 of 71 |
+| TweetEval offensive (500) | 79.4% | 82.0% | 83.8% | 45 / 23 | 0.01 | 9 of 44 / 25 of 105 |
+| Rotten Tomatoes, all 1,066 | 91.4% | 90.3% | 91.2% | 19 / 21 | 0.87 | 17 of 430 / 16 of 429 |
+| AG News, 4 options (300) | 92.0% | 92.0% | 91.3% | | | |
+| TREC, 6 options (300) | 68.3% | 67.0% | 71.7% | | | |
+
+| 160 contract questions | 0.4.1 | v15 | v16 | Yeses at 0.9, wrong: 0.4.1 / v16 |
+| --- | ---: | ---: | ---: | --- |
+| Short piece | 75.0% | 91.9% | 91.2% | 3 of 28 / 2 of 68 |
+| Long piece (432 tokens on average) | 69.4% | 91.2% | 90.6% | 2 of 11 / 5 of 68 |
+
+**Leaving the set out cost nothing we can measure, and movie reviews came back:** 2 fewer right out of 1,066, which is chance.
+
+**What is worse than 0.4.1, and against the letter of our rule:**
+
+- It is sure more often, and some of that sureness is wrong. Offensive tweets: 25 wrong of 105 yeses at 0.9 (24%), against 9 of 44 (20%). New test: 5 of 188, against 2 of 161. It is the cutoff that moved, not the judgment: among as many of its surest yeses as 0.4.1 gave, it is wrong less often (4 against 9 on tweets, 1 against 2 on the New test).
+- Log loss is worse on movie reviews (0.264 against 0.233) and the Fresh test (0.183 against 0.170); better on the other seven yes/no tests.
+- AG News: about 2 fewer right out of 300.
+
+**The three platforms agree** (`model-parity.yml`, the released 0.4.1 native library with this model, 121 questions, Linux as the reference): largest difference 0.11 on Mac, 0.09 on a second Linux machine, 0 on Windows; at most 1 decision changed. A release allows 0.25 and 5%.
+
+**State:** not released; MarkMan is asked. The answers to the held-out tests are in [human-v16/](human-v16/).

@@ -8,6 +8,6 @@ Rebuild from `human-v7.jsonl` (gives an identical file, sha256 `41b48b39...00099
 
     uv run --no-project --script data/make_human_v16.py
 
-`retrain.py --check-only` with human-v15's other files passed on 2026-12-28: 2,630 human records (3,675 training rows) beside 3,674 synthetic rows. The freed places go to the other datasets, so there are more Civil Comments (614 training records, 490 before). Not trained on yet.
+`retrain.py --check-only` with human-v15's other files passed on 2026-12-28: 2,630 human records (3,675 training rows) beside 3,674 synthetic rows. The freed places go to the other datasets, so there are more Civil Comments (614 training records, 490 before). Trained on 2026-12-29 ([results](../reports/retrain-human-v5.md)).
 
 Licenses, credits, labels, questions and the overlap check are those of [human-v5.md](human-v5.md), minus the YouTube Spam Collection and Measuring Hate Speech.

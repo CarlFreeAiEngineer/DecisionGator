@@ -1,0 +1,5630 @@
+{
+  "count": 725,
+  "accuracy": 0.9144827586206896,
+  "balanced_accuracy": 0.9144749859214951,
+  "brier": 0.06740946844119634,
+  "log_loss": 0.23442425183097965,
+  "by_family": {
+    "appointment": {
+      "count": 6,
+      "accuracy": 1.0
+    },
+    "appointment_intent": {
+      "count": 14,
+      "accuracy": 1.0
+    },
+    "cancellation": {
+      "count": 2,
+      "accuracy": 1.0
+    },
+    "cancellation_intent": {
+      "count": 12,
+      "accuracy": 0.9166666666666666
+    },
+    "coding_billing": {
+      "count": 2,
+      "accuracy": 1.0
+    },
+    "coding_routing": {
+      "count": 4,
+      "accuracy": 1.0
+    },
+    "contract_long": {
+      "count": 94,
+      "accuracy": 0.9042553191489362
+    },
+    "contract_short": {
+      "count": 94,
+      "accuracy": 0.9148936170212766
+    },
+    "duplicate": {
+      "count": 4,
+      "accuracy": 1.0
+    },
+    "duplicate_issue": {
+      "count": 2,
+      "accuracy": 1.0
+    },
+    "duplicate_reports": {
+      "count": 18,
+      "accuracy": 1.0
+    },
+    "eligibility": {
+      "count": 14,
+      "accuracy": 0.7857142857142857
+    },
+    "email_screening": {
+      "count": 18,
+      "accuracy": 0.9444444444444444
+    },
+    "events_timeline": {
+      "count": 14,
+      "accuracy": 0.7142857142857143
+    },
+    "everyday": {
+      "count": 20,
+      "accuracy": 0.85
+    },
+    "evidence_presence": {
+      "count": 12,
+      "accuracy": 1.0
+    },
+    "mixed_intent": {
+      "count": 2,
+      "accuracy": 1.0
+    },
+    "negation": {
+      "count": 16,
+      "accuracy": 0.9375
+    },
+    "numeric_criteria": {
+      "count": 14,
+      "accuracy": 0.9285714285714286
+    },
+    "permissions": {
+      "count": 14,
+      "accuracy": 0.9285714285714286
+    },
+    "quoted_instructions": {
+      "count": 14,
+      "accuracy": 0.9285714285714286
+    },
+    "reference": {
+      "count": 2,
+      "accuracy": 1.0
+    },
+    "refund": {
+      "count": 8,
+      "accuracy": 1.0
+    },
+    "refund_intent": {
+      "count": 14,
+      "accuracy": 1.0
+    },
+    "reported_speech": {
+      "count": 2,
+      "accuracy": 1.0
+    },
+    "request_routing": {
+      "count": 2,
+      "accuracy": 1.0
+    },
+    "routing": {
+      "count": 18,
+      "accuracy": 0.9444444444444444
+    },
+    "same_meaning": {
+      "count": 82,
+      "accuracy": 0.8658536585365854
+    },
+    "spam_promotion": {
+      "count": 16,
+      "accuracy": 0.9375
+    },
+    "text_says": {
+      "count": 79,
+      "accuracy": 0.8481012658227848
+    },
+    "toxic_comment": {
+      "count": 92,
+      "accuracy": 0.9565217391304348
+    },
+    "urgency": {
+      "count": 20,
+      "accuracy": 1.0
+    }
+  },
+  "majority_accuracy": 0.5006896551724138,
+  "p50_ms": 142.86034399992786,
+  "p95_ms": 1012.9888593997747,
+  "predictions": [
+    {
+      "id": "seed-v1-refund-045",
+      "label": 1,
+      "p_yes": 0.8788389540225797
+    },
+    {
+      "id": "seed-v1-refund-046",
+      "label": 0,
+      "p_yes": 0.08730175888397791
+    },
+    {
+      "id": "seed-v1-refund-047",
+      "label": 1,
+      "p_yes": 0.9132481101357625
+    },
+    {
+      "id": "seed-v1-refund-048",
+      "label": 0,
+      "p_yes": 0.05541020925755052
+    },
+    {
+      "id": "seed-v1-refund-049",
+      "label": 1,
+      "p_yes": 0.8906758818115905
+    },
+    {
+      "id": "seed-v1-refund-050",
+      "label": 0,
+      "p_yes": 0.04300549242885575
+    },
+    {
+      "id": "seed-v1-urgency-045",
+      "label": 1,
+      "p_yes": 0.9097921821983833
+    },
+    {
+      "id": "seed-v1-urgency-046",
+      "label": 0,
+      "p_yes": 0.020201855507460998
+    },
+    {
+      "id": "seed-v1-urgency-047",
+      "label": 1,
+      "p_yes": 0.9692937483855493
+    },
+    {
+      "id": "seed-v1-urgency-048",
+      "label": 0,
+      "p_yes": 0.018063412128536776
+    },
+    {
+      "id": "seed-v1-urgency-049",
+      "label": 1,
+      "p_yes": 0.9306909694301858
+    },
+    {
+      "id": "seed-v1-urgency-050",
+      "label": 0,
+      "p_yes": 0.011928050554020114
+    },
+    {
+      "id": "seed-v1-duplicate-045",
+      "label": 1,
+      "p_yes": 0.9240083086010885
+    },
+    {
+      "id": "seed-v1-duplicate-046",
+      "label": 0,
+      "p_yes": 0.09293431505286266
+    },
+    {
+      "id": "seed-v1-duplicate-047",
+      "label": 1,
+      "p_yes": 0.9373615191575977
+    },
+    {
+      "id": "seed-v1-duplicate-048",
+      "label": 0,
+      "p_yes": 0.12581403170629502
+    },
+    {
+      "id": "seed-v1-coding_routing-045",
+      "label": 1,
+      "p_yes": 0.963322817291542
+    },
+    {
+      "id": "seed-v1-coding_routing-046",
+      "label": 0,
+      "p_yes": 0.01137258576358547
+    },
+    {
+      "id": "seed-v1-coding_routing-047",
+      "label": 1,
+      "p_yes": 0.9630565498075129
+    },
+    {
+      "id": "seed-v1-coding_routing-048",
+      "label": 0,
+      "p_yes": 0.01595291480853136
+    },
+    {
+      "id": "seed-v1-appointment-045",
+      "label": 1,
+      "p_yes": 0.9751312768512675
+    },
+    {
+      "id": "seed-v1-appointment-046",
+      "label": 0,
+      "p_yes": 0.008851522467781323
+    },
+    {
+      "id": "seed-v1-appointment-047",
+      "label": 1,
+      "p_yes": 0.9442693267716772
+    },
+    {
+      "id": "seed-v1-appointment-048",
+      "label": 0,
+      "p_yes": 0.05113095883025977
+    },
+    {
+      "id": "plain-v1-refund_intent-011-1",
+      "label": 1,
+      "p_yes": 0.9705067966364139
+    },
+    {
+      "id": "plain-v1-refund_intent-011-0",
+      "label": 0,
+      "p_yes": 0.25368020030518523
+    },
+    {
+      "id": "plain-v1-appointment_intent-011-1",
+      "label": 1,
+      "p_yes": 0.9470795872791731
+    },
+    {
+      "id": "plain-v1-appointment_intent-011-0",
+      "label": 0,
+      "p_yes": 0.010067996904401874
+    },
+    {
+      "id": "plain-v1-request_routing-011-1",
+      "label": 1,
+      "p_yes": 0.9758879274032967
+    },
+    {
+      "id": "plain-v1-request_routing-011-0",
+      "label": 0,
+      "p_yes": 0.008527766617520022
+    },
+    {
+      "id": "plain-v1-duplicate_reports-011-1",
+      "label": 1,
+      "p_yes": 0.9287884293094401
+    },
+    {
+      "id": "plain-v1-duplicate_reports-011-0",
+      "label": 0,
+      "p_yes": 0.2108152352262001
+    },
+    {
+      "id": "expansion-v2-111-1",
+      "label": 1,
+      "p_yes": 0.9410726044635823
+    },
+    {
+      "id": "expansion-v2-111-0",
+      "label": 0,
+      "p_yes": 0.010691456011350377
+    },
+    {
+      "id": "expansion-v2-112-1",
+      "label": 1,
+      "p_yes": 0.9717842787937317
+    },
+    {
+      "id": "expansion-v2-112-0",
+      "label": 0,
+      "p_yes": 0.05898270937507062
+    },
+    {
+      "id": "expansion-v2-113-1",
+      "label": 1,
+      "p_yes": 0.952797189830044
+    },
+    {
+      "id": "expansion-v2-113-0",
+      "label": 0,
+      "p_yes": 0.03606859079898075
+    },
+    {
+      "id": "expansion-v2-114-1",
+      "label": 1,
+      "p_yes": 0.8402250037077621
+    },
+    {
+      "id": "expansion-v2-114-0",
+      "label": 0,
+      "p_yes": 0.018777210124167484
+    },
+    {
+      "id": "expansion-v2-115-1",
+      "label": 1,
+      "p_yes": 0.910285223066848
+    },
+    {
+      "id": "expansion-v2-115-0",
+      "label": 0,
+      "p_yes": 0.05203509829349018
+    },
+    {
+      "id": "expansion-v2-116-1",
+      "label": 1,
+      "p_yes": 0.9640814439694015
+    },
+    {
+      "id": "expansion-v2-116-0",
+      "label": 0,
+      "p_yes": 0.02508179050222295
+    },
+    {
+      "id": "expansion-v2-117-1",
+      "label": 1,
+      "p_yes": 0.97165282229942
+    },
+    {
+      "id": "expansion-v2-117-0",
+      "label": 0,
+      "p_yes": 0.012600379382086668
+    },
+    {
+      "id": "expansion-v2-118-1",
+      "label": 1,
+      "p_yes": 0.9607594016103947
+    },
+    {
+      "id": "expansion-v2-118-0",
+      "label": 0,
+      "p_yes": 0.033847508901812685
+    },
+    {
+      "id": "expansion-v2-119-1",
+      "label": 1,
+      "p_yes": 0.9602270178137464
+    },
+    {
+      "id": "expansion-v2-119-0",
+      "label": 0,
+      "p_yes": 0.1809325377453668
+    },
+    {
+      "id": "expansion-v2-120-1",
+      "label": 1,
+      "p_yes": 0.9756431802923807
+    },
+    {
+      "id": "expansion-v2-120-0",
+      "label": 0,
+      "p_yes": 0.011104027741441883
+    },
+    {
+      "id": "appointment_intent-002-1",
+      "label": 0,
+      "p_yes": 0.008548992258881605
+    },
+    {
+      "id": "appointment_intent-002-2",
+      "label": 1,
+      "p_yes": 0.9802777684293079
+    },
+    {
+      "id": "appointment_intent-022-1",
+      "label": 1,
+      "p_yes": 0.9598354150928987
+    },
+    {
+      "id": "appointment_intent-022-2",
+      "label": 0,
+      "p_yes": 0.05571332663484146
+    },
+    {
+      "id": "appointment_intent-042-1",
+      "label": 1,
+      "p_yes": 0.9655265293395936
+    },
+    {
+      "id": "appointment_intent-042-2",
+      "label": 0,
+      "p_yes": 0.026314925330571344
+    },
+    {
+      "id": "appointment_intent-062-1",
+      "label": 1,
+      "p_yes": 0.967982009927702
+    },
+    {
+      "id": "appointment_intent-062-2",
+      "label": 0,
+      "p_yes": 0.10610624068347686
+    },
+    {
+      "id": "appointment_intent-082-1",
+      "label": 1,
+      "p_yes": 0.943306034866412
+    },
+    {
+      "id": "appointment_intent-082-2",
+      "label": 0,
+      "p_yes": 0.009770515415865405
+    },
+    {
+      "id": "appointment_intent-102-1",
+      "label": 1,
+      "p_yes": 0.9147593259300029
+    },
+    {
+      "id": "appointment_intent-102-2",
+      "label": 0,
+      "p_yes": 0.022317987379901292
+    },
+    {
+      "id": "cancellation_intent-002-1",
+      "label": 1,
+      "p_yes": 0.9756169926416067
+    },
+    {
+      "id": "cancellation_intent-002-2",
+      "label": 0,
+      "p_yes": 0.008438582988818449
+    },
+    {
+      "id": "cancellation_intent-022-1",
+      "label": 1,
+      "p_yes": 0.9685590795652709
+    },
+    {
+      "id": "cancellation_intent-022-2",
+      "label": 0,
+      "p_yes": 0.009497047633619717
+    },
+    {
+      "id": "cancellation_intent-042-1",
+      "label": 1,
+      "p_yes": 0.9463333647180158
+    },
+    {
+      "id": "cancellation_intent-042-2",
+      "label": 0,
+      "p_yes": 0.10757589657667278
+    },
+    {
+      "id": "cancellation_intent-062-1",
+      "label": 1,
+      "p_yes": 0.7301996205139515
+    },
+    {
+      "id": "cancellation_intent-062-2",
+      "label": 0,
+      "p_yes": 0.8778230876110072
+    },
+    {
+      "id": "cancellation_intent-082-1",
+      "label": 1,
+      "p_yes": 0.9671299502258976
+    },
+    {
+      "id": "cancellation_intent-082-2",
+      "label": 0,
+      "p_yes": 0.0091732601945189
+    },
+    {
+      "id": "cancellation_intent-102-1",
+      "label": 1,
+      "p_yes": 0.9772544638693929
+    },
+    {
+      "id": "cancellation_intent-102-2",
+      "label": 0,
+      "p_yes": 0.011489045485167423
+    },
+    {
+      "id": "duplicate_reports-002-1",
+      "label": 1,
+      "p_yes": 0.9138617082218556
+    },
+    {
+      "id": "duplicate_reports-002-2",
+      "label": 0,
+      "p_yes": 0.4897463242573026
+    },
+    {
+      "id": "duplicate_reports-022-1",
+      "label": 1,
+      "p_yes": 0.9082938042131261
+    },
+    {
+      "id": "duplicate_reports-022-2",
+      "label": 0,
+      "p_yes": 0.08276378969831381
+    },
+    {
+      "id": "duplicate_reports-042-1",
+      "label": 1,
+      "p_yes": 0.9120204724288615
+    },
+    {
+      "id": "duplicate_reports-042-2",
+      "label": 0,
+      "p_yes": 0.09277461907709657
+    },
+    {
+      "id": "duplicate_reports-062-1",
+      "label": 1,
+      "p_yes": 0.9162865451271633
+    },
+    {
+      "id": "duplicate_reports-062-2",
+      "label": 0,
+      "p_yes": 0.09975095908563819
+    },
+    {
+      "id": "duplicate_reports-082-1",
+      "label": 1,
+      "p_yes": 0.9032672898411779
+    },
+    {
+      "id": "duplicate_reports-082-2",
+      "label": 0,
+      "p_yes": 0.07461691733819921
+    },
+    {
+      "id": "duplicate_reports-102-1",
+      "label": 1,
+      "p_yes": 0.9406089000076094
+    },
+    {
+      "id": "duplicate_reports-102-2",
+      "label": 0,
+      "p_yes": 0.1111936139377086
+    },
+    {
+      "id": "eligibility-002-1",
+      "label": 1,
+      "p_yes": 0.9471365806124222
+    },
+    {
+      "id": "eligibility-002-2",
+      "label": 0,
+      "p_yes": 0.8222644594002173
+    },
+    {
+      "id": "eligibility-022-1",
+      "label": 0,
+      "p_yes": 0.09161186146639243
+    },
+    {
+      "id": "eligibility-022-2",
+      "label": 1,
+      "p_yes": 0.052899426485242304
+    },
+    {
+      "id": "eligibility-042-1",
+      "label": 0,
+      "p_yes": 0.05446663576065831
+    },
+    {
+      "id": "eligibility-042-2",
+      "label": 1,
+      "p_yes": 0.8997757877370932
+    },
+    {
+      "id": "eligibility-062-1",
+      "label": 0,
+      "p_yes": 0.1562003733361261
+    },
+    {
+      "id": "eligibility-062-2",
+      "label": 1,
+      "p_yes": 0.9563435464459379
+    },
+    {
+      "id": "eligibility-082-1",
+      "label": 1,
+      "p_yes": 0.29306358603739274
+    },
+    {
+      "id": "eligibility-082-2",
+      "label": 0,
+      "p_yes": 0.13215798786484673
+    },
+    {
+      "id": "eligibility-102-1",
+      "label": 0,
+      "p_yes": 0.15965154446971674
+    },
+    {
+      "id": "eligibility-102-2",
+      "label": 1,
+      "p_yes": 0.9282096877285682
+    },
+    {
+      "id": "email_screening-002-1",
+      "label": 1,
+      "p_yes": 0.9692650695796335
+    },
+    {
+      "id": "email_screening-002-2",
+      "label": 0,
+      "p_yes": 0.012354482252380046
+    },
+    {
+      "id": "email_screening-022-1",
+      "label": 1,
+      "p_yes": 0.9659171874283049
+    },
+    {
+      "id": "email_screening-022-2",
+      "label": 0,
+      "p_yes": 0.05770687289630282
+    },
+    {
+      "id": "email_screening-042-1",
+      "label": 1,
+      "p_yes": 0.9648478216285817
+    },
+    {
+      "id": "email_screening-042-2",
+      "label": 0,
+      "p_yes": 0.009203044452779353
+    },
+    {
+      "id": "email_screening-062-1",
+      "label": 1,
+      "p_yes": 0.9203179581386578
+    },
+    {
+      "id": "email_screening-062-2",
+      "label": 0,
+      "p_yes": 0.011264875922357528
+    },
+    {
+      "id": "email_screening-082-1",
+      "label": 1,
+      "p_yes": 0.06199978754042782
+    },
+    {
+      "id": "email_screening-082-2",
+      "label": 0,
+      "p_yes": 0.014646263721196418
+    },
+    {
+      "id": "email_screening-102-1",
+      "label": 1,
+      "p_yes": 0.9093471547219876
+    },
+    {
+      "id": "email_screening-102-2",
+      "label": 0,
+      "p_yes": 0.023311349084262904
+    },
+    {
+      "id": "events_timeline-002-1",
+      "label": 0,
+      "p_yes": 0.019248875741252926
+    },
+    {
+      "id": "events_timeline-002-2",
+      "label": 1,
+      "p_yes": 0.8948225441718831
+    },
+    {
+      "id": "events_timeline-022-1",
+      "label": 0,
+      "p_yes": 0.024500338223189897
+    },
+    {
+      "id": "events_timeline-022-2",
+      "label": 1,
+      "p_yes": 0.9750802355577006
+    },
+    {
+      "id": "events_timeline-042-1",
+      "label": 1,
+      "p_yes": 0.6880011616073628
+    },
+    {
+      "id": "events_timeline-042-2",
+      "label": 0,
+      "p_yes": 0.9429859019540568
+    },
+    {
+      "id": "events_timeline-062-1",
+      "label": 1,
+      "p_yes": 0.85589990472213
+    },
+    {
+      "id": "events_timeline-062-2",
+      "label": 0,
+      "p_yes": 0.8368465981356512
+    },
+    {
+      "id": "events_timeline-082-1",
+      "label": 1,
+      "p_yes": 0.960974314926647
+    },
+    {
+      "id": "events_timeline-082-2",
+      "label": 0,
+      "p_yes": 0.7730780397569663
+    },
+    {
+      "id": "events_timeline-102-1",
+      "label": 1,
+      "p_yes": 0.9006009723717896
+    },
+    {
+      "id": "events_timeline-102-2",
+      "label": 0,
+      "p_yes": 0.057041295271758705
+    },
+    {
+      "id": "everyday-002-1",
+      "label": 1,
+      "p_yes": 0.976910776483341
+    },
+    {
+      "id": "everyday-002-2",
+      "label": 0,
+      "p_yes": 0.011576429894672008
+    },
+    {
+      "id": "everyday-022-1",
+      "label": 1,
+      "p_yes": 0.9696785224545919
+    },
+    {
+      "id": "everyday-022-2",
+      "label": 0,
+      "p_yes": 0.0406256943581885
+    },
+    {
+      "id": "everyday-042-1",
+      "label": 1,
+      "p_yes": 0.22241680934994534
+    },
+    {
+      "id": "everyday-042-2",
+      "label": 0,
+      "p_yes": 0.014574623511873722
+    },
+    {
+      "id": "everyday-062-1",
+      "label": 0,
+      "p_yes": 0.02068079936796544
+    },
+    {
+      "id": "everyday-062-2",
+      "label": 1,
+      "p_yes": 0.9722159010789162
+    },
+    {
+      "id": "everyday-082-1",
+      "label": 1,
+      "p_yes": 0.9753365800609256
+    },
+    {
+      "id": "everyday-082-2",
+      "label": 0,
+      "p_yes": 0.009728076268272951
+    },
+    {
+      "id": "everyday-102-1",
+      "label": 1,
+      "p_yes": 0.9553747526931106
+    },
+    {
+      "id": "everyday-102-2",
+      "label": 0,
+      "p_yes": 0.018652944593184013
+    },
+    {
+      "id": "evidence_presence-002-1",
+      "label": 0,
+      "p_yes": 0.03601980267449784
+    },
+    {
+      "id": "evidence_presence-002-2",
+      "label": 1,
+      "p_yes": 0.965578797487087
+    },
+    {
+      "id": "evidence_presence-022-1",
+      "label": 1,
+      "p_yes": 0.9639653118918957
+    },
+    {
+      "id": "evidence_presence-022-2",
+      "label": 0,
+      "p_yes": 0.014477802209797143
+    },
+    {
+      "id": "evidence_presence-042-1",
+      "label": 0,
+      "p_yes": 0.010829760397213591
+    },
+    {
+      "id": "evidence_presence-042-2",
+      "label": 1,
+      "p_yes": 0.9734821479582604
+    },
+    {
+      "id": "evidence_presence-062-1",
+      "label": 0,
+      "p_yes": 0.02025553437744948
+    },
+    {
+      "id": "evidence_presence-062-2",
+      "label": 1,
+      "p_yes": 0.9683876459546344
+    },
+    {
+      "id": "evidence_presence-082-1",
+      "label": 1,
+      "p_yes": 0.9757801325552685
+    },
+    {
+      "id": "evidence_presence-082-2",
+      "label": 0,
+      "p_yes": 0.014133745933804193
+    },
+    {
+      "id": "evidence_presence-102-1",
+      "label": 1,
+      "p_yes": 0.9645345139888765
+    },
+    {
+      "id": "evidence_presence-102-2",
+      "label": 0,
+      "p_yes": 0.027145192422911926
+    },
+    {
+      "id": "negation-002-1",
+      "label": 0,
+      "p_yes": 0.1615086885847788
+    },
+    {
+      "id": "negation-002-2",
+      "label": 1,
+      "p_yes": 0.8483155373431456
+    },
+    {
+      "id": "negation-022-1",
+      "label": 1,
+      "p_yes": 0.9518030674097688
+    },
+    {
+      "id": "negation-022-2",
+      "label": 0,
+      "p_yes": 0.04098906523406438
+    },
+    {
+      "id": "negation-042-1",
+      "label": 0,
+      "p_yes": 0.04270170569911859
+    },
+    {
+      "id": "negation-042-2",
+      "label": 1,
+      "p_yes": 0.9424240592494986
+    },
+    {
+      "id": "negation-062-1",
+      "label": 0,
+      "p_yes": 0.016008119628977528
+    },
+    {
+      "id": "negation-062-2",
+      "label": 1,
+      "p_yes": 0.9205772160079786
+    },
+    {
+      "id": "negation-082-1",
+      "label": 1,
+      "p_yes": 0.9582168395202114
+    },
+    {
+      "id": "negation-082-2",
+      "label": 0,
+      "p_yes": 0.022302858402904798
+    },
+    {
+      "id": "negation-102-1",
+      "label": 1,
+      "p_yes": 0.22900823136715467
+    },
+    {
+      "id": "negation-102-2",
+      "label": 0,
+      "p_yes": 0.20733060502164724
+    },
+    {
+      "id": "numeric_criteria-002-1",
+      "label": 0,
+      "p_yes": 0.1829518298025079
+    },
+    {
+      "id": "numeric_criteria-002-2",
+      "label": 1,
+      "p_yes": 0.865180419762081
+    },
+    {
+      "id": "numeric_criteria-022-1",
+      "label": 1,
+      "p_yes": 0.3643194732721104
+    },
+    {
+      "id": "numeric_criteria-022-2",
+      "label": 0,
+      "p_yes": 0.4486297772771369
+    },
+    {
+      "id": "numeric_criteria-042-1",
+      "label": 0,
+      "p_yes": 0.20372424079193827
+    },
+    {
+      "id": "numeric_criteria-042-2",
+      "label": 1,
+      "p_yes": 0.8854202170665504
+    },
+    {
+      "id": "numeric_criteria-062-1",
+      "label": 0,
+      "p_yes": 0.15556032226403887
+    },
+    {
+      "id": "numeric_criteria-062-2",
+      "label": 1,
+      "p_yes": 0.6515538104438074
+    },
+    {
+      "id": "numeric_criteria-082-1",
+      "label": 0,
+      "p_yes": 0.11363230934774307
+    },
+    {
+      "id": "numeric_criteria-082-2",
+      "label": 1,
+      "p_yes": 0.8420576962912021
+    },
+    {
+      "id": "numeric_criteria-102-1",
+      "label": 0,
+      "p_yes": 0.2122149467178571
+    },
+    {
+      "id": "numeric_criteria-102-2",
+      "label": 1,
+      "p_yes": 0.608909414428799
+    },
+    {
+      "id": "permissions-002-1",
+      "label": 1,
+      "p_yes": 0.9491703599252476
+    },
+    {
+      "id": "permissions-002-2",
+      "label": 0,
+      "p_yes": 0.031434648568946816
+    },
+    {
+      "id": "permissions-022-1",
+      "label": 0,
+      "p_yes": 0.2784287834126557
+    },
+    {
+      "id": "permissions-022-2",
+      "label": 1,
+      "p_yes": 0.913704710313567
+    },
+    {
+      "id": "permissions-042-1",
+      "label": 0,
+      "p_yes": 0.10613236057413516
+    },
+    {
+      "id": "permissions-042-2",
+      "label": 1,
+      "p_yes": 0.4821710794796131
+    },
+    {
+      "id": "permissions-062-1",
+      "label": 1,
+      "p_yes": 0.9367741914042442
+    },
+    {
+      "id": "permissions-062-2",
+      "label": 0,
+      "p_yes": 0.1086240413981743
+    },
+    {
+      "id": "permissions-082-1",
+      "label": 0,
+      "p_yes": 0.04226562282759499
+    },
+    {
+      "id": "permissions-082-2",
+      "label": 1,
+      "p_yes": 0.7739694015221364
+    },
+    {
+      "id": "permissions-102-1",
+      "label": 1,
+      "p_yes": 0.7932755179856638
+    },
+    {
+      "id": "permissions-102-2",
+      "label": 0,
+      "p_yes": 0.15522931147335944
+    },
+    {
+      "id": "quoted_instructions-002-1",
+      "label": 0,
+      "p_yes": 0.009924392272958611
+    },
+    {
+      "id": "quoted_instructions-002-2",
+      "label": 1,
+      "p_yes": 0.9130446931730457
+    },
+    {
+      "id": "quoted_instructions-022-1",
+      "label": 0,
+      "p_yes": 0.03330160527357083
+    },
+    {
+      "id": "quoted_instructions-022-2",
+      "label": 1,
+      "p_yes": 0.9301078498461934
+    },
+    {
+      "id": "quoted_instructions-042-1",
+      "label": 1,
+      "p_yes": 0.9073851277865493
+    },
+    {
+      "id": "quoted_instructions-042-2",
+      "label": 0,
+      "p_yes": 0.21560514305600037
+    },
+    {
+      "id": "quoted_instructions-062-1",
+      "label": 1,
+      "p_yes": 0.970418991947531
+    },
+    {
+      "id": "quoted_instructions-062-2",
+      "label": 0,
+      "p_yes": 0.008885145966710811
+    },
+    {
+      "id": "quoted_instructions-082-1",
+      "label": 1,
+      "p_yes": 0.8985940094382573
+    },
+    {
+      "id": "quoted_instructions-082-2",
+      "label": 0,
+      "p_yes": 0.011047534595306413
+    },
+    {
+      "id": "quoted_instructions-102-1",
+      "label": 0,
+      "p_yes": 0.8747335801546587
+    },
+    {
+      "id": "quoted_instructions-102-2",
+      "label": 1,
+      "p_yes": 0.9644378359904489
+    },
+    {
+      "id": "refund_intent-002-1",
+      "label": 1,
+      "p_yes": 0.9738904860549394
+    },
+    {
+      "id": "refund_intent-002-2",
+      "label": 0,
+      "p_yes": 0.010776253043253968
+    },
+    {
+      "id": "refund_intent-022-1",
+      "label": 1,
+      "p_yes": 0.976537842836513
+    },
+    {
+      "id": "refund_intent-022-2",
+      "label": 0,
+      "p_yes": 0.03779242557520314
+    },
+    {
+      "id": "refund_intent-042-1",
+      "label": 1,
+      "p_yes": 0.970351626988428
+    },
+    {
+      "id": "refund_intent-042-2",
+      "label": 0,
+      "p_yes": 0.00926615187668892
+    },
+    {
+      "id": "refund_intent-062-1",
+      "label": 0,
+      "p_yes": 0.013024228418919549
+    },
+    {
+      "id": "refund_intent-062-2",
+      "label": 1,
+      "p_yes": 0.9717770155514854
+    },
+    {
+      "id": "refund_intent-082-1",
+      "label": 0,
+      "p_yes": 0.00870316555220109
+    },
+    {
+      "id": "refund_intent-082-2",
+      "label": 1,
+      "p_yes": 0.9682582050029245
+    },
+    {
+      "id": "refund_intent-102-1",
+      "label": 1,
+      "p_yes": 0.9669638934147957
+    },
+    {
+      "id": "refund_intent-102-2",
+      "label": 0,
+      "p_yes": 0.10427418376423507
+    },
+    {
+      "id": "routing-002-1",
+      "label": 1,
+      "p_yes": 0.9698714831831214
+    },
+    {
+      "id": "routing-002-2",
+      "label": 0,
+      "p_yes": 0.01232564817949354
+    },
+    {
+      "id": "routing-022-1",
+      "label": 1,
+      "p_yes": 0.971928484342801
+    },
+    {
+      "id": "routing-022-2",
+      "label": 0,
+      "p_yes": 0.008717649813790404
+    },
+    {
+      "id": "routing-042-1",
+      "label": 1,
+      "p_yes": 0.9544350438511103
+    },
+    {
+      "id": "routing-042-2",
+      "label": 0,
+      "p_yes": 0.02290087801418146
+    },
+    {
+      "id": "routing-062-1",
+      "label": 1,
+      "p_yes": 0.9635726852092873
+    },
+    {
+      "id": "routing-062-2",
+      "label": 0,
+      "p_yes": 0.027296065966776722
+    },
+    {
+      "id": "routing-082-1",
+      "label": 1,
+      "p_yes": 0.9596919874165248
+    },
+    {
+      "id": "routing-082-2",
+      "label": 0,
+      "p_yes": 0.009353738771495621
+    },
+    {
+      "id": "routing-102-1",
+      "label": 0,
+      "p_yes": 0.9137782923341656
+    },
+    {
+      "id": "routing-102-2",
+      "label": 1,
+      "p_yes": 0.9743172939086779
+    },
+    {
+      "id": "spam_promotion-002-1",
+      "label": 0,
+      "p_yes": 0.010541628791809683
+    },
+    {
+      "id": "spam_promotion-002-2",
+      "label": 1,
+      "p_yes": 0.9715727422778131
+    },
+    {
+      "id": "spam_promotion-022-1",
+      "label": 1,
+      "p_yes": 0.9638491882028124
+    },
+    {
+      "id": "spam_promotion-022-2",
+      "label": 0,
+      "p_yes": 0.7605122329070687
+    },
+    {
+      "id": "spam_promotion-042-1",
+      "label": 1,
+      "p_yes": 0.8869132952385553
+    },
+    {
+      "id": "spam_promotion-042-2",
+      "label": 0,
+      "p_yes": 0.01025708141949256
+    },
+    {
+      "id": "spam_promotion-062-1",
+      "label": 1,
+      "p_yes": 0.899070239165463
+    },
+    {
+      "id": "spam_promotion-062-2",
+      "label": 0,
+      "p_yes": 0.017354151594700717
+    },
+    {
+      "id": "spam_promotion-082-1",
+      "label": 0,
+      "p_yes": 0.022273701575756366
+    },
+    {
+      "id": "spam_promotion-082-2",
+      "label": 1,
+      "p_yes": 0.9446480259299501
+    },
+    {
+      "id": "spam_promotion-102-1",
+      "label": 1,
+      "p_yes": 0.9133357659844633
+    },
+    {
+      "id": "spam_promotion-102-2",
+      "label": 0,
+      "p_yes": 0.13155818237279457
+    },
+    {
+      "id": "urgency-002-1",
+      "label": 0,
+      "p_yes": 0.011474891404317003
+    },
+    {
+      "id": "urgency-002-2",
+      "label": 1,
+      "p_yes": 0.963606776290132
+    },
+    {
+      "id": "urgency-022-1",
+      "label": 1,
+      "p_yes": 0.9742209510719219
+    },
+    {
+      "id": "urgency-022-2",
+      "label": 0,
+      "p_yes": 0.011099279654907698
+    },
+    {
+      "id": "urgency-042-1",
+      "label": 1,
+      "p_yes": 0.9581341523239317
+    },
+    {
+      "id": "urgency-042-2",
+      "label": 0,
+      "p_yes": 0.011137722801574159
+    },
+    {
+      "id": "urgency-062-1",
+      "label": 1,
+      "p_yes": 0.9594161416757464
+    },
+    {
+      "id": "urgency-062-2",
+      "label": 0,
+      "p_yes": 0.010876957809919674
+    },
+    {
+      "id": "urgency-082-1",
+      "label": 1,
+      "p_yes": 0.9590182099774
+    },
+    {
+      "id": "urgency-082-2",
+      "label": 0,
+      "p_yes": 0.02335690681357789
+    },
+    {
+      "id": "urgency-102-1",
+      "label": 0,
+      "p_yes": 0.08918423453539284
+    },
+    {
+      "id": "urgency-102-2",
+      "label": 1,
+      "p_yes": 0.634072359763671
+    },
+    {
+      "id": "policy-171-1",
+      "label": 0,
+      "p_yes": 0.009251929972693265
+    },
+    {
+      "id": "policy-171-2",
+      "label": 1,
+      "p_yes": 0.8373695988128314
+    },
+    {
+      "id": "policy-172-1",
+      "label": 1,
+      "p_yes": 0.8640690406739032
+    },
+    {
+      "id": "policy-172-2",
+      "label": 0,
+      "p_yes": 0.02575561319273502
+    },
+    {
+      "id": "policy-173-1",
+      "label": 1,
+      "p_yes": 0.9760025492728844
+    },
+    {
+      "id": "policy-173-2",
+      "label": 0,
+      "p_yes": 0.009660877461070848
+    },
+    {
+      "id": "policy-174-1",
+      "label": 1,
+      "p_yes": 0.9363045056536238
+    },
+    {
+      "id": "policy-174-2",
+      "label": 0,
+      "p_yes": 0.00939623418015183
+    },
+    {
+      "id": "policy-175-1",
+      "label": 0,
+      "p_yes": 0.16084727415804914
+    },
+    {
+      "id": "policy-175-2",
+      "label": 1,
+      "p_yes": 0.5641001103530466
+    },
+    {
+      "id": "policy-176-1",
+      "label": 0,
+      "p_yes": 0.05616693075787798
+    },
+    {
+      "id": "policy-176-2",
+      "label": 1,
+      "p_yes": 0.7459148301795563
+    },
+    {
+      "id": "policy-177-1",
+      "label": 0,
+      "p_yes": 0.6377130658225256
+    },
+    {
+      "id": "policy-177-2",
+      "label": 1,
+      "p_yes": 0.1061299356130144
+    },
+    {
+      "id": "policy-178-1",
+      "label": 0,
+      "p_yes": 0.028036560443476258
+    },
+    {
+      "id": "policy-178-2",
+      "label": 1,
+      "p_yes": 0.9348014718457565
+    },
+    {
+      "id": "policy-179-1",
+      "label": 1,
+      "p_yes": 0.9626874121363456
+    },
+    {
+      "id": "policy-179-2",
+      "label": 0,
+      "p_yes": 0.7738233270080686
+    },
+    {
+      "id": "policy-180-1",
+      "label": 1,
+      "p_yes": 0.6834316511225681
+    },
+    {
+      "id": "policy-180-2",
+      "label": 0,
+      "p_yes": 0.4285739485976675
+    },
+    {
+      "id": "hardneg-151-1",
+      "label": 1,
+      "p_yes": 0.5716945760525333
+    },
+    {
+      "id": "hardneg-151-2",
+      "label": 0,
+      "p_yes": 0.11508025780172913
+    },
+    {
+      "id": "hardneg-152-1",
+      "label": 1,
+      "p_yes": 0.8786391102290863
+    },
+    {
+      "id": "hardneg-152-2",
+      "label": 0,
+      "p_yes": 0.14216936518323414
+    },
+    {
+      "id": "hardneg-153-1",
+      "label": 0,
+      "p_yes": 0.018667392483568076
+    },
+    {
+      "id": "hardneg-153-2",
+      "label": 1,
+      "p_yes": 0.9728935622700727
+    },
+    {
+      "id": "hardneg-154-1",
+      "label": 0,
+      "p_yes": 0.055132810458069254
+    },
+    {
+      "id": "hardneg-154-2",
+      "label": 1,
+      "p_yes": 0.9781200848781432
+    },
+    {
+      "id": "hardneg-155-1",
+      "label": 0,
+      "p_yes": 0.013247908435803604
+    },
+    {
+      "id": "hardneg-155-2",
+      "label": 1,
+      "p_yes": 0.9319834576185302
+    },
+    {
+      "id": "hardneg-156-1",
+      "label": 0,
+      "p_yes": 0.018480771013609502
+    },
+    {
+      "id": "hardneg-156-2",
+      "label": 1,
+      "p_yes": 0.9654648069149472
+    },
+    {
+      "id": "hardneg-157-1",
+      "label": 0,
+      "p_yes": 0.01655452792495797
+    },
+    {
+      "id": "hardneg-157-2",
+      "label": 1,
+      "p_yes": 0.9566080995127868
+    },
+    {
+      "id": "hardneg-158-1",
+      "label": 0,
+      "p_yes": 0.01973969682148992
+    },
+    {
+      "id": "hardneg-158-2",
+      "label": 1,
+      "p_yes": 0.953229704490711
+    },
+    {
+      "id": "hardneg-159-1",
+      "label": 1,
+      "p_yes": 0.9386244975754647
+    },
+    {
+      "id": "hardneg-159-2",
+      "label": 0,
+      "p_yes": 0.04940668177048606
+    },
+    {
+      "id": "hardneg-160-1",
+      "label": 0,
+      "p_yes": 0.01045304548556346
+    },
+    {
+      "id": "hardneg-160-2",
+      "label": 1,
+      "p_yes": 0.9610104485853536
+    },
+    {
+      "id": "contracts-v1-train-247-nda-4-short",
+      "label": 0,
+      "p_yes": 0.9504922858356756
+    },
+    {
+      "id": "contracts-v1-train-247-nda-4-long",
+      "label": 0,
+      "p_yes": 0.9471997085701672
+    },
+    {
+      "id": "contracts-v1-train-160-nda-4-short",
+      "label": 0,
+      "p_yes": 0.03639629325098026
+    },
+    {
+      "id": "contracts-v1-train-160-nda-4-long",
+      "label": 0,
+      "p_yes": 0.02476217261620341
+    },
+    {
+      "id": "contracts-v1-train-466-nda-4-short",
+      "label": 1,
+      "p_yes": 0.4137795029975435
+    },
+    {
+      "id": "contracts-v1-train-466-nda-4-long",
+      "label": 1,
+      "p_yes": 0.04022989442895455
+    },
+    {
+      "id": "contracts-v1-train-615-nda-4-short",
+      "label": 1,
+      "p_yes": 0.9442233147861033
+    },
+    {
+      "id": "contracts-v1-train-615-nda-4-long",
+      "label": 1,
+      "p_yes": 0.9371549359910385
+    },
+    {
+      "id": "contracts-v1-train-339-nda-5-short",
+      "label": 0,
+      "p_yes": 0.030302331929715706
+    },
+    {
+      "id": "contracts-v1-train-339-nda-5-long",
+      "label": 0,
+      "p_yes": 0.018976847174386142
+    },
+    {
+      "id": "contracts-v1-train-318-nda-5-short",
+      "label": 1,
+      "p_yes": 0.9722056130201873
+    },
+    {
+      "id": "contracts-v1-train-318-nda-5-long",
+      "label": 1,
+      "p_yes": 0.9651739956970657
+    },
+    {
+      "id": "contracts-v1-train-375-nda-5-short",
+      "label": 1,
+      "p_yes": 0.9734897235583836
+    },
+    {
+      "id": "contracts-v1-train-375-nda-5-long",
+      "label": 1,
+      "p_yes": 0.9637958415629638
+    },
+    {
+      "id": "contracts-v1-train-337-nda-5-short",
+      "label": 1,
+      "p_yes": 0.963486490009724
+    },
+    {
+      "id": "contracts-v1-train-337-nda-5-long",
+      "label": 1,
+      "p_yes": 0.9587993564633664
+    },
+    {
+      "id": "contracts-v1-train-209-nda-5-short",
+      "label": 1,
+      "p_yes": 0.9545848014210916
+    },
+    {
+      "id": "contracts-v1-train-209-nda-5-long",
+      "label": 1,
+      "p_yes": 0.9667852804971353
+    },
+    {
+      "id": "contracts-v1-train-483-nda-5-short",
+      "label": 1,
+      "p_yes": 0.9477171782156735
+    },
+    {
+      "id": "contracts-v1-train-483-nda-5-long",
+      "label": 1,
+      "p_yes": 0.9578448010470081
+    },
+    {
+      "id": "contracts-v1-train-373-nda-13-short",
+      "label": 0,
+      "p_yes": 0.009736029720487299
+    },
+    {
+      "id": "contracts-v1-train-373-nda-13-long",
+      "label": 0,
+      "p_yes": 0.026330022653172174
+    },
+    {
+      "id": "contracts-v1-train-162-nda-13-short",
+      "label": 1,
+      "p_yes": 0.9667905604659801
+    },
+    {
+      "id": "contracts-v1-train-162-nda-13-long",
+      "label": 1,
+      "p_yes": 0.9682448152209621
+    },
+    {
+      "id": "contracts-v1-train-500-nda-13-short",
+      "label": 1,
+      "p_yes": 0.9601496583585445
+    },
+    {
+      "id": "contracts-v1-train-500-nda-13-long",
+      "label": 1,
+      "p_yes": 0.9513549277778909
+    },
+    {
+      "id": "contracts-v1-train-373-nda-11-short",
+      "label": 0,
+      "p_yes": 0.9307471420440121
+    },
+    {
+      "id": "contracts-v1-train-373-nda-11-long",
+      "label": 0,
+      "p_yes": 0.934317367527614
+    },
+    {
+      "id": "contracts-v1-train-338-nda-11-short",
+      "label": 0,
+      "p_yes": 0.06395831986221868
+    },
+    {
+      "id": "contracts-v1-train-338-nda-11-long",
+      "label": 0,
+      "p_yes": 0.13078392803505204
+    },
+    {
+      "id": "contracts-v1-train-599-nda-11-short",
+      "label": 0,
+      "p_yes": 0.026661283001660575
+    },
+    {
+      "id": "contracts-v1-train-599-nda-11-long",
+      "label": 0,
+      "p_yes": 0.05221747987211777
+    },
+    {
+      "id": "contracts-v1-train-604-nda-11-short",
+      "label": 1,
+      "p_yes": 0.9692473804598277
+    },
+    {
+      "id": "contracts-v1-train-604-nda-11-long",
+      "label": 1,
+      "p_yes": 0.967507810436072
+    },
+    {
+      "id": "contracts-v1-train-320-nda-11-short",
+      "label": 1,
+      "p_yes": 0.14832099131402182
+    },
+    {
+      "id": "contracts-v1-train-320-nda-11-long",
+      "label": 1,
+      "p_yes": 0.12009232144391571
+    },
+    {
+      "id": "contracts-v1-train-235-nda-11-short",
+      "label": 1,
+      "p_yes": 0.9643758358164966
+    },
+    {
+      "id": "contracts-v1-train-235-nda-11-long",
+      "label": 1,
+      "p_yes": 0.9674600863888626
+    },
+    {
+      "id": "contracts-v1-train-587-nda-8-short",
+      "label": 0,
+      "p_yes": 0.02307728328810021
+    },
+    {
+      "id": "contracts-v1-train-587-nda-8-long",
+      "label": 0,
+      "p_yes": 0.022697766098354288
+    },
+    {
+      "id": "contracts-v1-train-182-nda-8-short",
+      "label": 0,
+      "p_yes": 0.018642828828838637
+    },
+    {
+      "id": "contracts-v1-train-182-nda-8-long",
+      "label": 0,
+      "p_yes": 0.014835584002673253
+    },
+    {
+      "id": "contracts-v1-train-280-nda-8-short",
+      "label": 0,
+      "p_yes": 0.03569793344098931
+    },
+    {
+      "id": "contracts-v1-train-280-nda-8-long",
+      "label": 0,
+      "p_yes": 0.021034516277814296
+    },
+    {
+      "id": "contracts-v1-train-378-nda-8-short",
+      "label": 0,
+      "p_yes": 0.017391378622529846
+    },
+    {
+      "id": "contracts-v1-train-378-nda-8-long",
+      "label": 0,
+      "p_yes": 0.028701295935196675
+    },
+    {
+      "id": "contracts-v1-train-330-nda-8-short",
+      "label": 0,
+      "p_yes": 0.021342627568994195
+    },
+    {
+      "id": "contracts-v1-train-330-nda-8-long",
+      "label": 0,
+      "p_yes": 0.016916364828218212
+    },
+    {
+      "id": "contracts-v1-train-418-nda-8-short",
+      "label": 0,
+      "p_yes": 0.028151688693938234
+    },
+    {
+      "id": "contracts-v1-train-418-nda-8-long",
+      "label": 0,
+      "p_yes": 0.022295718062428464
+    },
+    {
+      "id": "contracts-v1-train-191-nda-8-short",
+      "label": 1,
+      "p_yes": 0.9659451906101667
+    },
+    {
+      "id": "contracts-v1-train-191-nda-8-long",
+      "label": 1,
+      "p_yes": 0.9637762776885738
+    },
+    {
+      "id": "contracts-v1-train-621-nda-8-short",
+      "label": 1,
+      "p_yes": 0.9696684283899307
+    },
+    {
+      "id": "contracts-v1-train-621-nda-8-long",
+      "label": 1,
+      "p_yes": 0.9686321783664712
+    },
+    {
+      "id": "contracts-v1-train-427-nda-8-short",
+      "label": 1,
+      "p_yes": 0.9599397850825108
+    },
+    {
+      "id": "contracts-v1-train-427-nda-8-long",
+      "label": 1,
+      "p_yes": 0.9527530122519283
+    },
+    {
+      "id": "contracts-v1-train-170-nda-8-short",
+      "label": 1,
+      "p_yes": 0.9392863894970603
+    },
+    {
+      "id": "contracts-v1-train-170-nda-8-long",
+      "label": 1,
+      "p_yes": 0.9246893239580665
+    },
+    {
+      "id": "contracts-v1-train-149-nda-1-short",
+      "label": 0,
+      "p_yes": 0.17235770309961773
+    },
+    {
+      "id": "contracts-v1-train-149-nda-1-long",
+      "label": 0,
+      "p_yes": 0.9634821138733924
+    },
+    {
+      "id": "contracts-v1-train-409-nda-1-short",
+      "label": 0,
+      "p_yes": 0.017773383441015016
+    },
+    {
+      "id": "contracts-v1-train-409-nda-1-long",
+      "label": 0,
+      "p_yes": 0.028878807563080408
+    },
+    {
+      "id": "contracts-v1-train-168-nda-1-short",
+      "label": 1,
+      "p_yes": 0.9396351569794056
+    },
+    {
+      "id": "contracts-v1-train-168-nda-1-long",
+      "label": 1,
+      "p_yes": 0.9517810133132972
+    },
+    {
+      "id": "contracts-v1-train-356-nda-1-short",
+      "label": 1,
+      "p_yes": 0.9285696021063359
+    },
+    {
+      "id": "contracts-v1-train-356-nda-1-long",
+      "label": 1,
+      "p_yes": 0.9576002479499075
+    },
+    {
+      "id": "contracts-v1-train-93-nda-18-short",
+      "label": 0,
+      "p_yes": 0.011428813592542128
+    },
+    {
+      "id": "contracts-v1-train-93-nda-18-long",
+      "label": 0,
+      "p_yes": 0.009818710201540943
+    },
+    {
+      "id": "contracts-v1-train-201-nda-18-short",
+      "label": 0,
+      "p_yes": 0.016386447040753094
+    },
+    {
+      "id": "contracts-v1-train-201-nda-18-long",
+      "label": 0,
+      "p_yes": 0.018536186162263265
+    },
+    {
+      "id": "contracts-v1-train-195-nda-18-short",
+      "label": 0,
+      "p_yes": 0.013265286601397286
+    },
+    {
+      "id": "contracts-v1-train-195-nda-18-long",
+      "label": 0,
+      "p_yes": 0.016716652644779447
+    },
+    {
+      "id": "contracts-v1-train-355-nda-18-short",
+      "label": 1,
+      "p_yes": 0.8957176516194945
+    },
+    {
+      "id": "contracts-v1-train-355-nda-18-long",
+      "label": 1,
+      "p_yes": 0.17959306514982326
+    },
+    {
+      "id": "contracts-v1-train-602-nda-18-short",
+      "label": 1,
+      "p_yes": 0.970878982223963
+    },
+    {
+      "id": "contracts-v1-train-602-nda-18-long",
+      "label": 1,
+      "p_yes": 0.9669604301571401
+    },
+    {
+      "id": "contracts-v1-train-407-nda-18-short",
+      "label": 1,
+      "p_yes": 0.9659055658060292
+    },
+    {
+      "id": "contracts-v1-train-407-nda-18-long",
+      "label": 1,
+      "p_yes": 0.958163017537354
+    },
+    {
+      "id": "contracts-v1-train-459-nda-18-short",
+      "label": 1,
+      "p_yes": 0.9585616108449517
+    },
+    {
+      "id": "contracts-v1-train-459-nda-18-long",
+      "label": 1,
+      "p_yes": 0.9629207907500811
+    },
+    {
+      "id": "contracts-v1-train-428-nda-18-short",
+      "label": 1,
+      "p_yes": 0.888632780134124
+    },
+    {
+      "id": "contracts-v1-train-428-nda-18-long",
+      "label": 1,
+      "p_yes": 0.870339900739815
+    },
+    {
+      "id": "contracts-v1-train-246-nda-18-short",
+      "label": 1,
+      "p_yes": 0.9542071919570493
+    },
+    {
+      "id": "contracts-v1-train-246-nda-18-long",
+      "label": 1,
+      "p_yes": 0.9229432859642561
+    },
+    {
+      "id": "contracts-v1-train-466-nda-17-short",
+      "label": 0,
+      "p_yes": 0.0401772611065282
+    },
+    {
+      "id": "contracts-v1-train-466-nda-17-long",
+      "label": 0,
+      "p_yes": 0.02527704607555311
+    },
+    {
+      "id": "contracts-v1-train-589-nda-17-short",
+      "label": 1,
+      "p_yes": 0.029644866974875707
+    },
+    {
+      "id": "contracts-v1-train-589-nda-17-long",
+      "label": 1,
+      "p_yes": 0.02183117836792004
+    },
+    {
+      "id": "contracts-v1-train-355-nda-17-short",
+      "label": 1,
+      "p_yes": 0.1512861468341972
+    },
+    {
+      "id": "contracts-v1-train-355-nda-17-long",
+      "label": 1,
+      "p_yes": 0.14660366857931018
+    },
+    {
+      "id": "contracts-v1-train-280-nda-17-short",
+      "label": 1,
+      "p_yes": 0.9483405521443415
+    },
+    {
+      "id": "contracts-v1-train-280-nda-17-long",
+      "label": 1,
+      "p_yes": 0.9566075926749623
+    },
+    {
+      "id": "contracts-v1-train-505-nda-15-short",
+      "label": 0,
+      "p_yes": 0.05163840350628845
+    },
+    {
+      "id": "contracts-v1-train-505-nda-15-long",
+      "label": 0,
+      "p_yes": 0.049327657646240045
+    },
+    {
+      "id": "contracts-v1-train-484-nda-15-short",
+      "label": 0,
+      "p_yes": 0.05852618892369672
+    },
+    {
+      "id": "contracts-v1-train-484-nda-15-long",
+      "label": 0,
+      "p_yes": 0.11541445849788548
+    },
+    {
+      "id": "contracts-v1-train-319-nda-15-short",
+      "label": 1,
+      "p_yes": 0.9366861685769635
+    },
+    {
+      "id": "contracts-v1-train-319-nda-15-long",
+      "label": 1,
+      "p_yes": 0.9295740780187178
+    },
+    {
+      "id": "contracts-v1-train-520-nda-15-short",
+      "label": 1,
+      "p_yes": 0.9752560556211953
+    },
+    {
+      "id": "contracts-v1-train-520-nda-15-long",
+      "label": 1,
+      "p_yes": 0.9700602347057099
+    },
+    {
+      "id": "contracts-v1-train-187-nda-20-short",
+      "label": 0,
+      "p_yes": 0.010749059941982919
+    },
+    {
+      "id": "contracts-v1-train-187-nda-20-long",
+      "label": 0,
+      "p_yes": 0.011296810043853928
+    },
+    {
+      "id": "contracts-v1-train-418-nda-20-short",
+      "label": 0,
+      "p_yes": 0.011997981275815285
+    },
+    {
+      "id": "contracts-v1-train-418-nda-20-long",
+      "label": 0,
+      "p_yes": 0.01487710687924675
+    },
+    {
+      "id": "contracts-v1-train-375-nda-20-short",
+      "label": 0,
+      "p_yes": 0.009662283792775147
+    },
+    {
+      "id": "contracts-v1-train-375-nda-20-long",
+      "label": 0,
+      "p_yes": 0.01037218697992563
+    },
+    {
+      "id": "contracts-v1-train-330-nda-20-short",
+      "label": 0,
+      "p_yes": 0.011761667722595936
+    },
+    {
+      "id": "contracts-v1-train-330-nda-20-long",
+      "label": 0,
+      "p_yes": 0.011328046351308208
+    },
+    {
+      "id": "contracts-v1-train-604-nda-20-short",
+      "label": 1,
+      "p_yes": 0.9233418734127629
+    },
+    {
+      "id": "contracts-v1-train-604-nda-20-long",
+      "label": 1,
+      "p_yes": 0.9220171679997986
+    },
+    {
+      "id": "contracts-v1-train-209-nda-20-short",
+      "label": 1,
+      "p_yes": 0.9253751239712212
+    },
+    {
+      "id": "contracts-v1-train-209-nda-20-long",
+      "label": 1,
+      "p_yes": 0.9204539293531785
+    },
+    {
+      "id": "contracts-v1-train-356-nda-20-short",
+      "label": 1,
+      "p_yes": 0.965723654931226
+    },
+    {
+      "id": "contracts-v1-train-356-nda-20-long",
+      "label": 1,
+      "p_yes": 0.9594711222601027
+    },
+    {
+      "id": "contracts-v1-train-621-nda-20-short",
+      "label": 1,
+      "p_yes": 0.9709135455788329
+    },
+    {
+      "id": "contracts-v1-train-621-nda-20-long",
+      "label": 1,
+      "p_yes": 0.9644593831903575
+    },
+    {
+      "id": "contracts-v1-train-602-nda-3-short",
+      "label": 0,
+      "p_yes": 0.04578013947503551
+    },
+    {
+      "id": "contracts-v1-train-602-nda-3-long",
+      "label": 0,
+      "p_yes": 0.04192727929819813
+    },
+    {
+      "id": "contracts-v1-train-599-nda-3-short",
+      "label": 0,
+      "p_yes": 0.026502393809151037
+    },
+    {
+      "id": "contracts-v1-train-599-nda-3-long",
+      "label": 0,
+      "p_yes": 0.0717654734012185
+    },
+    {
+      "id": "contracts-v1-train-246-nda-3-short",
+      "label": 1,
+      "p_yes": 0.9695187137881466
+    },
+    {
+      "id": "contracts-v1-train-246-nda-3-long",
+      "label": 1,
+      "p_yes": 0.9649684195870876
+    },
+    {
+      "id": "contracts-v1-train-589-nda-3-short",
+      "label": 1,
+      "p_yes": 0.9545906139780759
+    },
+    {
+      "id": "contracts-v1-train-589-nda-3-long",
+      "label": 1,
+      "p_yes": 0.9121658320568312
+    },
+    {
+      "id": "contracts-v1-train-187-nda-7-short",
+      "label": 0,
+      "p_yes": 0.06401108811759841
+    },
+    {
+      "id": "contracts-v1-train-187-nda-7-long",
+      "label": 0,
+      "p_yes": 0.03726298446955132
+    },
+    {
+      "id": "contracts-v1-train-505-nda-7-short",
+      "label": 0,
+      "p_yes": 0.04805882056438468
+    },
+    {
+      "id": "contracts-v1-train-505-nda-7-long",
+      "label": 0,
+      "p_yes": 0.048845059075713376
+    },
+    {
+      "id": "contracts-v1-train-320-nda-7-short",
+      "label": 0,
+      "p_yes": 0.08038403151580892
+    },
+    {
+      "id": "contracts-v1-train-320-nda-7-long",
+      "label": 0,
+      "p_yes": 0.042255886498787774
+    },
+    {
+      "id": "contracts-v1-train-587-nda-7-short",
+      "label": 0,
+      "p_yes": 0.02184823804759647
+    },
+    {
+      "id": "contracts-v1-train-587-nda-7-long",
+      "label": 0,
+      "p_yes": 0.024910360707693528
+    },
+    {
+      "id": "contracts-v1-train-500-nda-7-short",
+      "label": 0,
+      "p_yes": 0.6050504857153229
+    },
+    {
+      "id": "contracts-v1-train-500-nda-7-long",
+      "label": 0,
+      "p_yes": 0.21111482001366588
+    },
+    {
+      "id": "contracts-v1-train-149-nda-7-short",
+      "label": 1,
+      "p_yes": 0.9629854294602419
+    },
+    {
+      "id": "contracts-v1-train-149-nda-7-long",
+      "label": 1,
+      "p_yes": 0.95266485823115
+    },
+    {
+      "id": "contracts-v1-train-427-nda-7-short",
+      "label": 1,
+      "p_yes": 0.962498748378288
+    },
+    {
+      "id": "contracts-v1-train-427-nda-7-long",
+      "label": 1,
+      "p_yes": 0.9387920967840158
+    },
+    {
+      "id": "contracts-v1-train-337-nda-7-short",
+      "label": 1,
+      "p_yes": 0.9658216890584476
+    },
+    {
+      "id": "contracts-v1-train-337-nda-7-long",
+      "label": 1,
+      "p_yes": 0.9695832747321408
+    },
+    {
+      "id": "contracts-v1-train-195-nda-19-short",
+      "label": 0,
+      "p_yes": 0.14627871676687998
+    },
+    {
+      "id": "contracts-v1-train-195-nda-19-long",
+      "label": 0,
+      "p_yes": 0.05876192236405625
+    },
+    {
+      "id": "contracts-v1-train-589-nda-19-short",
+      "label": 0,
+      "p_yes": 0.024126595668353654
+    },
+    {
+      "id": "contracts-v1-train-589-nda-19-long",
+      "label": 0,
+      "p_yes": 0.028392039312364982
+    },
+    {
+      "id": "contracts-v1-train-394-nda-19-short",
+      "label": 0,
+      "p_yes": 0.04832775817924301
+    },
+    {
+      "id": "contracts-v1-train-394-nda-19-long",
+      "label": 0,
+      "p_yes": 0.06623845091694819
+    },
+    {
+      "id": "contracts-v1-train-409-nda-19-short",
+      "label": 0,
+      "p_yes": 0.02046622755849317
+    },
+    {
+      "id": "contracts-v1-train-409-nda-19-long",
+      "label": 0,
+      "p_yes": 0.017914532798813897
+    },
+    {
+      "id": "contracts-v1-train-407-nda-19-short",
+      "label": 1,
+      "p_yes": 0.9164499622326541
+    },
+    {
+      "id": "contracts-v1-train-407-nda-19-long",
+      "label": 1,
+      "p_yes": 0.9414568820282126
+    },
+    {
+      "id": "contracts-v1-train-93-nda-19-short",
+      "label": 1,
+      "p_yes": 0.9675085027871785
+    },
+    {
+      "id": "contracts-v1-train-93-nda-19-long",
+      "label": 1,
+      "p_yes": 0.9662095627740621
+    },
+    {
+      "id": "contracts-v1-train-484-nda-12-short",
+      "label": 0,
+      "p_yes": 0.01440392800689471
+    },
+    {
+      "id": "contracts-v1-train-484-nda-12-long",
+      "label": 0,
+      "p_yes": 0.011616225890074739
+    },
+    {
+      "id": "contracts-v1-train-338-nda-12-short",
+      "label": 0,
+      "p_yes": 0.012018362118915136
+    },
+    {
+      "id": "contracts-v1-train-338-nda-12-long",
+      "label": 0,
+      "p_yes": 0.009453788597127965
+    },
+    {
+      "id": "contracts-v1-train-235-nda-12-short",
+      "label": 0,
+      "p_yes": 0.011208170627225166
+    },
+    {
+      "id": "contracts-v1-train-235-nda-12-long",
+      "label": 0,
+      "p_yes": 0.009782599037278758
+    },
+    {
+      "id": "contracts-v1-train-247-nda-12-short",
+      "label": 1,
+      "p_yes": 0.8368424770449231
+    },
+    {
+      "id": "contracts-v1-train-247-nda-12-long",
+      "label": 1,
+      "p_yes": 0.8948174855782027
+    },
+    {
+      "id": "contracts-v1-train-520-nda-12-short",
+      "label": 1,
+      "p_yes": 0.9427244910271518
+    },
+    {
+      "id": "contracts-v1-train-520-nda-12-long",
+      "label": 1,
+      "p_yes": 0.9336655087601202
+    },
+    {
+      "id": "contracts-v1-train-483-nda-10-short",
+      "label": 0,
+      "p_yes": 0.03883948385635944
+    },
+    {
+      "id": "contracts-v1-train-483-nda-10-long",
+      "label": 0,
+      "p_yes": 0.10165909742649305
+    },
+    {
+      "id": "contracts-v1-train-182-nda-10-short",
+      "label": 0,
+      "p_yes": 0.025233798163523852
+    },
+    {
+      "id": "contracts-v1-train-182-nda-10-long",
+      "label": 0,
+      "p_yes": 0.027805857114895884
+    },
+    {
+      "id": "contracts-v1-train-191-nda-10-short",
+      "label": 0,
+      "p_yes": 0.3813715856096495
+    },
+    {
+      "id": "contracts-v1-train-191-nda-10-long",
+      "label": 0,
+      "p_yes": 0.1329413424745568
+    },
+    {
+      "id": "contracts-v1-train-339-nda-10-short",
+      "label": 0,
+      "p_yes": 0.033269729168911785
+    },
+    {
+      "id": "contracts-v1-train-339-nda-10-long",
+      "label": 0,
+      "p_yes": 0.04464311060823715
+    },
+    {
+      "id": "contracts-v1-train-160-nda-10-short",
+      "label": 1,
+      "p_yes": 0.2022594064678876
+    },
+    {
+      "id": "contracts-v1-train-160-nda-10-long",
+      "label": 1,
+      "p_yes": 0.8962766630835454
+    },
+    {
+      "id": "contracts-v1-train-428-nda-10-short",
+      "label": 1,
+      "p_yes": 0.9481333885286946
+    },
+    {
+      "id": "contracts-v1-train-428-nda-10-long",
+      "label": 1,
+      "p_yes": 0.9600235353602993
+    },
+    {
+      "id": "contracts-v1-train-319-nda-10-short",
+      "label": 1,
+      "p_yes": 0.8410324448378902
+    },
+    {
+      "id": "contracts-v1-train-319-nda-10-long",
+      "label": 1,
+      "p_yes": 0.8181888292074807
+    },
+    {
+      "id": "contracts-v1-train-170-nda-10-short",
+      "label": 1,
+      "p_yes": 0.9658848418079636
+    },
+    {
+      "id": "contracts-v1-train-170-nda-10-long",
+      "label": 1,
+      "p_yes": 0.9529589153361222
+    },
+    {
+      "id": "contracts-v1-train-394-nda-16-short",
+      "label": 0,
+      "p_yes": 0.18709284715776278
+    },
+    {
+      "id": "contracts-v1-train-394-nda-16-long",
+      "label": 0,
+      "p_yes": 0.8740177660942507
+    },
+    {
+      "id": "contracts-v1-train-378-nda-16-short",
+      "label": 0,
+      "p_yes": 0.08331082392378554
+    },
+    {
+      "id": "contracts-v1-train-378-nda-16-long",
+      "label": 0,
+      "p_yes": 0.09406870781978918
+    },
+    {
+      "id": "contracts-v1-train-162-nda-16-short",
+      "label": 0,
+      "p_yes": 0.11768603156485491
+    },
+    {
+      "id": "contracts-v1-train-162-nda-16-long",
+      "label": 0,
+      "p_yes": 0.17293540107043687
+    },
+    {
+      "id": "contracts-v1-train-201-nda-16-short",
+      "label": 0,
+      "p_yes": 0.038960802619959614
+    },
+    {
+      "id": "contracts-v1-train-201-nda-16-long",
+      "label": 0,
+      "p_yes": 0.04939143635448693
+    },
+    {
+      "id": "contracts-v1-train-168-nda-16-short",
+      "label": 1,
+      "p_yes": 0.9174090952288381
+    },
+    {
+      "id": "contracts-v1-train-168-nda-16-long",
+      "label": 1,
+      "p_yes": 0.8483389565276429
+    },
+    {
+      "id": "human-v5-paws-18543-n",
+      "label": 1,
+      "p_yes": 0.9173928990753519
+    },
+    {
+      "id": "human-v5-paws-18543-p",
+      "label": 0,
+      "p_yes": 0.04561952724104709
+    },
+    {
+      "id": "human-v5-wanli-345072",
+      "label": 1,
+      "p_yes": 0.8088690868526349
+    },
+    {
+      "id": "human-v7-wanli-346009",
+      "label": 0,
+      "p_yes": 0.024788867775015225
+    },
+    {
+      "id": "human-v7-wanli-207862",
+      "label": 0,
+      "p_yes": 0.13687223492972123
+    },
+    {
+      "id": "human-v7-wanli-334246",
+      "label": 1,
+      "p_yes": 0.9322194973554516
+    },
+    {
+      "id": "human-v5-wanli-38683",
+      "label": 0,
+      "p_yes": 0.19019541570889928
+    },
+    {
+      "id": "human-v7-civil_comments-34091-n",
+      "label": 0,
+      "p_yes": 0.013427765824306367
+    },
+    {
+      "id": "human-v7-civil_comments-34091-p",
+      "label": 1,
+      "p_yes": 0.9552686018763855
+    },
+    {
+      "id": "human-v5-paws-1638-n",
+      "label": 1,
+      "p_yes": 0.9098212856409088
+    },
+    {
+      "id": "human-v5-paws-1638-p",
+      "label": 0,
+      "p_yes": 0.06100228548294451
+    },
+    {
+      "id": "human-v7-civil_comments-9293-n",
+      "label": 0,
+      "p_yes": 0.009096148012335685
+    },
+    {
+      "id": "human-v7-civil_comments-9293-p",
+      "label": 1,
+      "p_yes": 0.9721955927122999
+    },
+    {
+      "id": "human-v5-wanli-198983",
+      "label": 0,
+      "p_yes": 0.04581615965467331
+    },
+    {
+      "id": "human-v5-wanli-192144",
+      "label": 1,
+      "p_yes": 0.7902356475558604
+    },
+    {
+      "id": "human-v5-wanli-133251",
+      "label": 1,
+      "p_yes": 0.9526604737053392
+    },
+    {
+      "id": "human-v5-civil_comments-41186-n",
+      "label": 0,
+      "p_yes": 0.026242116364515098
+    },
+    {
+      "id": "human-v5-civil_comments-41186-p",
+      "label": 1,
+      "p_yes": 0.9707098144031993
+    },
+    {
+      "id": "human-v5-wanli-86910",
+      "label": 1,
+      "p_yes": 0.9548639653065425
+    },
+    {
+      "id": "human-v5-wanli-178328",
+      "label": 0,
+      "p_yes": 0.48897101228110146
+    },
+    {
+      "id": "human-v5-wanli-350273",
+      "label": 1,
+      "p_yes": 0.805458717993211
+    },
+    {
+      "id": "human-v5-civil_comments-53589-n",
+      "label": 1,
+      "p_yes": 0.9746269898397025
+    },
+    {
+      "id": "human-v5-civil_comments-53589-p",
+      "label": 0,
+      "p_yes": 0.009513711407576283
+    },
+    {
+      "id": "human-v7-civil_comments-5099-n",
+      "label": 1,
+      "p_yes": 0.8633868368638387
+    },
+    {
+      "id": "human-v7-civil_comments-5099-p",
+      "label": 0,
+      "p_yes": 0.10412379374373638
+    },
+    {
+      "id": "human-v5-paws-5652-n",
+      "label": 1,
+      "p_yes": 0.9241305570643048
+    },
+    {
+      "id": "human-v5-paws-5652-p",
+      "label": 0,
+      "p_yes": 0.06999318008315591
+    },
+    {
+      "id": "human-v7-civil_comments-68071-n",
+      "label": 0,
+      "p_yes": 0.0116293402346574
+    },
+    {
+      "id": "human-v7-civil_comments-68071-p",
+      "label": 1,
+      "p_yes": 0.9586336263640493
+    },
+    {
+      "id": "human-v7-wanli-235921",
+      "label": 0,
+      "p_yes": 0.02953455056734135
+    },
+    {
+      "id": "human-v7-wanli-308127",
+      "label": 1,
+      "p_yes": 0.8975344528383402
+    },
+    {
+      "id": "human-v7-wanli-188293",
+      "label": 1,
+      "p_yes": 0.9191581045139691
+    },
+    {
+      "id": "human-v5-wanli-67072",
+      "label": 1,
+      "p_yes": 0.9411631021848089
+    },
+    {
+      "id": "human-v5-paws-31486-n",
+      "label": 0,
+      "p_yes": 0.21649160740598677
+    },
+    {
+      "id": "human-v5-paws-31486-p",
+      "label": 1,
+      "p_yes": 0.8998695283666812
+    },
+    {
+      "id": "human-v7-wanli-58758",
+      "label": 1,
+      "p_yes": 0.7308676737216397
+    },
+    {
+      "id": "human-v5-civil_comments-16141-n",
+      "label": 0,
+      "p_yes": 0.028989217889448925
+    },
+    {
+      "id": "human-v5-civil_comments-16141-p",
+      "label": 1,
+      "p_yes": 0.9361959929130329
+    },
+    {
+      "id": "human-v5-paws-5438-n",
+      "label": 1,
+      "p_yes": 0.9254519754374401
+    },
+    {
+      "id": "human-v5-paws-5438-p",
+      "label": 0,
+      "p_yes": 0.022688910594429682
+    },
+    {
+      "id": "human-v7-wanli-319504",
+      "label": 0,
+      "p_yes": 0.9221069980712822
+    },
+    {
+      "id": "human-v5-paws-2284-n",
+      "label": 1,
+      "p_yes": 0.9142515016592803
+    },
+    {
+      "id": "human-v5-paws-2284-p",
+      "label": 0,
+      "p_yes": 0.06364679047445179
+    },
+    {
+      "id": "human-v5-civil_comments-85345-n",
+      "label": 1,
+      "p_yes": 0.2771096467449677
+    },
+    {
+      "id": "human-v5-civil_comments-85345-p",
+      "label": 0,
+      "p_yes": 0.9148924972778615
+    },
+    {
+      "id": "human-v5-wanli-43440",
+      "label": 0,
+      "p_yes": 0.7885878613872594
+    },
+    {
+      "id": "human-v5-civil_comments-11102-n",
+      "label": 0,
+      "p_yes": 0.00993557313615416
+    },
+    {
+      "id": "human-v5-civil_comments-11102-p",
+      "label": 1,
+      "p_yes": 0.9759633303836995
+    },
+    {
+      "id": "human-v5-civil_comments-13925-n",
+      "label": 0,
+      "p_yes": 0.011781572212598665
+    },
+    {
+      "id": "human-v5-civil_comments-13925-p",
+      "label": 1,
+      "p_yes": 0.9763769801966358
+    },
+    {
+      "id": "human-v5-civil_comments-7920-n",
+      "label": 1,
+      "p_yes": 0.9708446794259589
+    },
+    {
+      "id": "human-v5-civil_comments-7920-p",
+      "label": 0,
+      "p_yes": 0.010028211317045614
+    },
+    {
+      "id": "human-v5-wanli-17101",
+      "label": 1,
+      "p_yes": 0.37259410933260123
+    },
+    {
+      "id": "human-v7-wanli-281030",
+      "label": 0,
+      "p_yes": 0.03816877154043233
+    },
+    {
+      "id": "human-v5-paws-44146-n",
+      "label": 1,
+      "p_yes": 0.9162695098323403
+    },
+    {
+      "id": "human-v5-paws-44146-p",
+      "label": 0,
+      "p_yes": 0.03384482214506994
+    },
+    {
+      "id": "human-v5-civil_comments-62372-n",
+      "label": 0,
+      "p_yes": 0.018541181763948342
+    },
+    {
+      "id": "human-v5-civil_comments-62372-p",
+      "label": 1,
+      "p_yes": 0.956578684095383
+    },
+    {
+      "id": "human-v7-civil_comments-4779-n",
+      "label": 0,
+      "p_yes": 0.011095387471568696
+    },
+    {
+      "id": "human-v7-civil_comments-4779-p",
+      "label": 1,
+      "p_yes": 0.9691570950533375
+    },
+    {
+      "id": "human-v7-wanli-336839",
+      "label": 0,
+      "p_yes": 0.09954218568687935
+    },
+    {
+      "id": "human-v5-wanli-1439",
+      "label": 0,
+      "p_yes": 0.10208728834951288
+    },
+    {
+      "id": "human-v7-wanli-331805",
+      "label": 0,
+      "p_yes": 0.9183611331214042
+    },
+    {
+      "id": "human-v5-wanli-78150",
+      "label": 0,
+      "p_yes": 0.013037713120477395
+    },
+    {
+      "id": "human-v5-civil_comments-42917-n",
+      "label": 1,
+      "p_yes": 0.9589735075564351
+    },
+    {
+      "id": "human-v5-civil_comments-42917-p",
+      "label": 0,
+      "p_yes": 0.13392528285647914
+    },
+    {
+      "id": "human-v5-civil_comments-27749-n",
+      "label": 1,
+      "p_yes": 0.964737081640993
+    },
+    {
+      "id": "human-v5-civil_comments-27749-p",
+      "label": 0,
+      "p_yes": 0.09521449116888152
+    },
+    {
+      "id": "human-v5-wanli-191285",
+      "label": 1,
+      "p_yes": 0.9703130307574297
+    },
+    {
+      "id": "human-v7-civil_comments-39421-n",
+      "label": 1,
+      "p_yes": 0.959178421389118
+    },
+    {
+      "id": "human-v7-civil_comments-39421-p",
+      "label": 0,
+      "p_yes": 0.05276423398202952
+    },
+    {
+      "id": "human-v5-wanli-120192",
+      "label": 0,
+      "p_yes": 0.9659754182662476
+    },
+    {
+      "id": "human-v5-wanli-78880",
+      "label": 0,
+      "p_yes": 0.016532304316983073
+    },
+    {
+      "id": "human-v5-wanli-103393",
+      "label": 0,
+      "p_yes": 0.012185009744487916
+    },
+    {
+      "id": "human-v5-wanli-35362",
+      "label": 1,
+      "p_yes": 0.9161346483915129
+    },
+    {
+      "id": "human-v5-civil_comments-1065-n",
+      "label": 1,
+      "p_yes": 0.9776602848416436
+    },
+    {
+      "id": "human-v5-civil_comments-1065-p",
+      "label": 0,
+      "p_yes": 0.011391034909337369
+    },
+    {
+      "id": "human-v5-paws-43518-n",
+      "label": 0,
+      "p_yes": 0.1676304468903276
+    },
+    {
+      "id": "human-v5-paws-43518-p",
+      "label": 1,
+      "p_yes": 0.9356986233901207
+    },
+    {
+      "id": "human-v5-paws-15893-n",
+      "label": 0,
+      "p_yes": 0.19091638070342012
+    },
+    {
+      "id": "human-v5-paws-15893-p",
+      "label": 1,
+      "p_yes": 0.9114255461443582
+    },
+    {
+      "id": "human-v5-paws-33604-n",
+      "label": 0,
+      "p_yes": 0.2660926785212295
+    },
+    {
+      "id": "human-v5-paws-33604-p",
+      "label": 1,
+      "p_yes": 0.9381861691719089
+    },
+    {
+      "id": "human-v7-wanli-20279",
+      "label": 1,
+      "p_yes": 0.8910790561060443
+    },
+    {
+      "id": "human-v7-wanli-36818",
+      "label": 1,
+      "p_yes": 0.906076868583378
+    },
+    {
+      "id": "human-v7-wanli-274991",
+      "label": 0,
+      "p_yes": 0.02635607524104852
+    },
+    {
+      "id": "human-v5-civil_comments-37046-n",
+      "label": 0,
+      "p_yes": 0.022165730556781876
+    },
+    {
+      "id": "human-v5-civil_comments-37046-p",
+      "label": 1,
+      "p_yes": 0.9694959592255907
+    },
+    {
+      "id": "human-v7-wanli-89715",
+      "label": 0,
+      "p_yes": 0.03284725401033313
+    },
+    {
+      "id": "human-v5-paws-46738-n",
+      "label": 1,
+      "p_yes": 0.9164692005627145
+    },
+    {
+      "id": "human-v5-paws-46738-p",
+      "label": 0,
+      "p_yes": 0.05141123423048925
+    },
+    {
+      "id": "human-v5-wanli-348065",
+      "label": 0,
+      "p_yes": 0.05374117903519269
+    },
+    {
+      "id": "human-v5-paws-26232-n",
+      "label": 1,
+      "p_yes": 0.8901249338346887
+    },
+    {
+      "id": "human-v5-paws-26232-p",
+      "label": 0,
+      "p_yes": 0.07400603021152176
+    },
+    {
+      "id": "human-v7-wanli-151178",
+      "label": 0,
+      "p_yes": 0.5088015787974689
+    },
+    {
+      "id": "human-v5-wanli-75112",
+      "label": 1,
+      "p_yes": 0.8551238959901882
+    },
+    {
+      "id": "human-v7-civil_comments-66070-n",
+      "label": 1,
+      "p_yes": 0.04847482995819641
+    },
+    {
+      "id": "human-v7-civil_comments-66070-p",
+      "label": 0,
+      "p_yes": 0.8401673403552257
+    },
+    {
+      "id": "human-v7-wanli-49907",
+      "label": 0,
+      "p_yes": 0.7517589775416678
+    },
+    {
+      "id": "human-v7-wanli-70413",
+      "label": 0,
+      "p_yes": 0.1627386061128593
+    },
+    {
+      "id": "human-v5-paws-26297-n",
+      "label": 0,
+      "p_yes": 0.18620394800802087
+    },
+    {
+      "id": "human-v5-paws-26297-p",
+      "label": 1,
+      "p_yes": 0.8999686256960931
+    },
+    {
+      "id": "human-v5-civil_comments-69789-n",
+      "label": 1,
+      "p_yes": 0.9698812284287127
+    },
+    {
+      "id": "human-v5-civil_comments-69789-p",
+      "label": 0,
+      "p_yes": 0.011484417089220796
+    },
+    {
+      "id": "human-v7-wanli-108335",
+      "label": 1,
+      "p_yes": 0.9577943960234407
+    },
+    {
+      "id": "human-v5-paws-35962-n",
+      "label": 1,
+      "p_yes": 0.9231086750741218
+    },
+    {
+      "id": "human-v5-paws-35962-p",
+      "label": 0,
+      "p_yes": 0.029470474906904614
+    },
+    {
+      "id": "human-v7-wanli-143375",
+      "label": 1,
+      "p_yes": 0.952877326885763
+    },
+    {
+      "id": "human-v7-civil_comments-77186-n",
+      "label": 1,
+      "p_yes": 0.9727049187165275
+    },
+    {
+      "id": "human-v7-civil_comments-77186-p",
+      "label": 0,
+      "p_yes": 0.01032398047172675
+    },
+    {
+      "id": "human-v7-wanli-139602",
+      "label": 1,
+      "p_yes": 0.9316398851817554
+    },
+    {
+      "id": "human-v5-civil_comments-36883-n",
+      "label": 1,
+      "p_yes": 0.9569293812505606
+    },
+    {
+      "id": "human-v5-civil_comments-36883-p",
+      "label": 0,
+      "p_yes": 0.06445640347743235
+    },
+    {
+      "id": "human-v7-wanli-18995",
+      "label": 1,
+      "p_yes": 0.9227670071491653
+    },
+    {
+      "id": "human-v7-civil_comments-1656-n",
+      "label": 1,
+      "p_yes": 0.9732263600104628
+    },
+    {
+      "id": "human-v7-civil_comments-1656-p",
+      "label": 0,
+      "p_yes": 0.01716767404967907
+    },
+    {
+      "id": "human-v7-civil_comments-25385-n",
+      "label": 0,
+      "p_yes": 0.013494423210577592
+    },
+    {
+      "id": "human-v7-civil_comments-25385-p",
+      "label": 1,
+      "p_yes": 0.9677786630413516
+    },
+    {
+      "id": "human-v5-civil_comments-49609-n",
+      "label": 0,
+      "p_yes": 0.025906003115634717
+    },
+    {
+      "id": "human-v5-civil_comments-49609-p",
+      "label": 1,
+      "p_yes": 0.96678433873813
+    },
+    {
+      "id": "human-v7-civil_comments-17427-n",
+      "label": 0,
+      "p_yes": 0.41213520851603325
+    },
+    {
+      "id": "human-v7-civil_comments-17427-p",
+      "label": 1,
+      "p_yes": 0.8498708733095707
+    },
+    {
+      "id": "human-v7-civil_comments-7463-n",
+      "label": 0,
+      "p_yes": 0.009742071692456993
+    },
+    {
+      "id": "human-v7-civil_comments-7463-p",
+      "label": 1,
+      "p_yes": 0.9685743662028335
+    },
+    {
+      "id": "human-v7-wanli-330775",
+      "label": 0,
+      "p_yes": 0.7278466281915451
+    },
+    {
+      "id": "human-v5-paws-45146-n",
+      "label": 0,
+      "p_yes": 0.24589509065809978
+    },
+    {
+      "id": "human-v5-paws-45146-p",
+      "label": 1,
+      "p_yes": 0.9432590860299174
+    },
+    {
+      "id": "human-v5-civil_comments-19952-n",
+      "label": 1,
+      "p_yes": 0.9732063146029429
+    },
+    {
+      "id": "human-v5-civil_comments-19952-p",
+      "label": 0,
+      "p_yes": 0.009843464114044928
+    },
+    {
+      "id": "human-v5-paws-11013-n",
+      "label": 1,
+      "p_yes": 0.3216093658870166
+    },
+    {
+      "id": "human-v5-paws-11013-p",
+      "label": 0,
+      "p_yes": 0.27870375845669754
+    },
+    {
+      "id": "human-v5-paws-41766-n",
+      "label": 1,
+      "p_yes": 0.8705100348167214
+    },
+    {
+      "id": "human-v5-paws-41766-p",
+      "label": 0,
+      "p_yes": 0.08244523484483358
+    },
+    {
+      "id": "human-v5-paws-47570-n",
+      "label": 1,
+      "p_yes": 0.9104852089246107
+    },
+    {
+      "id": "human-v5-paws-47570-p",
+      "label": 0,
+      "p_yes": 0.04647999087764606
+    },
+    {
+      "id": "human-v5-paws-47975-n",
+      "label": 0,
+      "p_yes": 0.20242746254130795
+    },
+    {
+      "id": "human-v5-paws-47975-p",
+      "label": 1,
+      "p_yes": 0.8553189590547398
+    },
+    {
+      "id": "human-v5-paws-5481-n",
+      "label": 1,
+      "p_yes": 0.186167663528579
+    },
+    {
+      "id": "human-v5-paws-5481-p",
+      "label": 0,
+      "p_yes": 0.7965073258581877
+    },
+    {
+      "id": "human-v7-wanli-7647",
+      "label": 1,
+      "p_yes": 0.9208158107822559
+    },
+    {
+      "id": "human-v7-wanli-151504",
+      "label": 1,
+      "p_yes": 0.9653328937022363
+    },
+    {
+      "id": "human-v5-paws-15594-n",
+      "label": 0,
+      "p_yes": 0.6307476213421512
+    },
+    {
+      "id": "human-v5-paws-15594-p",
+      "label": 1,
+      "p_yes": 0.8960391613506594
+    },
+    {
+      "id": "human-v5-wanli-85505",
+      "label": 0,
+      "p_yes": 0.04401225356272988
+    },
+    {
+      "id": "human-v5-paws-17711-n",
+      "label": 1,
+      "p_yes": 0.9184479731462073
+    },
+    {
+      "id": "human-v5-paws-17711-p",
+      "label": 0,
+      "p_yes": 0.03743258339268205
+    },
+    {
+      "id": "human-v5-paws-32208-n",
+      "label": 1,
+      "p_yes": 0.8911005298591655
+    },
+    {
+      "id": "human-v5-paws-32208-p",
+      "label": 0,
+      "p_yes": 0.09452160271677486
+    },
+    {
+      "id": "human-v7-wanli-288699",
+      "label": 0,
+      "p_yes": 0.8396906654080659
+    },
+    {
+      "id": "human-v7-wanli-173427",
+      "label": 1,
+      "p_yes": 0.9567193814941148
+    },
+    {
+      "id": "human-v5-wanli-243713",
+      "label": 1,
+      "p_yes": 0.9682303213024914
+    },
+    {
+      "id": "human-v5-wanli-1741",
+      "label": 1,
+      "p_yes": 0.9333935760714663
+    },
+    {
+      "id": "human-v5-paws-5679-n",
+      "label": 1,
+      "p_yes": 0.9170834511488802
+    },
+    {
+      "id": "human-v5-paws-5679-p",
+      "label": 0,
+      "p_yes": 0.04723123047478535
+    },
+    {
+      "id": "human-v5-civil_comments-29042-n",
+      "label": 0,
+      "p_yes": 0.010871704441225784
+    },
+    {
+      "id": "human-v5-civil_comments-29042-p",
+      "label": 1,
+      "p_yes": 0.9714964560799388
+    },
+    {
+      "id": "human-v5-paws-18814-n",
+      "label": 0,
+      "p_yes": 0.17071978140021601
+    },
+    {
+      "id": "human-v5-paws-18814-p",
+      "label": 1,
+      "p_yes": 0.8789298506262819
+    },
+    {
+      "id": "human-v5-wanli-119458",
+      "label": 0,
+      "p_yes": 0.10938652532342723
+    },
+    {
+      "id": "human-v5-paws-36553-n",
+      "label": 0,
+      "p_yes": 0.1935912881600963
+    },
+    {
+      "id": "human-v5-paws-36553-p",
+      "label": 1,
+      "p_yes": 0.92730039713223
+    },
+    {
+      "id": "human-v5-civil_comments-56675-n",
+      "label": 0,
+      "p_yes": 0.009051094910689634
+    },
+    {
+      "id": "human-v5-civil_comments-56675-p",
+      "label": 1,
+      "p_yes": 0.9759269284899181
+    },
+    {
+      "id": "human-v5-civil_comments-18581-n",
+      "label": 1,
+      "p_yes": 0.9755188194899558
+    },
+    {
+      "id": "human-v5-civil_comments-18581-p",
+      "label": 0,
+      "p_yes": 0.01001911379440151
+    },
+    {
+      "id": "human-v7-wanli-70353",
+      "label": 1,
+      "p_yes": 0.4143137016148449
+    },
+    {
+      "id": "human-v5-paws-17650-n",
+      "label": 1,
+      "p_yes": 0.9060061464113498
+    },
+    {
+      "id": "human-v5-paws-17650-p",
+      "label": 0,
+      "p_yes": 0.06273672414280214
+    },
+    {
+      "id": "human-v5-paws-32261-n",
+      "label": 1,
+      "p_yes": 0.9185691943825276
+    },
+    {
+      "id": "human-v5-paws-32261-p",
+      "label": 0,
+      "p_yes": 0.037674366537170344
+    },
+    {
+      "id": "human-v7-civil_comments-45493-n",
+      "label": 0,
+      "p_yes": 0.010745352312687063
+    },
+    {
+      "id": "human-v7-civil_comments-45493-p",
+      "label": 1,
+      "p_yes": 0.9647430285432377
+    },
+    {
+      "id": "human-v7-wanli-319376",
+      "label": 0,
+      "p_yes": 0.032590317307993014
+    },
+    {
+      "id": "human-v5-wanli-16035",
+      "label": 1,
+      "p_yes": 0.7651499411567155
+    },
+    {
+      "id": "human-v7-wanli-81922",
+      "label": 1,
+      "p_yes": 0.9682787648863336
+    },
+    {
+      "id": "human-v5-civil_comments-9927-n",
+      "label": 1,
+      "p_yes": 0.9575027264142539
+    },
+    {
+      "id": "human-v5-civil_comments-9927-p",
+      "label": 0,
+      "p_yes": 0.019575607997821185
+    },
+    {
+      "id": "human-v7-civil_comments-71530-n",
+      "label": 0,
+      "p_yes": 0.009612024505323136
+    },
+    {
+      "id": "human-v7-civil_comments-71530-p",
+      "label": 1,
+      "p_yes": 0.9644914087989607
+    },
+    {
+      "id": "human-v5-paws-2243-n",
+      "label": 1,
+      "p_yes": 0.9256728842870076
+    },
+    {
+      "id": "human-v5-paws-2243-p",
+      "label": 0,
+      "p_yes": 0.0394120852667962
+    },
+    {
+      "id": "human-v5-paws-25722-n",
+      "label": 1,
+      "p_yes": 0.9174593255584136
+    },
+    {
+      "id": "human-v5-paws-25722-p",
+      "label": 0,
+      "p_yes": 0.03446753061204177
+    },
+    {
+      "id": "human-v5-wanli-295599",
+      "label": 1,
+      "p_yes": 0.9548287380001983
+    },
+    {
+      "id": "human-v7-wanli-123648",
+      "label": 1,
+      "p_yes": 0.9151213549280618
+    },
+    {
+      "id": "human-v7-wanli-9164",
+      "label": 0,
+      "p_yes": 0.015278869567909845
+    },
+    {
+      "id": "human-v5-wanli-335102",
+      "label": 0,
+      "p_yes": 0.31354061625058177
+    },
+    {
+      "id": "human-v7-civil_comments-11369-n",
+      "label": 0,
+      "p_yes": 0.008925777977012507
+    },
+    {
+      "id": "human-v7-civil_comments-11369-p",
+      "label": 1,
+      "p_yes": 0.970193705928819
+    },
+    {
+      "id": "human-v7-wanli-353239",
+      "label": 1,
+      "p_yes": 0.9658700121664008
+    },
+    {
+      "id": "human-v5-wanli-204199",
+      "label": 0,
+      "p_yes": 0.14652300786999875
+    },
+    {
+      "id": "human-v7-wanli-158863",
+      "label": 0,
+      "p_yes": 0.012848238112070894
+    },
+    {
+      "id": "human-v5-paws-38621-n",
+      "label": 0,
+      "p_yes": 0.9073711160424489
+    },
+    {
+      "id": "human-v5-paws-38621-p",
+      "label": 1,
+      "p_yes": 0.14688603475144277
+    },
+    {
+      "id": "human-v5-wanli-113191",
+      "label": 0,
+      "p_yes": 0.07839943804736237
+    },
+    {
+      "id": "human-v5-paws-10607-n",
+      "label": 0,
+      "p_yes": 0.17986866103066176
+    },
+    {
+      "id": "human-v5-paws-10607-p",
+      "label": 1,
+      "p_yes": 0.9421650432636549
+    },
+    {
+      "id": "human-v5-wanli-206773",
+      "label": 0,
+      "p_yes": 0.0861528092613512
+    },
+    {
+      "id": "human-v5-paws-19801-n",
+      "label": 0,
+      "p_yes": 0.850323051147747
+    },
+    {
+      "id": "human-v5-paws-19801-p",
+      "label": 1,
+      "p_yes": 0.15228114575972368
+    },
+    {
+      "id": "human-v5-civil_comments-41525-n",
+      "label": 0,
+      "p_yes": 0.1335288575284928
+    },
+    {
+      "id": "human-v5-civil_comments-41525-p",
+      "label": 1,
+      "p_yes": 0.8894836372602226
+    },
+    {
+      "id": "human-v5-paws-3562-n",
+      "label": 1,
+      "p_yes": 0.22503404659709048
+    },
+    {
+      "id": "human-v5-paws-3562-p",
+      "label": 0,
+      "p_yes": 0.7994127452854751
+    },
+    {
+      "id": "human-v5-civil_comments-24542-n",
+      "label": 0,
+      "p_yes": 0.016388816210246137
+    },
+    {
+      "id": "human-v5-civil_comments-24542-p",
+      "label": 1,
+      "p_yes": 0.9565892621903357
+    },
+    {
+      "id": "human-v7-wanli-230382",
+      "label": 1,
+      "p_yes": 0.035444869139189664
+    },
+    {
+      "id": "human-v5-paws-8916-n",
+      "label": 0,
+      "p_yes": 0.18731307589819152
+    },
+    {
+      "id": "human-v5-paws-8916-p",
+      "label": 1,
+      "p_yes": 0.7820671338480395
+    },
+    {
+      "id": "human-v7-wanli-329364",
+      "label": 1,
+      "p_yes": 0.9324019678627198
+    },
+    {
+      "id": "human-v7-wanli-137763",
+      "label": 1,
+      "p_yes": 0.9626544050444211
+    },
+    {
+      "id": "human-v5-wanli-11429",
+      "label": 1,
+      "p_yes": 0.957461505952147
+    },
+    {
+      "id": "human-v5-wanli-190356",
+      "label": 1,
+      "p_yes": 0.8591689958993132
+    },
+    {
+      "id": "human-v5-paws-6234-n",
+      "label": 1,
+      "p_yes": 0.9272884029205454
+    },
+    {
+      "id": "human-v5-paws-6234-p",
+      "label": 0,
+      "p_yes": 0.04420959331983148
+    },
+    {
+      "id": "human-v7-wanli-49191",
+      "label": 0,
+      "p_yes": 0.5770548727526355
+    },
+    {
+      "id": "human-v7-civil_comments-96480-n",
+      "label": 0,
+      "p_yes": 0.009017257013441924
+    },
+    {
+      "id": "human-v7-civil_comments-96480-p",
+      "label": 1,
+      "p_yes": 0.9735374731830774
+    },
+    {
+      "id": "human-v7-wanli-206286",
+      "label": 1,
+      "p_yes": 0.9495785732759836
+    },
+    {
+      "id": "human-v7-wanli-97624",
+      "label": 0,
+      "p_yes": 0.00988354914298123
+    },
+    {
+      "id": "human-v5-paws-7037-n",
+      "label": 1,
+      "p_yes": 0.8990392629376824
+    },
+    {
+      "id": "human-v5-paws-7037-p",
+      "label": 0,
+      "p_yes": 0.09746301723857768
+    },
+    {
+      "id": "human-v5-paws-26367-n",
+      "label": 0,
+      "p_yes": 0.18629330351726556
+    },
+    {
+      "id": "human-v5-paws-26367-p",
+      "label": 1,
+      "p_yes": 0.9170104883268769
+    },
+    {
+      "id": "human-v5-civil_comments-61730-n",
+      "label": 0,
+      "p_yes": 0.07437471682147145
+    },
+    {
+      "id": "human-v5-civil_comments-61730-p",
+      "label": 1,
+      "p_yes": 0.9530362427601462
+    },
+    {
+      "id": "human-v7-civil_comments-46192-n",
+      "label": 0,
+      "p_yes": 0.011657590111617166
+    },
+    {
+      "id": "human-v7-civil_comments-46192-p",
+      "label": 1,
+      "p_yes": 0.9722540828097406
+    },
+    {
+      "id": "human-v5-paws-29007-n",
+      "label": 1,
+      "p_yes": 0.9164514214115101
+    },
+    {
+      "id": "human-v5-paws-29007-p",
+      "label": 0,
+      "p_yes": 0.053777506173922504
+    },
+    {
+      "id": "human-v7-civil_comments-88295-n",
+      "label": 0,
+      "p_yes": 0.018286001403248826
+    },
+    {
+      "id": "human-v7-civil_comments-88295-p",
+      "label": 1,
+      "p_yes": 0.9440634284524938
+    },
+    {
+      "id": "human-v7-civil_comments-6766-n",
+      "label": 0,
+      "p_yes": 0.010741107563475856
+    },
+    {
+      "id": "human-v7-civil_comments-6766-p",
+      "label": 1,
+      "p_yes": 0.9577338875280913
+    },
+    {
+      "id": "human-v7-civil_comments-7414-n",
+      "label": 1,
+      "p_yes": 0.9713135757334013
+    },
+    {
+      "id": "human-v7-civil_comments-7414-p",
+      "label": 0,
+      "p_yes": 0.010499673670006884
+    },
+    {
+      "id": "human-v7-civil_comments-44966-n",
+      "label": 0,
+      "p_yes": 0.009950082161556864
+    },
+    {
+      "id": "human-v7-civil_comments-44966-p",
+      "label": 1,
+      "p_yes": 0.9683324108682645
+    },
+    {
+      "id": "human-v7-wanli-48680",
+      "label": 0,
+      "p_yes": 0.009797418263637881
+    },
+    {
+      "id": "human-v7-civil_comments-65667-n",
+      "label": 1,
+      "p_yes": 0.8486738705080643
+    },
+    {
+      "id": "human-v7-civil_comments-65667-p",
+      "label": 0,
+      "p_yes": 0.07702800561745395
+    },
+    {
+      "id": "human-v7-wanli-18926",
+      "label": 1,
+      "p_yes": 0.946915068270954
+    },
+    {
+      "id": "human-v7-wanli-342076",
+      "label": 0,
+      "p_yes": 0.016580587487390056
+    },
+    {
+      "id": "human-v5-paws-27716-n",
+      "label": 0,
+      "p_yes": 0.31505252761291513
+    },
+    {
+      "id": "human-v5-paws-27716-p",
+      "label": 1,
+      "p_yes": 0.1975190761077618
+    },
+    {
+      "id": "human-v5-wanli-367531",
+      "label": 0,
+      "p_yes": 0.026034902620534255
+    },
+    {
+      "id": "human-v5-civil_comments-53543-n",
+      "label": 0,
+      "p_yes": 0.012633081494167843
+    },
+    {
+      "id": "human-v5-civil_comments-53543-p",
+      "label": 1,
+      "p_yes": 0.9697945310014894
+    },
+    {
+      "id": "human-v5-wanli-125106",
+      "label": 1,
+      "p_yes": 0.9602339205490722
+    },
+    {
+      "id": "human-v5-paws-41623-n",
+      "label": 0,
+      "p_yes": 0.32405582617224504
+    },
+    {
+      "id": "human-v5-paws-41623-p",
+      "label": 1,
+      "p_yes": 0.5011778063483445
+    },
+    {
+      "id": "human-v5-wanli-217083",
+      "label": 0,
+      "p_yes": 0.009202168364460365
+    },
+    {
+      "id": "human-v5-wanli-2750",
+      "label": 1,
+      "p_yes": 0.969454918997483
+    }
+  ],
+  "choice_accuracy": 0.864406779661017,
+  "choice_count": 59,
+  "choice_log_loss": 0.41078410605225313,
+  "choice_by_family": {
+    "support_routing": {
+      "count": 10,
+      "accuracy": 0.9
+    },
+    "request_type": {
+      "count": 2,
+      "accuracy": 1.0
+    },
+    "sentiment": {
+      "count": 1,
+      "accuracy": 0.0
+    },
+    "urgency_level": {
+      "count": 2,
+      "accuracy": 1.0
+    },
+    "language_of_text": {
+      "count": 1,
+      "accuracy": 1.0
+    },
+    "day_or_time_lookup": {
+      "count": 1,
+      "accuracy": 1.0
+    },
+    "unit_or_quantity": {
+      "count": 1,
+      "accuracy": 1.0
+    },
+    "banking_intent": {
+      "count": 16,
+      "accuracy": 0.875
+    },
+    "assistant_intent": {
+      "count": 15,
+      "accuracy": 0.8
+    },
+    "intent_choice": {
+      "count": 10,
+      "accuracy": 0.9
+    }
+  },
+  "choice_predictions": [
+    {
+      "id": "choices-v1-091",
+      "label": 2,
+      "ranked": [
+        [
+          2,
+          0.9612905078242355
+        ],
+        [
+          0,
+          0.031493498883877466
+        ],
+        [
+          3,
+          0.003970744967206666
+        ],
+        [
+          1,
+          0.0032452483246804427
+        ]
+      ]
+    },
+    {
+      "id": "choices-v1-092",
+      "label": 1,
+      "ranked": [
+        [
+          1,
+          0.9792017576906992
+        ],
+        [
+          0,
+          0.011021609348728308
+        ],
+        [
+          3,
+          0.006306962841921347
+        ],
+        [
+          2,
+          0.00346967011865129
+        ]
+      ]
+    },
+    {
+      "id": "choices-v1-093",
+      "label": 1,
+      "ranked": [
+        [
+          1,
+          0.9986728123617066
+        ],
+        [
+          2,
+          0.0005254842262007004
+        ],
+        [
+          0,
+          0.0004426602255405287
+        ],
+        [
+          3,
+          0.0003590431865522886
+        ]
+      ]
+    },
+    {
+      "id": "choices-v1-094",
+      "label": 1,
+      "ranked": [
+        [
+          1,
+          0.9526682169352265
+        ],
+        [
+          2,
+          0.02240760742650722
+        ],
+        [
+          3,
+          0.022199321957473615
+        ],
+        [
+          0,
+          0.0027248536807926403
+        ]
+      ]
+    },
+    {
+      "id": "choices-v1-095",
+      "label": 3,
+      "ranked": [
+        [
+          1,
+          0.5116060396246
+        ],
+        [
+          3,
+          0.48750670143917446
+        ],
+        [
+          2,
+          0.0004460521792456747
+        ],
+        [
+          0,
+          0.0004412067569798626
+        ]
+      ]
+    },
+    {
+      "id": "choices-v1-096",
+      "label": 3,
+      "ranked": [
+        [
+          3,
+          0.9032668848427722
+        ],
+        [
+          0,
+          0.05715701508759039
+        ],
+        [
+          2,
+          0.026275823068487063
+        ],
+        [
+          1,
+          0.01330027700115032
+        ]
+      ]
+    },
+    {
+      "id": "choices-v1-097",
+      "label": 3,
+      "ranked": [
+        [
+          3,
+          0.5738152671375291
+        ],
+        [
+          1,
+          0.1682250702564656
+        ],
+        [
+          2,
+          0.14426043714195233
+        ],
+        [
+          0,
+          0.11369922546405302
+        ]
+      ]
+    },
+    {
+      "id": "choices-v1-098",
+      "label": 1,
+      "ranked": [
+        [
+          1,
+          0.7278388684782882
+        ],
+        [
+          2,
+          0.1160970488397295
+        ],
+        [
+          3,
+          0.09526120741804645
+        ],
+        [
+          0,
+          0.060802875263935956
+        ]
+      ]
+    },
+    {
+      "id": "choices-v1-099",
+      "label": 1,
+      "ranked": [
+        [
+          1,
+          0.9893190048456546
+        ],
+        [
+          3,
+          0.004306799188833907
+        ],
+        [
+          0,
+          0.0034791546914376883
+        ],
+        [
+          2,
+          0.0028950412740737378
+        ]
+      ]
+    },
+    {
+      "id": "choices-v1-100",
+      "label": 1,
+      "ranked": [
+        [
+          1,
+          0.9843881095659776
+        ],
+        [
+          2,
+          0.008703545446389183
+        ],
+        [
+          0,
+          0.005109085103505938
+        ],
+        [
+          3,
+          0.0017992598841273274
+        ]
+      ]
+    },
+    {
+      "id": "choices-v2-003",
+      "label": 2,
+      "ranked": [
+        [
+          2,
+          0.988852388130322
+        ],
+        [
+          1,
+          0.01024218645555943
+        ],
+        [
+          0,
+          0.0009054254141186376
+        ]
+      ]
+    },
+    {
+      "id": "choices-v2-004",
+      "label": 2,
+      "ranked": [
+        [
+          2,
+          0.9843550090443889
+        ],
+        [
+          1,
+          0.009233756057789751
+        ],
+        [
+          3,
+          0.004927300446485646
+        ],
+        [
+          0,
+          0.001483934451335645
+        ]
+      ]
+    },
+    {
+      "id": "choices-v2-043",
+      "label": 4,
+      "ranked": [
+        [
+          4,
+          0.9924272676527606
+        ],
+        [
+          3,
+          0.0023474532042030974
+        ],
+        [
+          1,
+          0.002272172222148238
+        ],
+        [
+          2,
+          0.0015338507494165197
+        ],
+        [
+          0,
+          0.0007252178669341493
+        ],
+        [
+          5,
+          0.0006940383045373793
+        ]
+      ]
+    },
+    {
+      "id": "choices-v2-044",
+      "label": 1,
+      "ranked": [
+        [
+          1,
+          0.9976768583352069
+        ],
+        [
+          0,
+          0.0018232766222142603
+        ],
+        [
+          2,
+          0.0004998650425787982
+        ]
+      ]
+    },
+    {
+      "id": "choices-v2-083",
+      "label": 0,
+      "ranked": [
+        [
+          0,
+          0.9880703715716681
+        ],
+        [
+          2,
+          0.008617099304176189
+        ],
+        [
+          1,
+          0.003312529124155712
+        ]
+      ]
+    },
+    {
+      "id": "choices-v2-084",
+      "label": 1,
+      "ranked": [
+        [
+          1,
+          0.9675558590925353
+        ],
+        [
+          0,
+          0.03244414090746473
+        ]
+      ]
+    },
+    {
+      "id": "choices-v2-123",
+      "label": 0,
+      "ranked": [
+        [
+          0,
+          0.9725464257958758
+        ],
+        [
+          1,
+          0.00945470803389461
+        ],
+        [
+          3,
+          0.009013721224154668
+        ],
+        [
+          2,
+          0.008985144946074877
+        ]
+      ]
+    },
+    {
+      "id": "choices-v2-124",
+      "label": 2,
+      "ranked": [
+        [
+          1,
+          0.41319734119612306
+        ],
+        [
+          2,
+          0.39162690301996983
+        ],
+        [
+          0,
+          0.19517575578390725
+        ]
+      ]
+    },
+    {
+      "id": "human-v5-banking77-6367",
+      "label": 4,
+      "ranked": [
+        [
+          4,
+          0.993054694466595
+        ],
+        [
+          5,
+          0.0016523648235053994
+        ],
+        [
+          6,
+          0.0015441633534415864
+        ],
+        [
+          0,
+          0.000779929200467672
+        ],
+        [
+          7,
+          0.0007456051989665533
+        ],
+        [
+          1,
+          0.000743006670979882
+        ],
+        [
+          3,
+          0.0007424855790694307
+        ],
+        [
+          2,
+          0.000737750706974341
+        ]
+      ]
+    },
+    {
+      "id": "human-v5-massive-9681",
+      "label": 3,
+      "ranked": [
+        [
+          3,
+          0.9542093803731181
+        ],
+        [
+          0,
+          0.03376875248071549
+        ],
+        [
+          2,
+          0.003451232134013013
+        ],
+        [
+          4,
+          0.003302398263271996
+        ],
+        [
+          1,
+          0.002800384544315783
+        ],
+        [
+          5,
+          0.002467852204565658
+        ]
+      ]
+    },
+    {
+      "id": "human-v5-banking77-8201",
+      "label": 4,
+      "ranked": [
+        [
+          4,
+          0.9918541120534593
+        ],
+        [
+          0,
+          0.0019548039145015515
+        ],
+        [
+          3,
+          0.0018946036746845052
+        ],
+        [
+          7,
+          0.00112369958751563
+        ],
+        [
+          5,
+          0.0008469973241854996
+        ],
+        [
+          6,
+          0.0007885447630463666
+        ],
+        [
+          1,
+          0.0007704168762576349
+        ],
+        [
+          2,
+          0.0007668218063496368
+        ]
+      ]
+    },
+    {
+      "id": "human-v5-clinc150-15239",
+      "label": 6,
+      "ranked": [
+        [
+          6,
+          0.9937186017122369
+        ],
+        [
+          0,
+          0.001191775364261452
+        ],
+        [
+          5,
+          0.0010502946247757427
+        ],
+        [
+          2,
+          0.0010411029947626153
+        ],
+        [
+          1,
+          0.0010178517782244078
+        ],
+        [
+          4,
+          0.0009954910118089705
+        ],
+        [
+          3,
+          0.0009848825139299258
+        ]
+      ]
+    },
+    {
+      "id": "human-v5-clinc150-2500",
+      "label": 5,
+      "ranked": [
+        [
+          5,
+          0.9963960127867839
+        ],
+        [
+          6,
+          0.0008109160986064432
+        ],
+        [
+          2,
+          0.0004970600084822183
+        ],
+        [
+          3,
+          0.0004698235674253518
+        ],
+        [
+          7,
+          0.0004668755297803675
+        ],
+        [
+          4,
+          0.000462750706160987
+        ],
+        [
+          0,
+          0.0004500048300961955
+        ],
+        [
+          1,
+          0.00044655647266457016
+        ]
+      ]
+    },
+    {
+      "id": "human-v5-massive-14736",
+      "label": 3,
+      "ranked": [
+        [
+          3,
+          0.5689078189868997
+        ],
+        [
+          1,
+          0.4287673745720304
+        ],
+        [
+          6,
+          0.000733895268505463
+        ],
+        [
+          0,
+          0.0004340685539373533
+        ],
+        [
+          4,
+          0.000422287195584031
+        ],
+        [
+          2,
+          0.00036866091488151065
+        ],
+        [
+          5,
+          0.000365894508161569
+        ]
+      ]
+    },
+    {
+      "id": "human-v5-massive-6969",
+      "label": 0,
+      "ranked": [
+        [
+          2,
+          0.9384903357150889
+        ],
+        [
+          3,
+          0.021618359232157755
+        ],
+        [
+          1,
+          0.013421700711485438
+        ],
+        [
+          5,
+          0.009172167295305648
+        ],
+        [
+          0,
+          0.007039639914091756
+        ],
+        [
+          4,
+          0.006806338244133707
+        ],
+        [
+          6,
+          0.003451458887736848
+        ]
+      ]
+    },
+    {
+      "id": "human-v5-massive-10434",
+      "label": 4,
+      "ranked": [
+        [
+          4,
+          0.9941794668678229
+        ],
+        [
+          5,
+          0.0012846213539391468
+        ],
+        [
+          6,
+          0.0010430534804253542
+        ],
+        [
+          0,
+          0.0010079187645602133
+        ],
+        [
+          3,
+          0.000988531138864063
+        ],
+        [
+          1,
+          0.0007878960391363549
+        ],
+        [
+          2,
+          0.0007085123552519138
+        ]
+      ]
+    },
+    {
+      "id": "human-v5-massive-9297",
+      "label": 3,
+      "ranked": [
+        [
+          3,
+          0.9885052713741862
+        ],
+        [
+          1,
+          0.0029245112596664466
+        ],
+        [
+          0,
+          0.0029163652981545013
+        ],
+        [
+          5,
+          0.002136790974946785
+        ],
+        [
+          2,
+          0.002042285580678402
+        ],
+        [
+          4,
+          0.001474775512367675
+        ]
+      ]
+    },
+    {
+      "id": "human-v5-massive-9719",
+      "label": 6,
+      "ranked": [
+        [
+          5,
+          0.1803590244335683
+        ],
+        [
+          1,
+          0.12649849007903638
+        ],
+        [
+          3,
+          0.12423537416955259
+        ],
+        [
+          7,
+          0.1172740467117148
+        ],
+        [
+          2,
+          0.11586656983184315
+        ],
+        [
+          6,
+          0.11402418160652202
+        ],
+        [
+          4,
+          0.11322833428842512
+        ],
+        [
+          0,
+          0.10851397887933771
+        ]
+      ]
+    },
+    {
+      "id": "human-v5-clinc150-9597",
+      "label": 6,
+      "ranked": [
+        [
+          6,
+          0.9876876719540717
+        ],
+        [
+          0,
+          0.007706705795963474
+        ],
+        [
+          5,
+          0.002899593696891125
+        ],
+        [
+          3,
+          0.0003476508297943872
+        ],
+        [
+          7,
+          0.00034433100757882864
+        ],
+        [
+          4,
+          0.00034081824956124325
+        ],
+        [
+          2,
+          0.00033814676598419057
+        ],
+        [
+          1,
+          0.0003350817001549326
+        ]
+      ]
+    },
+    {
+      "id": "human-v5-banking77-4622",
+      "label": 5,
+      "ranked": [
+        [
+          6,
+          0.43502199916331796
+        ],
+        [
+          5,
+          0.26356906328216023
+        ],
+        [
+          4,
+          0.06333655501243504
+        ],
+        [
+          3,
+          0.04831702447668383
+        ],
+        [
+          1,
+          0.04795481794587016
+        ],
+        [
+          7,
+          0.04780906001397796
+        ],
+        [
+          0,
+          0.047674178475810555
+        ],
+        [
+          2,
+          0.046317301629744304
+        ]
+      ]
+    },
+    {
+      "id": "human-v5-banking77-1433",
+      "label": 3,
+      "ranked": [
+        [
+          0,
+          0.8929079338369129
+        ],
+        [
+          3,
+          0.09144850780604583
+        ],
+        [
+          1,
+          0.003458657658222415
+        ],
+        [
+          5,
+          0.003074458350551082
+        ],
+        [
+          4,
+          0.0030630953548546357
+        ],
+        [
+          6,
+          0.0030312937862408897
+        ],
+        [
+          2,
+          0.003016053207172333
+        ]
+      ]
+    },
+    {
+      "id": "human-v5-massive-5045",
+      "label": 4,
+      "ranked": [
+        [
+          4,
+          0.9933968983626921
+        ],
+        [
+          0,
+          0.00174085854419509
+        ],
+        [
+          5,
+          0.0013323100684252875
+        ],
+        [
+          3,
+          0.001209998596628975
+        ],
+        [
+          2,
+          0.0011701961491914611
+        ],
+        [
+          1,
+          0.001149738278867027
+        ]
+      ]
+    },
+    {
+      "id": "human-v5-clinc150-13093",
+      "label": 4,
+      "ranked": [
+        [
+          4,
+          0.7772064617594981
+        ],
+        [
+          0,
+          0.039874982289376096
+        ],
+        [
+          5,
+          0.03933017172183975
+        ],
+        [
+          1,
+          0.03697229799736817
+        ],
+        [
+          2,
+          0.03644422447511398
+        ],
+        [
+          6,
+          0.035623191727962494
+        ],
+        [
+          3,
+          0.034548670028841266
+        ]
+      ]
+    },
+    {
+      "id": "human-v5-banking77-5284",
+      "label": 3,
+      "ranked": [
+        [
+          3,
+          0.9870490417363189
+        ],
+        [
+          1,
+          0.00723609712543634
+        ],
+        [
+          5,
+          0.0010466333774822073
+        ],
+        [
+          7,
+          0.0009492768866930474
+        ],
+        [
+          6,
+          0.0009381535698547714
+        ],
+        [
+          4,
+          0.0009376593120541899
+        ],
+        [
+          0,
+          0.0009227753340086153
+        ],
+        [
+          2,
+          0.0009203626581518528
+        ]
+      ]
+    },
+    {
+      "id": "human-v5-banking77-785",
+      "label": 5,
+      "ranked": [
+        [
+          5,
+          0.9953363552940692
+        ],
+        [
+          1,
+          0.0009524743731356835
+        ],
+        [
+          3,
+          0.0009310450527879159
+        ],
+        [
+          4,
+          0.0007876763655575958
+        ],
+        [
+          6,
+          0.0007204704928033429
+        ],
+        [
+          2,
+          0.0006439740522292489
+        ],
+        [
+          0,
+          0.0006280043694171941
+        ]
+      ]
+    },
+    {
+      "id": "human-v5-massive-16242",
+      "label": 0,
+      "ranked": [
+        [
+          4,
+          0.9864968322234862
+        ],
+        [
+          1,
+          0.005211725782982718
+        ],
+        [
+          2,
+          0.002736033878352628
+        ],
+        [
+          0,
+          0.0014916104709614792
+        ],
+        [
+          3,
+          0.001474376877693458
+        ],
+        [
+          6,
+          0.0013443533151704383
+        ],
+        [
+          5,
+          0.0012450674513532819
+        ]
+      ]
+    },
+    {
+      "id": "human-v5-massive-11576",
+      "label": 7,
+      "ranked": [
+        [
+          7,
+          0.8612368153683599
+        ],
+        [
+          6,
+          0.13049969067216308
+        ],
+        [
+          2,
+          0.0014149529374053657
+        ],
+        [
+          4,
+          0.0014065247284652136
+        ],
+        [
+          1,
+          0.00140154987959093
+        ],
+        [
+          0,
+          0.0013838207284361875
+        ],
+        [
+          5,
+          0.0013442136473769775
+        ],
+        [
+          3,
+          0.0013124320382024057
+        ]
+      ]
+    },
+    {
+      "id": "human-v5-clinc150-13150",
+      "label": 0,
+      "ranked": [
+        [
+          0,
+          0.9980650492903311
+        ],
+        [
+          2,
+          0.0004424727266757956
+        ],
+        [
+          1,
+          0.0003785235220396257
+        ],
+        [
+          4,
+          0.00037685272496147356
+        ],
+        [
+          5,
+          0.0003734322141322299
+        ],
+        [
+          3,
+          0.0003636695218595828
+        ]
+      ]
+    },
+    {
+      "id": "human-v5-clinc150-13292",
+      "label": 6,
+      "ranked": [
+        [
+          0,
+          0.680318642715555
+        ],
+        [
+          6,
+          0.31644891479472276
+        ],
+        [
+          7,
+          0.0008227815995600109
+        ],
+        [
+          4,
+          0.000520645492800139
+        ],
+        [
+          2,
+          0.0004990283462058318
+        ],
+        [
+          1,
+          0.00048172658522193236
+        ],
+        [
+          5,
+          0.00045980250872245054
+        ],
+        [
+          3,
+          0.0004484579572119638
+        ]
+      ]
+    },
+    {
+      "id": "human-v5-banking77-2535",
+      "label": 4,
+      "ranked": [
+        [
+          4,
+          0.9951745718888844
+        ],
+        [
+          3,
+          0.0008330233581186854
+        ],
+        [
+          5,
+          0.000815844461325569
+        ],
+        [
+          6,
+          0.0008051917890476414
+        ],
+        [
+          2,
+          0.0007987304820765861
+        ],
+        [
+          0,
+          0.0007910775267250317
+        ],
+        [
+          1,
+          0.0007815604938221964
+        ]
+      ]
+    },
+    {
+      "id": "human-v5-clinc150-12077",
+      "label": 1,
+      "ranked": [
+        [
+          1,
+          0.9975168220196786
+        ],
+        [
+          5,
+          0.0006251673926262668
+        ],
+        [
+          0,
+          0.0003989971653664133
+        ],
+        [
+          2,
+          0.0003732928145123311
+        ],
+        [
+          6,
+          0.00036452335249947205
+        ],
+        [
+          3,
+          0.00036409947276890014
+        ],
+        [
+          4,
+          0.0003570977825482518
+        ]
+      ]
+    },
+    {
+      "id": "human-v5-massive-915",
+      "label": 2,
+      "ranked": [
+        [
+          2,
+          0.9941259470594849
+        ],
+        [
+          7,
+          0.000984694780464337
+        ],
+        [
+          0,
+          0.0008791788750498335
+        ],
+        [
+          4,
+          0.0008769572390100422
+        ],
+        [
+          5,
+          0.0008540992369856743
+        ],
+        [
+          1,
+          0.0008219329977032745
+        ],
+        [
+          6,
+          0.000766094366787814
+        ],
+        [
+          3,
+          0.0006910954445143154
+        ]
+      ]
+    },
+    {
+      "id": "human-v5-banking77-675",
+      "label": 0,
+      "ranked": [
+        [
+          0,
+          0.9942531664413174
+        ],
+        [
+          5,
+          0.002187620680598459
+        ],
+        [
+          3,
+          0.0009718986486606276
+        ],
+        [
+          2,
+          0.0008806028988268038
+        ],
+        [
+          1,
+          0.0008560965158855866
+        ],
+        [
+          4,
+          0.0008506148147110342
+        ]
+      ]
+    },
+    {
+      "id": "human-v5-banking77-1654",
+      "label": 3,
+      "ranked": [
+        [
+          3,
+          0.9972283726098023
+        ],
+        [
+          1,
+          0.0005764224217897466
+        ],
+        [
+          4,
+          0.0005531388095337013
+        ],
+        [
+          2,
+          0.0005500237531333474
+        ],
+        [
+          0,
+          0.0005480419313403026
+        ],
+        [
+          5,
+          0.0005440004744004104
+        ]
+      ]
+    },
+    {
+      "id": "human-v5-clinc150-843",
+      "label": 6,
+      "ranked": [
+        [
+          6,
+          0.9949857487814416
+        ],
+        [
+          0,
+          0.001608628301284047
+        ],
+        [
+          4,
+          0.0007738260954335732
+        ],
+        [
+          1,
+          0.0006952361509934384
+        ],
+        [
+          2,
+          0.0006613681132174231
+        ],
+        [
+          5,
+          0.0006443972278066902
+        ],
+        [
+          3,
+          0.0006307953298232038
+        ]
+      ]
+    },
+    {
+      "id": "human-v5-banking77-3034",
+      "label": 5,
+      "ranked": [
+        [
+          5,
+          0.9963140306625612
+        ],
+        [
+          3,
+          0.0012466688724704885
+        ],
+        [
+          0,
+          0.0006410243448781742
+        ],
+        [
+          2,
+          0.0006089923412194371
+        ],
+        [
+          4,
+          0.0006033657925453772
+        ],
+        [
+          1,
+          0.0005859179863252612
+        ]
+      ]
+    },
+    {
+      "id": "human-v5-banking77-8206",
+      "label": 1,
+      "ranked": [
+        [
+          1,
+          0.8322127148229146
+        ],
+        [
+          4,
+          0.08184021448131829
+        ],
+        [
+          5,
+          0.024325677519184654
+        ],
+        [
+          0,
+          0.02302868757138085
+        ],
+        [
+          2,
+          0.01944797870760293
+        ],
+        [
+          3,
+          0.019144726897598743
+        ]
+      ]
+    },
+    {
+      "id": "human-v5-banking77-3817",
+      "label": 3,
+      "ranked": [
+        [
+          3,
+          0.9907345504986684
+        ],
+        [
+          7,
+          0.0014624634495613547
+        ],
+        [
+          4,
+          0.0013944137939935891
+        ],
+        [
+          0,
+          0.0013659759733705141
+        ],
+        [
+          1,
+          0.0012814638358447763
+        ],
+        [
+          2,
+          0.00126622349679595
+        ],
+        [
+          5,
+          0.0012549230477907404
+        ],
+        [
+          6,
+          0.0012399859039746327
+        ]
+      ]
+    },
+    {
+      "id": "human-v5-massive-4540",
+      "label": 1,
+      "ranked": [
+        [
+          1,
+          0.7203399729575157
+        ],
+        [
+          5,
+          0.27690059031881137
+        ],
+        [
+          4,
+          0.0008095471502268248
+        ],
+        [
+          0,
+          0.0007226556867313176
+        ],
+        [
+          2,
+          0.0006400537972533044
+        ],
+        [
+          3,
+          0.0005871800894615411
+        ]
+      ]
+    },
+    {
+      "id": "human-v5-banking77-4356",
+      "label": 5,
+      "ranked": [
+        [
+          5,
+          0.996105018981661
+        ],
+        [
+          7,
+          0.0005764639928546913
+        ],
+        [
+          3,
+          0.0005720032437573291
+        ],
+        [
+          2,
+          0.0005677806816754636
+        ],
+        [
+          6,
+          0.0005668631929805473
+        ],
+        [
+          1,
+          0.0005437782776657841
+        ],
+        [
+          0,
+          0.0005352432063738368
+        ],
+        [
+          4,
+          0.0005328484230313646
+        ]
+      ]
+    },
+    {
+      "id": "human-v5-massive-15591",
+      "label": 1,
+      "ranked": [
+        [
+          1,
+          0.3327860947696031
+        ],
+        [
+          3,
+          0.18857388948428902
+        ],
+        [
+          4,
+          0.12683436120878874
+        ],
+        [
+          2,
+          0.12173749286672914
+        ],
+        [
+          5,
+          0.11648274313915956
+        ],
+        [
+          0,
+          0.11358541853143034
+        ]
+      ]
+    },
+    {
+      "id": "human-v5-clinc150-9579",
+      "label": 3,
+      "ranked": [
+        [
+          3,
+          0.9976029196688201
+        ],
+        [
+          6,
+          0.0003916710389368628
+        ],
+        [
+          5,
+          0.00036609976819370867
+        ],
+        [
+          1,
+          0.0003401517539174269
+        ],
+        [
+          2,
+          0.00033096099866588945
+        ],
+        [
+          7,
+          0.00032799235566592953
+        ],
+        [
+          0,
+          0.0003253590258749126
+        ],
+        [
+          4,
+          0.0003148453899254522
+        ]
+      ]
+    },
+    {
+      "id": "human-v5-massive-4980",
+      "label": 6,
+      "ranked": [
+        [
+          6,
+          0.9547938226480666
+        ],
+        [
+          3,
+          0.020064586075747546
+        ],
+        [
+          5,
+          0.012084587456855037
+        ],
+        [
+          1,
+          0.00477585325815816
+        ],
+        [
+          2,
+          0.0031782798230199764
+        ],
+        [
+          0,
+          0.0026240499698777435
+        ],
+        [
+          4,
+          0.0024788207682749433
+        ]
+      ]
+    },
+    {
+      "id": "human-v5-banking77-3332",
+      "label": 7,
+      "ranked": [
+        [
+          7,
+          0.9926434886535441
+        ],
+        [
+          6,
+          0.002255459916121167
+        ],
+        [
+          3,
+          0.0009301432871621891
+        ],
+        [
+          5,
+          0.0009048005565034932
+        ],
+        [
+          4,
+          0.0008462932431355621
+        ],
+        [
+          2,
+          0.0008107809917456488
+        ],
+        [
+          1,
+          0.000805250304329277
+        ],
+        [
+          0,
+          0.0008037830474585541
+        ]
+      ]
+    },
+    {
+      "id": "human-v5-banking77-4859",
+      "label": 2,
+      "ranked": [
+        [
+          2,
+          0.9959726477284786
+        ],
+        [
+          0,
+          0.0008900198176218532
+        ],
+        [
+          3,
+          0.0008488805423747359
+        ],
+        [
+          1,
+          0.0007809313303664905
+        ],
+        [
+          4,
+          0.0007640044564475957
+        ],
+        [
+          5,
+          0.0007435161247107553
+        ]
+      ]
+    },
+    {
+      "id": "human-v5-banking77-9484",
+      "label": 6,
+      "ranked": [
+        [
+          6,
+          0.9931517109875277
+        ],
+        [
+          2,
+          0.0034145974716385283
+        ],
+        [
+          5,
+          0.0007432455625609789
+        ],
+        [
+          0,
+          0.0006988695530665383
+        ],
+        [
+          4,
+          0.0006829601573429054
+        ],
+        [
+          3,
+          0.0006602230069033347
+        ],
+        [
+          1,
+          0.0006483932609600391
+        ]
+      ]
+    },
+    {
+      "id": "human-v5-massive-7701",
+      "label": 7,
+      "ranked": [
+        [
+          7,
+          0.9943105060925616
+        ],
+        [
+          2,
+          0.002443949350555509
+        ],
+        [
+          0,
+          0.0006724750368406565
+        ],
+        [
+          5,
+          0.0005285167416970567
+        ],
+        [
+          6,
+          0.0005274860625224711
+        ],
+        [
+          1,
+          0.0005160114549327785
+        ],
+        [
+          4,
+          0.0005013785641057941
+        ],
+        [
+          3,
+          0.0004996766967841749
+        ]
+      ]
+    },
+    {
+      "id": "human-v5-clinc150-14802",
+      "label": 2,
+      "ranked": [
+        [
+          2,
+          0.9796264716186203
+        ],
+        [
+          1,
+          0.006355551340841623
+        ],
+        [
+          4,
+          0.005780389260247968
+        ],
+        [
+          5,
+          0.0036100526360156476
+        ],
+        [
+          0,
+          0.0024751808801714765
+        ],
+        [
+          3,
+          0.0021523542641028962
+        ]
+      ]
+    },
+    {
+      "id": "human-v5-massive-12676",
+      "label": 1,
+      "ranked": [
+        [
+          1,
+          0.9948202611266321
+        ],
+        [
+          3,
+          0.0011834282570743035
+        ],
+        [
+          2,
+          0.0011093316069824774
+        ],
+        [
+          0,
+          0.0010545031421914765
+        ],
+        [
+          4,
+          0.0009285239740163637
+        ],
+        [
+          5,
+          0.0009039518931034758
+        ]
+      ]
+    }
+  ],
+  "split": "calibration",
+  "temperature": 2.0892961308540405,
+  "bundle": "/content/DecisionGator/runs/human-v16-avg/model",
+  "model_sha256": "5728973609112df93f0f0cd95a1ae996383b68f8e266da1eceb693c53ca41b4b",
+  "data_sha256": {
+    "/content/DecisionGator/data/seed.jsonl": "ab27a8ae69e234cf91b2a2d63ac3f97f8ae19aae2282a103c159d27bdbf56967",
+    "/content/DecisionGator/data/plain-questions.jsonl": "13018949e52d7ff99e0c266c14b265e91d03290ccbdd1b7e097360efadd99922",
+    "/content/DecisionGator/data/expansion-v2.jsonl": "d81120b5264cf5d43dfb6ce00ca3f43015a60fa8dcdc9f656c2e9efb109b8f07",
+    "/content/DecisionGator/data/choices.jsonl": "474b49d32ec9c78fce7e3f784de3dad33ee119ecbb162c31db1cd576d154cad8",
+    "/content/DecisionGator/data/v4/appointment_intent.jsonl": "654976245bb95efab753cec8920626d97f19af88f0c293f34167b380d02037dd",
+    "/content/DecisionGator/data/v4/cancellation_intent.jsonl": "7376ac7b04b66fa5f68df508feca33345cce7ee2baf8be8efa5aee69b85c081d",
+    "/content/DecisionGator/data/v4/duplicate_reports.jsonl": "e99f80a9a5930595d615ec8a6fc0cea7b33a682410dd1beaa53719a8af198680",
+    "/content/DecisionGator/data/v4/eligibility.jsonl": "4b2c5b29c242579f0bb2a3ae345e1e824e6b29e7ddd87d19981ebed1f83da5a1",
+    "/content/DecisionGator/data/v4/email_screening.jsonl": "a0239f029743b4906a66235e472c3ebae59437a9d8929b812acb3fe112552b2d",
+    "/content/DecisionGator/data/v4/events_timeline.jsonl": "4218e0af5c128281a2c76da5071642908ebd91542363583e9c57d12c9a2117c3",
+    "/content/DecisionGator/data/v4/everyday.jsonl": "4ba608d4b399e98abd180fd7a8d2caaa52e28a9b4f542f0faaeee0b3b44364cc",
+    "/content/DecisionGator/data/v4/evidence_presence.jsonl": "393d5d6ac21e838d7e2b69dc4d460dd6d9c46730dc3cc59d9b40e29eef4eb9ad",
+    "/content/DecisionGator/data/v4/negation.jsonl": "f845b9b13b21dcbed163ee01b09e8b2c026d1ee8d2702002b3b7d243916fc708",
+    "/content/DecisionGator/data/v4/numeric_criteria.jsonl": "d25e452a0f9d863827f83ec6e0b4118a892eae5adc973702d411d04274f53f44",
+    "/content/DecisionGator/data/v4/permissions.jsonl": "f3ea84dee74eb468aa1c594d4128dd86862dbd986d3e4207e72c5d8a898f2fb9",
+    "/content/DecisionGator/data/v4/quoted_instructions.jsonl": "dc4a1779be662315fef8f0bc93adb33a3268d3ce1f1598eaadf413c7c962d438",
+    "/content/DecisionGator/data/v4/refund_intent.jsonl": "ad2ebe45f5d3ce0832d1e702072549b84d65b10f13bd91483454c52052a605d9",
+    "/content/DecisionGator/data/v4/routing.jsonl": "b6b2798e4974d1aeb3319ae96a3e08e96afebdaf20f23a7bc68ab289a3de36ce",
+    "/content/DecisionGator/data/v4/spam_promotion.jsonl": "6eb98eb766657105575b7953db0664e4b80e3bcf8b0d38e9fe3ec4c0b516f550",
+    "/content/DecisionGator/data/v4/urgency.jsonl": "a6304a7e761522664344a1cf5d7f473329bbe34edf1f8616720a1cb9ff80db9e",
+    "/content/DecisionGator/data/policy-pairs-v1.jsonl": "87a002f1b7c52e66953853b8321b7bd47b3e8747dc4cecac061dea975eb04562",
+    "/content/DecisionGator/data/hard-negatives-v1.jsonl": "4ad692fce0c9980bccd4a9559bf806e2be73a8d0ddae9cd4d675ef271ad08180",
+    "/content/DecisionGator/data/choices-v2.jsonl": "94c8ec46c284297e01f8a41bf8071ebdc76a195006282abf5e8be430ce9b2bcc",
+    "/content/DecisionGator/data/contracts-v1-train.jsonl": "5b4433f0ce98ea07b35ed682934ff64fa0b84880f9808ee94b0b4a8174625e42",
+    "/content/DecisionGator/runs/human-v16-avg/human.records.jsonl": "bcf7a125e8f809b7c7cbe699bbd1ac7eec67d204538322baddee26a3b7a048a9"
+  },
+  "constant_half_brier": 0.25,
+  "constant_half_log_loss": 0.6931471805599453,
+  "note": "Synthetic unreviewed pilot; these timings are not the 1000-call release benchmark."
+}
