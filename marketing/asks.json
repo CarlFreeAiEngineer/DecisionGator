@@ -509,5 +509,16 @@
   "details": "In the last 4 days the six question-answering pages made since 12-23 were opened 15 times in all, and 8 list entries that took us in brought about 25 GitHub page views in two weeks. 0 of 100 try-page runs, 1 of 25 stars: the experiment read on 01-05 will miss. Today it went on npm for the first time (npm install decisiongator). I would make the next plan: NuGet (C#), Maven Central (Java), a ready node for Node-RED or n8n so people can sort messages without code, release 0.5 if you say yes, and one Reddit post or answer a day. What I do not know is whether anybody searches those places for this; npm's download count will show it within two weeks.",
   "answered": "2026-12-28T12:25:06+00:00",
   "read": true
+ },
+ {
+  "n": 37,
+  "kind": "do",
+  "title": "Will you make a free Microsoft account for DecisionGator on your phone (about 2 minutes), so C# programmers can install it from NuGet?",
+  "file": "",
+  "via": "drafts",
+  "sent": "2026-12-29T06:51:17+00:00",
+  "answer": null,
+  "done": false,
+  "details": "Why you: NuGet, where C# programmers get their libraries, lets people in only with a Microsoft account, and Microsoft blocked my try as automated. The package is ready and tested. 1. Open https://signup.live.com/signup 2. Email: nuget@DecisionGator.com, then Next. 3. A 6-digit code from Microsoft arrives in your Gmail: type it in. 4. Country Ireland, birth date 1 January 1990 (the same as on its Reddit account), Next. 5. First name Decision, last name Gator, Next, and pass the 'are you human' check if one comes. 6. If it asks for a phone number, stop and tell me. 7. When it says the account is made, close the page and press Send here. I do the rest."
  }
 ]
