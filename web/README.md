@@ -67,6 +67,8 @@ The service worker is an example owned by the host application. Integrate its as
 
 ## Verified browsers
 
+Version 0.5.0 (2026-12-29, Linux): Chromium passed every check, with and without cross-origin isolation (largest difference from native 0.15). Firefox 155 gave the same answers but failed the offline reload ("NetworkError when attempting to fetch resource"), although all files were in its cache; the 0.4.1 build fails there in the same way, so it is not the new model, and the cause is not known. WebKit was not run. The results below are of 0.4.1.
+
 Chromium, Firefox, and Playwright WebKit passed 691 exact tokenization cases, 87 native probability comparisons, and cached offline reload followed by inference on this Apple silicon Mac, with and without cross-origin isolation. The same runs also compared 5 `chooseP` rankings to native `choose` results, including a tied pair of options and a threshold that always returns -1; maximum probability difference was 0.021. With version 0.4.1's quantized weights, browser answers differ from native ones by up to 0.088 in probability, and 2 of the 87 comparison decisions came out differently, because WebAssembly rounds 8-bit arithmetic differently; the tests allow the tolerance recorded in `manifest.json`. Typical warm calls took about 150 to 400 ms on a cross-origin isolated page and about 680 to 760 ms without isolation, against about 80 ms for the much smaller 0.3.0 model. These measurements cover desktop browsers; mobile devices and the installed Safari application have not been tested. The full evidence is in the project’s `reports/browser-webassembly.md`.
 
 ## Rebuilding and testing
