@@ -25,6 +25,7 @@ The product goal is general reuse across question types, not a fixed refund dete
 13. [The web host](web-host.md): where DecisionGator.com is served from, its folder, and the Caddy rules to put back if the host is lost.
 14. [Looking after the product](care.md): the weekly care run, where reports arrive, and how to read the site's errors.
 15. [Plan: retraining on human-labeled data](retraining-human-data.md): the datasets, their licenses, the clean tests and the bar for release (a plan for 0.5; goes when it ships).
+16. [DecisionBench](decision-bench.md): the adapter for the public leaderboard, and how to run and send it once 0.5 is out.
 
 ## Firm requirements
 

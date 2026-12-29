@@ -1,4 +1,4 @@
-From 5f381c3168b9f28e5c0bf37fbb6bcb340697ae45 Mon Sep 17 00:00:00 2001
+From 7b96f76604d5cc7c2427e1eb2a0f90637c3e173e Mon Sep 17 00:00:00 2001
 From: DecisionGator <hello@DecisionGator.com>
 Date: Tue, 29 Dec 2026 07:01:54 +0000
 Subject: [PATCH] Add DecisionGator to the public checkpoint adapters
@@ -8,9 +8,9 @@ Subject: [PATCH] Add DecisionGator to the public checkpoint adapters
  src/decision_bench/cli.py                  |  11 +-
  src/decision_bench/evaluate.py             |  21 ++-
  src/decision_bench/models/__init__.py      |   2 +
- src/decision_bench/models/decisiongator.py | 187 +++++++++++++++++++++
- tests/test_decisiongator_model.py          | 135 +++++++++++++++
- 6 files changed, 355 insertions(+), 2 deletions(-)
+ src/decision_bench/models/decisiongator.py | 192 +++++++++++++++++++++
+ tests/test_decisiongator_model.py          | 137 +++++++++++++++
+ 6 files changed, 362 insertions(+), 2 deletions(-)
  create mode 100644 src/decision_bench/models/decisiongator.py
  create mode 100644 tests/test_decisiongator_model.py
 
@@ -136,10 +136,10 @@ index 3c6831e..b22b493 100644
      "HFDecisionResponse",
 diff --git a/src/decision_bench/models/decisiongator.py b/src/decision_bench/models/decisiongator.py
 new file mode 100644
-index 0000000..0daf7a0
+index 0000000..de89150
 --- /dev/null
 +++ b/src/decision_bench/models/decisiongator.py
-@@ -0,0 +1,187 @@
+@@ -0,0 +1,192 @@
 +"""Native yes/no readout for DecisionGator, one reading of the text per candidate."""
 +
 +from __future__ import annotations
@@ -305,8 +305,13 @@ index 0000000..0daf7a0
 +
 +    def _longest_input(self, example: DecisionExample) -> int:
 +        text, questions, _ = self._build_input(example)
-+        encoded = self._tokenizer([text] * len(questions), questions, truncation=False)
-+        return max(len(ids) for ids in encoded["input_ids"])
++        lengths = [
++            len(ids)
++            for ids in self._tokenizer(
++                [text, *questions], add_special_tokens=False, truncation=False
++            )["input_ids"]
++        ]
++        return lengths[0] + max(lengths[1:]) + self._tokenizer.num_special_tokens_to_add(pair=True)
 +
 +    def _build_input(self, example: DecisionExample) -> tuple[str, list[str], list[str]]:
 +        """The text, the questions asked about it, and the candidates their answers stand for."""
@@ -329,10 +334,10 @@ index 0000000..0daf7a0
 +        )
 diff --git a/tests/test_decisiongator_model.py b/tests/test_decisiongator_model.py
 new file mode 100644
-index 0000000..7bcb433
+index 0000000..0fe105c
 --- /dev/null
 +++ b/tests/test_decisiongator_model.py
-@@ -0,0 +1,135 @@
+@@ -0,0 +1,137 @@
 +"""The DecisionGator adapter asks one question per candidate and keeps candidate identity."""
 +
 +from __future__ import annotations
@@ -356,17 +361,19 @@ index 0000000..7bcb433
 +class _WordTokenizer:
 +    """Counts words; the padded input only says which questions the fake model answers yes."""
 +
-+    def __call__(self, texts: list[str], questions: list[str], **options: Any) -> _Encoded:
-+        ids = [
-+            [1] * (len(t.split()) + len(q.split())) for t, q in zip(texts, questions, strict=True)
-+        ]
-+        if options.get("return_tensors") != "pt":
-+            return _Encoded(input_ids=ids)
++    def __call__(
++        self, texts: list[str], questions: list[str] | None = None, **options: Any
++    ) -> _Encoded:
++        if questions is None:
++            return _Encoded(input_ids=[[1] * len(text.split()) for text in texts])
 +        # The fake model answers yes to the question that names what the text asks for.
 +        wanted = [
 +            t.split()[-1] in q.split("Answer:")[-1] for t, q in zip(texts, questions, strict=True)
 +        ]
 +        return _Encoded(yes=torch.tensor(wanted))
++
++    def num_special_tokens_to_add(self, *, pair: bool) -> int:
++        return 3 if pair else 2
 +
 +
 +class _FakeModel:
