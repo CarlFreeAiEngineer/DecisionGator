@@ -22,6 +22,7 @@ Where people say, in their own words, that a language model will not give their 
 - 2026-12-27: `redditnew.py` over the same 18 subreddits plus r/voiceagents, last 25 hours, plus Hacker News (exact words) and community.openai.com: no new person with the problem. What came instead: two real answers under our own r/LLMDevs post (below), and Hacker News's MRiabov classifying "600000 keywords ... for less than 2$" with hosted Jev, happy with it.
 - 2026-12-28: `redditnew.py` over the same 19 subreddits, last 25 hours (r/SideProject and r/ClaudeAI only partly), Hacker News (exact words) and community.openai.com (one query answered 429): nobody new with the yes/no problem. One subject: Claude 5.6's structured outputs can fail with a 200 (r/LLMDevs, below).
 - Nobody found, in 30 days, saying in their own words "I just need a yes/no from text and an LLM is overkill". People describe the JSON pain; the yes/no need is ours to point out.
+- 2026-12-29: `redditnew.py` over the same 19 subreddits, last 25 hours, plus Hacker News and community.openai.com (one query answered 429): nobody new with the yes/no problem. Nearest: r/ollama, u/weedwacker1975, pulling JSON out of long documents, already well answered, where one commenter proposes a second yes/no call, "does this quote support it", which is a job for us. News for programmers who compare: MOBIUS-1 Flash, a 9B open decision model released 12-28; its makers report 93.1% on Decision Bench. No replies.
 
 ## Finds
 

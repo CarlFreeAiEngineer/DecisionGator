@@ -50,6 +50,8 @@ One line for every post made and every message sent, newest first, written the s
 
 ## What went out
 
+- 2026-12-29 | request 37 to the owner | Microsoft | make the account `nuget@DecisionGator.com`, which NuGet needs | none | (waits in his Drafts) | marketing/asks.json
+- 2026-12-29 | agent | Reddit, r/LLMDevs, u/DecisionGator | answer to u/alissonidalo (one sentence was enough, no turns) | none | https://www.reddit.com/r/LLMDevs/comments/1yu4u1t/i_ordered_my_ai_to_lie_it_refused_then_i_lied_to/19uub4mayeef5/ | posted/2026-12-29-llmdevs-reply-alissonidalo.md
 - 2026-12-28 | agent | Reddit, r/LLMDevs, u/DecisionGator | reply to u/alissonidalo (naming the source of a quote) | none | https://www.reddit.com/r/LLMDevs/comments/1yu4u1t/i_ordered_my_ai_to_lie_it_refused_then_i_lied_to/19usi4oqlmjr7/ | posted/2026-12-28-llmdevs-reply-alissonidalo.md
 - 2026-12-28 | agent (a release; owner's yes to request 5) | npm, account decisiongator | the Node.js package, 0.4.1 | npm | https://www.npmjs.com/package/decisiongator | javascript/npm-README.md
 - 2026-12-28 | agent (own site) | DecisionGator.com | new page: Claude 5.6 can miss a JSON schema and still answer 200 OK | none | https://DecisionGator.com/schema.html | website/schema.md

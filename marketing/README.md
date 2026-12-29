@@ -173,7 +173,7 @@ One row per thing tried. Write the expected result before it starts and the real
 | 2026-12-26 | Page `questions.html` | none | $0 | found by search; a link for a later post | live |
 | 2026-12-26 | Pull request, AbdelStark/awesome-typesafe-jev | none | $0 | 1 in 4 chance: nothing merged there since October | waiting |
 | 2026-12-27 | Page `contracts.html` and the 0.5 preview model on Hugging Face | hf-preview | $0 | 5 visits from search in a month; 5 preview downloads by 01-10 | live |
-| 2026-12-27 | Replies to the 2 people who answered our r/LLMDevs post (33, 34) | none | $0 | both stay up; 1 answers back | both up (12-27, 12-28); no answer back yet |
+| 2026-12-27 | Replies to the 2 people who answered our r/LLMDevs post (33, 34) | none | $0 | both stay up; 1 answers back | **Hit**: both up; u/alissonidalo came back with a question 12-29, answered |
 | 2026-12-28 | The Node.js package on npm | npm | $0 | 20 downloads a week by 01-11, our tests left out; 3 visits | live |
 | 2026-12-28 | Page `schema.html` | none | $0 | 5 visits from search in two weeks; about ten others wrote on it first | live |
 

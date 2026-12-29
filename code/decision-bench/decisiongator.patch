@@ -1,0 +1,473 @@
+From 9252b8e4a78637a0f7b5f88ca7a18e80275cd2dd Mon Sep 17 00:00:00 2001
+From: DecisionGator <hello@DecisionGator.com>
+Date: Tue, 29 Dec 2026 07:01:54 +0000
+Subject: [PATCH] Add DecisionGator to the public checkpoint adapters
+
+---
+ docs/overview/models.md                    |   1 +
+ src/decision_bench/cli.py                  |  11 +-
+ src/decision_bench/evaluate.py             |  21 ++-
+ src/decision_bench/models/__init__.py      |   2 +
+ src/decision_bench/models/decisiongator.py | 187 +++++++++++++++++++++
+ tests/test_decisiongator_model.py          | 135 +++++++++++++++
+ 6 files changed, 355 insertions(+), 2 deletions(-)
+ create mode 100644 src/decision_bench/models/decisiongator.py
+ create mode 100644 tests/test_decisiongator_model.py
+
+diff --git a/docs/overview/models.md b/docs/overview/models.md
+index 39a287d..f6d58af 100644
+--- a/docs/overview/models.md
++++ b/docs/overview/models.md
+@@ -24,6 +24,7 @@ the reason to [add a model adapter](../contributing/adding_a_model.md).
+ | `run-hf` | [`Hanno-Labs/bosun-v3.1-0.6b`](https://huggingface.co/Hanno-Labs/bosun-v3.1-0.6b), [`Hanno-Labs/bosun-v3.1-1.7b`](https://huggingface.co/Hanno-Labs/bosun-v3.1-1.7b) | Masked softmax over valid decision tokens |
+ | `run-nimble-hf` | [`bespokelabs/Bespoke-Nimble-9B`](https://huggingface.co/bespokelabs/Bespoke-Nimble-9B) | Published candidate-token logits; up to 26 choices |
+ | `run-public-hf --model-type cua-s1` | [`cua-ai/cua-s1-4b-0.2`](https://huggingface.co/cua-ai/cua-s1-4b-0.2) text adapter | Published final-position option-letter logits; up to 26 candidates |
++| `run-public-hf --model-type decisiongator` | [`freeideas/DecisionGator`](https://huggingface.co/freeideas/DecisionGator) | Yes/no logits of a DeBERTa cross-encoder; one reading per candidate, softmax over the yes-minus-no margins; 512 tokens per reading |
+ | `run-public-hf --model-type gliner25` | [`fastino/GLiNER2.5-Decide`](https://huggingface.co/fastino/GLiNER2.5-Decide) | Exclusive classification logits over candidate labels, softmaxed as conditional option preference; rows over 512 encoded tokens or with `(` in a candidate label are unsupported |
+ | `run-public-hf --model-type mojev` | [`MoLeMo-Lab/mojev`](https://huggingface.co/MoLeMo-Lab/mojev) | Published packed candidate logits; up to 255 candidates |
+ | `run-public-hf --model-type nanojev` | [`C-Tianyu/NanoJev`](https://huggingface.co/C-Tianyu/NanoJev) | Published parallel candidate-path head |
+diff --git a/src/decision_bench/cli.py b/src/decision_bench/cli.py
+index b54b8a9..046d262 100644
+--- a/src/decision_bench/cli.py
++++ b/src/decision_bench/cli.py
+@@ -296,7 +296,16 @@ def run_public_hf(
+     model_dir: Annotated[Path, typer.Argument(exists=True, file_okay=False)],
+     output_dir: Annotated[Path, typer.Argument(file_okay=False)],
+     model_type: Annotated[
+-        Literal["cua-s1", "gliner25", "mojev", "nanojev", "openjev", "system-one", "tev1"],
++        Literal[
++            "cua-s1",
++            "decisiongator",
++            "gliner25",
++            "mojev",
++            "nanojev",
++            "openjev",
++            "system-one",
++            "tev1",
++        ],
+         typer.Option(),
+     ],
+     model_repo: Annotated[str, typer.Option()],
+diff --git a/src/decision_bench/evaluate.py b/src/decision_bench/evaluate.py
+index b9b49bc..4d75429 100644
+--- a/src/decision_bench/evaluate.py
++++ b/src/decision_bench/evaluate.py
+@@ -14,6 +14,7 @@ from typing import Any, Literal
+ from decision_bench.inspect_runtime import UnsupportedCandidateCount, audited_records, run_inspect
+ from decision_bench.models import (
+     CuaS1HFDecisionModel,
++    DecisionGatorModel,
+     GLiNER25DecideModel,
+     HFDecisionModel,
+     JevOpenRouterDecisionModel,
+@@ -293,7 +294,16 @@ def run_public_hf_evaluation(
+     output_dir: Path,
+     *,
+     model_dir: Path,
+-    model_type: Literal["cua-s1", "gliner25", "mojev", "nanojev", "openjev", "system-one", "tev1"],
++    model_type: Literal[
++        "cua-s1",
++        "decisiongator",
++        "gliner25",
++        "mojev",
++        "nanojev",
++        "openjev",
++        "system-one",
++        "tev1",
++    ],
+     model_repo: str,
+     model_revision: str,
+     base_revision: str | None,
+@@ -312,6 +322,7 @@ def run_public_hf_evaluation(
+ 
+     decision_model: (
+         CuaS1HFDecisionModel
++        | DecisionGatorModel
+         | GLiNER25DecideModel
+         | MoJevHFDecisionModel
+         | NanoJevHFDecisionModel
+@@ -332,6 +343,12 @@ def run_public_hf_evaluation(
+             expected_weights_sha256=expected_weights_sha256,
+             attn_implementation=attn_implementation,
+         )
++    elif model_type == "decisiongator":
++        decision_model = DecisionGatorModel(
++            model_dir=model_dir,
++            model_repo=model_repo,
++            model_revision=model_revision,
++        )
+     elif model_type == "gliner25":
+         decision_model = GLiNER25DecideModel(
+             model_dir=model_dir,
+@@ -422,6 +439,7 @@ def _run_hf_batches(
+     decision_model: (
+         HFDecisionModel
+         | CuaS1HFDecisionModel
++        | DecisionGatorModel
+         | GLiNER25DecideModel
+         | NimbleHFDecisionModel
+         | MoJevHFDecisionModel
+@@ -459,6 +477,7 @@ def _hf_batches(
+     decision_model: (
+         HFDecisionModel
+         | CuaS1HFDecisionModel
++        | DecisionGatorModel
+         | GLiNER25DecideModel
+         | NimbleHFDecisionModel
+         | MoJevHFDecisionModel
+diff --git a/src/decision_bench/models/__init__.py b/src/decision_bench/models/__init__.py
+index 3c6831e..b22b493 100644
+--- a/src/decision_bench/models/__init__.py
++++ b/src/decision_bench/models/__init__.py
+@@ -1,5 +1,6 @@
+ """Decision model adapters."""
+ 
++from decision_bench.models.decisiongator import DecisionGatorModel
+ from decision_bench.models.gliner25 import GLiNER25DecideModel
+ from decision_bench.models.hf import HFDecisionModel, HFDecisionResponse
+ from decision_bench.models.jev_openrouter import JevOpenRouterDecisionModel
+@@ -18,6 +19,7 @@ from decision_bench.models.system_one_http import SystemOneHTTPDecisionModel
+ 
+ __all__ = [
+     "CuaS1HFDecisionModel",
++    "DecisionGatorModel",
+     "GLiNER25DecideModel",
+     "HFDecisionModel",
+     "HFDecisionResponse",
+diff --git a/src/decision_bench/models/decisiongator.py b/src/decision_bench/models/decisiongator.py
+new file mode 100644
+index 0000000..a034946
+--- /dev/null
++++ b/src/decision_bench/models/decisiongator.py
+@@ -0,0 +1,187 @@
++"""Native yes/no readout for DecisionGator, one reading of the text per candidate."""
++
++from __future__ import annotations
++
++import time
++from collections.abc import Sequence
++from pathlib import Path
++from typing import Any
++
++from decision_bench.models.hf import HFDecisionResponse
++from decision_bench.models.public_hf import (
++    _align_probabilities,
++    _binary_candidate_ids,
++    _candidate_text,
++    _read_json,
++    _sha256_file,
++    _state_text,
++)
++from decision_bench.prompt import (
++    TEXT_TRUNCATION_POLICY_VERSION,
++    TextTruncationReport,
++    fit_example_to_token_budget,
++)
++from decision_bench.schemas import DecisionExample, DecisionPrediction, Primitive
++
++MAX_READINGS_PER_FORWARD = 256
++
++
++class DecisionGatorModel:
++    """Run the released DeBERTa checkpoint as the DecisionGator library runs it.
++
++    The model answers one yes/no question about one text. A binary row is that question.
++    For the other rows the library asks it once per option ("<question>\\nAnswer: <option>")
++    and takes a softmax over the options' yes-minus-no logits, so their order cannot matter.
++    """
++
++    def __init__(self, *, model_dir: Path, model_repo: str, model_revision: str) -> None:
++        try:
++            import torch
++            from transformers import AutoModelForSequenceClassification, AutoTokenizer
++        except ImportError as error:
++            raise RuntimeError(
++                "DecisionGator support requires the decision-bench[hf] extra"
++            ) from error
++        manifest = _read_json(model_dir / "manifest.json")
++        if manifest.get("template_version") != 2 or manifest.get("choice_template_version") != 1:
++            raise ValueError("unexpected DecisionGator input template")
++        self.temperature = float(manifest["temperature"])
++        self.max_tokens = int(manifest["max_tokens"])
++        self.model_dir = model_dir
++        self.model_repo = model_repo
++        self.model_revision = model_revision
++        self.device = "cuda" if torch.cuda.is_available() else "cpu"
++        self._torch = torch
++        self._tokenizer = AutoTokenizer.from_pretrained(str(model_dir))
++        self._model = AutoModelForSequenceClassification.from_pretrained(
++            str(model_dir), torch_dtype=torch.float32
++        )
++        self._model.to(self.device).eval()
++
++    @property
++    def metadata(self) -> dict[str, Any]:
++        return {
++            "model_type": "decisiongator_yes_no_cross_encoder",
++            "model": self.model_repo,
++            "model_revision": self.model_revision,
++            "tokenizer_revision": self.model_revision,
++            "model_weights_sha256": _sha256_file(self.model_dir / "model.safetensors"),
++            "temperature": self.temperature,
++            "max_length": self.max_tokens,
++            "probability_source": "native_yes_no_logits_temperature_softmax",
++            "input_truncation_policy": TEXT_TRUNCATION_POLICY_VERSION,
++            "device": self.device,
++        }
++
++    def prompt_characters(self, example: DecisionExample) -> int:
++        fitted, _ = self._fit(example)
++        text, questions, _ = self._build_input(fitted)
++        return sum(len(text) + len(question) for question in questions)
++
++    def validate_example(self, example: DecisionExample) -> None:
++        self._fit(example)
++
++    def predict_batch(self, examples: Sequence[DecisionExample]) -> list[HFDecisionResponse]:
++        if not examples:
++            return []
++        started = time.monotonic()
++        rows = []
++        pairs: list[tuple[str, str]] = []
++        for example in examples:
++            fitted, truncation = self._fit(example)
++            text, questions, candidate_ids = self._build_input(fitted)
++            rows.append((example, fitted, truncation, text, questions, candidate_ids))
++            pairs.extend((text, question) for question in questions)
++        logits = self._logits(pairs)
++        elapsed = time.monotonic() - started
++        responses = []
++        position = 0
++        for example, fitted, truncation, text, questions, candidate_ids in rows:
++            native_logits = logits[position : position + len(questions)]
++            position += len(questions)
++            native_probabilities = self._probabilities(native_logits)
++            probabilities = _align_probabilities(example, candidate_ids, native_probabilities)
++            responses.append(
++                HFDecisionResponse(
++                    prediction=DecisionPrediction(probabilities=probabilities),
++                    request={"text": text, "questions": questions},
++                    response={
++                        "native_candidate_ids": candidate_ids,
++                        "native_no_yes_logits": native_logits,
++                        "native_probabilities": native_probabilities,
++                        "probabilities": probabilities,
++                    },
++                    latency_seconds=elapsed / len(rows),
++                    input_contract={
++                        **truncation.as_dict(),
++                        "counted_surface": "longest_text_and_question_pair",
++                        "model_facing_example": fitted.model_dump(mode="json"),
++                    },
++                )
++            )
++        return responses
++
++    def _logits(self, pairs: Sequence[tuple[str, str]]) -> list[list[float]]:
++        """No and yes logits for every (text, question) pair, in order."""
++        torch = self._torch
++        order = sorted(range(len(pairs)), key=lambda index: sum(map(len, pairs[index])))
++        result: list[list[float]] = [[] for _ in pairs]
++        for start in range(0, len(order), MAX_READINGS_PER_FORWARD):
++            chosen = order[start : start + MAX_READINGS_PER_FORWARD]
++            encoded = self._tokenizer(
++                [pairs[index][0] for index in chosen],
++                [pairs[index][1] for index in chosen],
++                padding=True,
++                truncation=False,
++                return_token_type_ids=True,
++                return_tensors="pt",
++            ).to(self.device)
++            with (
++                torch.inference_mode(),
++                torch.autocast(self.device, dtype=torch.bfloat16, enabled=self.device == "cuda"),
++            ):
++                logits = self._model(**encoded).logits
++            for index, values in zip(chosen, logits.double().cpu().tolist(), strict=True):
++                result[index] = values
++        return result
++
++    def _probabilities(self, logits: Sequence[Sequence[float]]) -> list[float]:
++        torch = self._torch
++        margins = torch.tensor(
++            [(yes - no) / self.temperature for no, yes in logits], dtype=torch.float64
++        )
++        if len(margins) == 1:
++            yes = float(torch.sigmoid(margins[0]))
++            return [1.0 - yes, yes]
++        values: list[float] = margins.softmax(-1).tolist()
++        return values
++
++    def _fit(self, example: DecisionExample) -> tuple[DecisionExample, TextTruncationReport]:
++        return fit_example_to_token_budget(
++            example, max_input_tokens=self.max_tokens, count_tokens=self._longest_input
++        )
++
++    def _longest_input(self, example: DecisionExample) -> int:
++        text, questions, _ = self._build_input(example)
++        encoded = self._tokenizer([text] * len(questions), questions, truncation=False)
++        return max(len(ids) for ids in encoded["input_ids"])
++
++    def _build_input(self, example: DecisionExample) -> tuple[str, list[str], list[str]]:
++        """The text, the questions asked about it, and the candidates their answers stand for."""
++        text = _state_text(example)
++        if example.primitive is Primitive.BINARY_CLASSIFICATION:
++            false_id, true_id = _binary_candidate_ids(example)
++            description = {candidate.id: candidate.description for candidate in example.candidates}
++            question = example.instruction
++            if description[true_id] and description[false_id]:
++                question += f"\nYes: {description[true_id]}\nNo: {description[false_id]}"
++            return text, [question], [false_id, true_id]
++        return (
++            text,
++            [
++                f"{example.instruction}\nAnswer: "
++                + _candidate_text(candidate.label, candidate.description)
++                for candidate in example.candidates
++            ],
++            [candidate.id for candidate in example.candidates],
++        )
+diff --git a/tests/test_decisiongator_model.py b/tests/test_decisiongator_model.py
+new file mode 100644
+index 0000000..7bcb433
+--- /dev/null
++++ b/tests/test_decisiongator_model.py
+@@ -0,0 +1,135 @@
++"""The DecisionGator adapter asks one question per candidate and keeps candidate identity."""
++
++from __future__ import annotations
++
++import math
++from typing import Any
++
++import pytest
++
++from decision_bench.models.decisiongator import DecisionGatorModel
++from decision_bench.schemas import Candidate, DecisionExample, Primitive
++
++torch = pytest.importorskip("torch")
++
++
++class _Encoded(dict[str, Any]):
++    def to(self, device: str) -> _Encoded:
++        return self
++
++
++class _WordTokenizer:
++    """Counts words; the padded input only says which questions the fake model answers yes."""
++
++    def __call__(self, texts: list[str], questions: list[str], **options: Any) -> _Encoded:
++        ids = [
++            [1] * (len(t.split()) + len(q.split())) for t, q in zip(texts, questions, strict=True)
++        ]
++        if options.get("return_tensors") != "pt":
++            return _Encoded(input_ids=ids)
++        # The fake model answers yes to the question that names what the text asks for.
++        wanted = [
++            t.split()[-1] in q.split("Answer:")[-1] for t, q in zip(texts, questions, strict=True)
++        ]
++        return _Encoded(yes=torch.tensor(wanted))
++
++
++class _FakeModel:
++    def __init__(self) -> None:
++        self.readings = 0
++
++    def __call__(self, *, yes: Any) -> Any:
++        self.readings += len(yes)
++        logits = torch.stack([torch.zeros(len(yes)), torch.where(yes, 3.0, -3.0)], dim=-1)
++        return type("Output", (), {"logits": logits})()
++
++
++def _model(max_tokens: int = 512) -> DecisionGatorModel:
++    model = DecisionGatorModel.__new__(DecisionGatorModel)
++    model._torch = torch
++    model._tokenizer = _WordTokenizer()
++    model._model = _FakeModel()
++    model.device = "cpu"
++    model.temperature = 1.5
++    model.max_tokens = max_tokens
++    return model
++
++
++def _example(candidates: list[Candidate], primitive: Primitive, state: str) -> DecisionExample:
++    return DecisionExample(
++        row_id="row",
++        task_name="routing",
++        primitive=primitive,
++        family="routing_triage",
++        domain="general",
++        instruction="Which team?",
++        state=state,
++        candidates=candidates,
++        gold_candidate_id=candidates[0].id,
++        gold_probabilities=[1.0] + [0.0] * (len(candidates) - 1),
++    )
++
++
++def test_binary_row_is_one_question_and_yes_goes_to_the_true_candidate() -> None:
++    candidates = [Candidate(id="true", label="yes"), Candidate(id="false", label="no")]
++    model = _model()
++    example = _example(candidates, Primitive.BINARY_CLASSIFICATION, "is it a team?")
++    response = model.predict_batch([example])[0]
++
++    assert model._model.readings == 1
++    assert response.request["questions"] == ["Which team?"]
++    assert response.prediction.probabilities[0] == pytest.approx(1 / (1 + math.exp(-3 / 1.5)))
++
++
++def test_binary_descriptions_become_the_librarys_criteria() -> None:
++    candidates = [
++        Candidate(id="false", label="no", description="Anything else."),
++        Candidate(id="true", label="yes", description="Wants money back."),
++    ]
++    example = _example(candidates, Primitive.BINARY_CLASSIFICATION, "text")
++    assert _model()._build_input(example)[1] == [
++        "Which team?\nYes: Wants money back.\nNo: Anything else."
++    ]
++
++
++@pytest.mark.parametrize("count", [2, 26, 255])
++@pytest.mark.parametrize("primitive", [Primitive.CANDIDATE_SELECTION, Primitive.ORDINAL_SCORING])
++def test_one_reading_per_candidate_in_the_displayed_order(count: int, primitive: Primitive) -> None:
++    candidates = [
++        Candidate(id=f"c{index}", label=f"<{index}>", ordinal_value=float(index))
++        for index in range(count)
++    ]
++    model = _model()
++    response = model.predict_batch([_example(candidates, primitive, f"send to <{count - 1}>")])[0]
++
++    assert model._model.readings == count
++    assert response.response["native_candidate_ids"] == [c.id for c in candidates]
++    probabilities = response.prediction.probabilities
++    assert max(range(count), key=probabilities.__getitem__) == count - 1
++    assert sum(probabilities) == pytest.approx(1.0)
++
++
++def test_rows_in_a_batch_keep_their_own_answers() -> None:
++    candidates = [Candidate(id=name, label=name) for name in ("billing", "sales")]
++    states = ["a much longer text that wants sales", "wants billing"]
++    examples = [_example(candidates, Primitive.CANDIDATE_SELECTION, state) for state in states]
++    best = [
++        max((0, 1), key=response.prediction.probabilities.__getitem__)
++        for response in _model().predict_batch(examples)
++    ]
++    assert best == [1, 0]
++
++
++def test_long_text_is_shortened_by_the_shared_policy_and_reported() -> None:
++    candidates = [Candidate(id=name, label=name) for name in ("billing", "sales")]
++    example = _example(candidates, Primitive.CANDIDATE_SELECTION, "word " * 900)
++    contract = _model().predict_batch([example])[0].input_contract
++    assert contract is not None
++    assert contract["original_input_tokens"] > 512 >= contract["final_input_tokens"]
++
++
++def test_a_row_that_cannot_fit_is_rejected() -> None:
++    candidates = [Candidate(id=name, label=name) for name in ("billing", "sales")]
++    example = _example(candidates, Primitive.CANDIDATE_SELECTION, "text")
++    with pytest.raises(ValueError, match="exceed"):
++        _model(max_tokens=1).validate_example(example)
+-- 
+2.47.3
+
