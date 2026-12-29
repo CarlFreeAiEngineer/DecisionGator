@@ -117,7 +117,7 @@
 
 </main>
 <script type="module">
-import { configure, isYes, isYesP, choose, chooseP } from './files/0.4.1/web/index.js';
+import { configure, isYes, isYesP, choose, chooseP } from './files/0.5.0/web/index.js';
 
 const EXAMPLE = `const userMessage = "Any chance I could come in next Tuesday?";
 
@@ -140,8 +140,8 @@ document.querySelector('#reset').onclick = () => { codeBox.value = EXAMPLE; fit(
 // The component is about 580 MB, so nothing is downloaded until the visitor presses Run.
 // A service worker (sw.js) then keeps it in the browser; when it is already there, the
 // page loads it from the browser's own copy as soon as it opens.
-const WEB = new URL('./files/0.4.1/web/', import.meta.url).pathname;
-const KEPT = 'dg-web-0.4.1';
+const WEB = new URL('./files/0.5.0/web/', import.meta.url).pathname;
+const KEPT = 'dg-web-0.5.0';
 const thermo = document.querySelector('.thermo');
 const fill = document.querySelector('.thermo .fill');
 const statusText = document.querySelector('#statusText');

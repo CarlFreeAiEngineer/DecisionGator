@@ -16,7 +16,7 @@ Examples:
   uv run code/fetch_released.py --only macos-arm64    # one native bundle
   uv run code/fetch_released.py --only python --only web
   uv run code/fetch_released.py --for java            # what examples/java needs on this computer
-  uv run code/fetch_released.py --version 0.4.1 --list
+  uv run code/fetch_released.py --version 0.5.0 --list
 """
 import argparse
 import hashlib
@@ -28,7 +28,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 BASE_URL = 'https://DecisionGator.com/files'
-DEFAULT_VERSION = '0.4.1'
+DEFAULT_VERSION = '0.5.0'
 CHUNK = 1 << 20
 
 

@@ -294,7 +294,7 @@ function drawChipTop() {
   g.translate(275, 500); g.rotate(-Math.PI / 2);
   g.fillStyle = '#cfcbbf'; g.textAlign = 'center'; g.textBaseline = 'middle';
   g.font = 'bold 104px Georgia, serif'; g.fillText('DecisionGator', 0, -56);
-  g.font = '46px ui-monospace, Menlo, monospace'; g.fillText('DG-0.4.1   YES/NO   OFFLINE', 0, 62);
+  g.font = '46px ui-monospace, Menlo, monospace'; g.fillText('DG-0.5.0   YES/NO   OFFLINE', 0, 62);
   g.font = '34px ui-monospace, Menlo, monospace'; g.fillStyle = '#8f8b80'; g.fillText('APACHE-2.0   A PART, NOT A PARTNER', 0, 132);
   return c;
 }

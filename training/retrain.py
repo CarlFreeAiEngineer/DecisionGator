@@ -34,8 +34,10 @@ from training import gpu, pipeline  # noqa: E402
 
 CORRECTIONS = ROOT / 'data/corrections.jsonl'
 RELEASE_URL = 'https://DecisionGator.com/files/0.4.1/linux-x64/'
+RELEASE_SHA256 = {'model.onnx': '261c72fd3da5da73392a86bec9be09c5aa2a91cf58ede001b2efa3e9bd8d951f',
+                  'tokenizer.json': '4b4f60231058db4b5794e7b124bb7945bc8ade6719282de4d2e0372ee527b929'}
 
-# The 0.4.1 recipe, from released/*/manifest.json and reports/accuracy-v4.md.
+# The 0.4.1 recipe, from its manifest and reports/accuracy-v4.md. How 0.5.0 was trained: specs/model-and-training.md.
 BASE = 'MoritzLaurer/deberta-v3-large-zeroshot-v2.0'
 REVISION = 'cf44676c28ba7312e5c5f8f8d2c22b3e0c9cdae2'
 DEFAULT_DATA = [ROOT / 'data/seed.jsonl', ROOT / 'data/plain-questions.jsonl']  # pipeline.data_paths always adds these
@@ -115,15 +117,14 @@ def check_against_tests(corrections):
 
 
 def fetch_baseline(directory):
-    """Download the released 0.4.1 model to compare against (about 600 MB, checked against the release manifest)."""
+    """Download the released 0.4.1 model to compare against (about 600 MB, checked against the hashes above)."""
     if (directory / 'manifest.json').is_file():
         return directory
     directory.mkdir(parents=True, exist_ok=True)
-    expected = json.loads((ROOT / 'released/linux-x64/manifest.json').read_text())['sha256']
     for name in ('manifest.json', 'tokenizer.json', 'model.onnx'):
         print(f'Downloading released 0.4.1 {name} ...', flush=True)
         urllib.request.urlretrieve(RELEASE_URL + name, directory / name)
-        if name in expected and pipeline.digest(directory / name) != expected[name]:
+        if name in RELEASE_SHA256 and pipeline.digest(directory / name) != RELEASE_SHA256[name]:
             sys.exit(f'Downloaded {name} does not match the release checksum')
     return directory
 
@@ -214,7 +215,7 @@ def main():
     parser.add_argument('--revision', default=REVISION)
     parser.add_argument('--skip-baseline', action='store_true', help='do not download 0.4.1 to compare corrections')
     parser.add_argument('--human', type=Path, help='add public human-labeled records, e.g. data/human-v5.jsonl '
-                        '(specs/retraining-human-data.md)')
+                        '(specs/model-and-training.md)')
     parser.add_argument('--human-ratio', type=float, default=0,
                         help='with --human: keep about this many human rows per synthetic row (1, 3 or 5); 0 keeps all')
     parser.add_argument('--add', type=Path, action='append', default=[],

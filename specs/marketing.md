@@ -38,13 +38,13 @@ Every link we post carries `?s=<code>`, one code per place. Add a row before pos
 | `r-sideproject`| Reddit r/SideProject                                    |
 | `r-coolgithub` | Reddit r/coolgithubprojects                             |
 | `gh-readme`    | the project README on GitHub                            |
-| `gh-release` | the 0.4.1 release notes on GitHub                       |
+| `gh-release` | the release notes on GitHub                             |
 | `npm`          | the package page on npm (2026-12-28)                    |
 | `nuget`        | the package page on NuGet (made 2026-12-29, not published yet) |
 | `hf`           | the Hugging Face model page (if the owner says yes)     |
 | `hf-space`     | the try page on Hugging Face (2026-12-22)               |
 | `hf-data`                | the training data on Hugging Face (2026-12-24)          |
-| `hf-preview`   | the 0.5 preview's card on Hugging Face (2026-12-27)     |
+| `hf-preview`   | the 0.5 preview's card on Hugging Face (2026-12-27 to 12-29, deleted) |
 | `r-voiceagents` | a post in Reddit r/voiceagents on noticing questions (draft of 2026-12-27) |
 | `resume`       | the owner's portfolio, https://freeideas.com/resume/    |
 | `console`      | the email suggesting it to Console.dev (2026-12-12)     |

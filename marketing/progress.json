@@ -83,8 +83,8 @@
      },
      {
       "date": "2026-12-27",
-      "what": "The 0.5 preview model on Hugging Face",
-      "link": "https://huggingface.co/freeideas/DecisionGator/tree/preview-0.5",
+      "what": "The 0.5 preview model on Hugging Face (replaced by the release on 2026-12-29)",
+      "link": "https://huggingface.co/freeideas/DecisionGator",
       "code": "hf-preview"
      },
      {
@@ -92,6 +92,12 @@
       "what": "The Node.js package on npm",
       "link": "https://www.npmjs.com/package/decisiongator",
       "code": "npm"
+     },
+     {
+      "date": "2026-12-29",
+      "what": "DecisionGator 0.5.0",
+      "link": "https://github.com/CarlFreeAiEngineer/DecisionGator/releases/tag/v0.5.0",
+      "code": "gh-release"
      }
     ]
    },

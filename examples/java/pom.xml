@@ -15,12 +15,12 @@
   </properties>
   <dependencies>
     <dependency>
-      <groupId>org.decisiongator</groupId><artifactId>decisiongator-java</artifactId><version>0.4.1</version>
-      <scope>system</scope><systemPath>${released}/decisiongator-java-0.4.1.jar</systemPath>
+      <groupId>org.decisiongator</groupId><artifactId>decisiongator-java</artifactId><version>0.5.0</version>
+      <scope>system</scope><systemPath>${released}/decisiongator-java-0.5.0.jar</systemPath>
     </dependency>
     <dependency>
-      <groupId>org.decisiongator</groupId><artifactId>decisiongator-java-bundle</artifactId><version>0.4.1</version>
-      <scope>system</scope><systemPath>${released}/decisiongator-java-0.4.1-${platform}.jar</systemPath>
+      <groupId>org.decisiongator</groupId><artifactId>decisiongator-java-bundle</artifactId><version>0.5.0</version>
+      <scope>system</scope><systemPath>${released}/decisiongator-java-0.5.0-${platform}.jar</systemPath>
     </dependency>
     <dependency><groupId>net.java.dev.jna</groupId><artifactId>jna</artifactId><version>5.19.1</version></dependency>
   </dependencies>

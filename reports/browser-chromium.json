@@ -1,18 +1,18 @@
 {
-  "date": "2026-09-25T12:44:08.815Z",
+  "date": "2026-12-29T18:10:50.093Z",
   "tokenizationCases": 691,
   "results": [
     {
       "browser": "chromium",
       "version": "153.0.8010.12",
       "crossOriginIsolated": false,
-      "hardwareConcurrency": 10,
-      "peakBrowserProcessRssBytes": 2412036096,
+      "hardwareConcurrency": 6,
+      "peakBrowserProcessRssBytes": 2224934912,
       "memoryNote": "Sum of browser process RSS sampled each second; shared pages can be counted more than once. JS heap excludes Wasm memory. WebKit memory is omitted because its XPC processes are not descendants of the test process.",
-      "coldMs": 5070.9000000059605,
-      "ticks": 6365,
+      "coldMs": 47545.699999928474,
+      "ticks": 42797,
       "cases": 87,
-      "maxDifference": 0.08773246467243577,
+      "maxDifference": 0.1499322714968021,
       "disagree": 2,
       "inclusive": true,
       "atOne": false,
@@ -22,22 +22,22 @@
         "usedJSHeapSize": 10000000,
         "totalJSHeapSize": 10000000
       },
-      "p50Ms": 673,
-      "p95Ms": 898.8000000119209,
+      "p50Ms": 4320.600000023842,
+      "p95Ms": 5786.600000023842,
       "tokenizationCases": 691,
       "invalidCases": 18,
       "initializationRetry": true,
       "integrityFailureRejected": true,
       "byteLimitRejected": true,
       "choiceCases": 5,
-      "choiceMaxDifference": 0.020653792914798096,
+      "choiceMaxDifference": 0.06832618212054553,
       "lifecycle": {
         "full": "DG_RESOURCE_ERROR",
         "cancelled": "DG_CLOSED"
       },
       "offlineReload": true,
       "offlineMethod": "browser offline mode",
-      "offlinePYes": 0.9687848938716086,
+      "offlinePYes": 0.8737581161424022,
       "externalRequests": 0
     }
   ]

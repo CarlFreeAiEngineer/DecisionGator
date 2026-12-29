@@ -1,6 +1,6 @@
 #!/usr/bin/env -S uv run --script
 # /// script
-# requires-python = ">=3.11"
+# requires-python = ">=3.11,<3.14"  # onnx 1.19.0 has no ready-made package for 3.14, and compiling it takes many minutes
 # dependencies = ["onnx==1.19.0"]
 # ///
 """Split a model into a small graph file plus a few weight files, for browsers.

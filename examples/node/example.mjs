@@ -6,7 +6,7 @@ import { existsSync } from 'node:fs';
 
 const here = new URL('.', import.meta.url);
 if (!existsSync(new URL('node_modules/decisiongator', here))) {
-  const archive = `../../released/node/decisiongator-0.4.1-${process.platform}-${process.arch}.tgz`;
+  const archive = `../../released/node/decisiongator-0.5.0-${process.platform}-${process.arch}.tgz`;
   execFileSync('npm', ['install', '--no-save', '--no-package-lock', archive],
                { cwd: here, stdio: 'inherit', shell: process.platform === 'win32' });
 }

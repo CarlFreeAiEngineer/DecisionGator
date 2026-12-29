@@ -5,7 +5,7 @@ Fetch the wheels with `uv run code/fetch_released.py --only python` if they are 
 From this checkout, add the Mac package to a Python project:
 
 ```console
-uv add /path/to/DecisionGator/released/python/decisiongator-0.4.1-py3-none-macosx_14_0_arm64.whl
+uv add /path/to/DecisionGator/released/python/decisiongator-0.5.0-py3-none-macosx_14_0_arm64.whl
 ```
 
 Then use it normally:
@@ -25,4 +25,4 @@ Run `uv run tests/python_wheel_check.py PATH_TO_WHEEL` on the matching platform.
 
 These packages are local release artifacts. Nothing has been uploaded to PyPI.
 
-Version 0.4.3 wheels for Mac and Linux x64 (`decisiongator-0.4.3-py3-none-macosx_14_0_arm64.whl`, `decisiongator-0.4.3-py3-none-linux_x86_64.whl`) hold the same native library as 0.4.1 with a model trained further for [the guard check](../../specs/guard-check.md); see [its report](../../reports/guard-check.md). They were built here with `code/rebundle.py` and `code/build_python.py --version 0.4.3` and are not yet on the download server. There is no Windows 0.4.3 wheel.
+Version 0.4.3 wheels for Mac and Linux x64 (`decisiongator-0.4.3-py3-none-macosx_14_0_arm64.whl`, `decisiongator-0.4.3-py3-none-linux_x86_64.whl`) hold the same native library as 0.5.0 with a model trained further for [the guard check](../../specs/guard-check.md); see [its report](../../reports/guard-check.md). They were built here with `code/rebundle.py` and `code/build_python.py --version 0.4.3` and are not yet on the download server. There is no Windows 0.4.3 wheel.

@@ -67,7 +67,7 @@ Python, Rust and C work the same way. Each language can also pick one option fro
 
 - **Size.** The download for one platform is about 600 MB and a running process holds about 1.5 GB. Accuracy was chosen over size.
 - **Speed.** The first call loads the model and takes a few seconds. After that, about 0.1 to 0.3 seconds per call on a laptop processor (measured on an M1 Pro).
-- **Accuracy.** 435 of 480 held-out yes/no tests right (90.6%), but the tests are machine-written, not reviewed by people.
+- **Accuracy.** 438 of 480 held-out yes/no tests right (91.2%), but the tests are machine-written, not reviewed by people.
 - **English only,** for now.
 - **Not in Maven Central, NuGet or npm yet.** You fetch the prebuilt files with one command and add them from a local folder. Prebuilt for Apple silicon Macs, Linux x64 and Windows x64.
 

@@ -1,12 +1,14 @@
 # human-v5: training records from public, human-labeled datasets
 
-`human-v5.jsonl` is built by `build_human.py` for the 0.5 retraining ([plan](../specs/retraining-human-data.md)). It holds 10,895 records (10.3 MB): 9,996 yes/no records and 899 choose records, which the pipeline expands to 6,342 yes/no rows (one per option). Same record format as `plain-questions.jsonl` and `choices-v2.jsonl`, plus `source` (the dataset), `license` and `source_row` (the row's own id in that dataset). `review_status` is `human_labeled_public`; `provenance` names the dataset page and pinned revision. Splits are 80/10/10 train/validation/calibration by group, with a yes and its paired no always in the same split (the counts per split are printed by the build). 4 YouTube spam pairs are dropped because, with their question, they exceed the model's 256-token input limit.
+`human-v5.jsonl` is built by `build_human.py` for the 0.5 retraining ([plan](../specs/model-and-training.md)). It holds 10,895 records (10.3 MB): 9,996 yes/no records and 899 choose records, which the pipeline expands to 6,342 yes/no rows (one per option). Same record format as `plain-questions.jsonl` and `choices-v2.jsonl`, plus `source` (the dataset), `license` and `source_row` (the row's own id in that dataset). `review_status` is `human_labeled_public`; `provenance` names the dataset page and pinned revision. Splits are 80/10/10 train/validation/calibration by group, with a yes and its paired no always in the same split (the counts per split are printed by the build). 4 YouTube spam pairs are dropped because, with their question, they exceed the model's 256-token input limit.
+
+**Since 2026-12-29 the 2,000 Measuring Hate Speech records have no text** (`content` is null) here and in human-v6 and human-v7, because we could not show that we may pass those comments on. Ids, labels and `source_row` stay. The build below brings the text back; run `strip_comment_text.py` before committing. A model can only be trained on the rebuilt files.
 
 Rebuild (never plain `uv run` inside the repo, it pulls the training stack):
 
     uv run --no-project --script data/build_human.py --data /tmp/dg-human-data
 
-Every file is downloaded from an exact revision URL and checked against a sha256 written in the script; a mismatch stops the build. Sampling uses fixed seeds (base seed 20261218). Rebuilding gives an identical file. None of the eight datasets was left out: all downloaded and all licenses matched the plan.
+Every file is downloaded from an exact revision URL and checked against a sha256 written in the script; a mismatch stops the build. Sampling uses fixed seeds (base seed 20261218). Rebuilding and then taking the text out gives an identical file. None of the eight datasets was left out: all downloaded and all licenses matched the plan.
 
 ## Datasets, licenses, counts
 
@@ -24,7 +26,7 @@ Every file is downloaded from an exact revision URL and checked against a sha256
 Yes/no totals are exactly 5,000 yes and 5,000 no. Where the license is not CC0, attribution is required and is met by this table, the per-record `source`, `license` and `provenance`, and these credits:
 
 - Civil Comments: Jigsaw / Conversation AI and Civil Comments, CC0 1.0 (<https://creativecommons.org/publicdomain/zero/1.0/>). Only the validation shard was used (97,320 comments), of which 62,270 passed the filters.
-- Measuring Hate Speech: Kennedy, Bacon, Sahn and von Vacano, "Constructing interval variables via faceted Rasch measurement and multitask deep learning: a hate speech application", 2020, UC Berkeley D-Lab, CC BY 4.0 (<https://creativecommons.org/licenses/by/4.0/>). The comments were collected from Reddit, Twitter and YouTube by the dataset authors; the CC BY 4.0 license is theirs, and the platforms' own terms were reviewed on 2026-12-28, after which the set was left out of [human-v16](human-v16.md) ([why](../specs/retraining-human-data.md#measuring-hate-speech-left-out-2026-12-28)).
+- Measuring Hate Speech: Kennedy, Bacon, Sahn and von Vacano, "Constructing interval variables via faceted Rasch measurement and multitask deep learning: a hate speech application", 2020, UC Berkeley D-Lab, CC BY 4.0 (<https://creativecommons.org/licenses/by/4.0/>). The comments were collected from Reddit, Twitter and YouTube by the dataset authors; the CC BY 4.0 license is theirs, and the platforms' own terms were reviewed on 2026-12-28, after which the set was left out of [human-v16](human-v16.md) ([why](../specs/open-training.md#measuring-hate-speech-left-out-2026-12-28)).
 - YouTube Spam Collection: Alberto, Lochter and Almeida, "TubeSpam: Comment Spam Filtering on YouTube", 2015, UCI Machine Learning Repository, CC BY 4.0.
 - PAWS-Wiki (labeled final, train): Zhang, Baldridge and He, "PAWS: Paraphrase Adversaries from Word Scrambling", NAACL 2019, Google LLC. Its card says it "may be freely used for any purpose", with acknowledgement of Google appreciated. The Hugging Face license tag reads "other".
 - WANLI: Liu, Swayamdipta, Smith and Choi, "WANLI: Worker and AI Collaboration for Natural Language Inference Dataset Creation", 2022, CC BY 4.0.

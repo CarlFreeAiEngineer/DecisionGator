@@ -26,7 +26,7 @@
   "description": "A free, open software component (a library file) that answers yes/no and pick-one questions about English text, offline, on the CPU inside your own program. No API key, no network.",
   "applicationCategory": "DeveloperApplication",
   "operatingSystem": "macOS on Apple silicon, Windows x64, Linux x64, desktop web browsers (WebAssembly)",
-  "softwareVersion": "0.4.1",
+  "softwareVersion": "0.5.0",
   "license": "https://www.apache.org/licenses/LICENSE-2.0",
   "isAccessibleForFree": true,
   "offers": {
@@ -66,7 +66,7 @@
    "Go"
   ],
   "license": "https://www.apache.org/licenses/LICENSE-2.0",
-  "version": "0.4.1",
+  "version": "0.5.0",
   "author": {
    "@type": "Person",
    "name": "Carl Free",
@@ -195,7 +195,7 @@
     </svg>
   </a>
   <div class="col">
-    <p class="label">DG-0.4.1 | Yes/no decision component | Apache-2.0 | Offline</p>
+    <p class="label">DG-0.5.0 | Yes/no decision component | Apache-2.0 | Offline</p>
     <p class="big" id="headline">AI should be a part. Not a partner.</p>
     <h1>DecisionGator: an offline library that answers yes/no questions about text. One function call, any language, no API key.</h1>
     <p>Ship the smart feature this week. No API key, no budget meeting, nobody else's server reading your users' words.</p>
@@ -272,13 +272,13 @@ teams[choose("Any chance I could get a discount if we buy 50 licenses?",
 
 <section data-shot="far" id="ratings">
   <div class="col sheet">
-    <p class="label">Ratings and limits | version 0.4.1 | report dated 2026-09-26</p>
+    <p class="label">Ratings and limits | version 0.5.0 | measured 2026-12-29</p>
     <h2>The weak spots first.</h2>
     <table>
-      <tr><th>Accuracy</th><td>435 of 480 held-out yes/no cases right (90.6%); 18 of 20 multiple-choice. On public human-labeled data (500 cases each): SMS spam 95.8%, movie reviews 91.2%, offensive tweets 79.4% (the first two may overlap the base model's training); picking 1 of several (300 each): news topics 92.0%, question types 68.3%. Weakest: arithmetic and exact numeric boundaries (70%).</td></tr>
-      <tr><th>Speed</th><td>About 115 ms (short input) to 300 ms (256 tokens) per call after the first, M1 Pro, native. About 150 to 400 ms in a browser. The first call loads the model and is slow.</td></tr>
+      <tr><th>Accuracy</th><td>438 of 480 held-out yes/no cases right (91.2%); 20 of 20 multiple-choice. On public human-labeled data: SMS spam 98.6%, movie reviews 91.2%, offensive tweets 83.8% (the first two may overlap the base model's training), questions about contracts 91%; picking 1 of several (300 each): news topics 91.3%, question types 71.7%. When it is 90% sure it can still be wrong: 25 of 105 such yeses on offensive tweets, so test your cutoff on your own texts. Weakest: arithmetic and exact numeric boundaries (70% in 0.4.1).</td></tr>
+      <tr><th>Speed</th><td>About 115 ms (short input) to 300 ms (256 tokens) per call after the first, M1 Pro, native (measured with 0.4.1, the same size of model). About 150 to 400 ms in a browser. The first call loads the model and is slow.</td></tr>
       <tr><th>Size</th><td>About 620 MB on disk, about 580 MB in the browser, about 1.5 GB of memory while running.</td></tr>
-      <tr><th>Limits</th><td>English only. 256 tokens of input per call (about 200 words). Apple silicon Macs, Windows x64, Linux x64, desktop browsers. Not yet in package registries. Phones untested.</td></tr>
+      <tr><th>Limits</th><td>English only. 512 tokens of input per call (about 380 words). Apple silicon Macs, Windows x64, Linux x64, desktop browsers. On npm; not yet in the other package registries. Phones untested.</td></tr>
       <tr><th>License</th><td>Apache-2.0 code; weights derived from MIT-licensed DeBERTa-v3-large.</td></tr>
     </table>
   </div>
@@ -290,7 +290,7 @@ teams[choose("Any chance I could get a discount if we buy 50 licenses?",
     <h2>Isn't an LLM API cheaper and better?</h2>
     <p>Yes, probably, for a lot of jobs. A call costs a fraction of a cent, the big models are more accurate on hard cases, they get better every month without you lifting a finger, and your time costs more than the bill.</p>
     <p>But a decision your program makes a million times a day is a DEPENDENCY. On their prices, their terms, their servers and their mood. Cheaper is not the same as yours. Nobody runs a regex server.</p>
-    <p><strong>90.6% on tests you wrote yourselves?</strong> Fair. Send us a real case it gets wrong. That is literally how it gets better. 🐊</p>
+    <p><strong>91.2% on tests you wrote yourselves?</strong> Fair. Send us a real case it gets wrong. That is literally how it gets better. 🐊</p>
   </div>
 </section>
 
@@ -298,7 +298,7 @@ teams[choose("Any chance I could get a discount if we buy 50 licenses?",
   <div class="col sheet">
     <p class="label">Ordering information</p>
     <h2>Put it in your program today.</h2>
-<pre><code>pip install https://DecisionGator.com/files/0.4.1/python/decisiongator-0.4.1-py3-none-macosx_14_0_arm64.whl</code></pre>
+<pre><code>pip install https://DecisionGator.com/files/0.5.0/python/decisiongator-0.5.0-py3-none-macosx_14_0_arm64.whl</code></pre>
     <p class="small">One command, for Python on an Apple silicon Mac (about 500 MB; <code>uv add</code> takes the same address). Linux x64: end it in <code>linux_x86_64.whl</code>. Windows x64: <code>win_amd64.whl</code>. Node.js: <code>npm install decisiongator</code>. For Java, C#, C, Rust, Go or the browser: <a href="https://github.com/CarlFreeAiEngineer/DecisionGator#readme">see the README</a>. Every fact on one page: <a href="/facts.html">Facts</a>.</p>
     <p><a class="cta" href="/try.html">Run it live on your machine</a> &nbsp; <a href="https://github.com/CarlFreeAiEngineer/DecisionGator">Star it on GitHub</a></p>
     <hr style="border:0;border-top:1px solid var(--rule);margin:1.6em 0">

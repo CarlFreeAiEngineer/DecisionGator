@@ -27,8 +27,8 @@ A customer writes: "Any chance I could come in next Tuesday?" Your program needs
 
 This page asks the question on your own processor instead. Press Run and it downloads the model (about 580 MB); after that nothing you type leaves the page. Change the text, change the question, and see where it is right and where it is wrong.
 
-It is the WebAssembly build of [DecisionGator](https://github.com/CarlFreeAiEngineer/DecisionGator) 0.4.1, a library file you call from Python, Java, JavaScript, C#, C, Rust or Go. Free, Apache-2.0, open training data.
+It is the WebAssembly build of [DecisionGator](https://github.com/CarlFreeAiEngineer/DecisionGator) 0.5.0, a library file you call from Python, Java, JavaScript, C#, C, Rust or Go. Free, Apache-2.0, open training data.
 
-**Where it is weak:** 90.6% on 480 held-out yes/no cases that are synthetic and machine-written. On public, human-labeled text: 95.8% on SMS spam, 91.2% on movie reviews, 79.4% on offensive tweets. Arithmetic and exact number limits are its worst family (70%). English only, up to 256 tokens. A decision takes seconds in a browser and about 0.1 to 0.3 seconds from the native library on a laptop.
+**Where it is weak:** 91.2% on 480 held-out yes/no cases that are synthetic and machine-written. On public, human-labeled text: 98.6% on SMS spam, 91.2% on movie reviews, 83.8% on offensive tweets. Arithmetic and exact number limits are its worst family (70%). English only, up to 256 tokens. A decision takes seconds in a browser and about 0.1 to 0.3 seconds from the native library on a laptop.
 
 Model: [freeideas/DecisionGator](https://huggingface.co/freeideas/DecisionGator). Site: [DecisionGator.com](https://DecisionGator.com/?s=hf-space).

@@ -3,7 +3,7 @@
   <modelVersion>4.0.0</modelVersion>
   <groupId>org.decisiongator</groupId>
   <artifactId>decisiongator-java</artifactId>
-  <version>0.4.1</version>
+  <version>0.5.0</version>
   <name>DecisionGator Java</name>
   <description>Offline yes/no decisions through a normal Java API</description>
   <properties>

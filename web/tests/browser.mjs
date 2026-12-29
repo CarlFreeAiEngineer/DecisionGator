@@ -85,7 +85,7 @@ for(const name of (process.argv.slice(2).length?process.argv.slice(2):['chromium
    const inclusive=await dg.isYes(f.content,f.question,{criteria:f.criteria,threshold:p});
    const atOne=await dg.isYes(f.content,f.question,{criteria:f.criteria,threshold:1});
    const atZero=await dg.isYes(f.content,f.question,{criteria:f.criteria,threshold:0});
-   let overlength;try{await dg.isYes('hello '.repeat(300),'q');}catch(e){overlength=e.code;}
+   let overlength;try{await dg.isYes('hello '.repeat(600),'q');}catch(e){overlength=e.code;}
    const heap=performance.memory?{usedJSHeapSize:performance.memory.usedJSHeapSize,totalJSHeapSize:performance.memory.totalJSHeapSize}:null;
    return {coldMs,ticks,cases:fixtures.length,maxDifference:Math.max(...differences),disagree,inclusive,atOne,atZero,overlength,samples,heap};
   },fixtures);

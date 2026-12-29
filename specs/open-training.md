@@ -54,3 +54,23 @@ Contributors may submit model candidates with a model card, base-model revision,
 Publish evaluation protocols and versioned benchmarks. Public benchmark labels make accidental or deliberate overfitting possible: training recipes must exclude evaluation partitions, and reports must disclose exposure. Add fresh independently reviewed evaluation rounds for release candidates; publish those rounds with the release evidence after evaluation. Keep historical benchmark results comparable and identify when a former evaluation example later enters training.
 
 Open contributions do not remove the need for train/validation/calibration/test separation. A published test set remains a test set only for runs that have not trained or tuned on it. Report contaminated results as such and use a fresh split for new capability claims.
+
+## Public sets labeled by people
+
+Which sets 0.5.0 was trained on, with licenses and credits: [human-v5.md](../data/human-v5.md) and [human-v16.md](../data/human-v16.md).
+
+Held for later: BoolQ and DBpedia-14 (share-alike licenses, which might bind the weights), Davidson, HateXplain and GoEmotions (tweets and Reddit comments, whose platform terms may limit republishing the text).
+
+## Measuring Hate Speech, left out (2026-12-28)
+
+**No released model is trained on it, because we could not show that this is allowed.** An early candidate for 0.5 (human-v15) had been, and was dropped for that reason. This is a reading of the terms, not legal advice.
+
+- **The dataset:** its card gives CC BY 4.0 and says nothing about the platforms' terms or the comment writers' rights. The authors can license their labels; nothing we found shows that they could license other people's comments.
+- **X (Twitter)**, [developer policy](https://docs.x.com/developer-terms/policy), read that day: whoever passes X content to third parties "may only distribute Post IDs, Direct Message IDs, and/or User IDs", with narrow exceptions. The dataset, and our `data/human-v5.jsonl` to `human-v7.jsonl`, hold the text itself.
+- **Reddit**, [Data API terms](https://redditinc.com/policies/data-api-terms), last revised 2026-07-20: no right is given to use User Content "for training a machine learning or AI model, without the express permission of rightsholders".
+- **YouTube**, [developer policies](https://developers.google.com/youtube/terms/developer-policies): we found nothing about training, but limits on storing API data and passing it on.
+- **The other side:** these terms bind those who take data from the platforms, the set was collected years before today's wording, and we agreed to none of them. That makes trouble unlikely. It does not make a "yes, allowed" we can write in a release report.
+
+**Not solved by leaving it out:** the base model, also under the released 0.4.1, was itself trained on tweets and social media posts, by its author's [list for the v1 models](https://github.com/MoritzLaurer/zeroshot-classifier/blob/7f82e4ab88d7aa82a4776f161b368cc9fa778001/v1_human_data/datasets_overview.csv) (`hate_speech_offensive`, `hatexplain`, `social_bias_frames`). The next release report says so.
+
+**What was done about it (2026-12-29):** the `preview-0.5` branch on Hugging Face, which held human-v15, is deleted, and the comments' text is out of `data/human-v5.jsonl` to `human-v7.jsonl` (ids and labels stay; [strip_comment_text.py](../data/strip_comment_text.py) does it, [build_human.py](../data/build_human.py) brings the text back from the dataset itself). Old commits on GitHub still hold the text.

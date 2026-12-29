@@ -29,7 +29,7 @@ The tests above mixed length with difficulty. This one does not: 160 questions a
 
 ## After training on contracts and longer texts (2026-12-26)
 
-The same 160 questions, asked of human-v15 ([recipe and all its scores](retrain-human-v5.md), [every answer](longer-input-contracts-v15.json)), which is not released:
+The same 160 questions, asked of human-v15 ([recipe and all its scores](retrain-human-v5.md), [every answer](longer-input-contracts-v15.json)), which was never released (0.5.0, trained the same way without one data set, scores 91.2% and 90.6%: [answers](longer-input-contracts-v16.json)):
 
 | Piece | 0.4.1 right | human-v15 right | Yes at 0.9 or more | Wrong among those |
 | --- | ---: | ---: | ---: | ---: |

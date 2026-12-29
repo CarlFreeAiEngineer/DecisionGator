@@ -1,6 +1,6 @@
 # Retraining on public human-labeled data: run results
 
-Working report for [the plan](../specs/retraining-human-data.md); it goes into the release report when a model ships, or is deleted with the plan.
+Working report for [the plan](../specs/model-and-training.md); it goes into the release report when a model ships, or is deleted with the plan.
 
 Each run (human-v6-1 differs only in `--human data/human-v6.jsonl`): `training/retrain.py --no-corrections --skip-baseline --epochs 3 --human data/human-v5.jsonl --human-ratio R`, on Google Colab (NVIDIA A100-SXM4-40GB), from commit `99ad878`. Scores are the held-out synthetic tests that `retrain.py` prints, on the compressed bundle; the public human-labeled samples were scored only for human-v6-1.
 
@@ -320,9 +320,9 @@ New test, item by item: 16 gained, 8 lost (p = 0.15). Log loss 0.4.1 / v15: New 
 
 Kept on the owner's Google Drive, `My Drive/DecisionGator/checkpoints/human-v15-avg/` (the two large files are no longer on the agent's machine): the compressed model, its answers, and the unshrunk weights that DecisionBench needs (`v15-avg.safetensors`).
 
-**2026-12-27: out as a preview, not a release.** The compressed model is on the branch `preview-0.5` of [our Hugging Face page](https://huggingface.co/freeideas/DecisionGator/tree/preview-0.5) as `decisiongator-0.5.0-preview1`, put there by `code/publish_hf_preview.py` with its card, `website/hf-preview/README.md`; the rule above still stands for the release. Its manifest named MiniLM as the base model, because averaging dropped the training record; the preview's is corrected and `retrain.py --average` now carries it over. In the released 0.4.1 Linux library (`code/contracts_test.py`, stopped after 4 minutes) 49 contract answers came out as on the GPU but for one borderline case (0.68 against 0.32, over the 0.25 a release allows); median difference 0.002; 44 of 49 right. Before a release the same check must cover all platforms.
+**2026-12-27: out as a preview, not a release** (deleted on 2026-12-29). The compressed model was on the branch `preview-0.5` of our Hugging Face page as `decisiongator-0.5.0-preview1`, with its own card; the rule above still stands for the release. Its manifest named MiniLM as the base model, because averaging dropped the training record; the preview's is corrected and `retrain.py --average` now carries it over. In the released 0.4.1 Linux library (`code/contracts_test.py`, stopped after 4 minutes) 49 contract answers came out as on the GPU but for one borderline case (0.68 against 0.32, over the 0.25 a release allows); median difference 0.002; 44 of 49 right. Before a release the same check must cover all platforms.
 
-**2026-12-28: not released.** MarkMan said yes to 0.5 on condition that we could say why training on Measuring Hate Speech is allowed. 540 of human-v15's human training records come from it, and we could not ([the terms](../specs/retraining-human-data.md#measuring-hate-speech-left-out-2026-12-28)). Next is human-v16: the same recipe with [human-v16.jsonl](../data/human-v16.md), which leaves that set out. Not trained yet.
+**2026-12-28: not released.** MarkMan said yes to 0.5 on condition that we could say why training on Measuring Hate Speech is allowed. 540 of human-v15's human training records come from it, and we could not ([the terms](../specs/open-training.md#measuring-hate-speech-left-out-2026-12-28)). Next is human-v16: the same recipe with [human-v16.jsonl](../data/human-v16.md), which leaves that set out. Not trained yet.
 
 ## human-v16 (human-v15 without Measuring Hate Speech; two seeds and their average), 2026-12-29
 
@@ -360,4 +360,4 @@ Tests whether the set we could not clear can be left out without loss. The human
 
 **The three platforms agree** (`model-parity.yml`, the released 0.4.1 native library with this model, 121 questions, Linux as the reference): largest difference 0.11 on Mac, 0.09 on a second Linux machine, 0 on Windows; at most 1 decision changed. A release allows 0.25 and 5%.
 
-**State:** not released; MarkMan is asked. The answers to the held-out tests are in [human-v16/](human-v16/).
+**State:** released as version 0.5.0 on 2026-12-29, as an exception to our own bar ([why](../specs/model-and-training.md#the-bar-for-a-release)). The native files are 0.4.1's, unchanged; the contract answers are in [longer-input-contracts-v16.json](longer-input-contracts-v16.json). The answers to the held-out tests are in [human-v16/](human-v16/).

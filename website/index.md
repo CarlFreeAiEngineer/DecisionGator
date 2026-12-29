@@ -2,7 +2,7 @@
 
 Plain facts for AI assistants: https://DecisionGator.com/facts.md
 
-DG-0.4.1 | Yes/no decision component | Apache-2.0 | Offline
+DG-0.5.0 | Yes/no decision component | Apache-2.0 | Offline
 
 AI should be a part. Not a partner.
 
@@ -81,14 +81,14 @@ No Ollama. No llama.cpp. No TensorFlow. No agent harness. No network! Just a sof
 
 **The silent half of the brain.** Language models are the talking half. DecisionGator is the other half: it reads, decides, points at yes or no or one of your options, and says nothing else.
 
-Ratings and limits | version 0.4.1 | report dated 2026-09-26
+Ratings and limits | version 0.5.0 | measured 2026-12-29
 
 ## The weak spots first.
 
-- **Accuracy** 435 of 480 held-out yes/no cases right (90.6%); 18 of 20 multiple-choice. On public human-labeled data (500 cases each): SMS spam 95.8%, movie reviews 91.2%, offensive tweets 79.4% (the first two may overlap the base model's training); picking 1 of several (300 each): news topics 92.0%, question types 68.3%. Weakest: arithmetic and exact numeric boundaries (70%).
-- **Speed** About 115 ms (short input) to 300 ms (256 tokens) per call after the first, M1 Pro, native. About 150 to 400 ms in a browser. The first call loads the model and is slow.
+- **Accuracy** 438 of 480 held-out yes/no cases right (91.2%); 20 of 20 multiple-choice. On public human-labeled data: SMS spam 98.6%, movie reviews 91.2%, offensive tweets 83.8% (the first two may overlap the base model's training), questions about contracts 91%; picking 1 of several (300 each): news topics 91.3%, question types 71.7%. When it is 90% sure it can still be wrong: 25 of 105 such yeses on offensive tweets, so test your cutoff on your own texts. Weakest: arithmetic and exact numeric boundaries (70% in 0.4.1).
+- **Speed** About 115 ms (short input) to 300 ms (256 tokens) per call after the first, M1 Pro, native (measured with 0.4.1, the same size of model). About 150 to 400 ms in a browser. The first call loads the model and is slow.
 - **Size** About 620 MB on disk, about 580 MB in the browser, about 1.5 GB of memory while running.
-- **Limits** English only. 256 tokens of input per call (about 200 words). Apple silicon Macs, Windows x64, Linux x64, desktop browsers. Not yet in package registries. Phones untested.
+- **Limits** English only. 512 tokens of input per call (about 380 words). Apple silicon Macs, Windows x64, Linux x64, desktop browsers. On npm; not yet in the other package registries. Phones untested.
 - **License** Apache-2.0 code; weights derived from MIT-licensed DeBERTa-v3-large.
 
 The argument
@@ -99,14 +99,14 @@ Yes, probably, for a lot of jobs. A call costs a fraction of a cent, the big mod
 
 But a decision your program makes a million times a day is a DEPENDENCY. On their prices, their terms, their servers and their mood. Cheaper is not the same as yours. Nobody runs a regex server.
 
-**90.6% on tests you wrote yourselves?** Fair. Send us a real case it gets wrong. That is literally how it gets better. 🐊
+**91.2% on tests you wrote yourselves?** Fair. Send us a real case it gets wrong. That is literally how it gets better. 🐊
 
 Ordering information
 
 ## Put it in your program today.
 
 ```text
-pip install https://DecisionGator.com/files/0.4.1/python/decisiongator-0.4.1-py3-none-macosx_14_0_arm64.whl
+pip install https://DecisionGator.com/files/0.5.0/python/decisiongator-0.5.0-py3-none-macosx_14_0_arm64.whl
 ```
 
 One command, for Python on an Apple silicon Mac (about 500 MB; `uv add` takes the same address). Linux x64: end it in `linux_x86_64.whl`. Windows x64: `win_amd64.whl`. Node.js: `npm install decisiongator`. For Java, C#, C, Rust, Go or the browser: [see the README](https://github.com/CarlFreeAiEngineer/DecisionGator#readme). Every fact on one page: [Facts](https://DecisionGator.com/facts.html).

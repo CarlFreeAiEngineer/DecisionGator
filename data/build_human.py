@@ -5,7 +5,7 @@
 # ///
 """Build data/human-v5.jsonl: training records made from public, human-labeled datasets.
 
-Plan: specs/retraining-human-data.md. Description, licenses and counts: data/human-v5.md.
+Plan: specs/model-and-training.md. Description, licenses and counts: data/human-v5.md.
 
 Downloads PINNED versions (exact revision URLs, each file checked against a sha256) of eight datasets, each into
 its own folder under --data, parses them as text, CSV, ZIP, TAR (read in memory, nothing extracted or executed)
