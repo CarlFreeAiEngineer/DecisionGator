@@ -11,7 +11,7 @@ root = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(root))
 from tokenizers import Tokenizer
 from decisiongator import Session
-bundle = root / 'released/macos-arm64'
+bundle = Path(sys.argv[1]) if len(sys.argv) > 1 else root / 'released/macos-arm64'  # a native bundle for this computer
 tokenizer = Tokenizer.from_file(str(bundle / 'tokenizer.json'))
 rows = []
 for name in ['seed', 'plain-questions', 'expansion-v2', 'evaluation-v2']:
