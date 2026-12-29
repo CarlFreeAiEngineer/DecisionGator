@@ -6,8 +6,8 @@ const os = require('node:os');
 const path = require('node:path');
 const { createHash } = require('node:crypto');
 
-const VERSION = '0.4.1';
-const SHA256 = '261c72fd3da5da73392a86bec9be09c5aa2a91cf58ede001b2efa3e9bd8d951f';
+const VERSION = '0.5.0';
+const SHA256 = '5728973609112df93f0f0cd95a1ae996383b68f8e266da1eceb693c53ca41b4b';
 const BYTES = 577946966;
 const FOLDERS = { 'darwin-arm64': 'macos-arm64', 'linux-x64': 'linux-x64', 'win32-x64': 'windows-x64' };
 const platform = `${process.platform}-${process.arch}`;

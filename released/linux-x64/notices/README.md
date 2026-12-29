@@ -2,7 +2,21 @@
 
 Project source is Apache-2.0 (see the top-level `LICENSE`). Original example data is offered under the CC0 terms described in `data/README.md`. Fine-tuned weights retain their base model's terms; the training recipe and exact source checkpoint are recorded in each bundle's `manifest.json` and in the reports.
 
-## Version 0.4.0 and 0.4.1 foundation (current)
+## Version 0.5.0 (current)
+
+Same foundation and same terms as 0.4.0 below, trained further (two runs, averaged) on the project's own data and on these public, human-labeled sets, cut and turned into questions by us. Credit is due to their makers:
+
+- ContractNLI: Koreeda and Manning, 2021, CC BY 4.0 (<https://creativecommons.org/licenses/by/4.0/>).
+- WANLI: Liu, Swayamdipta, Smith and Choi, 2022, CC BY 4.0.
+- Banking77: Casanueva and others, 2020, PolyAI, CC BY 4.0.
+- MASSIVE (en-US): FitzGerald and others, 2022, Amazon, CC BY 4.0.
+- CLINC150: Larson and others, 2019, CC BY 3.0 (<https://creativecommons.org/licenses/by/3.0/>).
+- PAWS-Wiki: Zhang, Baldridge and He, 2019, Google LLC, free for any purpose.
+- Civil Comments: Jigsaw and Civil Comments, CC0 1.0.
+
+What was taken from each and how it was changed: `data/` in the repository. Measuring Hate Speech was left out, because we could not show that training on it is allowed. The zero-shot base model was itself trained by its author on tweets and social media posts, among other sets; that holds for 0.4.0 and 0.4.1 too.
+
+## Version 0.4.0 and 0.4.1 foundation
 
 Version 0.4.1 uses the 0.4.0 weights stored as 8-bit and 4-bit integers; no weights were retrained. The 0.4.0 weights are derived from `MoritzLaurer/deberta-v3-large-zeroshot-v2.0` at revision `cf44676c28ba7312e5c5f8f8d2c22b3e0c9cdae2`, whose model card declares MIT. That checkpoint is itself a fine-tune of `microsoft/deberta-v3-large` (revision `64a8c8eab3e352a784c658aef62be1662607476f`), also MIT. DecisionGator keeps its entailment head and fine-tunes the weights on the published project data. Included here:
 
@@ -10,7 +24,7 @@ Version 0.4.1 uses the 0.4.0 weights stored as 8-bit and 4-bit integers; no weig
 - `DeBERTa-v3-large-model-card.md`: the Microsoft DeBERTa-v3-large model card.
 - `DeBERTa-MIT.txt`: the MIT license from Microsoft's DeBERTa repository. Neither Hugging Face repository ships a separate license file; both declare `license: mit` in their model cards.
 
-Training-data caveat, quoted from the zero-shot model card: models without `-c` in the name, which includes this one, "were trained on more data and perform better, but include data with non-commercial licenses. Legal opinions diverge if this training data affects the license of the trained model." The card recommends the `-c` variants (`deberta-v3-large-zeroshot-v2.0-c`, trained only on commercially-friendly data) for users with strict legal requirements. DecisionGator's own added training data is synthetic and CC0. Users with strict requirements should evaluate this caveat themselves or ask for a retrain on the `-c` checkpoint.
+Training-data caveat, quoted from the zero-shot model card: models without `-c` in the name, which includes this one, "were trained on more data and perform better, but include data with non-commercial licenses. Legal opinions diverge if this training data affects the license of the trained model." The card recommends the `-c` variants (`deberta-v3-large-zeroshot-v2.0-c`, trained only on commercially-friendly data) for users with strict legal requirements. The project's own added training data is synthetic and CC0; 0.5.0 adds the public sets listed above. Users with strict requirements should evaluate this caveat themselves or ask for a retrain on the `-c` checkpoint.
 
 ## Earlier foundations
 

@@ -26,8 +26,9 @@ A small model inside an ordinary library answers on your own processor. It gives
 
 - **The first question downloads the model once: 578 MB**, from DecisionGator.com, checked against its SHA-256 and kept in your cache folder. After that it needs no network. Your text is never sent anywhere. To fetch it ahead of time, for an installer or a Docker image, call `await Bundle.PrepareAsync();`.
 - **It runs on** .NET 8 or newer, on Windows x64 (with the Microsoft Visual C++ 2015-2022 Redistributable), Linux x64 with glibc 2.34 or newer (not Alpine), and Apple silicon Macs (macOS 14 or newer). It holds about 1.5 GB of memory.
-- **It is not always right.** 435 of 480 of our own yes/no test questions (90.6%); on public human-labeled texts, 95.8% on SMS spam, 91.2% on movie reviews and 79.4% on offensive tweets. [Pick your cutoff on your own texts](https://DecisionGator.com/threshold.html?s=nuget).
-- **It reads up to 256 tokens at a time**, about 180 words, question included, in English. Longer text gets an error, never a silent cut.
+- **It is not always right.** 438 of 480 of our own yes/no test questions (91.2%); on public human-labeled texts, 98.6% on SMS spam, 91.2% on movie reviews, 83.8% on offensive tweets and 91% on questions about contracts. [Pick your cutoff on your own texts](https://DecisionGator.com/threshold.html?s=nuget).
+- **"90% sure" is wrong more often than in 0.4.1.** 0.5 is right more often, but it is also sure more often: of its yeses at 0.9 or more, 25 of 105 offensive tweets were wrong (0.4.1: 9 of 44) and 5 of 188 in our main test (2 of 161). If your program acts on a cutoff, test it on your own texts and set it again before you upgrade. [What changed](https://github.com/CarlFreeAiEngineer/DecisionGator/releases/tag/v0.5.0).
+- **It reads up to 512 tokens at a time** (0.4.1: 256), about 380 words, question included, in English. Longer text gets an error, never a silent cut.
 - **It takes** roughly 0.1 to 0.3 seconds per question on an Apple M1 Pro, after a slower first call. `Choose` reads the text once per option. Calls are safe from any thread and run one at a time.
 
 When it gets one wrong, you can add the example and retrain it: the training data and recipes are open.

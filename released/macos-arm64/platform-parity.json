@@ -5,10 +5,51 @@
     "max_flip_fraction": 0.05,
     "note": "Quantized arithmetic rounds differently on each processor, so platforms agree within this probability difference and may differ on borderline decisions."
   },
-  "decision_changes_at_half": 0,
-  "platform": "macOS-26.6.2-arm64-arm-64bit",
-  "cases": 81,
-  "max_absolute_difference": 0.0,
-  "boolean_disagreements": [],
-  "seconds": 9.568495833023917
+  "decision_changes_at_half": 1,
+  "platform": "macOS-26.7.3-arm64-arm-64bit-Mach-O",
+  "cases": 121,
+  "max_absolute_difference": 0.11018037144609727,
+  "boolean_disagreements": [
+    {
+      "id": "evaluation-v2-024",
+      "threshold": 0.9
+    },
+    {
+      "id": "evaluation-v2-029",
+      "threshold": 0.9
+    },
+    {
+      "id": "evaluation-v2-051",
+      "threshold": 0.5
+    },
+    {
+      "id": "evaluation-v2-056",
+      "threshold": 0.05
+    },
+    {
+      "id": "evaluation-v2-061",
+      "threshold": 0.05
+    },
+    {
+      "id": "evaluation-v2-065",
+      "threshold": 0.95
+    },
+    {
+      "id": "evaluation-v2-071",
+      "threshold": 0.95
+    },
+    {
+      "id": "contracts-v1-test-444-nda-4-short",
+      "threshold": 0.05
+    },
+    {
+      "id": "contracts-v1-test-521-nda-12-short",
+      "threshold": 0.9
+    },
+    {
+      "id": "contracts-v1-test-401-nda-19-short",
+      "threshold": 0.05
+    }
+  ],
+  "seconds": 65.76790508299999
 }

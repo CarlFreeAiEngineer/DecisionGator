@@ -6,26 +6,38 @@
     "note": "Quantized arithmetic rounds differently on each processor, so platforms agree within this probability difference and may differ on borderline decisions."
   },
   "decision_changes_at_half": 1,
-  "platform": "Linux-7.1.8-arch1-3-x86_64-with-glibc2.44",
-  "cases": 81,
-  "max_absolute_difference": 0.12780706707894557,
+  "platform": "Linux-7.0.0-1024-azure-x86_64-with-glibc2.43",
+  "cases": 121,
+  "max_absolute_difference": 0.08923039894943013,
   "boolean_disagreements": [
     {
-      "id": "evaluation-v2-013",
-      "threshold": 0.95
-    },
-    {
-      "id": "evaluation-v2-018",
-      "threshold": 0.05
+      "id": "evaluation-v2-024",
+      "threshold": 0.9
     },
     {
       "id": "evaluation-v2-029",
       "threshold": 0.9
     },
     {
-      "id": "evaluation-v2-051",
+      "id": "evaluation-v2-068",
       "threshold": 0.5
+    },
+    {
+      "id": "evaluation-v2-071",
+      "threshold": 0.95
+    },
+    {
+      "id": "contracts-v1-test-395-nda-8-short",
+      "threshold": 0.05
+    },
+    {
+      "id": "contracts-v1-test-521-nda-12-short",
+      "threshold": 0.9
+    },
+    {
+      "id": "contracts-v1-test-401-nda-19-short",
+      "threshold": 0.05
     }
   ],
-  "seconds": 54.07612813822925
+  "seconds": 34.887944506000004
 }

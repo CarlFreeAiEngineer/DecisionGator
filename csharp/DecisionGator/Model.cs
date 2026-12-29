@@ -8,8 +8,8 @@ namespace DecisionGator;
 
 internal static class Model
 {
-    internal const string Version = "0.4.1";
-    private const string Sha256 = "261c72fd3da5da73392a86bec9be09c5aa2a91cf58ede001b2efa3e9bd8d951f";
+    internal const string Version = "0.5.0";
+    private const string Sha256 = "5728973609112df93f0f0cd95a1ae996383b68f8e266da1eceb693c53ca41b4b";
     private const long Bytes = 577946966;
 
     /// <summary>The name of this platform's folder in the package and the cache, and on the web host; null when there is no build for it.</summary>

@@ -1,5 +1,5 @@
 # Installs the npm package on clean machines and asks it questions. Started by hand:
-#   gh workflow run npm-package.yml -f package=decisiongator@0.4.1      (or the address of a packed .tgz)
+#   gh workflow run npm-package.yml -f package=decisiongator@0.5.0      (or the address of a packed .tgz)
 # Each machine downloads the 578 MB model once, so do not run it on every push.
 name: npm package
 on:
