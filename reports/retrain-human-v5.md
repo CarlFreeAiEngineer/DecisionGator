@@ -355,7 +355,7 @@ Tests whether the set we could not clear can be left out without loss. The human
 **What is worse than 0.4.1, and against the letter of our rule:**
 
 - It is sure more often, and some of that sureness is wrong. Offensive tweets: 25 wrong of 105 yeses at 0.9 (24%), against 9 of 44 (20%). New test: 5 of 188, against 2 of 161. It is the cutoff that moved, not the judgment: among as many of its surest yeses as 0.4.1 gave, it is wrong less often (4 against 9 on tweets, 1 against 2 on the New test).
-- Log loss is worse on movie reviews (0.264 against 0.233) and the Fresh test (0.183 against 0.170); better on the other seven yes/no tests.
+- Log loss is worse on movie reviews (0.264 against 0.233) and the Fresh test (0.183 against 0.170); better on the other six yes/no tests.
 - AG News: about 2 fewer right out of 300.
 
 **The three platforms agree** (`model-parity.yml`, the released 0.4.1 native library with this model, 121 questions, Linux as the reference): largest difference 0.11 on Mac, 0.09 on a second Linux machine, 0 on Windows; at most 1 decision changed. A release allows 0.25 and 5%.
