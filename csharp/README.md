@@ -20,6 +20,8 @@ The library, model, tokenizer, and manifest are one folder per platform, fetched
 3. A `decisiongator` folder next to the application.
 4. The application folder itself.
 
+The NuGet package (built and tested, not published yet: [specs/nuget.md](../specs/nuget.md)) needs none of this: when none of these places has a bundle, it uses its own files and fetches the model once.
+
 In each place it first looks for the one-file library, `decisiongator_standalone.dll` (or `libdecisiongator_standalone.so` / `.dylib`), which has the model built in; see [code/standalone](../code/standalone/README.md). With that file next to your executable there is nothing else to copy.
 
 For deployment, copy the whole bundle folder into a `decisiongator` directory next to your executable and nothing needs configuring. The library is loaded by absolute path so it can find its model files beside itself.
@@ -48,4 +50,4 @@ DECISIONGATOR_BUNDLE=../../released/macos-arm64 dotnet run
 
 On Windows, set the variable to `..\..\released\windows-x64` first. The output shows a refund yes/no pair, a criteria-and-threshold call, a `Choose` ranking, and an error reported as an exception. The library targets .NET 8; the smoke app rolls forward to whatever newer runtime is installed.
 
-Tested on macOS arm64 with .NET SDK 10.0.401 and the 0.4.1 Mac bundle (about 620 MB; the smoke program's refund, criteria, choice, and error cases all behave as expected). Linux and Windows use the same code and their own bundles but have not been exercised here yet. A NuGet package is not published; the platform bundles are far over nuget.org's size limit, so the intended packaging is the project reference plus a bundle folder shipped with the application.
+Tested on macOS arm64 with .NET SDK 10.0.401 and the 0.4.1 Mac bundle (about 620 MB; the smoke program's refund, criteria, choice, and error cases all behave as expected). On 2026-12-29 the package's test (`PackageTest/`) also ran on clean Linux x64, Windows x64 and Mac machines with .NET 10.

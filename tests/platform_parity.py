@@ -27,6 +27,8 @@ def main():
     parser.add_argument('--bundle', type=Path, required=True)
     parser.add_argument('--reference', type=Path, default=ROOT / 'tests/fixtures/platform-parity.json')
     parser.add_argument('--freeze', action='store_true')
+    parser.add_argument('--also', type=Path, help='with --freeze: more records to ask, for example data/contracts-v1-test.jsonl')
+    parser.add_argument('--limit', type=int, default=40, help='with --also: how many, spread evenly over the file')
     parser.add_argument('--output', type=Path)
     args = parser.parse_args()
     if args.freeze:
@@ -36,6 +38,9 @@ def main():
         rows += [dict(id='unicode-criteria', content='Please cancel Renée’s café subscription. ☕',
                       question='Is cancellation requested?',
                       criteria={'yes': 'An explicit request to cancel.', 'no': 'No cancellation request.'})]
+        if args.also:
+            more = [json.loads(line) for line in args.also.read_text(encoding='utf-8').splitlines()]
+            rows += more[::max(1, len(more) // args.limit)][:args.limit]
         cases = [{key: row.get(key) for key in ('id', 'content', 'question', 'criteria')} for row in rows]
     else:
         reference = json.loads(args.reference.read_text(encoding='utf-8'))

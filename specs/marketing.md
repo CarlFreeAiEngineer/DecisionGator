@@ -40,6 +40,7 @@ Every link we post carries `?s=<code>`, one code per place. Add a row before pos
 | `gh-readme`    | the project README on GitHub                            |
 | `gh-release` | the 0.4.1 release notes on GitHub                       |
 | `npm`          | the package page on npm (2026-12-28)                    |
+| `nuget`        | the package page on NuGet (made 2026-12-29, not published yet) |
 | `hf`           | the Hugging Face model page (if the owner says yes)     |
 | `hf-space`     | the try page on Hugging Face (2026-12-22)               |
 | `hf-data`                | the training data on Hugging Face (2026-12-24)          |

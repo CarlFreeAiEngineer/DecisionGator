@@ -31,6 +31,8 @@ def main():
     parser.add_argument('--target', choices=['macos-arm64', 'linux-x64', 'windows-x64'], required=True)
     parser.add_argument('--model', type=Path, required=True, help='folder with model.onnx, tokenizer.json, manifest.json')
     parser.add_argument('--output', type=Path, required=True)
+    parser.add_argument('--native', type=Path, help='take the native files from this folder instead of released/<target>, '
+                        'for example native/linux-x64 of the unpacked npm package; they are checked against the released checksums')
     parser.add_argument('--model-id', help='model_id to record; default: the one in the model folder')
     args = parser.parse_args()
     released = ROOT / 'released' / args.target
@@ -41,12 +43,15 @@ def main():
     for name in ('model.onnx', 'tokenizer.json'):
         if digest(args.model / name) != manifest['sha256'][name]:
             raise SystemExit(f'Model folder checksum mismatch: {name}')
-    shutil.copytree(released, args.output, ignore=shutil.ignore_patterns('model.onnx', 'tokenizer.json', 'manifest.json', 'c_smoke*',
+    shutil.copytree(args.native or released, args.output, ignore=shutil.ignore_patterns('model.onnx', 'tokenizer.json', 'manifest.json', 'c_smoke*',
                                                                          'build-checks.json', 'platform-parity.json'))
     for name in ('model.onnx', 'tokenizer.json'):
         shutil.copy2(args.model / name, args.output / name)
     manifest['sha256'] = {name: manifest['sha256'][name] for name in ('model.onnx', 'tokenizer.json')}
     manifest['sha256'].update({name: value for name, value in old['sha256'].items() if name not in manifest['sha256']})
+    if args.native:  # the npm package leaves out what only a C compiler needs
+        manifest['sha256'] = {name: value for name, value in manifest['sha256'].items()
+                              if not name.endswith(('.h', '.lib')) or (args.output / name).exists()}
     for name, expected in manifest['sha256'].items():
         if digest(args.output / name) != expected:
             raise SystemExit(f'Checksum mismatch after copying: {name}')

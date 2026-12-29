@@ -41,3 +41,7 @@ Accuracy gates require the evaluation corpus and intended uses. Set numeric mini
 6. **Publish evidence and release.** Run the locked final evaluation, satisfy previously defined gates, and ship weights, project training data, training recipes, model documentation, notices, hashes, supported-platform details, and reproducible measurements. Follow [open training](open-training.md) for evaluation exposure and contribution handling. Update README claims to match the evidence.
 
 If the compact candidates cannot meet useful accuracy on unseen questions, record the failure. Compare a larger model or propose a narrower supported scope explicitly. Do not quietly replace the general question-driven goal with a fixed-label classifier.
+
+## Checking a new model on all three platforms
+
+Put its `model.onnx`, `tokenizer.json` and `manifest.json` in a folder on the web host, then `gh workflow run model-parity.yml -f model=<the folder's address>`. It puts the model into the released native library (`code/rebundle.py --native`), lets Linux answer the 81 frozen cases and 40 contract questions, and compares Linux, Mac and Windows with that. It passes when no probability differs by more than 0.25 and at most 5% of the answers change side at 0.5.

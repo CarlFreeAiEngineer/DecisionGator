@@ -18,7 +18,7 @@ The product goal is general reuse across question types, not a fixed refund dete
 6. [Research notes](research.md): transcript findings, primary sources, and unresolved assumptions.
 7. [Development and builds](development.md): Rust, portable tools, native builds, and the three release targets.
 8. [Ordinary component interfaces](component-api.md): automatic initialization, simple calls, and Java packaging.
-9. [The npm package](npm.md), and [Node.js and WebAssembly](javascript-and-webassembly.md): implemented bindings, shared weights, browser deployment, and verification.
+9. [The npm package](npm.md), [the NuGet package](nuget.md), and [Node.js and WebAssembly](javascript-and-webassembly.md): implemented bindings, shared weights, browser deployment, and verification.
 10. [Evidence check](evidence-check.md): a second, long-input model that says whether a long text supports a sentence (in progress).
 11. [Guard check](guard-check.md): a worked safety check for an adults-only site, two yes/no questions combined in code, with background lines and long messages read in pieces.
 12. [Counting visits](marketing.md): how visits to DecisionGator.com, try-page loads and bundle downloads are counted, the source codes for links, and the report command.

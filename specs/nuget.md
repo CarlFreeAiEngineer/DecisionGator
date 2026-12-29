@@ -1,0 +1,23 @@
+# The package on NuGet
+
+`dotnet add package DecisionGator`, once it is published. **State on 2026-12-29: built and tested, not published**, because nuget.org lets people in only with a Microsoft account and the product has none (below).
+
+## What it is
+
+- The same idea as [npm](npm.md): one package with the C# library and the released native files for all three platforms, without the 578 MB model. `csharp/DecisionGator/Model.cs` fetches the model on the first question, or on `Bundle.PrepareAsync()`, checks its SHA-256 and keeps it in `~/.cache/decisiongator/<version>/` (`%LOCALAPPDATA%\decisiongator` on Windows). That is npm's folder too, so a computer that has the one does not download again for the other. `DECISIONGATOR_CACHE` and `DECISIONGATOR_NO_DOWNLOAD=1` work as there.
+- `Version`, `Sha256` and `Bytes` in `Model.cs`, `<Version>` in `DecisionGator.csproj` and the same three in `javascript/model.cjs` go with a release: change them together.
+- The native files go in `decisiongator/<platform>/` beside the application (`DecisionGator.targets`), not in the usual `runtimes/` place, because an application that also uses Microsoft.ML.OnnxRuntime has another `libonnxruntime` there. With a runtime given (`-r win-x64`) only that platform's are copied.
+- It names itself `decisiongator-nuget/<version>` when it fetches the model, which counts as the step `download` ([marketing.md](marketing.md)). Links in its README (`csharp/nuget-README.md`) carry `?s=nuget`.
+- A bundle folder set by hand (`Bundle.Directory`, `DECISIONGATOR_BUNDLE`, or a copy beside the application) still comes first, so projects that use the source are unchanged.
+
+## Making and testing one
+
+`gh workflow run nuget-package.yml` takes the native files from the npm package on the web host (so make that first, `specs/npm.md`), packs, and on clean Linux, Mac and Windows machines builds `csharp/PackageTest`, checks the error when downloading is forbidden, asks the questions, then asks again with downloading forbidden. The package is the run's artifact `nupkg`.
+
+## Publishing
+
+1. The Microsoft account: `nuget@DecisionGator.com` (the domain's catch-all forwards to the owner's Gmail). Tried from the AgentVM on 2026-12-29: the emailed code was accepted, and the last step said "Account creation has been blocked. We have detected some unusual activity". It was not tried again; a person has to make it.
+2. Sign in at https://www.nuget.org/users/account/LogOn with it and choose the user name `DecisionGator`.
+3. The user name's menu, "Trusted Publishing", add a policy: Repository Owner `CarlFreeAiEngineer`, Repository `DecisionGator`, Workflow File `nuget-publish.yml`, no environment. No key is stored anywhere.
+4. `gh workflow run nuget-publish.yml -f user=DecisionGator` tests again and publishes. A version can be hidden later, never changed.
+5. Then add the install line to `README.md`, `csharp/README.md`, the site's `languages.md` and `facts.md`.

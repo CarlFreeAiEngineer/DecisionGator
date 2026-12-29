@@ -1,0 +1,35 @@
+# Tests the NuGet package on three clean machines and then publishes it, with no stored key: nuget.org trusts
+# this workflow (specs/nuget.md). Started by hand:  gh workflow run nuget-publish.yml -f user=<nuget.org user name>
+# A version on nuget.org can never be changed, only hidden.
+name: nuget publish
+on:
+  workflow_dispatch:
+    inputs:
+      user:
+        description: The nuget.org user name that owns the package
+        required: true
+permissions:
+  contents: read
+jobs:
+  test:
+    uses: ./.github/workflows/nuget-package.yml
+  publish:
+    needs: test
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      id-token: write
+    steps:
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: 10.0.x
+      - uses: actions/download-artifact@v4
+        with:
+          name: nupkg
+      - uses: NuGet/login@v1
+        id: login
+        with:
+          user: ${{ inputs.user }}
+      - run: dotnet nuget push *.nupkg --source https://api.nuget.org/v3/index.json --api-key "$KEY"
+        env:
+          KEY: ${{ steps.login.outputs.NUGET_API_KEY }}

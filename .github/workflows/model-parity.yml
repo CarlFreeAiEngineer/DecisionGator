@@ -1,0 +1,84 @@
+# Do the three platforms give a new model's answers alike? Started by hand, before a release:
+#   gh workflow run model-parity.yml -f model=https://DecisionGator.com/files/candidates/<name>
+# The address is a folder holding model.onnx, tokenizer.json and manifest.json. Linux answers first and its answers
+# are the reference; then all three are compared with it (tests/platform_parity.py), in the released native library.
+name: model parity
+on:
+  workflow_dispatch:
+    inputs:
+      model:
+        description: The address of the folder with the new model
+        required: true
+      native:
+        description: The released version whose native library is used
+        default: 0.4.1
+permissions:
+  contents: read
+env:
+  MODEL: ${{ inputs.model }}
+  NATIVE: ${{ inputs.native }}
+defaults:
+  run:
+    shell: bash
+jobs:
+  reference:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+      - name: Put the new model into the released library's folder
+        run: |
+          case "$RUNNER_OS" in Linux) npm=linux-x64 to=linux-x64;; macOS) npm=darwin-arm64 to=macos-arm64;; Windows) npm=win32-x64 to=windows-x64;; esac
+          mkdir -p new && cd new
+          curl -fsS --retry 3 --remote-name-all "$MODEL/model.onnx" "$MODEL/tokenizer.json" "$MODEL/manifest.json"
+          cd .. && curl -fsS --retry 3 "https://DecisionGator.com/files/$NATIVE/node/decisiongator-$NATIVE-npm.tgz" -o npm.tgz
+          tar xzf npm.tgz package/native/$npm && rm package/native/$npm/*.node
+          uv run --no-project python code/rebundle.py --target $to --model new --native package/native/$npm --output bundle
+      - name: Ask
+        run: |
+          if [ "$GITHUB_JOB" = reference ]; then
+            uv run --no-project python tests/platform_parity.py --bundle bundle --freeze --also data/contracts-v1-test.jsonl --reference out/reference.json
+          else
+            uv run --no-project python tests/platform_parity.py --bundle bundle --reference out/reference.json --output "out/$RUNNER_OS.json"
+          fi
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: parity-${{ github.job }}-${{ runner.os }}
+          path: out
+  compare:
+    needs: reference
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, macos-latest, windows-latest]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: parity-reference-Linux
+          path: out
+      - uses: astral-sh/setup-uv@v6
+      - name: Put the new model into the released library's folder
+        run: |
+          case "$RUNNER_OS" in Linux) npm=linux-x64 to=linux-x64;; macOS) npm=darwin-arm64 to=macos-arm64;; Windows) npm=win32-x64 to=windows-x64;; esac
+          mkdir -p new && cd new
+          curl -fsS --retry 3 --remote-name-all "$MODEL/model.onnx" "$MODEL/tokenizer.json" "$MODEL/manifest.json"
+          cd .. && curl -fsS --retry 3 "https://DecisionGator.com/files/$NATIVE/node/decisiongator-$NATIVE-npm.tgz" -o npm.tgz
+          tar xzf npm.tgz package/native/$npm && rm package/native/$npm/*.node
+          uv run --no-project python code/rebundle.py --target $to --model new --native package/native/$npm --output bundle
+      - name: Ask
+        run: |
+          if [ "$GITHUB_JOB" = reference ]; then
+            uv run --no-project python tests/platform_parity.py --bundle bundle --freeze --also data/contracts-v1-test.jsonl --reference out/reference.json
+          else
+            uv run --no-project python tests/platform_parity.py --bundle bundle --reference out/reference.json --output "out/$RUNNER_OS.json"
+          fi
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: parity-${{ github.job }}-${{ runner.os }}
+          path: out
