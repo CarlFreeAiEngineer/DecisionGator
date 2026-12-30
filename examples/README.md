@@ -4,7 +4,7 @@ Each folder holds one small program that makes the same four calls: a yes/no ans
 
 ```text
 urgent: true
-p_yes = 0.915
+p_yes = 0.944
 confident urgent: true
 billing            0.879
 sales              0.069

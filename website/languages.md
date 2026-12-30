@@ -8,7 +8,7 @@ DecisionGator is a library file (`.dll` on Windows, `.so` on Linux, `.dylib` on 
 
 ## The same question in four languages
 
-Every example below asks the same thing about the same support ticket, and every one prints `urgent: true` and `p_yes = 0.915` (numbers can differ slightly between computers). They are cut from the runnable programs in [examples/](https://github.com/CarlFreeAiEngineer/DecisionGator/tree/main/examples).
+Every example below asks the same thing about the same support ticket, and every one prints `urgent: true` and `p_yes = 0.944` (numbers can differ slightly between computers). They are cut from the runnable programs in [examples/](https://github.com/CarlFreeAiEngineer/DecisionGator/tree/main/examples).
 
 Java 17+:
 

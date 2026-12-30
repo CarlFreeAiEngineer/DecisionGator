@@ -202,9 +202,9 @@
     <div class="demo" id="demo">
       <div><span>text</span><b id="d-text">Any chance I could come in next Tuesday?</b></div>
       <div><span>question</span><b id="d-q">Is this person asking for an appointment?</b></div>
-      <div><span>returns</span><output id="d-a">True</output> <i class="muted" id="d-p">(p = 0.9952)</i><button type="button" id="d-next">Another example</button></div>
+      <div><span>returns</span><output id="d-a">True</output> <i class="muted" id="d-p">(p = 0.9747)</i><button type="button" id="d-next">Another example</button></div>
     </div>
-    <p class="small muted">Recorded from version 0.4.1 on 2026-12-08. Press Run to check it yourself.</p>
+    <p class="small muted">Recorded from version 0.5.0 on 2026-12-30. Press Run to check it yourself.</p>
     <p><a class="cta" href="/try.html">Run it live on your machine</a></p>
     <p class="small muted">About 600 MB, for a desktop browser. Nothing you type leaves the page.</p>
   </div>
@@ -329,14 +329,14 @@ teams[choose("Any chance I could get a discount if we buy 50 licenses?",
 </details>
 
 <script>
-// Recorded answers: real output of version 0.4.1, from code/record_answers.py. Works without the 3D scene.
+// Recorded answers: real output of version 0.5.0, from code/record_answers.py. Works without the 3D scene.
 (function () {
   var ex = [
-    ["Any chance I could come in next Tuesday?", "Is this person asking for an appointment?", "True", "0.9952"],
-    ["Thanks, that fixed it. You can close the ticket.", "Is this person asking for an appointment?", "False", "0.0051"],
-    ["I was charged twice for the same order and nobody answers my emails.", "Is this customer angry?", "True", "0.8454"],
-    ["Please stop sending me these newsletters.", "Does this person want to unsubscribe?", "True", "0.9411"],
-    ["The package arrived a day early, great service!", "Is this a complaint?", "False", "0.0134"]
+    ["Any chance I could come in next Tuesday?", "Is this person asking for an appointment?", "True", "0.9747"],
+    ["Thanks, that fixed it. You can close the ticket.", "Is this person asking for an appointment?", "False", "0.0089"],
+    ["I was charged twice for the same order and nobody answers my emails.", "Is this customer angry?", "True", "0.9101"],
+    ["Please stop sending me these newsletters.", "Does this person want to unsubscribe?", "True", "0.9510"],
+    ["The package arrived a day early, great service!", "Is this a complaint?", "False", "0.0139"]
   ], i = 0, $ = function (id) { return document.getElementById(id); };
   $("d-next").addEventListener("click", function () {
     i = (i + 1) % ex.length;

@@ -14,9 +14,9 @@ text: Any chance I could come in next Tuesday?
 
 question: Is this person asking for an appointment?
 
-returns: True (p = 0.9952)
+returns: True (p = 0.9747)
 
-Recorded from version 0.4.1 on 2026-12-08. Press Run to check it yourself.
+Recorded from version 0.5.0 on 2026-12-30. Press Run to check it yourself.
 
 [Run it live on your machine](https://DecisionGator.com/try.html)
 

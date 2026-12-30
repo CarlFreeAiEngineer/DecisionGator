@@ -11,8 +11,10 @@ WEB_FOLDER is a complete browser bundle (index.js, worker.js, weights-*.bin, ...
 web host's files/<version>/web/. The page is website/try.html without what only works on our own
 site: the service worker that keeps the download, and the count of runs. The Space's card and its
 headers (the page needs cross-origin isolation to use all processor cores) are website/hf-space/README.md.
-A Space holds 1 GB, old commits included, so a second bundle (580 MB) is refused with "Storage limit reached" until
-the old bundle's files are deleted for good in the Space's settings (seen 2026-12-29: the Space still runs 0.4.1).
+A Space holds 1 GB, old commits included, so before a new bundle (580 MB) the old one's four weights files must go for
+good: HfApi().permanently_delete_lfs_files(REPO, files, repo_type='space', rewrite_history=True), with the files from
+list_lfs_files. First compare their file_oid (SHA-256) with files/<old version>/web/ on the web host, the copy that
+stays. Done 2026-12-30 for 0.5.0; the page answers wrongly or not at all for the few minutes in between.
 The token comes from ~/creds. Afterwards open https://freeideas-decisiongator.static.hf.space/ and press Run.
 """
 import argparse
