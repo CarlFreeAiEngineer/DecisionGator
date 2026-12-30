@@ -23,4 +23,23 @@ How each kind of question becomes a call was fixed before scoring and is written
 
 **Speed** is from the agent's 6-core virtual machine while it did other work: median 0.9 seconds for a yes/no on the easy and original parts, 2.5 for five options.
 
-JevBench ranks models on hidden questions too, which only its maintainers can run (asked for on 2026-12-24).
+## JevBench's own run of 0.5.0 (2026-12-30)
+
+Asked for on 2026-12-24 ([issue 260](https://github.com/fstandhartinger/jevbench/issues/260)), done by its maintainer, not by us: [result](https://benchmarkheaven.com/jev-models/decisiongator-0.5.0), release v1.8.181. Not comparable with the table above: another version, and 1,500 questions (1,200 hidden, 300 public) in 23 languages.
+
+| Measure | 0.5.0 |
+| --- | ---: |
+| Questions that fit 512 tokens | 826 of 1,500 (the other 674 count as wrong) |
+| Intelligence (right answers, corrected for guessing) | 18.3 |
+| Calibration | 77.8 |
+| Speed | 69.8 |
+| Cost (their estimate) | 83.6 |
+| Capability (mean of the first two scores) | 48.1, not ranked |
+| Composite | 5.7, place 500 |
+| Median time, on their CPU | 0.752 s (95 in 100 under 6.8 s) |
+
+- They used the mapping in `code/jevbench_public.py` and the released `model.onnx`. Nothing was cut to fit.
+- 20 answers took over 10 seconds and count as wrong by their rule.
+- Capability is ranked only up to a median of 1.23 seconds; they count ours as 1.65 (twice the measured time plus 0.15), which is probably why it has no rank.
+- They do not publish how many of the 826 were right, so how much of the low score is length and how much is language or difficulty is not known.
+- For a new version, add a comment with its revision to the issue; no adapter is needed.

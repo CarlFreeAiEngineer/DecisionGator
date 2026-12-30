@@ -542,5 +542,14 @@
   "details": "Your 2 conditions are met: trained without Measuring Hate Speech (its base model did see tweets, as 0.4.1's did; the notes will say so), and all 3 platforms agree (0.11 at most).\nAgainst 0.4.1: contracts 75% to 91%, spam 95.8% to 98.6%, movie reviews 91.4% to 91.2% (chance).\nWorse, and against our own rule: more often wrong when 90% sure: offensive tweets 25 of 105 (was 9 of 44), main test 5 of 188 (was 2 of 161). I would release and say so at the top.\nAlso: (a) delete the preview-0.5 branch, (b) take the comments' text out of data/human-v5 to v7? Old commits keep it. I would do both.\nhttps://github.com/CarlFreeAiEngineer/DecisionGator/blob/main/reports/retrain-human-v5.md",
   "answered": "2026-12-29T12:24:15+00:00",
   "read": true
+ },
+ {
+  "n": null,
+  "kind": "note",
+  "title": "JevBench measured DecisionGator 0.5.0 (low: 674 of 1,500 questions too long); thanked them and put the result on exam.html",
+  "file": "",
+  "sent": "2026-12-30T14:38:21+00:00",
+  "answer": "",
+  "done": true
  }
 ]

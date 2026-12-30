@@ -72,4 +72,15 @@ else:          ask_a_person()
 
 [Run it in your browser](https://DecisionGator.com/try.html) with a sentence of your own. Nothing you type leaves the page.
 
-I make DecisionGator (free, Apache-2.0), so do not take my word for the table: [the script, every answer and the exact version of the exam](https://github.com/CarlFreeAiEngineer/DecisionGator/blob/main/reports/jevbench-public.md) are public. JevBench also keeps a hidden set of questions that only its maintainers can score. We have asked them to.
+I make DecisionGator (free, Apache-2.0), so do not take my word for the table: [the script, every answer and the exact version of the exam](https://github.com/CarlFreeAiEngineer/DecisionGator/blob/main/reports/jevbench-public.md) are public. JevBench also keeps hidden questions that only its maintainers can score. They have now done it (below).
+
+## Then the examiners ran it themselves (2026-12-30)
+
+JevBench measured our newer version, 0.5.0, on 1,500 questions, 1,200 of them hidden. [Their result](https://benchmarkheaven.com/jev-models/decisiongator-0.5.0) is low, and here it is:
+
+- **It could read 826 of the 1,500.** Version 0.5.0 takes 512 tokens, twice what 0.4.1 took. The other 674 questions are longer than that, and each counts as wrong.
+- **Intelligence: 18.3 of 100.** That is their score for right answers after taking away what guessing would get. Their questions are in 23 languages; DecisionGator is made for English only.
+- **Calibration: 77.8 of 100.** That is how well its "90% sure" matches how often it is right.
+- **Speed 69.8, cost 83.6.** Half the answers took 0.75 seconds or less on their processor, with no graphics card.
+
+So: for long documents or other languages, choose something else. For a short English message and a plain question, the tables above are the better guide, and 100 examples of your own are better still.

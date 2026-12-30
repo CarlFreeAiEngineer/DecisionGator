@@ -178,7 +178,16 @@ elif p &lt;= 0.1: ignore()
 else:          ask_a_person()
 </code></pre>
 <p><a href="https://DecisionGator.com/try.html">Run it in your browser</a> with a sentence of your own. Nothing you type leaves the page.</p>
-<p>I make DecisionGator (free, Apache-2.0), so do not take my word for the table: <a href="https://github.com/CarlFreeAiEngineer/DecisionGator/blob/main/reports/jevbench-public.md">the script, every answer and the exact version of the exam</a> are public. JevBench also keeps a hidden set of questions that only its maintainers can score. We have asked them to.</p>
+<p>I make DecisionGator (free, Apache-2.0), so do not take my word for the table: <a href="https://github.com/CarlFreeAiEngineer/DecisionGator/blob/main/reports/jevbench-public.md">the script, every answer and the exact version of the exam</a> are public. JevBench also keeps hidden questions that only its maintainers can score. They have now done it (below).</p>
+<h2>Then the examiners ran it themselves (2026-12-30)</h2>
+<p>JevBench measured our newer version, 0.5.0, on 1,500 questions, 1,200 of them hidden. <a href="https://benchmarkheaven.com/jev-models/decisiongator-0.5.0">Their result</a> is low, and here it is:</p>
+<ul>
+<li><strong>It could read 826 of the 1,500.</strong> Version 0.5.0 takes 512 tokens, twice what 0.4.1 took. The other 674 questions are longer than that, and each counts as wrong.</li>
+<li><strong>Intelligence: 18.3 of 100.</strong> That is their score for right answers after taking away what guessing would get. Their questions are in 23 languages; DecisionGator is made for English only.</li>
+<li><strong>Calibration: 77.8 of 100.</strong> That is how well its "90% sure" matches how often it is right.</li>
+<li><strong>Speed 69.8, cost 83.6.</strong> Half the answers took 0.75 seconds or less on their processor, with no graphics card.</li>
+</ul>
+<p>So: for long documents or other languages, choose something else. For a short English message and a plain question, the tables above are the better guide, and 100 examples of your own are better still.</p>
 <footer>
   <p><a href="/">DecisionGator home</a> &middot; <a href="/facts.html">Facts</a> &middot; <a href="/smaller.html">How it got smaller</a> &middot; <a href="/news/">News</a> &middot; <a href="/exam.md">This page as Markdown</a> &middot; <a href="/privacy.html">Privacy</a></p>
 </footer>
