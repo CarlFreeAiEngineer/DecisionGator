@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Uses the source beside it; with -p:DecisionGatorVersion=0.5.0 it uses the NuGet package instead. -->
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <NoWarn>$(NoWarn);MEAI001</NoWarn>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Extensions.AI" Version="11.1.0" />
+    <PackageReference Condition="'$(DecisionGatorVersion)' != ''" Include="DecisionGator.Extensions.AI" Version="$(DecisionGatorVersion)" />
+    <ProjectReference Condition="'$(DecisionGatorVersion)' == ''" Include="../DecisionGator.Extensions.AI/DecisionGator.Extensions.AI.csproj" />
+  </ItemGroup>
+</Project>

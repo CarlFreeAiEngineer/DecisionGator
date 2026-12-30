@@ -39,6 +39,10 @@ For deployment, copy the whole bundle folder into a `decisiongator` directory ne
 
 The first call loads the bundle and takes a few seconds; later calls reuse it and take about a tenth to a third of a second on a laptop CPU with the 0.4.1 model (see [the 0.4.1 report](../reports/accuracy-v4.1.md)). Calls are safe from any thread and run one at a time. Keep the component loaded for the life of the process; do not call it from process-exit handlers.
 
+## Through Microsoft.Extensions.AI
+
+[DecisionGator.Extensions.AI](DecisionGator.Extensions.AI/README.md) is an `IDecisionClient`, the interface for decision models that Microsoft added to .NET in December 2026: `new DecisionGatorClient()` in place of a client that talks to a server. It is a separate project, so the library itself still depends on nothing. Its test: `cd csharp/ExtensionsTest && DECISIONGATOR_BUNDLE=../../released/linux-x64 dotnet run`.
+
 ## Run the smoke test
 
 Install the .NET SDK with your package manager (`brew install --cask dotnet-sdk`, `winget install Microsoft.DotNet.SDK.8`, or your distribution's package), then:

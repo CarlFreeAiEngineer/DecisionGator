@@ -23,7 +23,8 @@ jobs:
           version=$(sed -n 's:.*<Version>\(.*\)</Version>.*:\1:p' csharp/DecisionGator/DecisionGator.csproj)
           curl -fsS "https://DecisionGator.com/files/$version/node/decisiongator-$version-npm.tgz" | tar xz
           dotnet pack csharp/DecisionGator -c Release -o out -p:NativeFiles="$PWD/package"
-          ls -l out && unzip -l out/*.nupkg | grep -v notices/
+          dotnet pack csharp/DecisionGator.Extensions.AI -c Release -o out
+          ls -l out && for f in out/*.nupkg; do unzip -l "$f" | grep -v notices/; done
       - uses: actions/upload-artifact@v4
         with:
           name: nupkg
@@ -40,7 +41,9 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          sparse-checkout: csharp/PackageTest
+          sparse-checkout: |
+            csharp/PackageTest
+            csharp/ExtensionsTest
       - uses: actions/setup-dotnet@v4
         with:
           dotnet-version: 10.0.x
@@ -52,9 +55,17 @@ jobs:
         shell: bash
         run: |
           mkdir try && cp csharp/PackageTest/* try/ && cd try
-          version=$(ls ../feed | sed -n 's/^DecisionGator\.\(.*\)\.nupkg$/\1/p')
+          version=$(ls ../feed | sed -n 's/^DecisionGator\.\([0-9].*\)\.nupkg$/\1/p')
           dotnet build -c Release -p:DecisionGatorVersion="$version" -p:RestoreSources="$PWD/../feed" -p:RestorePackagesPath="$PWD/../packages"
           ls bin/Release/net10.0/decisiongator/*
           DECISIONGATOR_NO_DOWNLOAD=1 dotnet bin/Release/net10.0/PackageTest.dll --no-model
           dotnet bin/Release/net10.0/PackageTest.dll
           DECISIONGATOR_NO_DOWNLOAD=1 dotnet bin/Release/net10.0/PackageTest.dll
+      - name: The same through Microsoft.Extensions.AI
+        shell: bash
+        run: |
+          mkdir tryai && cp csharp/ExtensionsTest/* tryai/ && cd tryai
+          version=$(ls ../feed | sed -n 's/^DecisionGator\.\([0-9].*\)\.nupkg$/\1/p')
+          # nuget.org has Microsoft's packages, ../feed has ours
+          dotnet build -c Release -p:DecisionGatorVersion="$version" -p:RestoreAdditionalProjectSources="$PWD/../feed" -p:RestorePackagesPath="$PWD/../packages-ai"
+          DECISIONGATOR_NO_DOWNLOAD=1 dotnet bin/Release/net10.0/ExtensionsTest.dll

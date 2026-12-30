@@ -10,6 +10,12 @@
 - It names itself `decisiongator-nuget/<version>` when it fetches the model, which counts as the step `download` ([marketing.md](marketing.md)). Links in its README (`csharp/nuget-README.md`) carry `?s=nuget`.
 - A bundle folder set by hand (`Bundle.Directory`, `DECISIONGATOR_BUNDLE`, or a copy beside the application) still comes first, so projects that use the source are unchanged.
 
+## The second package: DecisionGator.Extensions.AI
+
+Since 2026-12-30. An `IDecisionClient` for `Microsoft.Extensions.AI.Abstractions` 11.1.0 (still marked experimental there, so it may change: `MEAI001`), in `csharp/DecisionGator.Extensions.AI/`. Separate, so that the main package keeps depending on nothing. The two workflows below pack, test and publish both; keep the two `<Version>` lines the same.
+
+What it decides, and why: an object given as state is read as `Name: value` lines, not JSON (80 questions of `data/evaluation-v2.jsonl`, 0.5.0: bare text 74 right, lines 74, JSON 72; Brier error 0.054, 0.059, 0.062). Too few to prove a difference between the three; lines were chosen because they were no worse than the bare text. Score questions are refused, because the model was never trained on scales and got 28% on DecisionBench's sample ([decision-bench.md](decision-bench.md)). A yes/no question with only one of its two descriptions gets "Anything else." for the other, since the library takes both or none; not measured.
+
 ## Making and testing one
 
 `gh workflow run nuget-package.yml` takes the native files from the npm package on the web host (so make that first, `specs/npm.md`), packs, and on clean Linux, Mac and Windows machines builds `csharp/PackageTest`, checks the error when downloading is forbidden, asks the questions, then asks again with downloading forbidden. The package is the run's artifact `nupkg`.

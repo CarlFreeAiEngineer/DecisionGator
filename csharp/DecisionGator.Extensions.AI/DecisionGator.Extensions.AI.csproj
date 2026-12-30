@@ -1,0 +1,27 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- The adapter for Microsoft.Extensions.AI. A package of its own, so that DecisionGator itself depends on nothing. -->
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RootNamespace>DecisionGator</RootNamespace>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <!-- Microsoft marks its decision types as experimental: MEAI001 -->
+    <NoWarn>$(NoWarn);MEAI001</NoWarn>
+    <PackageId>DecisionGator.Extensions.AI</PackageId>
+    <Version>0.5.0</Version>
+    <Authors>Carl Free</Authors>
+    <Description>An IDecisionClient for Microsoft.Extensions.AI that runs inside your program: yes/no and multiple-choice decisions about text from a small offline model. No server, no API key.</Description>
+    <PackageTags>IDecisionClient microsoft-extensions-ai decision-model zero-shot-classification text-classification offline local-ai on-device</PackageTags>
+    <PackageLicenseExpression>Apache-2.0</PackageLicenseExpression>
+    <PackageProjectUrl>https://DecisionGator.com/?s=nuget</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/CarlFreeAiEngineer/DecisionGator.git</RepositoryUrl>
+    <RepositoryType>git</RepositoryType>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+  </PropertyGroup>
+  <ItemGroup>
+    <None Include="README.md" Pack="true" PackagePath="README.md" />
+    <PackageReference Include="Microsoft.Extensions.AI.Abstractions" Version="11.1.0" />
+    <ProjectReference Include="../DecisionGator/DecisionGator.csproj" />
+  </ItemGroup>
+</Project>
