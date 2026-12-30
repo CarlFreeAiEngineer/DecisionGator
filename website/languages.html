@@ -84,6 +84,7 @@ var question = &quot;Is the customer describing an urgent problem?&quot;;
 Console.WriteLine($&quot;urgent: {Decisions.IsYes(ticket, question).ToString().ToLower()}&quot;);
 Console.WriteLine($&quot;p_yes = {Decisions.IsYesP(ticket, question):F3}&quot;);
 </code></pre>
+<p>Already using Microsoft's <code>IDecisionClient</code>, the interface for decision models that came to .NET in December 2026? <a href="https://github.com/CarlFreeAiEngineer/DecisionGator/tree/main/csharp/DecisionGator.Extensions.AI">Our adapter</a> puts DecisionGator behind it: <code>new DecisionGatorClient()</code> instead of a client that calls a server. Yes/no and choice questions about text, no scores and no images.</p>
 <p>Go, through the C interface (cgo); the example carries a short wrapper you can copy:</p>
 <pre><code class="language-go">ticket := &quot;Our whole warehouse can't print shipping labels and trucks leave in an hour.&quot;
 question := &quot;Is the customer describing an urgent problem?&quot;

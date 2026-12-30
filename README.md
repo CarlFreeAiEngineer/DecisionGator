@@ -100,6 +100,8 @@ dg_is_yes(text.as_ptr(), text.len(), q.as_ptr(), q.len(), null(), &mut yes)  // 
 IsYes(text, "Is the customer asking to cancel?", nil, 0.5)       // Go, via cgo
 ```
 
+**On .NET with `Microsoft.Extensions.AI`?** `new DecisionGatorClient()` is an [`IDecisionClient`](csharp/DecisionGator.Extensions.AI/README.md) that runs inside your program instead of calling a server.
+
 **Even inside a web browser**, with the text never leaving the user's device:
 
 ```javascript
