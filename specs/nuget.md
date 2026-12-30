@@ -22,7 +22,7 @@ What it decides, and why: an object given as state is read as `Name: value` line
 
 ## Publishing
 
-1. The Microsoft account: `nuget@DecisionGator.com` (the domain's catch-all forwards to the owner's Gmail). Tried from the AgentVM on 2026-12-29: the emailed code was accepted, and the last step said "Account creation has been blocked. We have detected some unusual activity". It was not tried again; a person has to make it.
+1. The Microsoft account: `nuget@DecisionGator.com` (the domain's catch-all forwards to the owner's Gmail). Tried from the AgentVM on 2026-12-29: the emailed code was accepted, and the last step said "Account creation has been blocked. We have detected some unusual activity". It was not tried again from there. The owner tried on a phone on 2026-12-30 and could not get past the human check; asked again for another phone (request 39). nuget.org also takes any existing personal, work or school Microsoft account, and requires two-step sign-in on it ([Microsoft's page](https://learn.microsoft.com/en-us/nuget/nuget-org/individual-accounts)); do not use one that belongs to an employer.
 2. Sign in at https://www.nuget.org/users/account/LogOn with it and choose the user name `DecisionGator`.
 3. The user name's menu, "Trusted Publishing", add a policy: Repository Owner `CarlFreeAiEngineer`, Repository `DecisionGator`, Workflow File `nuget-publish.yml`, no environment. No key is stored anywhere.
 4. `gh workflow run nuget-publish.yml -f user=DecisionGator` tests again and publishes. A version can be hidden later, never changed.
