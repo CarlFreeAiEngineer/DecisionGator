@@ -73,6 +73,7 @@ def main():
             page.wait_for_function(RUN_DONE, timeout=900_000)
             check('first Run answers', 'Done in' in text(page, '#out'), text(page, '#out') + ' | ' + text(page, '#statusText'))
             check('first Run fetches each weights file once', len(weights) >= 1 and len(set(weights)) == len(weights), f'{len(weights)} files')
+            page.wait_for_timeout(1000)  # not time.sleep: only a Playwright call lets its waiting events, such as this request, come in
             check('first Run is counted once', len(pings) == 1)
             page.click('#run')
             time.sleep(1)

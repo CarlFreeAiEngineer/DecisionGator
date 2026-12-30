@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "ready": {
   "use": true,
   "counted": true,
@@ -196,8 +196,8 @@
  ],
  "money": null,
  "last_move": {
-  "date": "2026-12-29",
-  "what": "u/alissonidalo came back to our r/LLMDevs post with a question; answered"
+  "date": "2026-12-30",
+  "what": "DecisionGator plugs into .NET's new decision interface; built and tested, waits for NuGet"
  },
  "experiment": {
   "id": "2026-12-08",
