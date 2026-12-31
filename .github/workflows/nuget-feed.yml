@@ -33,9 +33,9 @@ jobs:
           cat *.csproj && grep -q 'Include="DecisionGator" ' *.csproj && grep -q 'Include="DecisionGator.Extensions.AI" ' *.csproj
           cp ../csharp/PackageTest/Program.cs Program.cs
           dotnet build -c Release
-          DECISIONGATOR_NO_DOWNLOAD=1 dotnet bin/Release/net10.0/reader.dll --no-model
-          dotnet bin/Release/net10.0/reader.dll
-          DECISIONGATOR_NO_DOWNLOAD=1 dotnet bin/Release/net10.0/reader.dll
+          DECISIONGATOR_NO_DOWNLOAD=1 dotnet run -c Release --no-build -- --no-model
+          dotnet run -c Release --no-build
+          DECISIONGATOR_NO_DOWNLOAD=1 dotnet run -c Release --no-build
       - name: The adapter for Microsoft.Extensions.AI
         shell: bash
         run: |
@@ -45,4 +45,4 @@ jobs:
           dotnet add package Microsoft.Extensions.AI
           cp ../csharp/ExtensionsTest/Program.cs Program.cs
           dotnet build -c Release -p:NoWarn=MEAI001
-          DECISIONGATOR_NO_DOWNLOAD=1 dotnet bin/Release/net10.0/adapter.dll
+          DECISIONGATOR_NO_DOWNLOAD=1 dotnet run -c Release --no-build
