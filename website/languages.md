@@ -21,7 +21,7 @@ System.out.println("urgent: " + Decisions.isYes(ticket, question));
 System.out.printf("p_yes = %.3f%n", Decisions.isYesP(ticket, question));
 ```
 
-C# (.NET 8+):
+C# (.NET 8+), after `curl -O https://DecisionGator.com/nuget/nuget.config`, then `dotnet add package DecisionGator`:
 
 ```csharp
 using DecisionGator;
@@ -71,7 +71,7 @@ Python, Rust and C work the same way. Each language can also pick one option fro
 - **Speed.** The first call loads the model and takes a few seconds. After that, about 0.1 to 0.3 seconds per call on a laptop processor (measured on an M1 Pro).
 - **Accuracy.** 438 of 480 held-out yes/no tests right (91.2%), but the tests are machine-written, not reviewed by people.
 - **English only,** for now.
-- **Not in Maven Central, NuGet or npm yet.** You fetch the prebuilt files with one command and add them from a local folder. Prebuilt for Apple silicon Macs, Linux x64 and Windows x64.
+- **Not in Maven Central or on nuget.org yet.** Node.js installs from npm, and C# from our own site: `curl -O https://DecisionGator.com/nuget/nuget.config`, then `dotnet add package DecisionGator` ([already have a `nuget.config`?](https://github.com/CarlFreeAiEngineer/DecisionGator/tree/main/csharp#install-it)). For Java and Go you fetch the prebuilt files with one command and add them from a local folder. Prebuilt for Apple silicon Macs, Linux x64 and Windows x64.
 
 ## Try it
 

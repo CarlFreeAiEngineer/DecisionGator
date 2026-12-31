@@ -88,7 +88,7 @@ Ratings and limits | version 0.5.0 | measured 2026-12-29
 - **Accuracy** 438 of 480 held-out yes/no cases right (91.2%); 20 of 20 multiple-choice. On public human-labeled data: SMS spam 98.6%, movie reviews 91.2%, offensive tweets 83.8% (the first two may overlap the base model's training), questions about contracts 91%; picking 1 of several (300 each): news topics 91.3%, question types 71.7%. When it is 90% sure it can still be wrong: 25 of 105 such yeses on offensive tweets, so test your cutoff on your own texts. Weakest: arithmetic and exact numeric boundaries (70% in 0.4.1).
 - **Speed** About 115 ms (short input) to 300 ms (256 tokens) per call after the first, M1 Pro, native (measured with 0.4.1, the same size of model). About 150 to 400 ms in a browser. The first call loads the model and is slow.
 - **Size** About 620 MB on disk, about 580 MB in the browser, about 1.5 GB of memory while running.
-- **Limits** English only. 512 tokens of input per call (about 380 words). Apple silicon Macs, Windows x64, Linux x64, desktop browsers. On npm; not yet in the other package registries. Phones untested.
+- **Limits** English only. 512 tokens of input per call (about 380 words). Apple silicon Macs, Windows x64, Linux x64, desktop browsers. On npm, and for C# from our own site; not yet in the other package registries. Phones untested.
 - **License** Apache-2.0 code; weights derived from MIT-licensed DeBERTa-v3-large.
 
 The argument

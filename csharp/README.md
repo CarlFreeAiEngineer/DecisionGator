@@ -9,6 +9,21 @@ if (Decisions.IsYes("Can we meet on Friday?", "Is the user asking for an appoint
     ShowAvailableTimes();
 ```
 
+## Install it
+
+In your project's folder:
+
+```text
+curl -O https://DecisionGator.com/nuget/nuget.config
+dotnet add package DecisionGator
+```
+
+In Windows PowerShell, write `curl.exe` for `curl`. The first line tells .NET to get DecisionGator from our site and everything else from nuget.org as before; we are not on nuget.org yet. **If your project already has a `nuget.config`, do not run it** (it would replace yours): add the source `https://DecisionGator.com/nuget/index.json` to your own file instead, and, if yours has a `packageSourceMapping`, the patterns `DecisionGator` and `DecisionGator.*`. Commit the file, so that your colleagues and your build server find the package too.
+
+The package is 40 MB and has the native files for Windows x64, Linux x64 and Apple silicon Macs. The first question downloads the 578 MB model once ([what to know first](nuget-README.md#know-this-first)). The rest of this page is for working from the source.
+
+## From the source
+
 `csharp/DecisionGator/` is a small .NET 8 class library that calls the native component through P/Invoke. No C++ projects, no glue code to compile, no server. Applications reference the project (or a build of it) and ship a native bundle beside their program.
 
 ## Getting the native bundle
@@ -20,7 +35,7 @@ The library, model, tokenizer, and manifest are one folder per platform, fetched
 3. A `decisiongator` folder next to the application.
 4. The application folder itself.
 
-The NuGet package (built and tested, not published yet: [specs/nuget.md](../specs/nuget.md)) needs none of this: when none of these places has a bundle, it uses its own files and fetches the model once.
+The package above ([how it is made](../specs/nuget.md)) needs none of this: when none of these places has a bundle, it uses its own files and fetches the model once.
 
 In each place it first looks for the one-file library, `decisiongator_standalone.dll` (or `libdecisiongator_standalone.so` / `.dylib`), which has the model built in; see [code/standalone](../code/standalone/README.md). With that file next to your executable there is nothing else to copy.
 
@@ -41,7 +56,7 @@ The first call loads the bundle and takes a few seconds; later calls reuse it an
 
 ## Through Microsoft.Extensions.AI
 
-[DecisionGator.Extensions.AI](DecisionGator.Extensions.AI/README.md) is an `IDecisionClient`, the interface for decision models that Microsoft added to .NET in December 2026: `new DecisionGatorClient()` in place of a client that talks to a server. It is a separate project, so the library itself still depends on nothing. Its test: `cd csharp/ExtensionsTest && DECISIONGATOR_BUNDLE=../../released/linux-x64 dotnet run`.
+[DecisionGator.Extensions.AI](DecisionGator.Extensions.AI/README.md) is an `IDecisionClient`, the interface for decision models that Microsoft added to .NET in December 2026: `new DecisionGatorClient()` in place of a client that talks to a server. Install it like the library: the same first line, then `dotnet add package DecisionGator.Extensions.AI`. It is separate, so the library itself still depends on nothing. Its test: `cd csharp/ExtensionsTest && DECISIONGATOR_BUNDLE=../../released/linux-x64 dotnet run`.
 
 ## Run the smoke test
 

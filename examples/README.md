@@ -35,10 +35,13 @@ Run these from the repository folder.
 | Java | JDK 17+ and Maven | `cd examples/java` then `mvn -q compile exec:java` |
 | Node.js | Node.js 24+ | `node examples/node/example.mjs` |
 | C# | .NET 8+ SDK | `cd examples/csharp` then `dotnet run` |
+| C#, `IDecisionClient` | .NET 10+ SDK | `cd examples/csharp-decisions` then `dotnet run decide.cs` |
 | Rust | Rust (cargo) | `cd examples/rust` then `cargo run --release` |
 | Go | Go 1.21+ and a C compiler | `cd examples/go` then `go run .` |
 | C | a C compiler | see below |
 | Browser | Node.js, a browser | `node examples/browser/serve.mjs`, then open the address it prints |
+
+The `IDecisionClient` example needs no download step before it: it installs from our site and fetches the model on the first question.
 
 The Node.js example installs the package for your computer from `released/node/` the first time it runs. The Java example gets JNA, the library Java uses to call native code, from Maven Central.
 

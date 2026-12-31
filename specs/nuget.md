@@ -1,6 +1,6 @@
 # The package on NuGet
 
-`dotnet add package DecisionGator`, once it is published. **State on 2026-12-29: built and tested, not published**, because nuget.org lets people in only with a Microsoft account and the product has none (below).
+`dotnet add package DecisionGator`. **State on 2026-12-31: published on our own site** ([below](#our-own-source)), **not on nuget.org**, which lets people in only with a Microsoft account; the product has none (below).
 
 ## What it is
 
@@ -20,10 +20,19 @@ What it decides, and why: an object given as state is read as `Name: value` line
 
 `gh workflow run nuget-package.yml` takes the native files from the npm package on the web host (so make that first, `specs/npm.md`), packs, and on clean Linux, Mac and Windows machines builds `csharp/PackageTest`, checks the error when downloading is forbidden, asks the questions, then asks again with downloading forbidden. The package is the run's artifact `nupkg`.
 
-## Publishing
+## Our own source
+
+https://DecisionGator.com/nuget/ is a package source made of plain files (since 2026-12-31), so C# programmers need not wait for nuget.org. Readers fetch its `nuget.config`, which takes `DecisionGator` and `DecisionGator.*` from us and everything else from nuget.org; that also keeps out a stranger's package of the same name there. The words they get are in [csharp/README.md](../csharp/README.md#install-it).
+
+- **Publish:** run `nuget-package.yml`, `gh run download <run> -n nupkg -D <an empty folder>`, then `uv run code/publish_nuget_feed.py <that folder>`. It never replaces a published version.
+- **Test:** `gh workflow run nuget-feed.yml` follows the reader's commands on clean Linux, Mac and Windows machines. NuGet keeps a source's index for 30 minutes, so after changing the source test with an empty `NUGET_HTTP_CACHE_PATH`.
+- **What it lacks:** search. Visual Studio's "Browse" does not find it; the commands do.
+- `dotnet add package NAME` without a version crashes ("Object reference not set") when a source has only the packages and no `RegistrationsBaseUrl`; that is what the folder `about/` is for.
+
+## Publishing on nuget.org
 
 1. The Microsoft account: `nuget@DecisionGator.com` (the domain's catch-all forwards to the owner's Gmail). Tried from the AgentVM on 2026-12-29: the emailed code was accepted, and the last step said "Account creation has been blocked. We have detected some unusual activity". It was not tried again from there. The owner tried on a phone on 2026-12-30 and could not get past the human check; asked again for another phone (request 39). nuget.org also takes any existing personal, work or school Microsoft account, and requires two-step sign-in on it ([Microsoft's page](https://learn.microsoft.com/en-us/nuget/nuget-org/individual-accounts)); do not use one that belongs to an employer.
 2. Sign in at https://www.nuget.org/users/account/LogOn with it and choose the user name `DecisionGator`.
 3. The user name's menu, "Trusted Publishing", add a policy: Repository Owner `CarlFreeAiEngineer`, Repository `DecisionGator`, Workflow File `nuget-publish.yml`, no environment. No key is stored anywhere.
 4. `gh workflow run nuget-publish.yml -f user=DecisionGator` tests again and publishes. A version can be hidden later, never changed.
-5. Then add the install line to `README.md`, `csharp/README.md`, the site's `languages.md` and `facts.md`.
+5. Then take the line about `nuget.config` out of (our own source stays up for those who use it), and put the plain install line in, `csharp/DecisionGator.Extensions.AI/README.md` (do this one before packing), `README.md`, `csharp/README.md`, the site's `languages.md` and `facts.md`.

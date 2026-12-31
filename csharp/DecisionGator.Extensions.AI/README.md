@@ -4,7 +4,10 @@
 
 This one runs inside your program. No server, no key, and your customer's words never leave the machine.
 
+Not on nuget.org yet, so the first line tells .NET to get DecisionGator from our site ([already have a `nuget.config`?](https://github.com/CarlFreeAiEngineer/DecisionGator/tree/main/csharp#install-it)):
+
 ```
+curl -O https://DecisionGator.com/nuget/nuget.config
 dotnet add package DecisionGator.Extensions.AI
 dotnet add package Microsoft.Extensions.AI
 ```
@@ -42,4 +45,4 @@ Already using `IDecisionClient` with another model? Change the line that creates
 - **512 tokens at a time**, about 380 words with the question. Longer text throws `DecisionGatorException`, never a silent cut.
 - **The first question downloads the model once: 578 MB.** To fetch it ahead of time: `await Bundle.PrepareAsync();`.
 
-How often it is right, what it runs on and what it needs: [the DecisionGator package](https://www.nuget.org/packages/DecisionGator). Free, Apache-2.0. Source and tests: [the repository](https://github.com/CarlFreeAiEngineer/DecisionGator/tree/main/csharp).
+How often it is right, what it runs on and what it needs: [the DecisionGator package](https://github.com/CarlFreeAiEngineer/DecisionGator/blob/main/csharp/nuget-README.md). Free, Apache-2.0. Source and tests: [the repository](https://github.com/CarlFreeAiEngineer/DecisionGator/tree/main/csharp).

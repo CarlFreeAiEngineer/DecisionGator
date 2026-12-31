@@ -76,7 +76,7 @@ String question = &quot;Is the customer describing an urgent problem?&quot;;
 System.out.println(&quot;urgent: &quot; + Decisions.isYes(ticket, question));
 System.out.printf(&quot;p_yes = %.3f%n&quot;, Decisions.isYesP(ticket, question));
 </code></pre>
-<p>C# (.NET 8+):</p>
+<p>C# (.NET 8+), after <code>curl -O https://DecisionGator.com/nuget/nuget.config</code>, then <code>dotnet add package DecisionGator</code>:</p>
 <pre><code class="language-csharp">using DecisionGator;
 
 var ticket = &quot;Our whole warehouse can't print shipping labels and trucks leave in an hour.&quot;;
@@ -115,7 +115,7 @@ console.log(`p_yes = ${(await isYesP(ticket, question)).toFixed(3)}`);
 <li><strong>Speed.</strong> The first call loads the model and takes a few seconds. After that, about 0.1 to 0.3 seconds per call on a laptop processor (measured on an M1 Pro).</li>
 <li><strong>Accuracy.</strong> 438 of 480 held-out yes/no tests right (91.2%), but the tests are machine-written, not reviewed by people.</li>
 <li><strong>English only,</strong> for now.</li>
-<li><strong>Not in Maven Central, NuGet or npm yet.</strong> You fetch the prebuilt files with one command and add them from a local folder. Prebuilt for Apple silicon Macs, Linux x64 and Windows x64.</li>
+<li><strong>Not in Maven Central or on nuget.org yet.</strong> Node.js installs from npm, and C# from our own site: <code>curl -O https://DecisionGator.com/nuget/nuget.config</code>, then <code>dotnet add package DecisionGator</code> (<a href="https://github.com/CarlFreeAiEngineer/DecisionGator/tree/main/csharp#install-it">already have a <code>nuget.config</code>?</a>). For Java and Go you fetch the prebuilt files with one command and add them from a local folder. Prebuilt for Apple silicon Macs, Linux x64 and Windows x64.</li>
 </ul>
 <h2>Try it</h2>
 <pre><code class="language-sh">git clone https://github.com/CarlFreeAiEngineer/DecisionGator.git
