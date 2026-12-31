@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "ready": {
   "use": true,
   "counted": true,
@@ -98,6 +98,17 @@
       "what": "DecisionGator 0.5.0",
       "link": "https://github.com/CarlFreeAiEngineer/DecisionGator/releases/tag/v0.5.0",
       "code": "gh-release"
+     },
+     {
+      "date": "2026-12-31",
+      "what": "C# packages, installable from our own site",
+      "link": "https://DecisionGator.com/languages.html",
+      "code": "nuget"
+     },
+     {
+      "date": "2026-12-31",
+      "what": "Sample offered to the .NET decision samples",
+      "link": "https://github.com/luisquintanilla/dotnet-decision-samples/issues/3"
      }
     ]
    },
@@ -196,8 +207,8 @@
  ],
  "money": null,
  "last_move": {
-  "date": "2026-12-30",
-  "what": "DecisionGator plugs into .NET's new decision interface; built and tested, waits for NuGet"
+  "date": "2026-12-31",
+  "what": "C# programmers can install DecisionGator with two commands, from our own site"
  },
  "experiment": {
   "id": "2026-12-08",

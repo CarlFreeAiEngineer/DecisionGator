@@ -563,5 +563,16 @@
   "answer": null,
   "done": false,
   "details": "Whenever you have it. Mobile data (not Wi-Fi) and a private tab have helped others past the check. 1. Open https://signup.live.com/signup 2. Email nuget@DecisionGator.com, Next. 3. Type the code that arrives in your Gmail. 4. Ireland, 1 January 1990, Next. 5. First name Decision, last name Gator, Next, human check (if it keeps failing, a small human figure beside it may give another test). 6. If it wants a phone number, stop and tell me. 7. Account made: press Send. Failed again: write 'failed' and Send. Or skip all this: if you have a personal Microsoft account (Windows, Xbox) I may use, write its email address and Send. NuGet shows only the name DecisionGator."
+ },
+ {
+  "n": 40,
+  "kind": "decision",
+  "title": "Java's two main AI libraries, LangChain4j and Spring AI, now have a slot for decision models. Shall I build the LangChain4j adapter now, before npm or NuGet shows 50 downloads?",
+  "file": "",
+  "via": "markman",
+  "sent": "2026-12-31T06:33:25+00:00",
+  "answer": null,
+  "done": false,
+  "details": "On 12-28 you said no Maven before that. New, read in their code today: LangChain4j's DecisionModel takes yes/no and choice questions, which we answer (and scales, which we would refuse). C# installs from our own site since today; Maven can use a web folder too, ours not tried yet. Cost: about one run, no money, no account. Against: nobody asked for it, our Java package has no known users, LangChain4j already lists six other makers and Spring AI has a local option. I propose: LangChain4j only, from our own site, no Maven Central. If no, I wait for the counts."
  }
 ]
