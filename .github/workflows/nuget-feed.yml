@@ -1,0 +1,48 @@
+# Installs the C# packages from our own site, by the words of csharp/README.md, on three clean machines.
+# Started by hand after publishing them:  gh workflow run nuget-feed.yml
+# Each machine downloads the 578 MB model once, which counts as three downloads. specs/nuget.md
+name: nuget feed
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  install:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, macos-latest, windows-latest]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            csharp/PackageTest
+            csharp/ExtensionsTest
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: 10.0.x
+      - name: A new program, with the commands a reader is given
+        shell: bash
+        run: |
+          mkdir reader && cd reader && dotnet new console
+          curl -fsSO https://DecisionGator.com/nuget/nuget.config
+          dotnet add package DecisionGator
+          dotnet add package DecisionGator.Extensions.AI
+          cat *.csproj && grep -q 'Include="DecisionGator" ' *.csproj && grep -q 'Include="DecisionGator.Extensions.AI" ' *.csproj
+          cp ../csharp/PackageTest/Program.cs Program.cs
+          dotnet build -c Release
+          DECISIONGATOR_NO_DOWNLOAD=1 dotnet bin/Release/net10.0/reader.dll --no-model
+          dotnet bin/Release/net10.0/reader.dll
+          DECISIONGATOR_NO_DOWNLOAD=1 dotnet bin/Release/net10.0/reader.dll
+      - name: The adapter for Microsoft.Extensions.AI
+        shell: bash
+        run: |
+          mkdir adapter && cd adapter && dotnet new console
+          curl -fsSO https://DecisionGator.com/nuget/nuget.config
+          dotnet add package DecisionGator.Extensions.AI
+          dotnet add package Microsoft.Extensions.AI
+          cp ../csharp/ExtensionsTest/Program.cs Program.cs
+          dotnet build -c Release -p:NoWarn=MEAI001
+          DECISIONGATOR_NO_DOWNLOAD=1 dotnet bin/Release/net10.0/adapter.dll
