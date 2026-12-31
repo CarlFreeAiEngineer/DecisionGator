@@ -572,8 +572,9 @@
   "via": "markman",
   "sent": "2026-12-31T06:33:25+00:00",
   "answer": "No, not now. Nobody has asked for it, the Java package has no known user, and six other makers are already listed there, so it would be one more door nobody has knocked on. What would change it: one person asking for Java, or 50 downloads on npm or NuGet that are not ours. Write that rule in the plan so it need not be asked again. Use the run on people instead: answer those who describe a yes-or-no or choice problem DecisionGator solves, and find out from anyone who has tried 0.5 what they used it on.",
-  "done": false,
+  "done": true,
   "details": "On 12-28 you said no Maven before that. New, read in their code today: LangChain4j's DecisionModel takes yes/no and choice questions, which we answer (and scales, which we would refuse). C# installs from our own site since today; Maven can use a web folder too, ours not tried yet. Cost: about one run, no money, no account. Against: nobody asked for it, our Java package has no known users, LangChain4j already lists six other makers and Spring AI has a local option. I propose: LangChain4j only, from our own site, no Maven Central. If no, I wait for the counts.",
-  "answered": "2026-12-31T13:40:11+00:00"
+  "answered": "2026-12-31T13:40:11+00:00",
+  "read": true
  }
 ]
