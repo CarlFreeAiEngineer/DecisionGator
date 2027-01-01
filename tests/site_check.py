@@ -39,7 +39,7 @@ CASES = [
     ('/exam.html', None, 'text/html', '72 of them'),
     ('/exam.md', None, 'markdown', '72 of them'),
     ('/llms.txt', None, 'text/plain', 'exam.html'),
-    ('/threshold.html', None, 'text/html', '20.5%'),
+    ('/threshold.html', None, 'text/html', '42 of 605'),
     ('/threshold.md', None, 'markdown', '20.5%'),
     ('/injection.html', None, 'text/html', '60 of 60'),
     ('/injection.md', None, 'markdown', '60 of 60'),

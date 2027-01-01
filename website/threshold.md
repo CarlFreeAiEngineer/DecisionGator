@@ -18,6 +18,18 @@ DecisionGator is our small open model that answers yes/no questions about a text
 
 One cutoff, three different promises. This is not only our model's problem: a probability is only as good as the likeness between your text and what the model learned from. A big language model asked for a "confidence from 0 to 1" owes you the same check.
 
+## Then we trained a better model, and the same 0.9 moved
+
+*Added 2027-01-01.* The table above is version 0.4.1. Version 0.5.0 came out on 2026-12-29 and is right more often on spam and on tweets. Here is what the same 0.9 lets through now:
+
+| Question | Yeses at 0.9 or more | Wrong | How often |
+| --- | ---: | ---: | ---: |
+| "Is this message spam?" (500 texts) | 71 | 1 | 1.4% |
+| "Is this movie review positive?" (1,066 texts) | 429 | 16 | 3.7% |
+| "Is this tweet offensive?" (500 texts) | 105 | 25 | **23.8%** |
+
+Put the three together and 42 of 605 are wrong: 7%. That average looks fine, and it hides the tweets completely. So check each kind of text on its own, and set the cutoff again whenever the model changes, even for a better one. The rest of this page was worked out with 0.4.1: the method holds, the exact cutoffs do not.
+
 ## The fix is an hour with a spreadsheet
 
 Take real texts from your own program. Label them yes or no by hand. Then let those labels choose the cutoff: the lowest one where no more than, say, 5% of the accepted yeses are wrong.
