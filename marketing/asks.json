@@ -576,5 +576,14 @@
   "details": "On 12-28 you said no Maven before that. New, read in their code today: LangChain4j's DecisionModel takes yes/no and choice questions, which we answer (and scales, which we would refuse). C# installs from our own site since today; Maven can use a web folder too, ours not tried yet. Cost: about one run, no money, no account. Against: nobody asked for it, our Java package has no known users, LangChain4j already lists six other makers and Spring AI has a local option. I propose: LangChain4j only, from our own site, no Maven Central. If no, I wait for the counts.",
   "answered": "2026-12-31T13:40:11+00:00",
   "read": true
+ },
+ {
+  "n": null,
+  "kind": "note",
+  "title": "threshold.html now shows version 0.5.0's numbers; one answer posted in r/LLMDevs",
+  "file": "",
+  "sent": "2027-01-01T06:27:06+00:00",
+  "answer": "",
+  "done": true
  }
 ]

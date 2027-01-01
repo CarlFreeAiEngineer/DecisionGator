@@ -22,7 +22,7 @@ Since 2026-12-09 the try page downloads the model only when Run is first pressed
 
 `download` is one of the files that make up a real install, as `code/fetch_released.py` downloads them from `/files/<version>/`: `linux-x64/`, `macos-arm64/` or `windows-x64/model.onnx`, `standalone-windows-x64/decisiongator_standalone.dll`, a `python/*.whl`, a `node/*.tgz`, or a `java/decisiongator-java-<version>-<platform>.jar`. Smaller files (READMEs, checksums, headers) are not counted.
 
-Each step counts once per visitor per day. A download by `fetch_released.py` counts (it names itself honestly), but it is credited to `(direct)`, since a program cannot be tied to the browser visit that led to it. Downloads by crawlers, AI readers and programs posing as browsers are kept but left out of the totals (the report prints them on the "left out" line).
+Each step counts once per visitor per day. CarlFree's agent installs the wheels for its tests at about 02:20 to 02:40; those are not people. A download by `fetch_released.py` counts (it names itself honestly), but it is credited to `(direct)`, since a program cannot be tied to the browser visit that led to it. Downloads by crawlers, AI readers and programs posing as browsers are kept but left out of the totals (the report prints them on the "left out" line).
 
 The old address (`62-84-178-253.sslip.io/DecisionGator/files/`), still used by older copies of `fetch_released.py`, is not counted.
 
@@ -68,6 +68,6 @@ Add `--json` for a program to read.
 
 - Caddy rules: `/etc/caddy/Caddyfile`, the `log decisiongator` block beside `log f4` in the catch-all `https://` block, and `decisiongator.com` among the exceptions of `@not_logged`. The log is `/var/log/caddy/decisiongator.log` (owner `caddy`, mode 0640; if `caddy validate` is run as root before the first reload it creates the file as root and the reload fails, so `chown caddy:caddy` it). The file before this change: `/etc/caddy/Caddyfile.before-decisiongator-log-2026-12-17`.
 - Places: DB-IP files in `~/DecisionGatorCount`, refreshed by ace's cron on the 3rd of each month at 05:30 (`visitlog.py geo .`).
-- Tool and database: `~/DecisionGatorCount/visitlog.py` (an unchanged copy of `MarkMan/tools/visitlog.py`, version 9; to update, copy it again) and `~/DecisionGatorCount/visits.sqlite3`.
+- Tool and database: `~/DecisionGatorCount/visitlog.py` (an unchanged copy of `MarkMan/tools/visitlog.py`, version 13 since 2027-01-01; to update, copy it again) and `~/DecisionGatorCount/visits.sqlite3`.
 - Timer: `/etc/systemd/system/visitlog-decisiongator.timer` runs `visitlog-decisiongator.service` every five minutes as `ace` with group `caddy`, which holds the exact command and step patterns (`model`, `run`, `download`). Its output: `sudo journalctl -u visitlog-decisiongator`.
 - When a new version's files get new names (say the weights are no longer `weights-1.bin`), change the patterns in the service and run `sudo systemctl daemon-reload`.

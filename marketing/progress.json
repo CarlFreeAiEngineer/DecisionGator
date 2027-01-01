@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "ready": {
   "use": true,
   "counted": true,
@@ -142,7 +142,7 @@
       "code": "r-llmdevs-inj",
       "got": {
        "views": 306,
-       "comments": 7,
+       "comments": 9,
        "score": 1
       }
      }
@@ -207,8 +207,9 @@
  ],
  "money": null,
  "last_move": {
-  "date": "2026-12-31",
-  "what": "C# programmers can install DecisionGator with two commands, from our own site"
+  "date": "2027-01-01",
+  "what": "Answered a programmer in r/LLMDevs on how a cheap first model fails, with our measured numbers",
+  "link": "https://www.reddit.com/r/LLMDevs/comments/1yya0fq/document_classification_and_extraction_at_scale/19uzn4fqmi4hx/"
  },
  "experiment": {
   "id": "2026-12-08",
