@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "ready": {
   "use": true,
   "counted": true,
@@ -207,9 +207,9 @@
  ],
  "money": null,
  "last_move": {
-  "date": "2027-01-01",
-  "what": "Answered a programmer in r/LLMDevs on how a cheap first model fails, with our measured numbers",
-  "link": "https://www.reddit.com/r/LLMDevs/comments/1yya0fq/document_classification_and_extraction_at_scale/19uzn4fqmi4hx/"
+  "date": "2027-01-02",
+  "what": "Answered a programmer in r/LLMDevs on telling voicemail from a person, with our own failed test",
+  "link": "https://www.reddit.com/r/LLMDevs/comments/1yyv1uw/gpt41_beat_a_small_classifier_93_to_90_at/19v1fgl5o5bvn/"
  },
  "experiment": {
   "id": "2026-12-08",
