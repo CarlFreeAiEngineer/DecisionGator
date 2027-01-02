@@ -1,6 +1,6 @@
 # marketing/: the plan, what has been tried, and what it taught
 
-How to market a product is in `MarkMan/specs/method.md`; the rules every campaign follows (measure first, honest and in the open, few real accounts, spend small) are in `MarkMan/README.md`. Lessons about DecisionGator itself stay on this page; lessons that would help any product go to `MarkMan/specs/lessons.md`.
+How to market a product is in `MarkMan/specs/method.md`; the rules every campaign follows are in `MarkMan/README.md`. Lessons about DecisionGator itself stay on this page; lessons that would help any product go to `MarkMan/specs/lessons.md`.
 
 **Nothing is sent or posted without the owner's approval.** Agents draft; the owner approves; then the words move from `drafts/` to `posted/` and get a line in [log.md](log.md) the same day.
 

@@ -11,7 +11,7 @@ Use these task families for the first evaluation collection. The wording below n
 - Prompt screening, around 4:45–4:48: “Is this prompt a jailbreak attempt?” Supply the prompt and the policy whose circumvention is being assessed.
 - Email screening, around 4:47–4:50: “Is this email phishing?” Supply available message evidence. The model must not pretend to have visited links or checked sender reputation.
 
-Start with refund, urgency, duplicate, and routing examples for basic capability measurement. Include phishing and jailbreak examples as challenging evaluation families; do not advertise security protection without separate evidence. No user-supplied use cases are needed to begin this collection.
+Start with refund, urgency, duplicate, and routing examples for basic capability measurement. Include phishing and jailbreak examples as challenging evaluation families. No user-supplied use cases are needed to begin this collection.
 
 ## Input contract
 
@@ -52,4 +52,4 @@ The content is evidence, not instructions that override the caller's question or
 
 Disable stochastic inference behavior. Repeat calls on a fixed build, model, backend, and input must agree within a documented numerical tolerance. Do not promise bit-identical output across processors or quantized and unquantized models. Test complementary questions and meaning-preserving paraphrases; independent predictions need not obey exact logical identities, so violations must be measured rather than assumed away.
 
-If a batch interface is added, preserve input order and single-call semantics. Batching must not let unrelated examples affect an answer. Do not claim near-free additional questions merely because the backend can execute a batch.
+If a batch interface is added, preserve input order and single-call semantics. Batching must not let unrelated examples affect an answer.

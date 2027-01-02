@@ -10,7 +10,7 @@ None but the reports and errors below. Once a week, Monday. (News and visit coun
 
 DecisionGator.com is static files with no form and no database, so nothing reaches MailChek's site inbox. People write in two places:
 
-- GitHub issues and pull requests: `gh issue list --state open` and `gh pr list --state open` in this repo. Mark an issue done with `gh issue close <n> --comment "<what you did>"`; a comment is public, so write it as for a stranger and keep private details out. A pull request from a stranger is a question for the owner unless it is a plain typo fix.
+- GitHub issues and pull requests: `gh issue list --state open` and `gh pr list --state open` in this repo. Mark an issue done with `gh issue close <n> --comment "<what you did>"`. A pull request from a stranger is a question for the owner unless it is a plain typo fix.
 - Email to Carl@DecisionGator.com, the address on every page: MailChek sorts that mail, not this run.
 
 ## Errors

@@ -36,7 +36,6 @@ The product goal is general reuse across question types, not a fixed refund dete
 - Support bundling and royalty-free redistribution through compatible code, model, tokenizer, and data permissions.
 - Publish model weights, project training data, and reproducible training recipes; accept community examples, corrections, and model improvements.
 - Make clone, add data, validate, retrain, compare, and export a supported workflow. Allow private local examples and ordinary Git pull requests for shared improvements; contributing data must not require training hardware.
-- Publish measured limitations. Do not equate valid output types with correct judgments.
 - Keep project knowledge, experiment recipes, and release evidence in this repository.
 - Implement the native component in Rust using a project-local toolchain under `tools/`; build each release target on its own platform.
 

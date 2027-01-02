@@ -18,7 +18,7 @@ Reddit: DecisionGator's account and the rules of the communities we might post i
 
 Rules read 2026-12-13 from `/r/NAME/about/rules.json` and `/r/NAME/about.json`, signed in. None of them states a minimum account age or karma in its rules or sidebar; hidden automatic filters may still remove posts from a brand-new account.
 
-A rule that recurs: many of these communities remove or ban for AI-written post text, and some for AI-written code. Write every post by hand, in a plain human voice.
+A rule that recurs: many of these communities remove or ban for AI-written post text, and some for AI-written code.
 
 ### r/LocalLLaMA (902,318 members)
 

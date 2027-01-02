@@ -8,11 +8,11 @@ The preferred first experiment is ONNX export with ONNX Runtime CPU inference be
 
 The release bundle contains the native library, required runtime dependencies, model weights, tokenizer assets, calibration parameters, manifest, and notices. Ordinary adjacent files are the default. Embedding weights into a single library is optional later work; it is not required to provide an in-process component.
 
-The product promise is an ordinary software component, comparable in integration style to a traditional native library. No Ollama, llama.cpp, agent harness, separate model-runner installation, or server process is part of the deployment. The necessary inference engine is an internal bundled dependency, not something the application user must operate. This does not promise a single dependency-free file or a 1990s-sized memory footprint. Any future architecture choice must preserve this integration requirement.
+The product promise is an ordinary software component, comparable in integration style to a traditional native library. No Ollama, llama.cpp, agent harness, separate model-runner installation, or server process is part of the deployment. The necessary inference engine is an internal bundled dependency, not something the application user must operate. Any future architecture choice must preserve this integration requirement.
 
 Build `.dll`, `.so`, and `.dylib` packages for the supported OS/processor combinations. One shared interface does not mean one binary runs everywhere. Publish minimum OS versions, CPU instruction requirements, and measured memory use for each supported build. CPU inference must work without GPU drivers. Acceleration may be added transparently, with a tested CPU path retained.
 
-The three native targets are Windows x64 (MSVC), Mac M1 and newer (arm64), and Linux x64 with glibc (ELF shared library). Stage their bundles in [released/](../released/README.md), building and testing each on its own platform. The release inventory records tested systems and packages. Binary hosting and large-file storage remain separate publishing decisions.
+The three native targets are Windows x64 (MSVC), Mac M1 and newer (arm64), and Linux x64 with glibc (ELF shared library). Stage their bundles in [released/](../released/README.md), building and testing each on its own platform. The release inventory records tested systems and packages.
 
 ## Interface requirements
 
@@ -61,7 +61,7 @@ Tokenizer and input-template parity are as important as tensor parity. Test Unic
 
 Investigate integer quantization to reduce weight size and CPU cost. Quantization is accepted only after measuring output changes and rerunning decision and calibration tests. Publish total installed bundle size, weight size, and peak resident memory separately.
 
-The intended product permits royalty-free commercial embedding and redistribution. Before selecting a checkpoint or shipping, record the licenses and obligations for code, base weights, fine-tuned weights, tokenizer, runtime, and training datasets. An open repository or downloadable checkpoint alone is not sufficient evidence. Choose the project's license explicitly before the first release and include required notices. “No per-call fee” does not imply zero training, storage, electricity, or maintenance cost.
+The intended product permits royalty-free commercial embedding and redistribution.
 
 ## Planned JavaScript targets
 

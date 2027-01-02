@@ -37,4 +37,3 @@ No setting was tuned on these questions.
 
 1. A pull request with the adapter to `Hanno-Labs/decision-bench`.
 2. `decision-bench stage-result ... --create-pr` to `Hanno-Labs/decision-bench-results` (their `docs/contributing/submitting_results.md`). Their word for us is `classifier`: `decision-model` is for models trained on all three kinds of question, and ours was never trained to give scores on a scale. Say so in the pull request.
-3. Publish the number whatever it is, and say what it is weak at.

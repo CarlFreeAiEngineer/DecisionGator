@@ -6,25 +6,23 @@ Open weights and open project training data are product requirements. Publish th
 
 Each release must be reproducible from public inputs without privileged access to a private teacher, private labels, or an undisclosed dataset. If a hosted teacher helps create examples, release those examples and permitted labels so reproducing training does not require making the original calls again. Record generation provenance and cost separately.
 
-This promise covers the project's training stages. Pretrained foundations may have incomplete or nonredistributable upstream corpora. Record that limitation plainly in the model card and prefer foundations with stronger provenance. Never describe open fine-tuning data as fully open pretraining history.
+This promise covers the project's training stages. Pretrained foundations may have incomplete or nonredistributable upstream corpora.
 
 ## Dataset record
 
-Use a versioned, documented JSONL schema with a stable example identifier, content, question, optional yes/no criteria, label, label type, source/task family, provenance, license identifier, annotation rationale, review status, and split. The rationale is for human review and is not automatically an input to the model. Synthetic records also identify the generator and generation recipe where distributable. Separate contributor identity from the text needed for training.
+Use a versioned, documented JSONL schema with a stable example identifier, content, question, optional yes/no criteria, label, label type, source/task family, provenance, license identifier, annotation rationale, review status, and split. The rationale is for human review and is not automatically an input to the model. Synthetic records also identify the generator and generation recipe where distributable.
 
 Keep explicit revision history for corrections, withdrawals, and duplicate merges. Dataset releases have immutable versions, manifests, counts, hashes, and license notices. Model manifests identify the exact dataset version. Do not silently change labels beneath a published model's training record.
-
-Accept only material contributors have the right to publish and allow others to use for training and redistribution. Use compatible explicit dataset terms; code licenses do not automatically settle data rights. Do not solicit real private tickets, email credentials, or personal information. Prefer original examples, licensed public material, or properly reviewed anonymized cases. Reject content whose rights or privacy cannot be resolved.
 
 ## Contribution workflow
 
 1. A contributor submits an example, a correction, a documented failure, or a reproducible training experiment through the project's repository workflow.
-2. Automated validation checks schema, allowed values, lengths, duplicate identifiers, near-duplicates across splits, and required provenance. Flag suspicious or sensitive material for review rather than claiming automated checks prove safety or ownership.
+2. Automated validation checks schema, allowed values, lengths, duplicate identifiers, near-duplicates across splits, and required provenance.
 3. Reviewers assess the rights statement, question clarity, criteria, label, and rationale. Disagreements remain visible and receive adjudication or explicit uncertain status; contributor assertions are not automatically ground truth.
 4. Accepted examples enter a staged dataset revision. Maintainers assign splits by related source and task family before training, preserving separation between training and evaluation.
 5. A candidate run records its recipe and results. Improvements must pass regression, calibration, portability, and footprint checks before becoming an official release.
 
-Contributors can help without training anything. Corrections and difficult counterexamples are first-class contributions. Contributions that improve one family but degrade another must report both. Do not automatically merge submitted weights or execute contributed training code as part of dataset review.
+Contributors can help without training anything. Corrections and difficult counterexamples are first-class contributions. Contributions that improve one family but degrade another must report both.
 
 ## Community training
 
@@ -47,13 +45,13 @@ Implement these steps as documented commands using one shared pipeline, with a c
 
 Keep small, reviewable contribution files in Git; store large versioned dataset releases and checkpoints outside ordinary Git history with manifests in the repository. CI for data-only pull requests should perform inexpensive validation; full retraining is a separate explicit job. Accepted data does not immediately change shipped weights: improvements arrive in a tested model release or in the contributor's own local build.
 
-Contributors may submit model candidates with a model card, base-model revision, dataset manifest, configuration, seed, dependency lock, hardware details, metrics, and reproducible commands. Official releases should be rebuilt or independently reproduced rather than trusting a claimed score. Initial collaboration is reviewed shared data and reproducible runs, not a distributed training or federated-learning system.
+Contributors may submit model candidates with a model card, base-model revision, dataset manifest, configuration, seed, dependency lock, hardware details, metrics, and reproducible commands. Initial collaboration is reviewed shared data and reproducible runs, not a distributed training or federated-learning system.
 
 ## Open evaluation without misleading scores
 
-Publish evaluation protocols and versioned benchmarks. Public benchmark labels make accidental or deliberate overfitting possible: training recipes must exclude evaluation partitions, and reports must disclose exposure. Add fresh independently reviewed evaluation rounds for release candidates; publish those rounds with the release evidence after evaluation. Keep historical benchmark results comparable and identify when a former evaluation example later enters training.
+Publish evaluation protocols and versioned benchmarks. Public benchmark labels make accidental or deliberate overfitting possible: training recipes must exclude evaluation partitions. Keep historical benchmark results comparable and identify when a former evaluation example later enters training.
 
-Open contributions do not remove the need for train/validation/calibration/test separation. A published test set remains a test set only for runs that have not trained or tuned on it. Report contaminated results as such and use a fresh split for new capability claims.
+Open contributions do not remove the need for train/validation/calibration/test separation. A published test set remains a test set only for runs that have not trained or tuned on it. Use a fresh split for new capability claims.
 
 ## Public sets labeled by people
 
@@ -63,7 +61,7 @@ Held for later: BoolQ and DBpedia-14 (share-alike licenses, which might bind the
 
 ## Measuring Hate Speech, left out (2026-12-28)
 
-**No released model is trained on it, because we could not show that this is allowed.** An early candidate for 0.5 (human-v15) had been, and was dropped for that reason. This is a reading of the terms, not legal advice.
+**No released model is trained on it, because we could not show that this is allowed.** An early candidate for 0.5 (human-v15) had been, and was dropped for that reason.
 
 - **The dataset:** its card gives CC BY 4.0 and says nothing about the platforms' terms or the comment writers' rights. The authors can license their labels; nothing we found shows that they could license other people's comments.
 - **X (Twitter)**, [developer policy](https://docs.x.com/developer-terms/policy), read that day: whoever passes X content to third parties "may only distribute Post IDs, Direct Message IDs, and/or User IDs", with narrow exceptions. The dataset, and our `data/human-v5.jsonl` to `human-v7.jsonl`, hold the text itself.

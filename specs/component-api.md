@@ -8,7 +8,7 @@ The default application interface is a function call. Callers should not need a 
 
 Initialization happens on the first call and may take longer than later calls. Serialize initialization and access to the shared session. A failed initialization must allow a later retry. No interface downloads missing assets. Shared sessions retain native memory for the process lifetime; explicit sessions can release their inference memory earlier. Native libraries must remain loaded until process exit, and inference must finish before shutdown. Hot class-loader unloading is unsupported.
 
-The simple API does not change probability semantics, model accuracy, supported inputs, or thresholds. Keep the experimental status visible in documentation rather than repeating loading instructions in every application example.
+The simple API does not change probability semantics, model accuracy, supported inputs, or thresholds.
 
 Validation includes concurrent Python first use, initialization failure/retry, calls from a different working directory, native error behavior, Java unit/integration tests, and packaged inference with networking denied. Mac arm64 and Linux x64 have passed real native and language-package checks. Consult [the release inventory](../released/README.md) for current platform qualification, and [the JavaScript specification](javascript-and-webassembly.md) for Node.js and browser validation.
 
@@ -28,7 +28,7 @@ Options must number at least two and each must be nonempty; every option prompt 
 
 ## Product identity
 
-The product is **DecisionGator**, with the tagline **“Your software probably needs this.”** Describe it to application developers as an ordinary software component: include it, call a function, use the answer. Automatic initialization and simple boolean calls are part of that promise. Explain the learned implementation, training, and measured limits honestly where they matter; do not make model management the normal user experience.
+The product is **DecisionGator**, with the tagline **“Your software probably needs this.”** Describe it to application developers as an ordinary software component: include it, call a function, use the answer. Automatic initialization and simple boolean calls are part of that promise. Do not make model management the normal user experience.
 
 Public names now use `decisiongator` for the Python package and training command, `org.decisiongator` and `decisiongator-java` for Java, `libdecisiongator` / `decisiongator.dll` for native binaries, and `dg_` / `DG_` for the C API. Python's explicit handle is `Session`; Java's is `DecisionGator`; C's is `dg_session`. Rebuild consumers with the matching package, header, and binary. No compatibility aliases are provided for the unpublished prototype.
 
