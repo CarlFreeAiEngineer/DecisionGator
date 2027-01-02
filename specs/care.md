@@ -26,5 +26,6 @@ The news job: `ssh ace@ordinarydata.com 'sudo journalctl -t decisiongator-news -
 ## Wishes
 
 ## Done
-- 2026-12-26: the privacy page says the server log is deleted within two days, but it reached back to 2026-12-17: Caddy drops old lines only when a new file starts, and this one only did so at 10 MiB. Added `roll_at 00:00` to its log block. The lines from before are gone after 00:00 UTC on 2026-12-28; next run, check that `sudo ls -l /var/log/caddy/ | grep decisiongator` shows no more than two files, both from the last two days. No open issues or pull requests; the 404s were scanners and MarkMan's own checker; news job healthy.
+- 2027-01-02: confirmed the log fix of 2026-12-26: only two log files remain, both from the last two days, as the privacy page promises. No open issues or pull requests; the 404s were scanners and a research crawler guessing page names; every page in the live sitemap opens; news job healthy. Nothing to fix.
+- 2026-12-26: the privacy page says the server log is deleted within two days, but it reached back to 2026-12-17: Caddy drops old lines only when a new file starts, and this one only did so at 10 MiB. Added `roll_at 00:00` to its log block.. No open issues or pull requests; the 404s were scanners and MarkMan's own checker; news job healthy.
 - 2026-12-19: no care page yet; wrote this one. No open issues or pull requests. Site errors since 2026-12-17 were all scanners; news job healthy. Nothing to fix.
