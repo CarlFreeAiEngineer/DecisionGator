@@ -1,0 +1,722 @@
+[
+{
+"kind": "person",
+"text": "hello",
+"plain": 0.8657,
+"recorded": 0.4169
+},
+{
+"kind": "person",
+"text": "hello who is this",
+"plain": 0.8577,
+"recorded": 0.1164
+},
+{
+"kind": "person",
+"text": "yeah",
+"plain": 0.2553,
+"recorded": 0.083
+},
+{
+"kind": "person",
+"text": "hi this is dave",
+"plain": 0.8046,
+"recorded": 0.2332
+},
+{
+"kind": "person",
+"text": "yes speaking",
+"plain": 0.1324,
+"recorded": 0.0275
+},
+{
+"kind": "person",
+"text": "hello hello can you hear me",
+"plain": 0.8542,
+"recorded": 0.0376
+},
+{
+"kind": "person",
+"text": "good morning smith and sons how can i help",
+"plain": 0.4164,
+"recorded": 0.2612
+},
+{
+"kind": "person",
+"text": "hey i can't talk right now i'm driving",
+"plain": 0.3655,
+"recorded": 0.053
+},
+{
+"kind": "person",
+"text": "i'm busy right now can you call me back",
+"plain": 0.1869,
+"recorded": 0.061
+},
+{
+"kind": "person",
+"text": "sorry who's calling",
+"plain": 0.395,
+"recorded": 0.139
+},
+{
+"kind": "person",
+"text": "dublin dental this is marie speaking",
+"plain": 0.7439,
+"recorded": 0.1376
+},
+{
+"kind": "person",
+"text": "hi yeah i was expecting your call",
+"plain": 0.5805,
+"recorded": 0.594
+},
+{
+"kind": "person",
+"text": "what do you want",
+"plain": 0.0667,
+"recorded": 0.1896
+},
+{
+"kind": "person",
+"text": "hello you're through to reception",
+"plain": 0.1521,
+"recorded": 0.1833
+},
+{
+"kind": "person",
+"text": "hi sorry i'm in a meeting can this wait",
+"plain": 0.2027,
+"recorded": 0.0544
+},
+{
+"kind": "person",
+"text": "yes this is she",
+"plain": 0.1837,
+"recorded": 0.0188
+},
+{
+"kind": "person",
+"text": "hang on let me turn the radio down",
+"plain": 0.0397,
+"recorded": 0.0288
+},
+{
+"kind": "person",
+"text": "hello is that the plumber",
+"plain": 0.1795,
+"recorded": 0.119
+},
+{
+"kind": "person",
+"text": "i told you people to stop calling me",
+"plain": 0.0558,
+"recorded": 0.1503
+},
+{
+"kind": "person",
+"text": "hey what's up",
+"plain": 0.8617,
+"recorded": 0.1115
+},
+{
+"kind": "person",
+"text": "good afternoon accounts department",
+"plain": 0.5517,
+"recorded": 0.2568
+},
+{
+"kind": "person",
+"text": "yeah go ahead",
+"plain": 0.1538,
+"recorded": 0.0241
+},
+{
+"kind": "person",
+"text": "no he's not here right now can i take a message",
+"plain": 0.1311,
+"recorded": 0.1063
+},
+{
+"kind": "person",
+"text": "she's out at the moment who should i say called",
+"plain": 0.1397,
+"recorded": 0.1392
+},
+{
+"kind": "person",
+"text": "hi mom",
+"plain": 0.8705,
+"recorded": 0.1482
+},
+{
+"kind": "person",
+"text": "hello this is john who am i speaking to",
+"plain": 0.6777,
+"recorded": 0.0996
+},
+{
+"kind": "person",
+"text": "yep",
+"plain": 0.458,
+"recorded": 0.1328
+},
+{
+"kind": "person",
+"text": "one second i'm just getting off the bus",
+"plain": 0.0348,
+"recorded": 0.0137
+},
+{
+"kind": "person",
+"text": "if this is about the car i already sold it",
+"plain": 0.0144,
+"recorded": 0.051
+},
+{
+"kind": "person",
+"text": "oh hi i was just about to ring you",
+"plain": 0.1728,
+"recorded": 0.0392
+},
+{
+"kind": "person",
+"text": "hello joe's pizza pickup or delivery",
+"plain": 0.101,
+"recorded": 0.7797
+},
+{
+"kind": "person",
+"text": "i'm at work can you text me instead",
+"plain": 0.0191,
+"recorded": 0.1214
+},
+{
+"kind": "person",
+"text": "sorry you're breaking up say that again",
+"plain": 0.0456,
+"recorded": 0.0454
+},
+{
+"kind": "person",
+"text": "wrong number i think",
+"plain": 0.1529,
+"recorded": 0.0964
+},
+{
+"kind": "person",
+"text": "hi you've got karen what can i do for you",
+"plain": 0.5977,
+"recorded": 0.1356
+},
+{
+"kind": "person",
+"text": "thanks for calling oak street garage this is pete",
+"plain": 0.844,
+"recorded": 0.1927
+},
+{
+"kind": "person",
+"text": "can i call you back in ten minutes",
+"plain": 0.0807,
+"recorded": 0.0466
+},
+{
+"kind": "person",
+"text": "hello yes i'm listening",
+"plain": 0.7964,
+"recorded": 0.0214
+},
+{
+"kind": "person",
+"text": "what number is this",
+"plain": 0.0476,
+"recorded": 0.3409
+},
+{
+"kind": "person",
+"text": "hey sorry i missed you earlier",
+"plain": 0.5258,
+"recorded": 0.1565
+},
+{
+"kind": "person",
+"text": "speaking who's this",
+"plain": 0.7039,
+"recorded": 0.0368
+},
+{
+"kind": "person",
+"text": "not interested thanks",
+"plain": 0.0902,
+"recorded": 0.2869
+},
+{
+"kind": "person",
+"text": "the office is closed i'm only the cleaner",
+"plain": 0.2597,
+"recorded": 0.0861
+},
+{
+"kind": "person",
+"text": "hello he's asleep is it urgent",
+"plain": 0.4769,
+"recorded": 0.1156
+},
+{
+"kind": "person",
+"text": "give me a minute i need to find a pen",
+"plain": 0.0226,
+"recorded": 0.0354
+},
+{
+"kind": "person",
+"text": "hi is this about my delivery",
+"plain": 0.0506,
+"recorded": 0.0919
+},
+{
+"kind": "person",
+"text": "yes hello good morning",
+"plain": 0.2644,
+"recorded": 0.0757
+},
+{
+"kind": "person",
+"text": "ah yeah i'm not available on tuesday if that's why you're ringing",
+"plain": 0.0605,
+"recorded": 0.2241
+},
+{
+"kind": "person",
+"text": "hello front desk",
+"plain": 0.3909,
+"recorded": 0.6945
+},
+{
+"kind": "person",
+"text": "who gave you this number",
+"plain": 0.2019,
+"recorded": 0.2333
+},
+{
+"kind": "person",
+"text": "i just left you a message did you get it",
+"plain": 0.0649,
+"recorded": 0.013
+},
+{
+"kind": "person",
+"text": "hi there how are you",
+"plain": 0.802,
+"recorded": 0.0634
+},
+{
+"kind": "person",
+"text": "hey it's me",
+"plain": 0.4801,
+"recorded": 0.1182
+},
+{
+"kind": "person",
+"text": "okay i'm here",
+"plain": 0.3312,
+"recorded": 0.0294
+},
+{
+"kind": "person",
+"text": "good evening the corner bistro can you hold please",
+"plain": 0.7432,
+"recorded": 0.2336
+},
+{
+"kind": "person",
+"text": "i'm away this week but i can talk for a minute",
+"plain": 0.1226,
+"recorded": 0.111
+},
+{
+"kind": "person",
+"text": "hello yeah she's right here hold on",
+"plain": 0.4163,
+"recorded": 0.0237
+},
+{
+"kind": "person",
+"text": "can you speak up a bit",
+"plain": 0.0404,
+"recorded": 0.0121
+},
+{
+"kind": "person",
+"text": "it's a bad time but go on",
+"plain": 0.1483,
+"recorded": 0.0514
+},
+{
+"kind": "person",
+"text": "hi this is the thompson house",
+"plain": 0.7328,
+"recorded": 0.7236
+},
+{
+"kind": "voicemail",
+"text": "hi you've reached dave i can't come to the phone right now",
+"plain": 0.8103,
+"recorded": 0.118
+},
+{
+"kind": "voicemail",
+"text": "please leave a message after the tone",
+"plain": 0.8507,
+"recorded": 0.3381
+},
+{
+"kind": "voicemail",
+"text": "the person you are calling is not available",
+"plain": 0.257,
+"recorded": 0.3559
+},
+{
+"kind": "voicemail",
+"text": "hey it's sarah leave me a message",
+"plain": 0.312,
+"recorded": 0.1362
+},
+{
+"kind": "voicemail",
+"text": "you've reached the voicemail of john murphy",
+"plain": 0.7131,
+"recorded": 0.9057
+},
+{
+"kind": "voicemail",
+"text": "your call has been forwarded to an automated voice messaging system",
+"plain": 0.7002,
+"recorded": 0.8286
+},
+{
+"kind": "voicemail",
+"text": "hi i'm busy right now leave your name and number and i'll get back to you",
+"plain": 0.3634,
+"recorded": 0.1721
+},
+{
+"kind": "voicemail",
+"text": "thank you for calling smith and sons our office is now closed",
+"plain": 0.1182,
+"recorded": 0.5962
+},
+{
+"kind": "voicemail",
+"text": "hello this is karen i'm not able to take your call",
+"plain": 0.8334,
+"recorded": 0.2955
+},
+{
+"kind": "voicemail",
+"text": "sorry i missed you you know what to do",
+"plain": 0.1203,
+"recorded": 0.2275
+},
+{
+"kind": "voicemail",
+"text": "hi i'm away from my desk or on another call",
+"plain": 0.4283,
+"recorded": 0.0618
+},
+{
+"kind": "voicemail",
+"text": "at the tone please record your message",
+"plain": 0.8493,
+"recorded": 0.6329
+},
+{
+"kind": "voicemail",
+"text": "the number you have dialed is not in service",
+"plain": 0.091,
+"recorded": 0.5204
+},
+{
+"kind": "voicemail",
+"text": "yo it's mike i'm probably asleep do your thing at the beep",
+"plain": 0.7777,
+"recorded": 0.2222
+},
+{
+"kind": "voicemail",
+"text": "hello you have reached the thompson house we're not home",
+"plain": 0.6642,
+"recorded": 0.2581
+},
+{
+"kind": "voicemail",
+"text": "i'm driving right now so i can't pick up send me a text",
+"plain": 0.0322,
+"recorded": 0.0486
+},
+{
+"kind": "voicemail",
+"text": "good morning you have reached the office of doctor walsh",
+"plain": 0.6463,
+"recorded": 0.2515
+},
+{
+"kind": "voicemail",
+"text": "the mailbox is full and cannot accept any messages at this time",
+"plain": 0.8074,
+"recorded": 0.7814
+},
+{
+"kind": "voicemail",
+"text": "hi this is emma i'm on holiday until the fifteenth",
+"plain": 0.6783,
+"recorded": 0.7338
+},
+{
+"kind": "voicemail",
+"text": "hey can't talk right now text me",
+"plain": 0.0127,
+"recorded": 0.1994
+},
+{
+"kind": "voicemail",
+"text": "you've reached oak street garage we're open monday to friday nine to five",
+"plain": 0.0415,
+"recorded": 0.1618
+},
+{
+"kind": "voicemail",
+"text": "hi it's pete i'll call you back",
+"plain": 0.8184,
+"recorded": 0.4378
+},
+{
+"kind": "voicemail",
+"text": "if this is an emergency please hang up and dial nine one one",
+"plain": 0.6245,
+"recorded": 0.4797
+},
+{
+"kind": "voicemail",
+"text": "hi this is lisa with northside realty your call is important to me",
+"plain": 0.7574,
+"recorded": 0.0395
+},
+{
+"kind": "voicemail",
+"text": "we're sorry no one is available to take your call",
+"plain": 0.7452,
+"recorded": 0.2663
+},
+{
+"kind": "voicemail",
+"text": "hello hello just kidding i'm not here leave a message",
+"plain": 0.2632,
+"recorded": 0.1035
+},
+{
+"kind": "voicemail",
+"text": "hi you've got tom's phone but not tom",
+"plain": 0.8409,
+"recorded": 0.1484
+},
+{
+"kind": "voicemail",
+"text": "this is a google voice subscriber please leave your message",
+"plain": 0.8509,
+"recorded": 0.9013
+},
+{
+"kind": "voicemail",
+"text": "welcome to dublin dental for appointments press one",
+"plain": 0.1573,
+"recorded": 0.8158
+},
+{
+"kind": "voicemail",
+"text": "i'm not available right now but your call matters",
+"plain": 0.7648,
+"recorded": 0.2174
+},
+{
+"kind": "voicemail",
+"text": "hey this is jess i never check this so just text me",
+"plain": 0.0165,
+"recorded": 0.0805
+},
+{
+"kind": "voicemail",
+"text": "the customer you are calling has not set up their voicemail",
+"plain": 0.0595,
+"recorded": 0.0249
+},
+{
+"kind": "voicemail",
+"text": "hi i'm in a meeting i'll return your call as soon as i can",
+"plain": 0.5371,
+"recorded": 0.1038
+},
+{
+"kind": "voicemail",
+"text": "you have reached seven seven three five five five",
+"plain": 0.8827,
+"recorded": 0.3263
+},
+{
+"kind": "voicemail",
+"text": "thanks for calling joe's pizza we open at four",
+"plain": 0.1815,
+"recorded": 0.3484
+},
+{
+"kind": "voicemail",
+"text": "hi this is anna and ben we can't get to the phone",
+"plain": 0.2351,
+"recorded": 0.1997
+},
+{
+"kind": "voicemail",
+"text": "please record your message when you have finished hang up",
+"plain": 0.7479,
+"recorded": 0.0847
+},
+{
+"kind": "voicemail",
+"text": "this is john i'm either on the other line or away",
+"plain": 0.8074,
+"recorded": 0.0435
+},
+{
+"kind": "voicemail",
+"text": "hello you've reached reception all our lines are busy",
+"plain": 0.2305,
+"recorded": 0.1851
+},
+{
+"kind": "voicemail",
+"text": "hey sorry i missed your call",
+"plain": 0.5108,
+"recorded": 0.2068
+},
+{
+"kind": "voicemail",
+"text": "it's chris you missed me",
+"plain": 0.7174,
+"recorded": 0.056
+},
+{
+"kind": "voicemail",
+"text": "your call is being answered by a machine",
+"plain": 0.839,
+"recorded": 0.8717
+},
+{
+"kind": "voicemail",
+"text": "hi thanks for calling i'm out of the office this week",
+"plain": 0.7476,
+"recorded": 0.7478
+},
+{
+"kind": "voicemail",
+"text": "you've reached maria speak after the beep",
+"plain": 0.9098,
+"recorded": 0.2287
+},
+{
+"kind": "voicemail",
+"text": "hello we can't answer just now but we'd love to hear from you",
+"plain": 0.7957,
+"recorded": 0.1704
+},
+{
+"kind": "voicemail",
+"text": "this mailbox belongs to steven clark",
+"plain": 0.0934,
+"recorded": 0.8007
+},
+{
+"kind": "voicemail",
+"text": "hi it's rachel if you need me urgently call the office",
+"plain": 0.7985,
+"recorded": 0.2362
+},
+{
+"kind": "voicemail",
+"text": "good afternoon our offices are closed for the holidays",
+"plain": 0.0857,
+"recorded": 0.8822
+},
+{
+"kind": "voicemail",
+"text": "i'm sorry the person at extension two one four is unavailable",
+"plain": 0.3404,
+"recorded": 0.683
+},
+{
+"kind": "voicemail",
+"text": "hey you've reached my cell i'm not around",
+"plain": 0.2581,
+"recorded": 0.1658
+},
+{
+"kind": "voicemail",
+"text": "leave a message and i'll ring you back",
+"plain": 0.7951,
+"recorded": 0.5811
+},
+{
+"kind": "voicemail",
+"text": "hi this is paul's voicemail",
+"plain": 0.8978,
+"recorded": 0.933
+},
+{
+"kind": "voicemail",
+"text": "calls may be recorded for training please stay on the line",
+"plain": 0.3228,
+"recorded": 0.1967
+},
+{
+"kind": "voicemail",
+"text": "hi i'm on another call right now",
+"plain": 0.0822,
+"recorded": 0.0146
+},
+{
+"kind": "voicemail",
+"text": "the corner bistro is closed on mondays for bookings visit our website",
+"plain": 0.0124,
+"recorded": 0.9239
+},
+{
+"kind": "voicemail",
+"text": "yeah hi it's me you know the drill",
+"plain": 0.7863,
+"recorded": 0.0593
+},
+{
+"kind": "voicemail",
+"text": "hello this is nora speaking i can't answer at the moment",
+"plain": 0.8416,
+"recorded": 0.3237
+},
+{
+"kind": "voicemail",
+"text": "to leave a callback number press five",
+"plain": 0.116,
+"recorded": 0.1158
+},
+{
+"kind": "voicemail",
+"text": "you're through to kevin i'm away until monday",
+"plain": 0.327,
+"recorded": 0.3096
+},
+{
+"kind": "voicemail",
+"text": "hi mom if that's you i'm fine everyone else leave a message",
+"plain": 0.8249,
+"recorded": 0.1103
+}
+]
